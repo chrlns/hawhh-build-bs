@@ -1,3 +1,3 @@
 [submodule "materials"]
-	path = hawhh-material-bs
+	path = materials
 	url = git@github.com:chrlns/hawhh-material-bs.git
