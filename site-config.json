@@ -1,0 +1,31 @@
+{
+  "module": {
+    "id": "evo-algorithms",
+    "title": {
+      "de": "Betriebssysteme",
+      "en": "Operating Systems"
+    },
+    "semester": "WiSe 2026/27"
+  },
+  "default_language": "de",
+  "languages": [
+    "de",
+    "en",
+    "fr",
+    "es",
+    "it",
+    "pt",
+    "nl",
+    "ru",
+    "zh",
+    "ja",
+    "ko",
+    "pl",
+    "cs",
+    "tr"
+  ],
+  "chapter_order": [
+  ],
+  "author": "Prof. Dr.-Ing. Christian Lins",
+  "publish_dir": "site"
+}
