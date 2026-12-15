@@ -1,0 +1,42 @@
+{
+  "lesson": "04-04-seitentabellen-und-ihre-implementierung",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welcher Bestandteil eines Eintrags in der Seitentabelle zeigt an, ob die Seite im Hauptspeicher ist?",
+      "options": [
+        "Das Referenzbit",
+        "Das Gültigkeitsbit (valid bit)",
+        "Das Modifizierungsbit (dirty bit)",
+        "Die Zugriffsrechte (read, write, execute)"
+      ],
+      "correct": 1,
+      "explanation": "Das Gültigkeitsbit (valid bit) zeigt an, ob die Seite im Hauptspeicher ist. Das Referenzbit wird dagegen gesetzt, wenn auf die Seite zugegriffen wird."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wofür enthält eine invertierte Seitentabelle einen Eintrag?",
+      "options": [
+        "Für jede virtuelle Seite des Adressraums",
+        "Für jeden laufenden Prozess im System",
+        "Für jede virtuelle Seitennummer mit Prozess-ID",
+        "Für jeden physischen Seitenrahmen"
+      ],
+      "correct": 3,
+      "explanation": "Im Gegensatz zu konventionellen Seitentabellen enthält eine invertierte Seitentabelle einen Eintrag für jeden physischen Seitenrahmen, wodurch die Größe der Tabelle proportional zum physischen Speicher ist."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welche Aussagen über mehrstufige (zweistufige) Seitentabellen treffen zu?",
+      "options": [
+        "Die virtuelle Adresse wird in äußerer Index, innerer Index und Offset geteilt",
+        "Nicht alle Tabellen der zweiten Ebene müssen ständig im Speicher gehalten werden",
+        "Sie reduzieren die Zeit für die Adressübersetzung auf ein Minimum",
+        "Jede virtuelle Seite hat einen Eintrag in einer einzigen großen Tabelle"
+      ],
+      "correct": [0, 1],
+      "explanation": "Bei einem zweistufigen System wird die Adresse in drei Teile geteilt, und es wird Speicherplatz gespart, da nicht alle Tabellen der zweiten Ebene ständig im Speicher sein müssen. Die Zeit für die Adressübersetzung kann durch den Ansatz jedoch potenziell steigen."
+    }
+  ]
+}

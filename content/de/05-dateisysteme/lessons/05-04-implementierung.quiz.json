@@ -1,0 +1,42 @@
+{
+  "lesson": "05-04-implementierung",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welche Information speichert der Superblock laut der Lektion?",
+      "options": [
+        "Kritische Metadaten über das Dateisystem wie Blockgröße und Anzahl der Blöcke",
+        "Den Bootloader-Code zum Starten des Systems",
+        "Die eigentlichen Dateiinhalte aller Dateien",
+        "Die Partitionstabelle des gesamten Datenträgers"
+      ],
+      "correct": 0,
+      "explanation": "Der Superblock speichert kritische Metadaten über das Dateisystem, wie Blockgröße, Anzahl der Blöcke und Verweise auf I-Nodes."
+    },
+    {
+      "type": "single-choice",
+      "question": "Was ist ein Nachteil der zusammenhängenden Belegung?",
+      "options": [
+        "Sie erfordert das Durchlaufen der gesamten Blockkette bei jedem Zugriff",
+        "Sie macht bei wachsenden Dateien möglicherweise keinen ausreichend großen zusammenhängenden Bereich verfügbar",
+        "Sie speichert die Verkettungsinformationen in jedem Datenblock",
+        "Sie verhindert schnelle sequentielle Zugriffe auf mechanischen Datenträgern"
+      ],
+      "correct": 1,
+      "explanation": "Bei der zusammenhängenden Belegung ergeben sich Probleme bei der Fragmentierung und beim Wachstum von Dateien, da möglicherweise kein ausreichend großer zusammenhängender Bereich zur Verfügung steht."
+    },
+    {
+      "type": "single-choice",
+      "question": "Was unterscheidet die File Allocation Table (FAT) von der einfachen verketteten Liste?",
+      "options": [
+        "Die Blöcke einer Datei müssen bei der FAT physisch benachbart sein",
+        "Bei der FAT enthält jeder Datenblock den Zeiger auf den nächsten Block",
+        "Bei der FAT entfallen die Verkettungsinformationen vollständig",
+        "Bei der FAT werden die Verkettungsinformationen in einer separaten Tabelle gespeichert"
+      ],
+      "correct": 3,
+      "explanation": "Die FAT ist eine Weiterentwicklung der verketteten Liste, bei der die Verkettungsinformationen in einer separaten Tabelle gespeichert werden und im Hauptspeicher gehalten werden können."
+    }
+  ]
+}

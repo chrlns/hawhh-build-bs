@@ -1,0 +1,42 @@
+{
+  "lesson": "06-07-io-scheduling",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welcher I/O-Scheduling-Algorithmus wählt die Anfrage mit der kürzesten Suchzeit aus und birgt dabei die Gefahr der Verhungerung von Anfragen für weit entfernte Sektoren?",
+      "options": [
+        "First-Come, First-Served (FCFS)",
+        "Shortest Seek Time First (SSTF)",
+        "SCAN (Elevator Algorithm)",
+        "C-SCAN (Circular SCAN)"
+      ],
+      "correct": 1,
+      "explanation": "Die Lektion beschreibt, dass SSTF die Anfrage mit der kürzesten Suchzeit von der aktuellen Position des Lesekopfes auswählt, dies aber die Gefahr der Verhungerung von Anfragen für weit entfernte Sektoren birgt."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welcher der genannten Linux-I/O-Scheduler wird laut der Lektion hauptsächlich für Solid-State-Drives verwendet?",
+      "options": [
+        "CFQ (Completely Fair Queuing)",
+        "Deadline",
+        "NOOP",
+        "SSTF"
+      ],
+      "correct": 2,
+      "explanation": "Die Lektion stellt NOOP als einen einfachen FIFO-Scheduler vor, der hauptsächlich für Solid-State-Drives (SSDs) verwendet wird."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welche Aussagen zu den Optimierungstechniken der Lektion sind korrekt?",
+      "options": [
+        "Read-Ahead-Techniken antizipieren zukünftige Lesezugriffe und laden Daten proaktiv in den Cache",
+        "Write-Back verzögert das Schreiben auf die Festplatte, um mehrere Schreibvorgänge zu bündeln",
+        "I/O-Merging trennt benachbarte I/O-Anfragen, um die Anzahl der physischen Zugriffe zu erhöhen",
+        "Sorting ordnet die Anfragen nach ihrer physischen Position auf dem Speichermedium an"
+      ],
+      "correct": [0, 1, 3],
+      "explanation": "Read-Ahead lädt Daten proaktiv in den Cache, Write-Back bündelt mehrere Schreibvorgänge und Sorting ordnet Anfragen nach ihrer physischen Position an. I/O-Merging fasst benachbarte oder überlappende Anfragen zusammen, um die Anzahl der physischen Zugriffe zu reduzieren, nicht zu erhöhen."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "lesson": "05-06-geteilte-dateien",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welche Aussage über Hard Links ist laut der Lektion korrekt?",
+      "options": [
+        "Sie können auch auf Verzeichnisse verweisen",
+        "Sie können über Dateisystemgrenzen hinweg erstellt werden",
+        "Sie sind eigenständige Dateien, die nur den Pfad zur Zieldatei enthalten",
+        "Die Originaldatei bleibt bestehen, solange mindestens ein Hard Link auf sie verweist"
+      ],
+      "correct": 3,
+      "explanation": "Zu den Eigenschaften von Hard Links gehört, dass die Originaldatei bestehen bleibt, solange mindestens ein Hard Link auf sie verweist."
+    },
+    {
+      "type": "single-choice",
+      "question": "Was passiert, wenn die Zieldatei eines Soft Links gelöscht wird?",
+      "options": [
+        "Der Soft Link wird zu einem Hard Link",
+        "Der Soft Link wird ungültig (dangling link)",
+        "Die Zieldatei wird automatisch wiederhergestellt",
+        "Der Soft Link verweist auf das Wurzelverzeichnis"
+      ],
+      "correct": 1,
+      "explanation": "Wenn die Zieldatei gelöscht wird, wird der Soft Link ungültig (sogenannter dangling link)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wie wird in Unix-Systemen ein Soft Link erstellt?",
+      "options": [
+        "link datei1 linkdateiname1",
+        "ln datei1 linkdateiname1",
+        "ln -s datei1 linkdateiname1",
+        "mksoft datei1 linkdateiname1"
+      ],
+      "correct": 2,
+      "explanation": "Ein Soft Link wird mit `ln -s datei1 linkdateiname1` erzeugt, ein Hard Link mit `ln datei1 linkdateiname1`."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "lesson": "03-12-message-passing",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Was bedeutet blockierendes Senden beim Message Passing?",
+      "options": [
+        "Der Sender setzt seine Ausführung fort, sobald die Nachricht abgeschickt wurde",
+        "Der Empfänger wird blockiert, bis eine Nachricht eintrifft",
+        "Der Sender wird blockiert, bis die Nachricht vom Empfänger bestätigt wurde",
+        "Der Sender prüft auf eingehende Nachrichten und setzt seine Ausführung fort"
+      ],
+      "correct": 2,
+      "explanation": "Beim blockierenden Senden wird der Sender blockiert, bis die Nachricht vom Empfänger bestätigt wurde."
+    },
+    {
+      "type": "single-choice",
+      "question": "Was kennzeichnet die indirekte Adressierung beim Message Passing?",
+      "options": [
+        "Der Sender spezifiziert explizit den Empfänger der Nachricht",
+        "Nachrichten werden an eine Zwischenstation (z.B. eine Mailbox oder einen Port) gesendet, von der aus sie vom Empfänger abgeholt werden können",
+        "Jede Nachricht erhält eine neue, eindeutige Absendernummer",
+        "Der Empfänger muss seine Adresse vor dem Senden mitteilen"
+      ],
+      "correct": 1,
+      "explanation": "Bei der indirekten Adressierung werden Nachrichten an eine Zwischenstation (z.B. eine Mailbox oder einen Port) gesendet, was eine Entkopplung von Sender und Empfänger ermöglicht."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welche Beziehung beschreibt laut der Lektion die Broadcast-Kommunikation?",
+      "options": [
+        "n:m-Beziehung",
+        "n:1-Beziehung",
+        "1:1-Beziehung",
+        "1:m-Beziehung"
+      ],
+      "correct": 3,
+      "explanation": "Die 1:m-Beziehung steht laut der Lektion für die Broadcast-Kommunikation; die n:1-Beziehung entspricht einem Port, die 1:1-Beziehung einer Pipe."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "lesson": "01-06-fuenfte-generation-seit-1990-mobile-geraete-und-ubiquitous-computing",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welches mobile Betriebssystem basiert laut der Lektion auf Linux?",
+      "options": [
+        "iOS",
+        "Windows",
+        "Android",
+        "macOS"
+      ],
+      "correct": 2,
+      "explanation": "Die Lektion nennt mobile Betriebssysteme wie Android (auf Basis von Linux) und iOS (vermutlich auf Basis einer Unix-Variante)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Das Konzept des Ubiquitous Computing bedeutet etwa:",
+      "options": [
+        "Sichere Datenverarbeitung in Clustern",
+        "Allgegenwärtige Datenverarbeitung",
+        "Verteilte Datenverarbeitung in Großrechnern",
+        "Echtzeit-Datenverarbeitung in Fahrzeugen"
+      ],
+      "correct": 1,
+      "explanation": "Die Lektion übersetzt Ubiquitous Computing etwa mit „Allgegenwärtige Datenverarbeitung“ und führt es zu eingebetteten Systemen und IoT-Geräten."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welche Anforderungen müssen eingebettete Systeme und IoT-Geräte laut der Lektion oft erfüllen?",
+      "options": [
+        "Großen Arbeitsspeicher und grafische Oberflächen",
+        "Hohe Netzwerkbandbreite und Cloud-Dienste",
+        "Mehrfachbenutzerbetrieb und Freigabelaufwerke",
+        "Echtzeitfähigkeiten und minimalen Ressourcenverbrauch"
+      ],
+      "correct": 3,
+      "explanation": "Eingebettete Systeme und IoT-Geräte erfordern laut Lektion oft Echtzeitfähigkeiten und minimalen Ressourcenverbrauch."
+    }
+  ]
+}

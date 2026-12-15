@@ -1,0 +1,90 @@
+{
+  "lesson": "04-08-quiz",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welches Phänomen soll laut der Kapitelübersicht durch geeignete Strategien der Speicherverwaltung vermieden werden?",
+      "options": [
+        "Paging",
+        "Thrashing",
+        "Swapping",
+        "Relokation"
+      ],
+      "correct": 1,
+      "explanation": "In der Kapitelübersicht wird diskutiert, wie Ersetzungs- und Zuteilungsstrategien die Leistung des Systems beeinflussen und wie Phänomene wie Thrashing vermieden werden können."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wie wird bei dem historischen Verfahren mit Basis- und Limit-Register die reale Adresse berechnet?",
+      "options": [
+        "Durch Subtraktion des Limit-Registers von der logischen Adresse",
+        "Durch direkte Übernahme der logischen Adresse als reale Adresse",
+        "Durch Addition der logischen Adresse zum Wert des Basis-Registers",
+        "Durch Multiplikation der logischen Adresse mit der Startadresse des Bereichs"
+      ],
+      "correct": 2,
+      "explanation": "Das Basis-Register enthält die Startadresse des Prozess-Speicherbereichs; die reale Adresse wird durch Addition der logischen Adresse zum Wert des Basis-Registers berechnet."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welche Platzierungsstrategie bei der dynamischen Partitionierung sucht die Partition mit dem geringsten Verschnitt?",
+      "options": [
+        "First-Fit (erste passende Partition)",
+        "Best-Fit (Partition mit geringstem Verschnitt)",
+        "Next-Fit (nächste passende Partition ab letzter Zuweisung)",
+        "Worst-Fit (Partition mit größtem Verschnitt)"
+      ],
+      "correct": 1,
+      "explanation": "Zu den Platzierungsstrategien der dynamischen Partitionierung zählen First-Fit, Next-Fit und Best-Fit, wobei Best-Fit die Partition mit dem geringsten Verschnitt auswählt."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welche Seitengrößen werden in der Lektion zum virtuellen Speicher als typisch genannt?",
+      "options": [
+        "4 KiB, 8 KiB oder 16 KiB",
+        "1 KiB, 2 KiB oder 4 KiB",
+        "64 KiB, 128 KiB oder 256 KiB",
+        "1 MiB, 4 MiB oder 16 MiB"
+      ],
+      "correct": 0,
+      "explanation": "Beim Paging wird der Speicher in gleich große Blöcke aufgeteilt; typische Seitengrößen sind laut Lektion 4 KiB, 8 KiB oder 16 KiB."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welche Vorteile des virtuellen Speichers werden in der Lektion genannt?",
+      "options": [
+        "Größere Adressräume als physisch vorhanden sind",
+        "Programme benötigen keinen sekundären Speicher mehr",
+        "Verbessertes Multitasking, weil mehr Prozesse gleichzeitig im Speicher gehalten werden können",
+        "Prozesse greifen ohne Isolation direkt auf den Speicher anderer Prozesse zu"
+      ],
+      "correct": [0, 2],
+      "explanation": "Als Hauptvorteile werden unter anderem größere Adressräume und verbessertes Multitasking genannt. Der sekundäre Speicher wird weiterhin zum Lagern der nicht benötigten Programmteile benötigt, und jeder Prozess erhält einen eigenen virtuellen Adressraum zum Schutz."
+    },
+    {
+      "type": "single-choice",
+      "question": "Auf welchem Prinzip basiert laut Lektion die Effizienz des Translation Lookaside Buffer (TLB)?",
+      "options": [
+        "Auf der Fragmentierung des physischen Speichers",
+        "Auf der Multiprogrammierung",
+        "Auf der Relokation von Programmcode",
+        "Auf dem Prinzip der Lokalität"
+      ],
+      "correct": 3,
+      "explanation": "Die Effizienz des TLB basiert auf dem Prinzip der Lokalität, da Programme dazu neigen, in kurzen Zeiträumen auf eine relativ kleine Anzahl von Seiten zuzugreifen."
+    },
+    {
+      "type": "single-choice",
+      "question": "Was ist laut Lektion eine häufige Folge der festen Partitionierung des Hauptspeichers?",
+      "options": [
+        "Eine kompakte Darstellung durch Bitmaps",
+        "Komplexere Verwaltungsalgorithmen",
+        "Ineffiziente Speichernutzung durch internen Verschnitt",
+        "Eine automatische Auslagerung auf Sekundärspeicher"
+      ],
+      "correct": 2,
+      "explanation": "Bei der festen Partitionierung ermöglicht jeder Prozess zwar eine einfache Verwaltung, es kommt aber oft zu ineffizienter Speichernutzung durch internen Verschnitt."
+    }
+  ]
+}

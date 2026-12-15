@@ -1,0 +1,42 @@
+{
+  "lesson": "07-02-angreifertypen-und-ihre-motive",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welche Motivation wird Hackern im traditionellen Sinne der Hackerethik zugeschrieben?",
+      "options": [
+        "Strategische Interessen von Regierungsorganisationen",
+        "Intellektuelle Herausforderungen oder der Wunsch, Schwachstellen aufzudecken",
+        "Finanzielle Interessen konkurrierender Unternehmen",
+        "Erpressung durch den Diebstahl vertraulicher Daten"
+      ],
+      "correct": 1,
+      "explanation": "Hacker im traditionellen Sinne der Hackerethik können laut Lektion durch intellektuelle Herausforderungen oder den Wunsch, Schwachstellen aufzudecken, motiviert sein."
+    },
+    {
+      "type": "single-choice",
+      "question": "Was ist das Ziel bei der Implementierung einer Trusted Computing Base (TCB)?",
+      "options": [
+        "Den Umfang der gesamten Software so groß wie möglich zu halten",
+        "Alle Hardwarekomponenten durch Virtualisierung zu ersetzen",
+        "Den Umfang der sicherheitskritischen Komponenten so gering wie möglich zu halten",
+        "Sicherheitsentscheidungen ausschließlich im Browser durchzusetzen"
+      ],
+      "correct": 2,
+      "explanation": "Das Ziel ist es, den Umfang der sicherheitskritischen Komponenten so gering wie möglich zu halten, um ihre gründliche Überprüfung und Absicherung zu erleichtern."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welche Komponenten umfasst die Trusted Computing Base (TCB) typischerweise laut Lektion?",
+      "options": [
+        "Den Kernel des Betriebssystems",
+        "Sicherheitsrelevante Teile der Hardware, wie beispielsweise Mechanismen zur Speicherverwaltung",
+        "Grafische Oberflächen aller installierten Anwendungen",
+        "Grundlegende Sicherheitsdienste"
+      ],
+      "correct": [0, 1, 3],
+      "explanation": "Die TCB umfasst typischerweise den Kernel des Betriebssystems, sicherheitsrelevante Teile der Hardware und grundlegende Sicherheitsdienste."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "lesson": "03-01-grundlagen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Was ist laut der Lektion ein kritischer Abschnitt (critical section)?",
+      "options": [
+        "Ein Bereich im Dateisystem, der ausschließlich einem Prozess gehört",
+        "Ein Codebereich, in dem ein Prozess oder Thread auf gemeinsam genutzte Ressourcen zugreift",
+        "Ein Abschnitt im Scheduler, in dem Prozesse der Priorität nach sortiert werden",
+        "Ein Zeitfenster, in dem nur ein Prozess CPU-Zeit erhalten darf"
+      ],
+      "correct": 1,
+      "explanation": "Ein kritischer Abschnitt ist ein Codebereich, in dem ein Prozess oder Thread auf gemeinsam genutzte Ressourcen zugreift. Um die Datenintegrität zu wahren, darf sich zu jedem Zeitpunkt höchstens ein Prozess darin befinden."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welche der folgenden Probleme werden laut der Lektion durch Synchronisationsmechanismen adressiert?",
+      "options": [
+        "Wechselseitiger Ausschluss (Mutual Exclusion)",
+        "Ablaufsteuerung bei Abhängigkeiten",
+        "Prozess-Kommunikation",
+        "Verteilung der CPU-Zeit unter Prozessen"
+      ],
+      "correct": [0, 1, 2],
+      "explanation": "Die Lektion nennt als Hauptprobleme den wechselseitigen Ausschluss, die Ablaufsteuerung bei Abhängigkeiten und die Prozess-Kommunikation."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welche Aussage trifft laut der Lektion auf kritische Abschnitte zu?",
+      "options": [
+        "Mehrfachzugriffe sind erlaubt, solange die Datenintegrität gewahrt bleibt",
+        "Nur Prozesse mit hoher Priorität dürfen den kritischen Abschnitt betreten",
+        "Zu jedem Zeitpunkt befindet sich höchstens ein Prozess in einem kritischen Abschnitt",
+        "Jeder Prozess muss den kritischen Abschnitt mit einer Barriere verlassen"
+      ],
+      "correct": 2,
+      "explanation": "Um die Datenintegrität zu wahren und Inkonsistenzen zu vermeiden, muss sichergestellt werden, dass sich zu jedem Zeitpunkt höchstens ein Prozess in einem kritischen Abschnitt befindet."
+    }
+  ]
+}

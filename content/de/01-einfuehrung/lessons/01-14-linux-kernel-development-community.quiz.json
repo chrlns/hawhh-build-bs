@@ -1,0 +1,42 @@
+{
+  "lesson": "01-14-linux-kernel-development-community",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welches Versionsverwaltungssystem entstand zunächst für die Entwicklung des Linux-Kernels?",
+      "options": [
+        "Subversion",
+        "Git",
+        "Mercurial",
+        "CVS"
+      ],
+      "correct": 1,
+      "explanation": "Auch das Versionsverwaltungssystem Git entstand zunächst für die Entwicklung des Linux-Kernels."
+    },
+    {
+      "type": "single-choice",
+      "question": "Über welches Medium läuft die Kommunikation der Linux-Community laut der Lektion hauptsächlich?",
+      "options": [
+        "Über das Kommentar-System auf kernel.org",
+        "Über den Chat-Kanal #linux-kernel",
+        "Über das Issue-Tracker-System auf GitHub",
+        "Über die Linux Kernel Mailing List (lkml)"
+      ],
+      "correct": 3,
+      "explanation": "Die Kommunikation der Community läuft hauptsächlich über die Linux Kernel Mailing List (lkml)."
+    },
+    {
+      "type": "single-choice",
+      "question": "In welcher Programmiersprache werden Betriebssystem-Kerne laut der Lektion fast immer erstellt, mit etwas Assembler?",
+      "options": [
+        "Rust",
+        "Java",
+        "C",
+        "Python"
+      ],
+      "correct": 2,
+      "explanation": "Die Lektion beantwortet die Frage: Fast immer C, mit etwas Assembler."
+    }
+  ]
+}

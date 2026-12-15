@@ -1,0 +1,42 @@
+{
+  "lesson": "03-14-pipes",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Wie groß ist die Kapazität (interner Puffer) einer Pipe laut POSIX-Standard mindestens?",
+      "options": [
+        "Mindestens 16 Bytes",
+        "Mindestens 256 Bytes",
+        "Mindestens 512 Bytes",
+        "Mindestens 4 KiB"
+      ],
+      "correct": 2,
+      "explanation": "Pipes haben eine feste Kapazität (interner Puffer), mindestens 512 Bytes laut POSIX-Standard."
+    },
+    {
+      "type": "single-choice",
+      "question": "Was unterscheidet benannte Pipes (FIFOs) von unbenannten Pipes?",
+      "options": [
+        "Benannte Pipes sind ausschließlich vom Betriebssystemkern verwaltet",
+        "Benannte Pipes arbeiten nach dem LIFO-Prinzip",
+        "Benannte Pipes können nur zwischen verwandten Prozessen verwendet werden",
+        "Benannte Pipes erlauben die Kommunikation zwischen nicht verwandten Prozessen und sind im Dateisystem sichtbar"
+      ],
+      "correct": 3,
+      "explanation": "Unbenannte Pipes können nur zwischen verwandten Prozessen verwendet werden; benannte Pipes (FIFOs) erlauben die Kommunikation zwischen nicht verwandten Prozessen und sind im Dateisystem sichtbar."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wann wird ein lesender Prozess laut der Lektion blockiert?",
+      "options": [
+        "Wenn die Pipe vollständig geleert und geschlossen wird",
+        "Wenn er mehr Bytes lesen will, als aktuell in der Pipe vorhanden sind",
+        "Wenn ein schreibender Prozess die Pipe geöffnet hat",
+        "Wenn die Pipe die Größe von 16 Pages überschreitet"
+      ],
+      "correct": 1,
+      "explanation": "Ein lesender Prozess wird blockiert, wenn er mehr Bytes lesen will, als aktuell in der Pipe vorhanden sind."
+    }
+  ]
+}

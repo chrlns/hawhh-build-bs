@@ -1,0 +1,42 @@
+{
+  "lesson": "06-04-io-software",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welche Schicht folgt in der beschriebenen Schichtenarchitektur der Ein-/Ausgabesoftware direkt auf den Gerätetreiber?",
+      "options": [
+        "Hardware-Ebene (physische Geräte und Controller)",
+        "Interrupt-Handler",
+        "Geräteunabhängige I/O-Software",
+        "Benutzerprozesse und Anwendungen"
+      ],
+      "correct": 2,
+      "explanation": "Die Lektion listet die Schichten von unten nach oben auf: Hardware-Ebene, Interrupt-Handler, Gerätetreiber, Geräteunabhängige I/O-Software, Benutzerprozesse und Anwendungen. Direkt auf den Gerätetreiber folgt somit die Geräteunabhängige I/O-Software."
+    },
+    {
+      "type": "single-choice",
+      "question": "Mit welchen Befehlen kann in Linux ein Gerätetreiber-Modul in den laufenden Kernel geladen werden?",
+      "options": [
+        "loadmod oder kerneladd",
+        "insmod oder modprobe",
+        "mkmod oder devload",
+        "drvinit oder sysmod"
+      ],
+      "correct": 1,
+      "explanation": "Die Lektion nennt für Linux, dass Gerätetreiber häufig als Kernel-Module implementiert sind, die mit den Befehlen `insmod` oder `modprobe` in den laufenden Kernel geladen werden können."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welche zusätzliche Funktion bietet das UNIX E/A-Konzept für gerätespezifische Operationen an?",
+      "options": [
+        "mmap()",
+        "fstat()",
+        "select()",
+        "ioctl()"
+      ],
+      "correct": 3,
+      "explanation": "Neben den Standardfunktionen `open()`, `close()`, `read()` und `write()` nennt die Lektion die zusätzliche `ioctl()`-Funktion für gerätespezifische Operationen."
+    }
+  ]
+}

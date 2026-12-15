@@ -1,0 +1,42 @@
+{
+  "lesson": "07-06-challenge-response-verfahren",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Was passiert bei der Authentifizierung durch Besitz mit dem privaten Schlüssel einer Smartcard?",
+      "options": [
+        "Er wird bei jeder Anmeldung an den Server übertragen",
+        "Er wird vom Mikrochip der Smartcard nach jedem Gebrauch gelöscht",
+        "Er wird zur Wiederherstellung auf einem Backup-Server gespeichert",
+        "Er verlässt die Smartcard nie"
+      ],
+      "correct": 3,
+      "explanation": "Der Vorteil liegt darin, dass der private Schlüssel die Smartcard nie verlässt, was die Sicherheit erhöht."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welche der folgenden werden in der Lektion als biometrische Merkmale genannt?",
+      "options": [
+        "Fingerabdrücke",
+        "Gesichtserkennung",
+        "Schriftbild",
+        "Ganganalyse"
+      ],
+      "correct": [0, 1, 3],
+      "explanation": "Zu den genannten biometrischen Merkmalen gehören Fingerabdrücke, Gesichtserkennung, Irismuster, Stimmprofile, Handgeometrie und Ganganalyse; das Schriftbild wird nicht genannt."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welchen Vorteil bietet das beschriebene Challenge-Response-Verfahren?",
+      "options": [
+        "Aufwendige Zertifikatsprüfungen entfallen vollständig",
+        "Das eigentliche Geheimnis (der Algorithmus) wird nie über das Netzwerk übertragen",
+        "Es kommt ohne jeden geheimen Algorithmus aus",
+        "Die Challenge kann beliebig oft wiederverwendet werden"
+      ],
+      "correct": 1,
+      "explanation": "Dieses Verfahren bietet den Vorteil, dass das eigentliche Geheimnis (der Algorithmus) nie über das Netzwerk übertragen wird."
+    }
+  ]
+}

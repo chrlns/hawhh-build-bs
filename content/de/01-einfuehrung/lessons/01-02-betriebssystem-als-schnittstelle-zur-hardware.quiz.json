@@ -1,0 +1,42 @@
+{
+  "lesson": "01-02-betriebssystem-als-schnittstelle-zur-hardware",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Wofür fungiert das Betriebssystem nach Tanenbaum laut der Lektion?",
+      "options": [
+        "Für eine reine Hardware-Abstraktion ohne eigene Software-Komponenten",
+        "Für einen Compiler zur Übersetzung von Anwendungsprogrammen",
+        "Für eine Art „erweiterte Maschine“",
+        "Für ein Netzwerkprotokoll verteilter Systeme"
+      ],
+      "correct": 2,
+      "explanation": "Die Lektion bezeichnet das Betriebssystem als eine Art „erweiterte Maschine“, die den Computer für Anwendungen und Benutzer als abstrakte, leichter zu handhabende Einheit erscheinen lässt."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welche Systemfunktionen ruft laut dem Beispiel der Lektion ein Text-Editor auf, um eine Datei zu laden?",
+      "options": [
+        "Die Systemfunktionen create und write",
+        "Die Systemfunktionen open und read",
+        "Die Systemfunktionen load und run",
+        "Die Systemfunktionen start und stop"
+      ],
+      "correct": 1,
+      "explanation": "Im Beispiel ruft ein Text-Editor zum Laden einer Datei die Systemfunktion open gefolgt von read auf."
+    },
+    {
+      "type": "single-choice",
+      "question": "Was definiert das POSIX-API laut der Lektion?",
+      "options": [
+        "Das graphische Design der Unix-Oberfläche",
+        "Das Dateisystem-Layout des Intel 80386",
+        "Die Netzwerkprotokolle des Internets",
+        "Insbesondere Systemaufrufe und Shell-Funktionen"
+      ],
+      "correct": 3,
+      "explanation": "Das POSIX-API ist eine standardisierte Betriebssystem-Schnittstelle, die vor allem in Unix-ähnlichen Systemen verwendet wird und insbesondere Systemaufrufe und Shell-Funktionen definiert."
+    }
+  ]
+}

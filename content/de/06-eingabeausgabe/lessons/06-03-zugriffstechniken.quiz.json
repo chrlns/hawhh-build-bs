@@ -1,0 +1,42 @@
+{
+  "lesson": "06-03-zugriffstechniken",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welche CPU-Befehle werden beim port-basierten Zugriff laut der Lektion zum Lesen und Schreiben von Daten verwendet?",
+      "options": [
+        "load und store",
+        "in und out",
+        "read und write",
+        "mov und jmp"
+      ],
+      "correct": 1,
+      "explanation": "Die Lektion nennt als typische Befehle des port-basierten Zugriffs `in` zum Lesen und `out` zum Schreiben von Daten."
+    },
+    {
+      "type": "single-choice",
+      "question": "Was übergibt das Betriebssystem dem DMA-Controller bei einer DMA-Übertragung?",
+      "options": [
+        "Den Port und den Takt des Geräts",
+        "Eine Liste aller offenen Dateien des Prozesses",
+        "Die Anfangsadresse und Größe des betreffenden Hauptspeicherbereichs",
+        "Den vollständigen Interrupt-Vektor des Gerätecontrollers"
+      ],
+      "correct": 2,
+      "explanation": "Laut der Lektion übergibt das Betriebssystem dem DMA-Controller die Anfangsadresse und Größe des betreffenden Hauptspeicherbereichs, woraufhin der DMA-Controller den Transfer selbstständig steuert."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welche Aussagen über Memory-Mapped I/O treffen laut der Lektion zu?",
+      "options": [
+        "Der Zugriff nutzt einen separaten I/O-Adressraum wie beim port-basierten Zugriff",
+        "Die Register des Controllers werden in den Adressraum des virtuellen Speichers eingeblendet",
+        "Für den Zugriff werden dieselben Befehle verwendet wie für normale Speicherzugriffe",
+        "Geräte mit eigenen Speicherbereichen, bspw. Grafikkarten, werden so angesprochen"
+      ],
+      "correct": [1, 2, 3],
+      "explanation": "Beim Memory-Mapped I/O werden die Register und der Speicher des Controllers in den Adressraum des virtuellen Speichers eingeblendet, sodass dieselben Befehle wie für normale Speicherzugriffe verwendet werden können; auch Grafikkarten mit ihrem Videospeicher werden so angesprochen. Der separate I/O-Adressraum gehört dagegen zum port-basierten Zugriff."
+    }
+  ]
+}

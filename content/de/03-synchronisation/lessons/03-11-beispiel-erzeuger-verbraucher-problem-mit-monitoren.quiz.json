@@ -1,0 +1,30 @@
+{
+  "lesson": "03-11-beispiel-erzeuger-verbraucher-problem-mit-monitoren",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Wann blockiert die Methode „put“ im gezeigten BoundedBuffer?",
+      "options": [
+        "Wenn der Puffer leer ist (count == 0)",
+        "Wenn der Verbraucher den Buffer löscht",
+        "Wenn der Puffer voll ist (count == buffer.length)",
+        "Wenn zwei Threads gleichzeitig put aufrufen"
+      ],
+      "correct": 2,
+      "explanation": "Die wait()-Aufrufe blockieren den Thread, wenn der Puffer voll (für Erzeuger) oder leer (für Verbraucher) ist; put wartet also, wenn count == buffer.length gilt."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wozu dienen die „notifyAll()“-Aufrufe in der Implementierung?",
+      "options": [
+        "Sie beenden alle wartenden Threads nach jeder Operation",
+        "Sie informieren wartende Threads über Änderungen im Pufferzustand",
+        "Sie setzen den Puffer nach jeder Operation vollständig zurück",
+        "Sie erstellen eine Kopie des Puffers für jeden Thread"
+      ],
+      "correct": 1,
+      "explanation": "Die notifyAll()-Aufrufe informieren wartende Threads über Änderungen im Pufferzustand."
+    }
+  ]
+}

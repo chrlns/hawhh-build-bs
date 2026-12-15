@@ -1,0 +1,42 @@
+{
+  "lesson": "06-01-io-hardware",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welche Geräte werden in der Lektion als typische Ausgabegeräte genannt?",
+      "options": [
+        "Tastaturen, Mäuse und Sensoren",
+        "Festplatten und DVDs",
+        "Bildschirme, Drucker und Roboterarme",
+        "Netzwerkgeräte und Sockets"
+      ],
+      "correct": 2,
+      "explanation": "Die Lektion nennt Bildschirme, Drucker und Roboterarme als typische Ausgabegeräte (mit dem Hinweis, dass Roboterarme vielleicht noch nicht so typisch sind). Tastaturen, Mäuse und Sensoren werden dagegen als Eingabegeräte aufgeführt."
+    },
+    {
+      "type": "single-choice",
+      "question": "Nach welcher groben Einteilung werden Ein- und Ausgabegeräte aus Sicht der Programmierung unterschieden?",
+      "options": [
+        "In interne und externe Geräte",
+        "In blockorientierte Geräte (Block Devices) und zeichenorientierte Geräte (Character Devices)",
+        "In analoge und digitalen Geräte",
+        "In prozessorgesteuerte und selbstständige Geräte"
+      ],
+      "correct": 1,
+      "explanation": "Laut Lektion unterscheidet die grobe Einteilung zwischen blockorientierten Geräten (Block Devices) und zeichenorientierten Geräten (Character Devices), wobei es auch Geräte gibt, die sich nicht eindeutig zuordnen lassen."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welche Aufgaben übernimmt das Betriebssystem laut der Lektion im Bereich der Ein- und Ausgabe?",
+      "options": [
+        "Es initialisiert die Hardware",
+        "Es steuert Zugriffe auf die Geräte",
+        "Es entwickelt die Peripheriegeräte hardwareseitig",
+        "Es sorgt für eine faire Verteilung der Ressourcen"
+      ],
+      "correct": [0, 1, 3],
+      "explanation": "Die Lektion beschreibt das Betriebssystem als Verwalter der Hardware, indem es diese initialisiert, Zugriffe steuert und für eine sichere sowie faire Verteilung der Ressourcen sorgt. Die hardwareseitige Entwicklung der Peripheriegeräte ist keine seiner genannten Aufgaben."
+    }
+  ]
+}

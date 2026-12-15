@@ -1,0 +1,42 @@
+{
+  "lesson": "06-06-ausgabegeraete",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welche Auflösung bietet der auf x86-PCs typischerweise verwendete VGA Mode 3?",
+      "options": [
+        "40x25 Zeichen",
+        "80x25 Zeichen",
+        "80x50 Zeichen",
+        "160x50 Zeichen"
+      ],
+      "correct": 1,
+      "explanation": "Die Lektion gibt an, dass auf x86-PCs typischerweise der VGA Mode 3 verwendet wird, der eine Auflösung von 80x25 Zeichen bietet."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welche Aussage trifft laut der Lektion auf die API Vulkan zu?",
+      "options": [
+        "Vulkan ist eine sehr dünne Abstraktionsschicht und ermöglicht einen sehr feingranularen Zugriff auf die Hardware",
+        "Vulkan bietet die höchste Abstraktion aller genannten APIs",
+        "Vulkan wird ausschließlich für die Ausgabe im Textmodus verwendet",
+        "Vulkan ersetzt den Framebuffer vollständig"
+      ],
+      "correct": 0,
+      "explanation": "Die Lektion stellt klar, dass Vulkan nur eine sehr dünne Abstraktionsschicht ist und einen sehr feingranularen Zugriff auf die Hardware ermöglicht und erzwingt."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Für welche Aufgaben sind moderne Grafikkarten laut der Lektion verantwortlich?",
+      "options": [
+        "Verwaltung des Dateisystems auf der Festplatte",
+        "Rendering von 2D- und 3D-Grafiken",
+        "Ausführung von SIMD-Berechnungen",
+        "Hardware-beschleunigte Video-Codierung und -Decodierung"
+      ],
+      "correct": [1, 2, 3],
+      "explanation": "Die Lektion nennt für Grafikkarten das Rendering von 2D- und 3D-Grafiken, die Ausführung von SIMD-Berechnungen (bspw. für Shader oder KI-Modelle) sowie die hardware-beschleunigte Video-Codierung und -Decodierung. Die Dateisystemverwaltung zählt nicht dazu."
+    }
+  ]
+}

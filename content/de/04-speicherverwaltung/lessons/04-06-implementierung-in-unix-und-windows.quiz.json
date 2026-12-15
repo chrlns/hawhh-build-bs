@@ -1,0 +1,42 @@
+{
+  "lesson": "04-06-implementierung-in-unix-und-windows",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welches Betriebssystem verwendet laut Lektion eine globale Ersetzungsstrategie und einen „Page Daemon“?",
+      "options": [
+        "Windows",
+        "Unix",
+        "Sowohl Unix als auch Windows",
+        "Weder Unix noch Windows"
+      ],
+      "correct": 1,
+      "explanation": "In Unix-basierten Systemen wird eine globale Ersetzungsstrategie verwendet und ein „Page Daemon“ eingesetzt, der periodisch den Speicherzustand überprüft und bei Bedarf Seiten auslagert."
+    },
+    {
+      "type": "single-choice",
+      "question": "Was ist die Aufgabe eines „Swapper“-Prozesses in Unix-basierten Systemen?",
+      "options": [
+        "Er passt die Größe der Working Sets der Prozesse an",
+        "Er überprüft periodisch den Systemzustand",
+        "Er lagert ganze Prozesse ein und aus, um den Speicherdruck zu regulieren",
+        "Er simuliert einen Uhrzeiger über die Seiten für die Ersetzungsstrategie"
+      ],
+      "correct": 2,
+      "explanation": "Der „Swapper“-Prozess in Unix-basierten Systemen lagert ganze Prozesse ein und aus, um den Speicherdruck zu regulieren."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welche Aussagen gelten laut Lektion für Windows?",
+      "options": [
+        "Jeder Prozess hat ein minimales und maximales Working Set",
+        "Ein „Balance Set Manager“ überprüft periodisch den Systemzustand",
+        "Ein „Page Daemon“ lagert bei Bedarf Seiten aus",
+        "Es wird eine globale Ersetzungsstrategie verwendet"
+      ],
+      "correct": [0, 1],
+      "explanation": "In Windows verwendet man eine lokale Ersetzungsstrategie basierend auf dem Working Set Modell; jeder Prozess hat ein minimales und maximales Working Set, und ein „Balance Set Manager“ überprüft periodisch den Systemzustand. Page Daemon und globale Strategie gehören zu Unix."
+    }
+  ]
+}

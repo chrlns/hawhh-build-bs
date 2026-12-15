@@ -1,0 +1,42 @@
+{
+  "lesson": "01-11-virtuelle-maschinen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Was verwaltet laut der Lektion die Ressourcenzuteilung zwischen den verschiedenen virtuellen Maschinen?",
+      "options": [
+        "Die Shell",
+        "Der Kernel",
+        "Ein Hypervisor (Virtual Machine Monitor)",
+        "Die BIOS/Firmware"
+      ],
+      "correct": 2,
+      "explanation": "Ein Hypervisor (oder Virtual Machine Monitor) verwaltet die Ressourcenzuteilung zwischen den verschiedenen virtuellen Maschinen."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welche der folgenden werden in der Lektion als Beispiele für hybride Kernel genannt?",
+      "options": [
+        "MINIX und GNU Hurd",
+        "Windows NT und macOS (Darwin)",
+        "Frühe Unix-Versionen und OS/360",
+        "CTSS und MULTICS"
+      ],
+      "correct": 1,
+      "explanation": "Windows NT und macOS (Darwin) sind laut Lektion weitere Beispiele für hybride Kernel."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welcher Kernel hat durch die Einführung von ladbaren Kernelmodulen trotz ursprünglich monolithischer Konzeption Eigenschaften eines modularen Systems übernommen?",
+      "options": [
+        "Der Windows-NT-Kernel",
+        "Der MINIX-Kernel",
+        "OS/360",
+        "Der Linux-Kernel"
+      ],
+      "correct": 3,
+      "explanation": "Der Linux-Kernel war ursprünglich monolithisch konzipiert, hat aber durch ladbare Kernelmodule einige Eigenschaften eines modularen Systems übernommen."
+    }
+  ]
+}

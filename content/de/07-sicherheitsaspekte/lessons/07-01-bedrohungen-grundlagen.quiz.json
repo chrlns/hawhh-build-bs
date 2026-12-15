@@ -1,0 +1,42 @@
+{
+  "lesson": "07-01-bedrohungen-grundlagen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Mit welchen drei Schutzzielen der IT-Sicherheit korrespondieren die drei Hauptkategorien der Bedrohungen laut Lektion?",
+      "options": [
+        "Vertraulichkeit, Authentizität und Nichtabstreitbarkeit",
+        "Integrität, Verfügbarkeit und Verschlüsselung",
+        "Vertraulichkeit, Integrität und Verfügbarkeit",
+        "Verfügbarkeit, Anonymität und Integrität"
+      ],
+      "correct": 2,
+      "explanation": "Die Lektion nennt die grundlegenden Schutzziele der IT-Sicherheit: Vertraulichkeit, Integrität und Verfügbarkeit."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wodurch wird laut Lektion die Verfügbarkeit von Systemen und Diensten bedroht?",
+      "options": [
+        "Die Gefahr der Enthüllung vertraulicher Daten",
+        "Die Möglichkeit der Datenmanipulation",
+        "Die Wiederverwendung von Passwörtern über mehrere Systeme hinweg",
+        "Angriffe, die auf eine Dienstverweigung (Denial of Service) abzielen"
+      ],
+      "correct": 3,
+      "explanation": "Angriffe, die auf eine Dienstverweigung (Denial of Service) abzielen, bedrohen laut Lektion die Verfügbarkeit von Systemen und Diensten."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welche Gegenmaßnahmen werden im Überblick als von modernen Betriebssystemen implementiert genannt, um Angriffe zu erschweren?",
+      "options": [
+        "Datenausführungsschutz",
+        "Address Space Layout Randomization",
+        "Firewall-Regelwerke",
+        "Passwortrichtlinien"
+      ],
+      "correct": [0, 1],
+      "explanation": "Im Überblick werden Datenausführungsschutz und Address Space Layout Randomization als Gegenmaßnahmen genannt, die moderne Betriebssysteme implementieren."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "lesson": "06-05-hardware-komponenten",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welches Problem von SSDs muss durch Wear-Leveling adressiert werden?",
+      "options": [
+        "Der wahlfreie Zugriff auf Daten ist bei SSDs nicht möglich",
+        "Speicherzellen weisen eine begrenzte Anzahl von Schreibzyklen auf",
+        "SSDs benötigen rotierende Scheiben für den Datenzugriff",
+        "Der Controller einer SSD kann keine Zugriffe verteilen"
+      ],
+      "correct": 1,
+      "explanation": "Die Lektion erklärt, dass Speicherzellen bei SSDs eine begrenzte Anzahl von Schreibzyklen aufweisen, weshalb Controller-Algorithmen im Rahmen des Wear-Leveling eine homogene Verteilung der Schreibzugriffe sicherstellen müssen."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wodurch wird im Linux-Kernel die Frequenz des System-Timer-Interrupts definiert?",
+      "options": [
+        "Durch die Zahl der Prozessorkerne",
+        "Durch die Größe des Hauptspeichers",
+        "Durch die Konstante HZ",
+        "Durch die Anzahl der Run-Queues"
+      ],
+      "correct": 2,
+      "explanation": "Laut der Lektion wird der System-Timer-Interrupt mit einer festen Frequenz ausgelöst, die als Tick-Rate bezeichnet wird und durch die Konstante HZ definiert ist; typische Werte liegen zwischen 100 und 1000 Hz."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welche Aufgaben erfüllt der Timer-Interrupt laut der Lektion?",
+      "options": [
+        "Aktualisierung der System-Uptime und der Systemuhr",
+        "Initialisierung des Dateisystems beim Systemstart",
+        "Überprüfung der Zeitscheiben von Prozessen und Initiierung von Taskwechseln",
+        "Balancieren der Run-Queues auf Multiprozessor-Systemen"
+      ],
+      "correct": [0, 2, 3],
+      "explanation": "Die Lektion nennt unter anderem die Aktualisierung der System-Uptime und der Systemuhr, das Balancieren der Run-Queues auf Multiprozessor-Systemen sowie die Überprüfung der Zeitscheiben von Prozessen mit Initiierung von Taskwechseln. Die Initialisierung des Dateisystems wird nicht als Aufgabe des Timer-Interrupts genannt."
+    }
+  ]
+}

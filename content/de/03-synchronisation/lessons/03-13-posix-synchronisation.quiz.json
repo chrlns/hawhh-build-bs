@@ -1,0 +1,42 @@
+{
+  "lesson": "03-13-posix-synchronisation",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Was sind Signale in UNIX-Systemen laut der Lektion?",
+      "options": [
+        "Hardware-Timer für die Prozessplanung",
+        "Gemeinsam genutzte Speicherbereiche zwischen Prozessen",
+        "Software-Interrupts, die asynchron an Prozesse gesendet werden können",
+        "Warteschlangen für blockierte Prozesse im Kernel"
+      ],
+      "correct": 2,
+      "explanation": "Signale sind Software-Interrupts, die asynchron an Prozesse gesendet werden können und zur Interprozesskommunikation und Prozesssteuerung dienen."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welches Signal wird laut der Lektion zum Beenden eines Prozesses eingesetzt?",
+      "options": [
+        "SIGSEGV",
+        "SIGKILL",
+        "SIGALRM",
+        "SIGSTOP"
+      ],
+      "correct": 1,
+      "explanation": "SIGKILL dient laut der Lektion der Prozesssteuerung, z.B. zum Beenden eines Prozesses."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wofür wird das Signal SIGSEGV laut der Lektion eingesetzt?",
+      "options": [
+        "Für zeitgesteuerte Ereignisse wie Timer",
+        "Zum Beenden eines Prozesses",
+        "Für die Fehlerbehandlung bei Speicherzugriffsfehlern",
+        "Für die Kommunikation zwischen Prozessen"
+      ],
+      "correct": 2,
+      "explanation": "SIGSEGV wird laut der Lektion für die Fehlerbehandlung bei Speicherzugriffsfehlern eingesetzt."
+    }
+  ]
+}

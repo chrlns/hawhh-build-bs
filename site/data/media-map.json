@@ -1,1 +1,14 @@
-{}
+{
+  "rechner-schichten.svg": "generiert: content/de/01-einfuehrung/media/rechner-schichten.svg",
+  "prozesslayout.svg": "generiert: content/de/02-prozesse/media/prozesslayout.svg",
+  "prozess-zustandsdiagramm.svg": "generiert: content/de/02-prozesse/media/prozess-zustandsdiagramm.svg",
+  "scheduling-gantt.svg": "generiert: content/de/02-prozesse/media/scheduling-gantt.svg",
+  "kritischer-abschnitt.svg": "generiert: content/de/03-synchronisation/media/kritischer-abschnitt.svg",
+  "deadlock-bedingungen.svg": "generiert: content/de/03-synchronisation/media/deadlock-bedingungen.svg",
+  "paging-adressuebersetzung.svg": "generiert: content/de/04-speicherverwaltung/media/paging-adressuebersetzung.svg",
+  "tlb-ablauf.svg": "generiert: content/de/04-speicherverwaltung/media/tlb-ablauf.svg",
+  "plattenlayout.svg": "generiert: content/de/05-dateisysteme/media/plattenlayout.svg",
+  "io-schichten.svg": "generiert: content/de/06-eingabeausgabe/media/io-schichten.svg",
+  "authentifizierung-faktoren.svg": "generiert: content/de/07-sicherheitsaspekte/media/authentifizierung-faktoren.svg",
+  "vmm-typen.svg": "generiert: content/de/08-virtualisierung/media/vmm-typen.svg"
+}

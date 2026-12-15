@@ -1,0 +1,42 @@
+{
+  "lesson": "03-18-strategien-gegen-deadlocks",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welcher Algorithmus ist laut der Lektion bekannt für die Deadlock-Vermeidung?",
+      "options": [
+        "Der Peterson-Algorithmus",
+        "Der Test-and-Set-Algorithmus",
+        "Der Bankier-Algorithmus von Dijkstra",
+        "Der FIFO-Algorithmus"
+      ],
+      "correct": 2,
+      "explanation": "Ein bekannter Algorithmus für die Deadlock-Vermeidung ist der Bankier-Algorithmus von Dijkstra."
+    },
+    {
+      "type": "single-choice",
+      "question": "Was erfordert der Bankier-Algorithmus laut der Lektion, was in der Praxis oft nicht verfügbar ist?",
+      "options": [
+        "Die blockierende Ausführung aller Prozesse",
+        "Einen Ressourcen-Allokationsgraphen ohne Kreise",
+        "Das periodische Analysieren des gesamten Systems",
+        "Vorabwissen über die maximalen Ressourcenanforderungen aller Prozesse"
+      ],
+      "correct": 3,
+      "explanation": "Der Bankier-Algorithmus erfordert Vorabwissen über die maximalen Ressourcenanforderungen aller Prozesse, was in der Praxis oft nicht verfügbar ist."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wie wird laut der Lektion das zirkuläre Warten im Rahmen der Deadlock-Verhinderung verhindert?",
+      "options": [
+        "Ressourcen werden nach Priorität an Prozesse vergeben",
+        "Ressourcen werden allen Prozessen gleichzeitig zugeteilt",
+        "Ressourcen werden in einer festen Reihenfolge angefordert",
+        "Ressourcen werden nach kurzer Zeit zwangsweise entzogen"
+      ],
+      "correct": 2,
+      "explanation": "Zur Vermeidung des zirkulären Wartens werden Ressourcen in einer festen Reihenfolge angefordert."
+    }
+  ]
+}

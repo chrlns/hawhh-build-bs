@@ -1,0 +1,46 @@
+{
+  "lesson": "01-08-prozesse-und-prozessmanagement",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Was bedeutet in Unix-ähnlichen Systemen das Konzept „Alles ist eine Datei“ laut der Lektion?",
+      "options": [
+        "Jedes Programm wird als Datei im Arbeitsspeicher abgelegt",
+        "Jeder Prozess läuft mit den Rechten einer Datei",
+        "Auch Hardware-Komponenten werden als Datei (Gerätedatei) dargestellt",
+        "Jeder Systemaufruf wird in einer Protokolldatei geschrieben"
+      ],
+      "correct": 2,
+      "explanation": "In Unix-ähnlichen Systemen wird das Konzept „Alles ist eine Datei“ verwendet, d. h. auch Hardware-Komponenten werden als Datei (Gerätedatei) dargestellt."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welche der folgenden Aussagen zu Dateisystemen sind laut der Lektion korrekt?",
+      "options": [
+        "Windows verwendet beispielsweise NTFS.",
+        "Linux verwendet oft ext4.",
+        "FreeBSD setzt auf das moderne ZFS-Dateisystem.",
+        "Bei Journaling werden Schreibzugriffe vermieden."
+      ],
+      "correct": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Die Lektion nennt NTFS für Windows, oft ext4 für Linux und ZFS für FreeBSD. Beim Journaling werden Schreibzugriffe nicht vermieden, sondern zunächst in einer Art Protokoll geschrieben."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wodurch werden auf x86-/amd64-CPUs Systemaufrufe laut der Lektion oft ausgelöst?",
+      "options": [
+        "Durch die Instruktionen mov oder push",
+        "Durch die Instruktionen int 0x80 oder syscall",
+        "Durch die Instruktionen jmp oder call",
+        "Durch die Instruktionen in oder out"
+      ],
+      "correct": 1,
+      "explanation": "Auf x86-/amd64-CPUs werden Systemaufrufe oft durch spezielle Instruktionen wie int 0x80 oder syscall ausgelöst."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "lesson": "03-03-zeitkritische-ablaeufe-race-conditions",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Wann tritt laut der Lektion eine Race Condition auf?",
+      "options": [
+        "Wenn ein Prozess länger CPU-Zeit erhält als andere Prozesse",
+        "Wenn das Ergebnis einer Operation von der zeitlichen Abfolge oder dem Timing von anderen, unkontrollierbaren Ereignissen abhängt",
+        "Wenn zwei Prozesse gleichzeitig auf unterschiedliche Ressourcen warten",
+        "Wenn der Betriebssystemkern mehrere Threads auf einem Kern ausführt"
+      ],
+      "correct": 1,
+      "explanation": "Eine Race Condition tritt auf, wenn das Ergebnis einer Operation von der zeitlichen Abfolge oder dem Timing von anderen, unkontrollierbaren Ereignissen abhängt."
+    },
+    {
+      "type": "single-choice",
+      "question": "Was ist das Ergebnis im Beispiel mit dem Bankkonto, auf das Alice und Bob jeweils 50 Euro abheben?",
+      "options": [
+        "Das Guthaben beträgt 0 Euro, weil das Konto überzogen wird.",
+        "Das Guthaben beträgt 100 Euro, weil beide Abhebungen abgelehnt werden.",
+        "Das Guthaben beträgt 50 Euro, obwohl insgesamt 100 Euro abgehoben wurden.",
+        "Das Guthaben beträgt 150 Euro, weil beide Aktualisierungen addiert werden."
+      ],
+      "correct": 2,
+      "explanation": "Durch die Race Condition beträgt das Guthaben am Ende 50 Euro, obwohl insgesamt 100 Euro abgehoben wurden – die Ergebnisse sind inkonsistent."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welche Maßnahmen nennt die Lektion, um Race Conditions zu vermeiden?",
+      "options": [
+        "Synchronisationsmechanismen wie Mutex-Locks, Semaphore oder atomare Operationen",
+        "Das Abschalten des Multithreadings während kritischer Abschnitte",
+        "Das Verdoppeln der Größe gemeinsam genutzter Variablen",
+        "Das periodische Speichern aller Variablen auf der Festplatte"
+      ],
+      "correct": 0,
+      "explanation": "Um Race Conditions zu vermeiden, müssen Synchronisationsmechanismen wie Mutex-Locks, Semaphore oder atomare Operationen eingesetzt werden, damit kritische Abschnitte kontrolliert ausgeführt werden."
+    }
+  ]
+}

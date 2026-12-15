@@ -1,0 +1,46 @@
+{
+  "lesson": "01-03-ressourcenverwaltung",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welche der folgenden Aufgaben gehört laut der Lektion zur Ressourcenverwaltung eines Betriebssystems?",
+      "options": [
+        "Die Gestaltung des Computergehäuses",
+        "Die CPU-Zeitplanung (Scheduling)",
+        "Die automatische Sicherung von Benutzerdokumenten",
+        "Die Komprimierung von Netzwerk Paketen"
+      ],
+      "correct": 1,
+      "explanation": "Zur Ressourcenverwaltung zählen laut Lektion unter anderem die CPU-Zeitplanung (Scheduling), die Speicherverwaltung und die Verwaltung von Ein- und Ausgabegeräten."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welche der folgenden Aspekte nennt die Lektion als Teil der Ressourcenverwaltung?",
+      "options": [
+        "Speicherverwaltung (Arbeitsspeicher und Festspeicher)",
+        "Verwaltung von Ein- und Ausgabegeräten",
+        "Koordination konkurrierender Prozesse und Threads",
+        "Entwurf der grafischen Benutzeroberfläche"
+      ],
+      "correct": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Die Lektion listet CPU-Zeitplanung, Speicherverwaltung, Verwaltung von Ein- und Ausgabegeräten sowie die Koordination konkurrierender Prozesse und Threads auf."
+    },
+    {
+      "type": "single-choice",
+      "question": "Was sorgt das Betriebssystem laut der Lektion bei der Nutzung der Hardwareressourcen?",
+      "options": [
+        "Für eine exklusive Zuteilung der CPU an das erste Programm",
+        "Für eine unbegrenzte Nutzung des Arbeitsspeichers durch alle Programme",
+        "Für eine faire Verteilung der Ressourcen unter den laufenden Programmen",
+        "Für das automatische Beenden konkurrierender Programme"
+      ],
+      "correct": 2,
+      "explanation": "Das Betriebssystem entscheidet, welches Programm wann auf welche Ressourcen zugreifen darf, und sorgt für eine faire Verteilung der Ressourcen unter den laufenden Programmen."
+    }
+  ]
+}

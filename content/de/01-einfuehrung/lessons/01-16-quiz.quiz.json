@@ -1,0 +1,87 @@
+{
+  "lesson": "01-16-quiz",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Wie wurden Programme beim Zuse Z3 laut der Lektion in den Computer eingegeben?",
+      "options": [
+        "Durch physisches Umstecken von Kabeln und Schaltern",
+        "Durch direktes Tippen an der Bedienerkonsole",
+        "Durch das Einlesen von Lochstreifen",
+        "Durch das Laden aus dem Netzwerk"
+      ],
+      "correct": 2,
+      "explanation": "Beim Zuse Z3 wurden Programme durch das Einlesen von Lochstreifen eingegeben (bei der ENIAC oft durch physisches Umstecken von Kabeln und Schaltern)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welche höhere Programmiersprache wurde in der zweiten Generation entwickelt und vereinfachte die Programmierung?",
+      "options": [
+        "Java",
+        "Fortran",
+        "C",
+        "Rust"
+      ],
+      "correct": 1,
+      "explanation": "Fortran und andere höhere Programmiersprachen wurden entwickelt, was die Programmierung vereinfachte und den Zugang zu Computern für eine breitere Gruppe von Anwendern öffnete."
+    },
+    {
+      "type": "text-input",
+      "question": "Wie lautet die Bezeichnung des ersten umfassenden Betriebssystems, das für die IBM System/360 Serie entwickelt wurde?",
+      "answer": "OS/360",
+      "explanation": "Für die IBM System/360 Serie wurde das erste umfassende Betriebssystem OS/360 entwickelt."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welches Modell erweitert das Mikrokernel-Konzept und eignet sich besonders für verteilte Systeme und große Cluster-Rechner?",
+      "options": [
+        "Das monolithische System",
+        "Die Stapelverarbeitung (Batch Processing)",
+        "Das Time-Sharing",
+        "Das Client-Server-Modell"
+      ],
+      "correct": 3,
+      "explanation": "Das Client-Server-Modell erweitert das Mikrokernel-Konzept und ist besonders für verteilte Systeme und große Cluster-Rechner geeignet."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wozu dient Journaling laut der Lektion?",
+      "options": [
+        "Damit Schreibzugriffe komprimiert gespeichert werden",
+        "Damit bei Stromausfällen die Integrität des Dateisystems schneller wiederhergestellt werden kann",
+        "Damit alle Benutzer über Dateiänderungen benachrichtigt werden",
+        "Damit der Arbeitsspeicher schneller geleert wird"
+      ],
+      "correct": 1,
+      "explanation": "Beim Journaling werden Schreibzugriffe zunächst in einer Art Protokoll geschrieben, damit bei Stromausfällen die Integrität des Dateisystems schneller wiederhergestellt werden kann."
+    },
+    {
+      "type": "single-choice",
+      "question": "Woran lag der Erfolg von Linux gegenüber MINIX laut der Lektion eher als in der Technik?",
+      "options": [
+        "An der technisch eleganteren Mikrokernel-Architektur von Linux",
+        "An der größeren Zahl an Entwicklern in den 1990er-Jahren",
+        "An der Lizenzierung: Linux war dank GPL frei verfügbar, MINIX zu dieser Zeit nicht",
+        "An der besseren Eignung für die Server der Universität Helsinki"
+      ],
+      "correct": 2,
+      "explanation": "Die Lektion hält fest, dass der Erfolg eher Gründe in der Lizenzierung als in der Technik hatte, da Linux dank GPL frei verfügbar war – im Gegensatz zu MINIX in dieser Zeit."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Auf welchen Systemen läuft Linux laut der Lektion (auch auf eher „exotischen“ Computersystemen)?",
+      "options": [
+        "Auf Kaffeemaschinen",
+        "Auf Smartcards",
+        "Auf Toaster",
+        "Auf Faxgeräten mit proprietärem Betriebssystem"
+      ],
+      "correct": [
+        0,
+        1
+      ],
+      "explanation": "Linux läuft auf nahezu jeder Computerplattform, „selbst auf eher exotischen Computersystemen wie Kaffeemaschinen und Smartcards“."
+    }
+  ]
+}

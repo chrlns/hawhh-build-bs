@@ -19,3 +19,5 @@ Binary Translation ist eine Methode, bei der der VMM privilegierte Befehle des G
 ### Nested Page Tables (NPTs)
 
 Nested Page Tables, auch bekannt als Second Level Address Translation (SLAT), sind eine Methode, bei der die CPU eine weitere für Gast-Betriebssysteme transparente Paging-Ebene unterstützt. Ohne CPU-Unterstützung werden sie als Shadow Page Tables bezeichnet. Mit CPU-Unterstützung werden sie als Extended Page Tables (EPT) bezeichnet.
+
+:::quiz{src="08-03-bausteine.quiz.json"}:::

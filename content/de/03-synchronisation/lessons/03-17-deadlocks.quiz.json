@@ -1,0 +1,42 @@
+{
+  "lesson": "03-17-deadlocks",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Was ist ein Deadlock (eine Verklemmung) laut der Lektion?",
+      "options": [
+        "Ein Zustand, in dem alle Prozesse schneller laufen als der Scheduler sie verwalten kann",
+        "Ein Zustand, in dem eine Menge von Prozessen (mindestens zwei) blockiert ist und jeder auf ein Ereignis wartet, das nur ein anderer Prozess aus dieser Menge auslösen kann",
+        "Ein Zustand, in dem ein Prozess endlos viele Ressourcen anfordert",
+        "Ein Zustand, in dem ein Prozess auf das Ende aller Kindprozesse wartet"
+      ],
+      "correct": 1,
+      "explanation": "Ein Deadlock ist ein Zustand, bei dem eine Menge von Prozessen (mindestens zwei) blockiert ist und jeder Prozess auf ein Ereignis wartet, das nur ein anderer Prozess aus dieser Menge auslösen kann."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welche der folgenden gehören zu den vier notwendigen Bedingungen (Coffman-Bedingungen) für Deadlocks?",
+      "options": [
+        "Halten und Warten (Hold and Wait)",
+        "Vorabwissen über die maximalen Ressourcenanforderungen",
+        "Keine Verdrängung (No Preemption)",
+        "Zirkuläres Warten (Circular Wait)"
+      ],
+      "correct": [0, 2, 3],
+      "explanation": "Die vier Coffman-Bedingungen sind wechselseitiger Ausschluss, Halten und Warten, keine Verdrängung und zirkuläres Warten; Vorabwissen über Anforderungen gehört zum Bankier-Algorithmus."
+    },
+    {
+      "type": "single-choice",
+      "question": "Was bedeutet laut der Lektion, dass die Coffman-Bedingungen notwendig, aber nicht hinreichend sind?",
+      "options": [
+        "Ein Deadlock tritt bereits auf, wenn nur eine der Bedingungen erfüllt ist",
+        "Ein Deadlock kann nur auftreten, wenn alle vier Bedingungen erfüllt sind, muss aber selbst dann nicht zwangsläufig eintreten",
+        "Die Bedingungen gelten nur für Unix-Systeme",
+        "Die Bedingungen können vom Programmierer jederzeit aufgehoben werden"
+      ],
+      "correct": 1,
+      "explanation": "Ein Deadlock kann nur auftreten, wenn alle vier Bedingungen erfüllt sind, aber er muss nicht zwangsläufig auftreten, selbst wenn alle Bedingungen erfüllt sind."
+    }
+  ]
+}

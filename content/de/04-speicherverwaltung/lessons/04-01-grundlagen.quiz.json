@@ -1,0 +1,42 @@
+{
+  "lesson": "04-01-grundlagen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welche Anforderung an die Hauptspeicherverwaltung erfordert eine dynamische Adressberechnung zur Laufzeit?",
+      "options": [
+        "Die automatische Zuweisung und Freigabe von Hauptspeicher für Prozesse",
+        "Die Kapselung jedes Prozesses durch getrennte Adressräume",
+        "Die Verschiebbarkeit (Relokation) von Programmcode im Hauptspeicher",
+        "Die automatische Auslagerung von Prozessen"
+      ],
+      "correct": 2,
+      "explanation": "Die Verschiebbarkeit (Relokation) von Programmcode im Hauptspeicher ermöglicht eine flexible Nutzung des verfügbaren Speichers, erfordert allerdings eine dynamische Adressberechnung zur Laufzeit."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wozu führt die Kapselung jedes Prozesses durch getrennte Adressräume laut Lektion?",
+      "options": [
+        "Sie entlastet die Memory Management Unit (MMU) bei der Adressumsetzung",
+        "Sie passt die Seitengröße dynamisch an die Prozessgröße an",
+        "Sie senkt die Seitenfehlerrate bei gleichzeitigem Multitasking",
+        "Sie gewährleistet Schutz und Zugriffskontrolle"
+      ],
+      "correct": 3,
+      "explanation": "Die Kapselung jedes Prozesses durch getrennte Adressräume ist essentiell, um Schutz und Zugriffskontrolle zu gewährleisten; sie verhindert, dass Prozesse unerlaubt auf den Speicherbereich anderer Prozesse zugreifen."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welche Anforderungen werden in der Lektion an die Hauptspeicherverwaltung genannt?",
+      "options": [
+        "Automatische Zuweisung und Freigabe von Hauptspeicher für Prozesse",
+        "Manuelle Speicherverwaltung durch den Programmierer",
+        "Automatische Auslagerung von Prozessen",
+        "Eine feste Partitionsgröße für alle Prozesse"
+      ],
+      "correct": [0, 2],
+      "explanation": "Genannt werden unter anderem die automatische Zuweisung und Freigabe von Hauptspeicher, die Relokation, getrennte Adressräume und die automatische Auslagerung von Prozessen. Die manuelle Verwaltung entfällt gerade, damit der Programmierer entlastet wird."
+    }
+  ]
+}

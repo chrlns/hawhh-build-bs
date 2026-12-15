@@ -26,23 +26,4 @@ Die Benennung von Dateien folgt in der Regel einem Schema, bei dem ein Dateiname
 
 In UNIX-Betriebssystemen sind spezielle Gerätedateien auch eine verbreitete Form, um Hardware im Benutzermodus verfügbar zu machen, beispielsweise sind Datenträger wie Festplatten auch als *eine* Datei zugreifbar. In Kapitel [Input/Output](../../pages/06-eingabeausgabe/06-01-io-hardware.html) wird näher auf diesen Aspekt eingegangen.
 
-### Dateioperationen und Verzeichnisoperationen
-
-Betriebssysteme stellen eine Reihe von Operationen zur Verfügung, um mit Dateien und Verzeichnissen zu interagieren.
-Zu den grundlegenden Dateioperationen gehören das Erstellen (`create`), Löschen (`remove`), Öffnen (`open`), Schließen (`close`), Lesen (`read`), Schreiben (`write`), Anhängen (`append`) und das Setzen der Lese-/Schreibposition (`seek`). Darüber hinaus können Attribute gelesen und gesetzt, Dateien umbenannt und symbolische oder direkte Verweise (Links) erstellt werden. Diese Operationen stehen typischerweise als Systemaufrufe zur Verfügung.
-
-POSIX-kompatible Systeme bieten standardisierte Funktionen wie `open()`, `close()`, `read()`, `write()` und `fcntl()` an. Diese Funktionen arbeiten typischerweise synchron (blockierend), können aber in erweiterten Implementierungen auch asynchron ausgeführt werden.
-Eine besondere Form des Dateizugriffs stellen Memory Mapped Files dar, bei denen Dateien direkt in den virtuellen Speicher eingeblendet werden, was einen parallelen und wahlfreien Zugriff mehrerer Prozesse ermöglicht. Zudem können auf diese Weise sehr große Dateien geöffnet und bearbeitet werden, die ansonsten nicht in den Arbeitsspeicher passen würden.
-
-Verzeichnisoperationen umfassen das Erstellen (`mkdir`), Löschen (`rmdir`), Öffnen (`opendir`), Schließen (`closedir`) und Lesen (`readdir`) von Verzeichnissen. Diese speziellen Operationen ergänzen die allgemeinen Dateioperationen, da Verzeichnisse letztlich auch als spezielle Dateien betrachtet werden können.
-
-### Datenträger und Blockkonzept
-
-Dateisysteme werden auf physischen Datenträgern wie Festplatten, SSDs, USB-Sticks oder Speicherkarten implementiert. Diese Datenträger stellen in der Regel einen linearen Speicherbereich zur Verfügung, der in Blöcke unterteilt ist. Ein Block (manchmal auch Sektor genannt) ist die kleinste adressierbare Einheit und hat typischerweise eine Größe von 512 Bytes oder 4 Kilobytes. Die Adressierung erfolgt linear über Blocknummern.
-
-Dateisysteme verwenden als kleinste Organisationseinheit häufig auch Blöcke, die einem oder einem Vielfachen eines physischen Blockes auf dem Datenträger entsprechen. Diese Blöcke werden auch als *logische* Blöcke bezeichnet.
-Die Wahl der logischen Blockgröße ist ein wichtiger Aspekt bei der Implementierung eines Dateisystems. Eine zu große Blockgröße kann zu Platzverschwendung bei kleinen Dateien führen, während eine zu kleine Blockgröße einen hohen Verwaltungsaufwand insbesondere bei großen Dateien verursacht. Typische Blockgrößen reichen von 1 KiB (klassisches UNIX) bis zu 64 KiB (MS-DOS/Windows), wobei 4 KiB eine häufig verwendete Standardgröße darstellt.
-
-Um Dateien effizient auf den Datenträgern zu organisieren, verwenden Dateisysteme verschiedene Belegungsmethoden. Dazu gehören die zusammenhängende Belegung, die Belegung mittels verketteter Liste und die Verwendung von Datei-Allokationstabellen (FAT) oder I-Nodes. Diese Methoden ermöglichen es dem Betriebssystem, die logische Struktur von Dateien und Verzeichnissen auf die physische Struktur der Datenträgerblöcke abzubilden.
-
-Die Implementierung eines Dateisystems umfasst auch spezielle Strukturen wie den Master Boot Record (MBR), Partitionen und den Superblock. Der MBR enthält wichtige Informationen zum Booten des Systems und zur Partitionierung des Datenträgers. Jede Partition kann ein eigenes Dateisystem beherbergen, was Flexibilität in der Datenorganisation ermöglicht. Der Superblock eines Dateisystems enthält kritische Informationen über dessen Struktur und Eigenschaften. Häufig speichern Dateisysteme Kopien des Superblocks an verschiedenen Stellen des Dateisystems, um das Dateisystem bei Hardware-Defekten wie Oberflächenfehlern von Festplatten wieder rekonstruieren zu können.
+:::quiz{src="05-01-grundlagen.quiz.json"}:::

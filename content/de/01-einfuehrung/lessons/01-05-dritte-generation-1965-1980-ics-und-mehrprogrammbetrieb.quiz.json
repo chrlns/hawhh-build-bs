@@ -1,0 +1,42 @@
+{
+  "lesson": "01-05-dritte-generation-1965-1980-ics-und-mehrprogrammbetrieb",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welche Innovation der dritten Generation ermöglichte die parallele Ausführung mehrerer Jobs auf einem System?",
+      "options": [
+        "Die Stapelverarbeitung (Batch Processing)",
+        "Das Time-Sharing",
+        "Das Client-Server-Modell",
+        "Der Mehrprogrammbetrieb"
+      ],
+      "correct": 3,
+      "explanation": "Eine der wichtigsten Innovationen der dritten Generation war die Einführung des Mehrprogrammbetriebs, der die parallele Ausführung mehrerer Jobs auf einem System ermöglichte."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welche Systeme erlaubten es mehreren Benutzern, gleichzeitig interaktiv an einem Computer zu arbeiten?",
+      "options": [
+        "CP/M und DOS",
+        "CTSS und MULTICS",
+        "OS/360 und Windows",
+        "Android und iOS"
+      ],
+      "correct": 1,
+      "explanation": "Time-Sharing-Systeme wie CTSS (Compatible Time-Sharing System) am MIT und MULTICS ermöglichten interaktives Arbeiten und erlaubten mehreren Benutzern, gleichzeitig an einem Computer zu arbeiten."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welche Allzweck-CPUs bildeten ab 1978 die Grundlage für den PC-Boom?",
+      "options": [
+        "Intel 80386",
+        "Intel Pentium",
+        "Intel 8086/8088",
+        "ARM-Prozessoren"
+      ],
+      "correct": 2,
+      "explanation": "Allzweck-CPUs, beginnend mit dem Intel 8086/8088 (16bit CPUs, ab 1978), bildeten die Grundlage für den PC-Boom."
+    }
+  ]
+}

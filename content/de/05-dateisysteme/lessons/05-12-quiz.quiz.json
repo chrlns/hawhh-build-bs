@@ -1,0 +1,90 @@
+{
+  "lesson": "05-12-quiz",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "In welchem Jahr wurde das UNIX-V7-Dateisystem eingeführt?",
+      "options": [
+        "1969",
+        "1979",
+        "1989",
+        "1991"
+      ],
+      "correct": 1,
+      "explanation": "Das UNIX-V7-Dateisystem wurde im Jahr 1979 eingeführt und definierte grundlegende Prinzipien, die noch heute in vielen modernen Dateisystemen Anwendung finden."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wie organisiert ext2 den Datenträger, um die Verwaltung großer Dateisysteme zu erleichtern?",
+      "options": [
+        "In Zylindern",
+        "In Sektoren",
+        "In Segmenten",
+        "In Blockgruppen"
+      ],
+      "correct": 3,
+      "explanation": "Ext2 organisiert den Datenträger in Blockgruppen, was die Verwaltung großer Dateisysteme erleichtert und die Leistung verbessert."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welches Werkzeug bietet ext2 zur Überprüfung und Reparatur des Dateisystems nach unerwarteten Systemausfällen?",
+      "options": [
+        "chkdsk",
+        "scandisk",
+        "e2fsck",
+        "fsck"
+      ],
+      "correct": 2,
+      "explanation": "Ext2 bietet Tools wie `e2fsck` zur Überprüfung und Reparatur des Dateisystems nach unerwarteten Systemausfällen."
+    },
+    {
+      "type": "single-choice",
+      "question": "Was enthält laut der Lektion jeder I-Node des UNIX-V7-Dateisystems?",
+      "options": [
+        "Die Attribute einer Datei sowie Zeiger auf die zugehörigen Datenblöcke",
+        "Ausschließlich den Namen der zugehörigen Datei",
+        "Eine Kopie der Partitionstabelle der Partition",
+        "Den Bootloader-Code der Partition"
+      ],
+      "correct": 0,
+      "explanation": "Jeder I-Node enthält die Attribute einer Datei sowie Zeiger auf die zugehörigen Datenblöcke."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welche Belegungsmethode verwendet eine separate Tabelle, die für jeden Block des Datenträgers einen Eintrag enthält (Vergleich zu Übungsaufgabe 5)?",
+      "options": [
+        "Zusammenhängende Belegung",
+        "File Allocation Table (FAT)",
+        "Belegung mittels verketteter Liste",
+        "I-Node-System"
+      ],
+      "correct": 1,
+      "explanation": "Die FAT enthält für jeden Block des Datenträgers einen Eintrag, der entweder auf den nächsten Block einer Datei verweist oder das Ende der Datei markiert."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welche Blockgröße wird in der Lektion als häufig verwendete Standardgröße genannt?",
+      "options": [
+        "4 KiB",
+        "1 KiB",
+        "8 KiB",
+        "64 KiB"
+      ],
+      "correct": 0,
+      "explanation": "Typische Blockgrößen reichen von 1 KiB (klassisches UNIX) bis zu 64 KiB (MS-DOS/Windows), wobei 4 KiB eine häufig verwendete Standardgröße darstellt."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welches Problem entsteht bei der Belegung mittels verketteter Liste bei zufälligen Zugriffen?",
+      "options": [
+        "Es entsteht zwangsläufig Platzverschwendung bei jeder Datei",
+        "Die Datei muss vollständig in den Hauptspeicher geladen werden",
+        "Die gesamte Kette muss durchlaufen werden, was zu Leistungseinbußen führt",
+        "Es können keine großen Dateien angelegt werden"
+      ],
+      "correct": 2,
+      "explanation": "Die Belegung mittels verketteter Liste kann bei zufälligen Zugriffen zu Leistungseinbußen führen, da die gesamte Kette durchlaufen werden muss."
+    }
+  ]
+}

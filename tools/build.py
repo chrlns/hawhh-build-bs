@@ -405,8 +405,14 @@ def resolve_media(src, ctx):
     if data != old:
         with open(dest, "wb") as fb:
             fb.write(data)
-    ctx["media_map"][os.path.basename(found)] = os.path.relpath(found, MATERIALS)
-    MEDIA_MAP[os.path.basename(found)] = os.path.relpath(found, MATERIALS)
+    # Herkunft dokumentieren: Materialien-Submodule oder agenten-/dozentengenerierte
+    # Datei aus content/ (dann Pfad relativ zum Repo statt zu materials/).
+    if os.path.abspath(found).startswith(os.path.abspath(MATERIALS) + os.sep):
+        origin = os.path.relpath(found, MATERIALS)
+    else:
+        origin = "generiert: " + os.path.relpath(found, REPO)
+    ctx["media_map"][os.path.basename(found)] = origin
+    MEDIA_MAP[os.path.basename(found)] = origin
     return f"assets/media/{os.path.basename(found)}"
 
 
@@ -574,6 +580,7 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
 <h1>@@TITLE@@</h1>
 @@BODY@@
 </article>
+@@DONETOGGLE@@
 @@PREVNEXT@@
 <p class="source-note">Quelle: @@SOURCE@@</p>
 </main>
@@ -643,6 +650,16 @@ THEME_SWITCH = (
     '<button type="button" data-theme-set="light" aria-pressed="false">Hell</button>'
     '</span>')
 
+# Explizite Erledigt-Markierung pro Seite (Dozenten-Auftrag 2026-12-15):
+# kein automatisches Abhaken beim Besuchen. Ohne JS ausgeblendet, da die
+# Markierung sonst nicht gespeichert werden koennte.
+DONE_BOX = (
+    '<div class="done-box" data-done-toggle hidden>'
+    '<button type="button" class="done-toggle" data-done aria-pressed="false">'
+    '<span class="done-check" aria-hidden="true">✓</span>'
+    '<span data-done-label>Als erledigt markieren</span>'
+    '</button></div>')
+
 
 def render_nav(chapters, current_lesson_id, current_chapter_id, base):
     """Statisches Navigations-HTML. `base` ist der relative Pfad-Prefix von
@@ -657,16 +674,31 @@ def render_nav(chapters, current_lesson_id, current_chapter_id, base):
         open_attr = " open" if chap["id"] == current_chapter_id else ""
         parts.append(f"<details class=\"nav-chapter\"{open_attr}>")
         parts.append(f"<summary>{label}</summary><ul>")
-        for les in chap["lessons"]:
+        for idx, les in enumerate(chap["lessons"], start=1):
             current = les["id"] == current_lesson_id
             attrs = ' class="current" aria-current="page"' if current else ""
+            # Lektionsnummerierung X.Y gemäss AGENTS.md §6
+            lesson_num = f"{number}.{idx}" if number else str(idx)
             parts.append(
                 f'<li data-lesson="{esc(les["id"])}">'
                 f'<a href="{base}pages/{esc(chap["id"])}/{esc(les["id"])}.html"'
-                f"{attrs}>{esc(les['title'] or les['id'])}</a></li>")
+                f"{attrs}><span class=\"lesson-num\">{lesson_num}</span> "
+                f"{esc(les['title'] or les['id'])}</a></li>")
         parts.append("</ul></details>")
     parts.append("</nav>")
     return "\n".join(parts)
+
+
+def lesson_label(chap, les):
+    """Anzeigelabel 'X.Y Titel' fuer Breadcrumb und Uebersicht."""
+    number = chap["meta"].get("number", "")
+    try:
+        idx = chap["lessons"].index(les) + 1
+    except ValueError:
+        idx = None
+    if number and idx:
+        return f"{number}.{idx} {les['title']}"
+    return les["title"]
 
 
 def render_page(cfg, chap, les, chapters, prev_les, next_les):
@@ -695,7 +727,7 @@ def render_page(cfg, chap, les, chapters, prev_les, next_les):
         f'<a href="{base}index.html">{esc(module_title)}</a> / '
         f'<a href="{base}index.html#{esc(chap["id"])}">'
         f'{esc(chap["meta"].get("title", chap["id"]))}</a> / '
-        f'<span aria-current="page">{esc(les["title"])}</span></nav>')
+        f'<span aria-current="page">{esc(lesson_label(chap, les))}</span></nav>')
 
     prev_next = ['<nav class="prev-next" aria-label="Weiter und zurück">']
     if prev_les:
@@ -720,6 +752,7 @@ def render_page(cfg, chap, les, chapters, prev_les, next_les):
             .replace("@@SEMESTER@@", esc(cfg["module"].get("semester", "")))
             .replace("@@AUTHOR@@", esc(cfg.get("author", "")))
             .replace("@@BREADCRUMB@@", breadcrumb)
+            .replace("@@DONETOGGLE@@", DONE_BOX)
             .replace("@@NAV@@", render_nav(chapters, les["id"], chap["id"], base))
             .replace("@@BODY@@", body)
             .replace("@@PREVNEXT@@", prev_next)
@@ -763,7 +796,7 @@ def render_index(cfg, chapters, lang):
             chap_parts.append(
                 f'<li data-lesson="{esc(les["id"])}">'
                 f'<a href="pages/{esc(chap["id"])}/{esc(les["id"])}.html">'
-                f"{esc(les['title'] or les['id'])}</a></li>")
+                f'{esc(lesson_label(chap, les))}</a></li>')
         chap_parts.append("</ul></section>")
     chapters_html = "\n".join(chap_parts)
 

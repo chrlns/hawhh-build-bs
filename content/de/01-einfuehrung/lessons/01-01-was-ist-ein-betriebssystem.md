@@ -41,40 +41,4 @@ Ein Betriebssystem ist eine komplexe Software, die als Schnittstelle zwischen de
 
 Das Betriebssystem bildet somit die grundlegende Softwareschicht, die den Betrieb eines Computers ermöglicht und die Ausführung von Anwendungen und Aufgaben steuert.
 
-### Betriebssystem als Schnittstelle zur Hardware
-
-Das Betriebssystem fungiert als vermittelnde Schicht zwischen der physischen Hardware und der Anwendungssoftware. Es erfüllt dabei folgende Funktionen:
-
-- Abstraktion der komplexen Hardwaredetails
-- Bereitstellung einer standardisierten Programmierschnittstelle (API) für Anwendungen
-- Verwaltung des Zugriffs auf Hardwareressourcen
-- Koordination konkurrierender Anforderungen verschiedener Anwendungen
-- Vereinfachung der Hardwarenutzung für Anwendungsprogramme
-- Bereitstellung einer einheitlichen Schnittstelle für verschiedene Hardwarekomponenten
-- Ermöglichung der Portabilität von Software zwischen verschiedenen Hardwareplattformen
-
-In der Struktur eines Rechnersystems liegt das Betriebssystem zwischen der Hardware (einschließlich BIOS/Firmware) und den Anwendungsprogrammen. Es bildet somit eine essentielle Zwischenschicht, die die Komplexität der darunterliegenden Hardware vor den Anwendungen und Benutzern verbirgt.
-Anwendungsprogramme müssen in der Lage sein die Hardware des Computersystems zu verwenden, andernfalls könnten sie gar nicht ausgeführt werden. Damit diese Anwendungsprogramme nicht aufwändig für die unterschiedlichste Hardware angepasst werden müssen, bietet das Betriebssysteme standardisierte Schnittstellen für Anwendungsprogramme an.
-
-Ein Beispiel: Ein Text-Editor will eine Datei laden und ruft daher die Systemfunktion `open` gefolgt von `read` auf. Die gewünschte Datei wird geöffnet und der Inhalt an den Text-Editor zurückgegeben.
-Ohne die beiden Systemfunktionen müsste ein Text-Editor mindestens folgendes tun: anhand des Dateipfades den physischen Datenträger identifizieren (z. B. eine SSD), dann dem SSD-Controller mitteilen, dass er erste Block des Dateisystem gelesen werden soll, warten bis der Block geladen wurde, den Block nach dem Block des Verzeichnis, Unterverzeichnisses, etc. durchsuchen, herausfinden welche Datenblöcke zur Datei gehören, den SSD-Controller anweisen diese Blöcke zu lesen, usw.
-Parallel müsste dafür gesorgt werden, dass der Mauszeiger sich bewegt während der ungeduldige User auf das Laden der Datei wartet, u.v.m.
-
-Sie sehen: das Betriebssystem nimmt den Anwendungen eine ganze Menge nervige Arbeit ab! Es fungiert als eine Art „erweiterte Maschine“ (Tanenbaum 1995, S. 5), die den Computer für Anwendungen und Benutzer als eine abstrakte, leichter zu handhabende Einheit erscheinen lässt. Es verbirgt die Komplexität und Individualität der Hardwareschnittstellen hinter vereinfachten und vereinheitlichten Betriebssystemschnittstellen. Dadurch wird der Computer zu einer „Black Box“, deren interne Komplexität für den Benutzer und die Anwendungsprogramme weitgehend unsichtbar bleibt.
-
-Anwendungsprogramme lassen sich somit auch vergleichsweise einfach von einem Betriebssystem auf ein anderes portieren, solange die Schnittstellen (weitestgehend) gleich bleiben. Das POSIX-API ist eine solche standardisierte Betriebssystem-Schnittstelle, die vor allem in Unix-ähnlichen Systemen verwendet wird. Sie definiert insbesondere Systemaufrufe und Shell-Funktionen.
-
-### Ressourcenverwaltung
-
-Ein weiterer zentraler Aspekt eines Betriebssystems ist die effiziente Verwaltung der verfügbaren Hardwareressourcen (Betriebsmittel) (Tanenbaum 1995, S. 7). Dies umfasst:
-
-- CPU-Zeitplanung (Scheduling)
-- Speicherverwaltung (Arbeitsspeicher und Festspeicher)
-- Verwaltung von Ein- und Ausgabegeräten (allgemein: Hardware)
-- Koordination konkurrierender Prozesse und Threads
-
-Das Betriebssystem muss sicherstellen, dass die begrenzten Ressourcen des Computersystems effizient genutzt werden. Es entscheidet, welches Programm wann auf welche Ressourcen zugreifen darf, und sorgt für eine faire Verteilung der Ressourcen unter den laufenden Programmen.
-
-Ein anschauliches Beispiel für die Ressourcenverwaltung ist die Ausführung mehrerer Programme gleichzeitig. Das Betriebssystem muss entscheiden, wie die CPU-Zeit zwischen den Programmen aufgeteilt wird, wie der verfügbare Arbeitsspeicher zugewiesen wird und wie Konflikte bei gleichzeitigen Zugriffen auf Hardwarekomponenten gelöst werden.
-
-Durch diese umfassende Ressourcenverwaltung ermöglicht das Betriebssystem den effizienten und parallelen Betrieb mehrerer Programme auf einem einzelnen Computersystem, was die Grundlage für moderne Multitasking-Systeme bildet (Silberschatz et al. 2018). Die Weiterentwicklung der Betriebssysteme erfolgte daher aus der simplen Notwendigkeit heraus, weil anders die komplexer werdende Hardware nicht sinnvoll verwendet werden konnte. Ein Grund sich die Geschichte der Betriebssysteme einmal kurz anzuschauen.
+:::quiz{src="01-01-was-ist-ein-betriebssystem.quiz.json"}:::

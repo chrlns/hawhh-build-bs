@@ -1,0 +1,42 @@
+{
+  "lesson": "05-03-datentraeger-und-blockkonzept",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Wie groß ist ein Block typischerweise, wie in der Lektion genannt?",
+      "options": [
+        "32 Bytes oder 1 Kilobyte",
+        "512 Bytes oder 4 Kilobytes",
+        "8 Kilobyte oder 16 Kilobyte",
+        "1 MiB oder 4 MiB"
+      ],
+      "correct": 1,
+      "explanation": "Ein Block ist die kleinste adressierbare Einheit und hat typischerweise eine Größe von 512 Bytes oder 4 Kilobytes."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welche Auswirkung hat eine zu große logische Blockgröße laut der Lektion?",
+      "options": [
+        "Sie führt zu Platzverschwendung bei kleinen Dateien",
+        "Sie verhindert die Adressierung über Blocknummern",
+        "Sie erhöht den Verwaltungsaufwand insbesondere bei großen Dateien",
+        "Sie macht Kopien des Superblocks überflüssig"
+      ],
+      "correct": 0,
+      "explanation": "Eine zu große Blockgröße kann zu Platzverschwendung bei kleinen Dateien führen, während eine zu kleine Blockgröße einen hohen Verwaltungsaufwand insbesondere bei großen Dateien verursacht."
+    },
+    {
+      "type": "single-choice",
+      "question": "Warum speichern Dateisysteme häufig Kopien des Superblocks an verschiedenen Stellen?",
+      "options": [
+        "Um die Blockgröße bei Bedarf verdoppeln zu können",
+        "Um Verzeichniseinträge schneller suchen zu können",
+        "Um die FAT-Einträge vor Manipulation zu schützen",
+        "Um das Dateisystem bei Hardware-Defekten wie Oberflächenfehlern wieder rekonstruieren zu können"
+      ],
+      "correct": 3,
+      "explanation": "Dateisysteme speichern häufig Kopien des Superblocks, um das Dateisystem bei Hardware-Defekten wie Oberflächenfehlern von Festplatten wieder rekonstruieren zu können."
+    }
+  ]
+}

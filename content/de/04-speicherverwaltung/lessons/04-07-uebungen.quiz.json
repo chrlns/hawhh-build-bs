@@ -1,0 +1,42 @@
+{
+  "lesson": "04-07-uebungen",
+  "generated": true,
+  "items": [
+    {
+      "type": "text-input",
+      "question": "Wie lautet die Kurzform für die Memory Management Unit?",
+      "answer": "MMU",
+      "explanation": "Die Memory Management Unit wird als MMU abgekürzt; sie bildet laut Kapitel logische Adressen auf reale Hauptspeicheradressen ab."
+    },
+    {
+      "type": "text-input",
+      "question": "Wie nennt man die Menge der aktuell benötigten Seiten eines Prozesses?",
+      "answer": "Working Set",
+      "explanation": "Das Working Set eines Prozesses ist laut Lektion die Menge der aktuell benötigten Seiten; ein Prozess kann effizient arbeiten, wenn dieses Working Set im Hauptspeicher ist."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welche Ersetzungsstrategien werden in den Übungen (Aufgabe 13) zum Vergleichen genannt?",
+      "options": [
+        "FIFO",
+        "LRU",
+        "Clock",
+        "Scan"
+      ],
+      "correct": [0, 1, 2],
+      "explanation": "Aufgabe 13 der Übungen lautet: „Diskutieren Sie die Vor- und Nachteile der FIFO-, LRU- und Clock-Ersetzungsstrategien.“ Scan wird in den Übungen nicht genannt."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welche Betriebssysteme werden in Aufgabe 16 der Übungen beim Vergleich der Speicherverwaltungsstrategien gegenübergestellt?",
+      "options": [
+        "Linux und macOS",
+        "Windows und MS-DOS",
+        "UNIX und Windows",
+        "Unix und Linux"
+      ],
+      "correct": 2,
+      "explanation": "Aufgabe 16 der Übungen lautet: „Vergleichen Sie die Speicherverwaltungsstrategien von UNIX und Windows.“ Dies entspricht der Lektion zur Implementierung in Unix und Windows."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "lesson": "01-04-geschichte",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Von welcher Technologie war die erste Generation der Computersysteme (1945-1955) geprägt?",
+      "options": [
+        "Transistoren und Stapelverarbeitung",
+        "Vakuumröhren und Relais",
+        "Integrierte Schaltkreise und Mehrprogrammbetrieb",
+        "Mikroprozessoren und grafische Oberflächen"
+      ],
+      "correct": 1,
+      "explanation": "Die erste Generation war laut Lektion geprägt von Vakuumröhren und Relais; Betriebssysteme im heutigen Sinne gab es noch nicht."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welche Methode wurde in der zweiten Generation eingeführt, um die Effizienz zu steigern?",
+      "options": [
+        "Der Mehrprogrammbetrieb",
+        "Das Time-Sharing",
+        "Die virtuelle Maschine",
+        "Die Stapelverarbeitung (Batch Processing)"
+      ],
+      "correct": 3,
+      "explanation": "Mit den Transistoren wurde in der zweiten Generation die Stapelverarbeitung (Batch Processing) eingeführt, um die Effizienz zu steigern."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welche Computer dominierten laut der Lektion die Epoche der ersten Generation?",
+      "options": [
+        "IBM System/360 und CTSS",
+        "ENIAC und MULTICS",
+        "Zuse Z3 und ENIAC",
+        "Intel 8086 und IBM PC"
+      ],
+      "correct": 2,
+      "explanation": "Computer wie der Zuse Z3 und ENIAC dominierten die Epoche der ersten Generation."
+    }
+  ]
+}
