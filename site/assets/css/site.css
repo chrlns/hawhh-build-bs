@@ -2,20 +2,75 @@
    Farben orientieren sich an den HAW-Farben aus dem Skript (HAWBlue, PennRed). */
 
 :root {
+  color-scheme: light;
   --haw-blue: #003ca0;
   --haw-light-blue: #a0bedc;
   --haw-blue-soft: #e8eef7;
+  --blue-hover: #002d78;
+  --on-blue: #ffffff;
   --penn-red: #990000;
   --text: #1a1a1a;
   --text-soft: #4a4a4a;
   --bg: #ffffff;
   --bg-soft: #f6f7f9;
+  --card-bg: #ffffff;
   --border: #d7dbe0;
   --code-bg: #f2f3f5;
+  --option-hover: rgba(255, 255, 255, 0.7);
   --ok: #1a7f37;
   --warn: #9a6700;
+  --warn-bg: #fff8e6;
   --error: #b3261e;
   --sidebar-w: 300px;
+}
+
+/* Dark Mode: explizite Wahl ueber den Umschalter ([data-theme]) oder
+   System-Präferenz (prefers-color-scheme, Standard "Auto").
+   Hinweis: Die beiden Dark-Bloecke muessen identisch bleiben. */
+[data-theme="dark"] {
+  color-scheme: dark;
+  --haw-blue: #8fb3f2;
+  --haw-light-blue: #48648c;
+  --haw-blue-soft: #1d2b45;
+  --blue-hover: #aac6f7;
+  --on-blue: #101b30;
+  --penn-red: #e08a8a;
+  --text: #e6e8ea;
+  --text-soft: #a7aeb6;
+  --bg: #14171a;
+  --bg-soft: #1b2025;
+  --card-bg: #232930;
+  --border: #343b43;
+  --code-bg: #22282e;
+  --option-hover: rgba(255, 255, 255, 0.08);
+  --ok: #57ab5a;
+  --warn: #d29922;
+  --warn-bg: #332a12;
+  --error: #e57368;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --haw-blue: #8fb3f2;
+    --haw-light-blue: #48648c;
+    --haw-blue-soft: #1d2b45;
+    --blue-hover: #aac6f7;
+    --on-blue: #101b30;
+    --penn-red: #e08a8a;
+    --text: #e6e8ea;
+    --text-soft: #a7aeb6;
+    --bg: #14171a;
+    --bg-soft: #1b2025;
+    --card-bg: #232930;
+    --border: #343b43;
+    --code-bg: #22282e;
+    --option-hover: rgba(255, 255, 255, 0.08);
+    --ok: #57ab5a;
+    --warn: #d29922;
+    --warn-bg: #332a12;
+    --error: #e57368;
+  }
 }
 
 * { box-sizing: border-box; }
@@ -75,6 +130,35 @@ a.module-title:hover { text-decoration: underline; }
 .breadcrumb {
   font-size: 0.85rem;
   color: var(--text-soft);
+}
+
+/* Farbschema-Umschalter (Auto/Dunkel/Hell); ohne JS ausgeblendet,
+   dann greift allein die System-Präferenz (prefers-color-scheme). */
+[data-theme-switch] { display: none; }
+.js [data-theme-switch] {
+  margin-left: auto;
+  display: inline-flex;
+  align-self: center;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--card-bg);
+  overflow: hidden;
+}
+
+.js .theme-switch button {
+  background: none;
+  border: none;
+  color: var(--text-soft);
+  font-size: 0.78rem;
+  padding: 0.2rem 0.6rem;
+  cursor: pointer;
+}
+
+.js .theme-switch button:hover { background: var(--haw-blue-soft); color: var(--text); }
+.js .theme-switch button[aria-pressed="true"] {
+  background: var(--haw-blue);
+  color: var(--on-blue);
+  font-weight: 600;
 }
 
 .breadcrumb a { color: var(--haw-blue); text-decoration: none; }
@@ -146,7 +230,7 @@ a.module-title:hover { text-decoration: underline; }
 
 .nav-chapter a.current {
   background: var(--haw-blue);
-  color: #fff;
+  color: var(--on-blue);
   font-weight: 600;
 }
 
@@ -272,7 +356,7 @@ figcaption {
 
 .media-missing {
   color: var(--warn);
-  background: #fff8e6;
+  background: var(--warn-bg);
   border: 1px dashed var(--warn);
   border-radius: 6px;
   padding: 0.6rem 0.9rem;
@@ -411,7 +495,7 @@ th { background: var(--haw-blue-soft); }
   cursor: pointer;
 }
 
-.quiz-option:hover { background: rgba(255, 255, 255, 0.7); }
+.quiz-option:hover { background: var(--option-hover); }
 
 .quiz-text {
   width: 100%;
@@ -429,13 +513,13 @@ th { background: var(--haw-blue-soft); }
   border: none;
   border-radius: 6px;
   background: var(--haw-blue);
-  color: #fff;
+  color: var(--on-blue);
   font-size: 0.95rem;
   cursor: pointer;
 }
 
-.quiz-check:disabled { background: var(--border); cursor: not-allowed; }
-.quiz-check:not(:disabled):hover { background: #002d78; }
+.quiz-check:disabled { background: var(--border); color: var(--text-soft); cursor: not-allowed; }
+.quiz-check:not(:disabled):hover { background: var(--blue-hover); }
 
 .quiz-feedback { margin: 0.5rem 0 0; font-weight: 600; min-height: 1.2em; }
 .quiz-feedback.ok { color: var(--ok); }
@@ -444,7 +528,7 @@ th { background: var(--haw-blue-soft); }
 .quiz-explanation {
   margin-top: 0.5rem;
   padding: 0.5rem 0.8rem;
-  background: #fff;
+  background: var(--card-bg);
   border-left: 4px solid var(--haw-blue);
   border-radius: 0 6px 6px 0;
   font-size: 0.92rem;
@@ -466,7 +550,8 @@ th { background: var(--haw-blue-soft); }
 /* Druck ---------------------------------------------------------------- */
 
 @media print {
-  .sidebar-nav, .prev-next, .quiz-check, .progress-label { display: none; }
+  .sidebar-nav, .prev-next, .quiz-check, .progress-label,
+  [data-theme-switch] { display: none; }
   .layout { grid-template-columns: 1fr; }
   body { font-size: 11pt; }
 }

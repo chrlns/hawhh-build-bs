@@ -9,6 +9,7 @@
   var MODULE_ID = document.body.getAttribute("data-module") || "site";
   var PROGRESS_KEY = MODULE_ID + ".progress.v1";
   var QUIZ_KEY_PREFIX = MODULE_ID + ".quiz.v1.";
+  var THEME_KEY = MODULE_ID + ".theme.v1";
   var CURRENT_LESSON = document.body.getAttribute("data-lesson");
 
   function loadJson(key, fallback) {
@@ -173,12 +174,68 @@
     return null;
   }
 
+  /* Farbschema: Auto / Dunkel / Hell -------------------------------------
+     Explizite Wahl per Umschalter (oben rechts); Standard ist Auto, d.h.
+     die System-Präferenz via prefers-color-scheme. Ohne JS bleibt der
+     Schalter verborgen und allein die System-Präferenz wirkt. Die Wahl
+     wird frueh per Head-Snippet angewendet (kein Aufblitzen); hier wird
+     nur der Zustand gespiegelt und gespeichert. */
+
+  function initTheme() {
+    var switches = document.querySelectorAll("[data-theme-switch]");
+    if (!switches.length) return;
+
+    var btns = [];
+    switches.forEach(function (sw) {
+      sw.querySelectorAll("[data-theme-set]").forEach(function (b) {
+        btns.push(b);
+      });
+    });
+
+    function getMode() {
+      var raw = null;
+      try {
+        raw = window.localStorage.getItem(THEME_KEY);
+      } catch (e) { /* Speicher deaktiviert: Auto */ }
+      return (raw === "dark" || raw === "light") ? raw : "auto";
+    }
+
+    function render(mode) {
+      btns.forEach(function (b) {
+        b.setAttribute("aria-pressed",
+          b.getAttribute("data-theme-set") === mode ? "true" : "false");
+      });
+      switches.forEach(function (sw) {
+        sw.setAttribute("data-theme-mode", mode);
+      });
+    }
+
+    function apply(mode) {
+      var root = document.documentElement;
+      if (mode === "auto") root.removeAttribute("data-theme");
+      else root.setAttribute("data-theme", mode);
+      try {
+        window.localStorage.setItem(THEME_KEY, mode);
+      } catch (e) { /* nicht speicherbar: gilt nur für diesen Seitenbesuch */ }
+      render(mode);
+    }
+
+    btns.forEach(function (b) {
+      b.addEventListener("click", function () {
+        apply(this.getAttribute("data-theme-set"));
+      });
+    });
+
+    render(getMode());
+  }
+
   /* Start --------------------------------------------------------------- */
 
   function init() {
     markVisited();
     updateProgress();
     document.querySelectorAll(".quiz").forEach(initQuiz);
+    initTheme();
   }
 
   if (document.readyState === "loading") {
