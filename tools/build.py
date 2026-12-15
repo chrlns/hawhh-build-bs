@@ -555,6 +555,7 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+@@THEME_SNIPPET@@
 <title>@@TITLE@@ – @@MODULE_TITLE@@</title>
 <link rel="stylesheet" href="@@PREFIX@@assets/css/site.css">
 </head>
@@ -562,7 +563,8 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
 <header class="site-header">
 <p class="module-line"><a href="@@PREFIX@@index.html" class="module-title">@@MODULE_TITLE@@</a>
 <span class="semester">@@SEMESTER@@</span>
-<span class="progress-label" data-progress hidden></span></p>
+<span class="progress-label" data-progress hidden></span>
+@@THEME_SWITCH@@</p>
 @@BREADCRUMB@@
 </header>
 <div class="layout">
@@ -589,6 +591,7 @@ INDEX_TEMPLATE = """<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+@@THEME_SNIPPET@@
 <title>@@MODULE_TITLE@@</title>
 <link rel="stylesheet" href="assets/css/site.css">
 </head>
@@ -596,7 +599,8 @@ INDEX_TEMPLATE = """<!DOCTYPE html>
 <header class="site-header">
 <p class="module-line"><span class="module-title">@@MODULE_TITLE@@</span>
 <span class="semester">@@SEMESTER@@</span>
-<span class="progress-label" data-progress hidden></span></p>
+<span class="progress-label" data-progress hidden></span>
+@@THEME_SWITCH@@</p>
 </header>
 <div class="layout">
 @@NAV@@
@@ -620,6 +624,24 @@ INDEX_TEMPLATE = """<!DOCTYPE html>
 </body>
 </html>
 """
+
+# Farbschema-Umschalter (Auto/Dunkel/Hell). Ohne JS bleibt der Schalter
+# verborgen (CSS) und allein die System-Präferenz (prefers-color-scheme)
+# wirkt. Das Head-Snippet setzt die gespeicherte Wahl frueh, damit nicht
+# kurz hell gerendert wird (kein FOUC).
+THEME_SNIPPET = (
+    '<script>(function(){var d=document.documentElement;d.className+=" js";'
+    'try{var t=localStorage.getItem("@@MODULE_ID@@.theme.v1");'
+    'if(t==="light"||t==="dark")d.setAttribute("data-theme",t);}'
+    'catch(e){}})();</script>')
+
+THEME_SWITCH = (
+    '<span class="theme-switch" data-theme-switch role="group" '
+    'aria-label="Erscheinungsbild">'
+    '<button type="button" data-theme-set="auto" aria-pressed="true">Auto</button>'
+    '<button type="button" data-theme-set="dark" aria-pressed="false">Dunkel</button>'
+    '<button type="button" data-theme-set="light" aria-pressed="false">Hell</button>'
+    '</span>')
 
 
 def render_nav(chapters, current_lesson_id, current_chapter_id, base):
@@ -703,6 +725,8 @@ def render_page(cfg, chap, les, chapters, prev_les, next_les):
             .replace("@@PREVNEXT@@", prev_next)
             .replace("@@SOURCE@@", esc(source))
             .replace("@@LANG@@", cfg["default_language"])
+            .replace("@@THEME_SNIPPET@@", THEME_SNIPPET)
+            .replace("@@THEME_SWITCH@@", THEME_SWITCH)
             .replace("@@MODULE_ID@@", esc(cfg["module"]["id"]))
             .replace("@@LESSON_ID@@", esc(les["id"]))
             .replace("@@PREFIX@@", base))
@@ -754,6 +778,8 @@ def render_index(cfg, chapters, lang):
             .replace("@@CHAPTERS@@", chapters_html)
             .replace("@@LITERATURE@@", literature)
             .replace("@@LANG@@", cfg["default_language"])
+            .replace("@@THEME_SNIPPET@@", THEME_SNIPPET)
+            .replace("@@THEME_SWITCH@@", THEME_SWITCH)
             .replace("@@MODULE_ID@@", esc(cfg["module"]["id"])))
 
 

@@ -4,6 +4,18 @@ Agent-geführtes Änderungsprotokoll (AGENTS.md §10). Neuste Einträge oben.
 Alle Einträge sind getaggt mit `added`, `generated`, `changed`, `translated`,
 `fixed` oder `orphaned-source`.
 
+## 2026-12-15 — Farbschema-Umschalter Hell/Dunkel/Auto (oben rechts im Kopfbereich)
+
+Umsetzung nach Vorgabe des Dozenten, Muster: Nachbarrepo `hawhh-build-evoalg`.
+
+- **added**: Dreifach-Umschalter „Auto / Dunkel / Hell“ rechts oben in der Kopfzeile aller 53 Seiten (Startseite + 52 Lektionen). Standard ist **Auto** (System-Präferenz via `prefers-color-scheme`); die explizite Wahl wird in `localStorage` unter `betriebssysteme.theme.v1` gespeichert. Aktive Wahl via `aria-pressed` markiert.
+- **added**: Dark-Palette in `site/assets/css/site.css` — alle bislang hartkodierten Farben (u. a. Quiz-Flächen, Buttons, Warn-Hinweisbox) auf CSS-Variablen umgestellt; HAW-Blau/Akzent in Dunkelvorschlägen abgewandelt, `color-scheme` für native Steuerelemente gesetzt.
+- **added**: Inline-`<head>`-Snippet in `tools/build.py` (beide Templates) — wendet die gespeicherte Wahl vor dem ersten Rendern an (kein Aufblitzen) und setzt die `.js`-Klasse. **Ohne JS**: Schalter bleibt ausgeblendet (Progressive Enhancement), allein die System-Präferenz wirkt.
+- **changed**: `site/assets/js/app.js` — `initTheme()` ergänzt (Zustand spiegeln, choices speichern); `tools/build.py` — `THEME_SNIPPET`/`THEME_SWITCH`-Bausteine; Site neu generiert (alle HTML-Seiten enthalten den Schalter, übriger Inhalt unverändert).
+- **generated**: keine Inhalte generiert.
+- **orphaned-source**: keine
+- **open questions**: keine
+
 ## 2026-12-14 — Erstbuild: LaTeX-Skript → statische Lernplattform
 
 - **added**: Repo-Struktur gemäß AGENTS.md §3 (`content/`, `site/`, `tools/`); Branch `agent/initial-build`
