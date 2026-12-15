@@ -1,0 +1,189 @@
+/* Betriebssysteme-Lernplattform — Verhalten ohne externe Abhaengigkeiten.
+   Progressive Enhancement: die Seite ist ohne dieses Skript vollstaendig
+   lesbar; JS ergaerzt Fortschrittsanzeige und Quiz-Bewertung.
+   Fortschrittsdaten bleiben ausschliesslich im localStorage des Geraets. */
+
+(function () {
+  "use strict";
+
+  var MODULE_ID = document.body.getAttribute("data-module") || "site";
+  var PROGRESS_KEY = MODULE_ID + ".progress.v1";
+  var QUIZ_KEY_PREFIX = MODULE_ID + ".quiz.v1.";
+  var CURRENT_LESSON = document.body.getAttribute("data-lesson");
+
+  function loadJson(key, fallback) {
+    try {
+      var raw = window.localStorage.getItem(key);
+      return raw ? JSON.parse(raw) : fallback;
+    } catch (e) {
+      return fallback;
+    }
+  }
+
+  function saveJson(key, value) {
+    try {
+      window.localStorage.setItem(key, JSON.stringify(value));
+    } catch (e) {
+      /* Speicher voll oder deaktiviert: Fortschritt geht verloren, die Seite
+         bleibt aber funktionsfaehig. */
+    }
+  }
+
+  /* Fortschritt -------------------------------------------------------- */
+
+  function markVisited() {
+    if (!CURRENT_LESSON) return;
+    var progress = loadJson(PROGRESS_KEY, { visited: {} });
+    progress.visited[CURRENT_LESSON] = Date.now();
+    saveJson(PROGRESS_KEY, progress);
+  }
+
+  function totalLessons() {
+    var links = document.querySelectorAll(".sidebar-nav li[data-lesson]");
+    return links.length;
+  }
+
+  function updateProgress() {
+    var progress = loadJson(PROGRESS_KEY, { visited: {} });
+    var total = totalLessons();
+    var visited = 0;
+
+    document.querySelectorAll(".sidebar-nav li[data-lesson], " +
+      ".chapter-overview li[data-lesson]").forEach(function (li) {
+      var id = li.getAttribute("data-lesson");
+      if (progress.visited[id]) {
+        li.classList.add("visited");
+        if (li.closest(".sidebar-nav")) visited++;
+      }
+    });
+
+    var label = document.querySelector("[data-progress]");
+    if (label && total > 0) {
+      label.textContent = visited + " von " + total + " Lektionen besucht";
+      label.hidden = false;
+    }
+  }
+
+  /* Quiz ---------------------------------------------------------------- */
+
+  function quizStateKey(quizSrc) {
+    return QUIZ_KEY_PREFIX + quizSrc;
+  }
+
+  function initQuiz(section) {
+    var dataEl = section.querySelector('script[type="application/json"]');
+    if (!dataEl) return;
+    var data;
+    try {
+      data = JSON.parse(dataEl.textContent);
+    } catch (e) {
+      return;
+    }
+    var items = data.items || [];
+    var quizSrc = section.getAttribute("data-quiz") || "inline";
+    var state = loadJson(quizStateKey(quizSrc), {});
+
+    section.querySelectorAll(".quiz-item").forEach(function (fieldset) {
+      var idx = parseInt(fieldset.getAttribute("data-item"), 10);
+      var item = items[idx];
+      if (!item) return;
+      var button = fieldset.querySelector(".quiz-check");
+      var feedback = fieldset.querySelector(".quiz-feedback");
+      var explanation = fieldset.querySelector(".quiz-explanation");
+      var attempts = 0;
+
+      if (button) button.disabled = false;
+
+      function restoreSolved() {
+        if (state[idx]) {
+          fieldset.classList.add("solved");
+          if (feedback) {
+            feedback.textContent = "Bereits gelöst.";
+            feedback.className = "quiz-feedback ok";
+          }
+          if (explanation) explanation.hidden = false;
+        }
+      }
+      restoreSolved();
+
+      if (!button) return;
+      button.addEventListener("click", function () {
+        var result = grade(fieldset, item);
+        if (result === null) {
+          if (feedback) {
+            feedback.textContent = "Bitte eine Antwort wählen.";
+            feedback.className = "quiz-feedback error";
+          }
+          return;
+        }
+        attempts++;
+        if (result) {
+          state[idx] = true;
+          saveJson(quizStateKey(quizSrc), state);
+          fieldset.classList.add("solved");
+          if (feedback) {
+            feedback.textContent = "Richtig!";
+            feedback.className = "quiz-feedback ok";
+          }
+          if (explanation) explanation.hidden = false;
+        } else {
+          if (feedback) {
+            feedback.textContent = attempts >= 2
+              ? "Leider falsch — die Erklärung steht unten."
+              : "Leider falsch. Nochmal versuchen.";
+            feedback.className = "quiz-feedback error";
+          }
+          /* Erklaerung erst nach einem zweiten Fehlversuch zeigen (§7). */
+          if (explanation && attempts >= 2) explanation.hidden = false;
+        }
+      });
+    });
+  }
+
+  function grade(fieldset, item) {
+    var type = item.type || "single-choice";
+    if (type === "single-choice") {
+      var checked = fieldset.querySelector('input[type="radio"]:checked');
+      if (!checked) return null;
+      return parseInt(checked.value, 10) === item.correct;
+    }
+    if (type === "multiple-choice") {
+      var boxes = fieldset.querySelectorAll('input[type="checkbox"]:checked');
+      var selected = Array.prototype.map.call(boxes, function (b) {
+        return parseInt(b.value, 10);
+      }).sort();
+      if (selected.length === 0) return null;
+      var expected = [].concat(item.correct).sort();
+      return selected.join(",") === expected.join(",");
+    }
+    /* text-input */
+    var input = fieldset.querySelector(".quiz-text");
+    if (!input || !input.value.trim()) return null;
+    var given = input.value.trim().toLowerCase();
+    if (typeof item.pattern === "string") {
+      try {
+        return new RegExp(item.pattern, "i").test(input.value.trim());
+      } catch (e) {
+        return null;
+      }
+    }
+    if (typeof item.answer === "string") {
+      return given === item.answer.trim().toLowerCase();
+    }
+    return null;
+  }
+
+  /* Start --------------------------------------------------------------- */
+
+  function init() {
+    markVisited();
+    updateProgress();
+    document.querySelectorAll(".quiz").forEach(initQuiz);
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
+})();

@@ -1,0 +1,7 @@
+{
+  "id": "08-virtualisierung",
+  "title": "Virtualisierung",
+  "number": 8,
+  "description": "Hypervisoren, Container und technische Bausteine der Virtualisierung.",
+  "source": "materials/Skript/Betriebssysteme/08_virtualisierung.tex"
+}

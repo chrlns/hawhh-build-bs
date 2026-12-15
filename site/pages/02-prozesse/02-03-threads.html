@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Threads – Betriebssysteme</title>
+<link rel="stylesheet" href="../../assets/css/site.css">
+</head>
+<body data-module="betriebssysteme" data-lesson="02-03-threads">
+<header class="site-header">
+<p class="module-line"><a href="../../index.html" class="module-title">Betriebssysteme</a>
+<span class="semester">WiSe 2026/27</span>
+<span class="progress-label" data-progress hidden></span></p>
+<nav class="breadcrumb" aria-label="Brotkrumen"><a href="../../index.html">Betriebssysteme</a> / <a href="../../index.html#02-prozesse">Prozesse</a> / <span aria-current="page">Threads</span></nav>
+</header>
+<div class="layout">
+<nav class="sidebar-nav" aria-label="Modul-Navigation">
+<p class="sidebar-home"><a href="../../index.html">Startseite</a></p>
+<details class="nav-chapter">
+<summary>1. Einführung</summary><ul>
+<li data-lesson="01-01-was-ist-ein-betriebssystem"><a href="../../pages/01-einfuehrung/01-01-was-ist-ein-betriebssystem.html">Was ist ein Betriebssystem?</a></li>
+<li data-lesson="01-02-geschichte"><a href="../../pages/01-einfuehrung/01-02-geschichte.html">Geschichte der Betriebssysteme</a></li>
+<li data-lesson="01-03-konzepte"><a href="../../pages/01-einfuehrung/01-03-konzepte.html">Betriebssystem-Konzepte</a></li>
+<li data-lesson="01-04-strukturen"><a href="../../pages/01-einfuehrung/01-04-strukturen.html">Betriebssystem-Strukturen</a></li>
+<li data-lesson="01-05-linux-grundlagen"><a href="../../pages/01-einfuehrung/01-05-linux-grundlagen.html">Linux-Grundlagen</a></li>
+<li data-lesson="01-06-uebungen"><a href="../../pages/01-einfuehrung/01-06-uebungen.html">Übungen und Aufgaben</a></li>
+</ul></details>
+<details class="nav-chapter" open>
+<summary>2. Prozesse</summary><ul>
+<li data-lesson="02-01-prozessmodell"><a href="../../pages/02-prozesse/02-01-prozessmodell.html">Prozessmodell</a></li>
+<li data-lesson="02-02-prozessverwaltung"><a href="../../pages/02-prozesse/02-02-prozessverwaltung.html">Prozesszustände und -verwaltung</a></li>
+<li data-lesson="02-03-threads"><a href="../../pages/02-prozesse/02-03-threads.html" class="current" aria-current="page">Threads</a></li>
+<li data-lesson="02-04-implementierung"><a href="../../pages/02-prozesse/02-04-implementierung.html">Implementierung von Prozessen und Threads</a></li>
+<li data-lesson="02-05-prozess-scheduling"><a href="../../pages/02-prozesse/02-05-prozess-scheduling.html">Prozess-Scheduling</a></li>
+<li data-lesson="02-06-multiprozessor-scheduling"><a href="../../pages/02-prozesse/02-06-multiprozessor-scheduling.html">Multiprozessor-Scheduling</a></li>
+<li data-lesson="02-07-cfs"><a href="../../pages/02-prozesse/02-07-cfs.html">Completely Fair Scheduler (CFS)</a></li>
+<li data-lesson="02-08-echtzeit-scheduling"><a href="../../pages/02-prozesse/02-08-echtzeit-scheduling.html">Echtzeit-Scheduling</a></li>
+<li data-lesson="02-09-uebungen"><a href="../../pages/02-prozesse/02-09-uebungen.html">Übungen und Aufgaben</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>3. Synchronisation und Deadlocks</summary><ul>
+<li data-lesson="03-01-grundlagen"><a href="../../pages/03-synchronisation/03-01-grundlagen.html">Einführung und Grundlagen</a></li>
+<li data-lesson="03-02-aktives-warten"><a href="../../pages/03-synchronisation/03-02-aktives-warten.html">Aktives Warten</a></li>
+<li data-lesson="03-03-semaphore"><a href="../../pages/03-synchronisation/03-03-semaphore.html">Semaphore</a></li>
+<li data-lesson="03-04-barrieren"><a href="../../pages/03-synchronisation/03-04-barrieren.html">Barrieren</a></li>
+<li data-lesson="03-05-monitore"><a href="../../pages/03-synchronisation/03-05-monitore.html">Monitore</a></li>
+<li data-lesson="03-06-message-passing"><a href="../../pages/03-synchronisation/03-06-message-passing.html">Message Passing</a></li>
+<li data-lesson="03-07-posix-synchronisation"><a href="../../pages/03-synchronisation/03-07-posix-synchronisation.html">POSIX-Synchronisationsmechanismen</a></li>
+<li data-lesson="03-08-windows-synchronisation"><a href="../../pages/03-synchronisation/03-08-windows-synchronisation.html">Windows-Synchronisationsmechanismen</a></li>
+<li data-lesson="03-09-deadlocks"><a href="../../pages/03-synchronisation/03-09-deadlocks.html">Deadlocks</a></li>
+<li data-lesson="03-10-uebungen"><a href="../../pages/03-synchronisation/03-10-uebungen.html">Übungen und Aufgaben</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>4. Speicherverwaltung</summary><ul>
+<li data-lesson="04-01-grundlagen"><a href="../../pages/04-speicherverwaltung/04-01-grundlagen.html">Grundlagen</a></li>
+<li data-lesson="04-02-virtueller-speicher"><a href="../../pages/04-speicherverwaltung/04-02-virtueller-speicher.html">Virtueller Speicher</a></li>
+<li data-lesson="04-03-uebungen"><a href="../../pages/04-speicherverwaltung/04-03-uebungen.html">Übungen und Aufgaben</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>5. Dateisysteme</summary><ul>
+<li data-lesson="05-01-grundlagen"><a href="../../pages/05-dateisysteme/05-01-grundlagen.html">Grundlagen</a></li>
+<li data-lesson="05-02-implementierung"><a href="../../pages/05-dateisysteme/05-02-implementierung.html">Implementierung von Dateisystemen</a></li>
+<li data-lesson="05-03-geteilte-dateien"><a href="../../pages/05-dateisysteme/05-03-geteilte-dateien.html">Gemeinsam genutzte Dateien</a></li>
+<li data-lesson="05-04-dateisystem-beispiele"><a href="../../pages/05-dateisysteme/05-04-dateisystem-beispiele.html">Beispiele für Dateisysteme</a></li>
+<li data-lesson="05-05-zuverlaessigkeit"><a href="../../pages/05-dateisysteme/05-05-zuverlaessigkeit.html">Zuverlässigkeit von Dateisystemen</a></li>
+<li data-lesson="05-06-uebungen"><a href="../../pages/05-dateisysteme/05-06-uebungen.html">Übungen und Aufgaben</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>6. Input/Output</summary><ul>
+<li data-lesson="06-01-io-hardware"><a href="../../pages/06-eingabeausgabe/06-01-io-hardware.html">Grundlagen der I/O-Hardware</a></li>
+<li data-lesson="06-02-io-software"><a href="../../pages/06-eingabeausgabe/06-02-io-software.html">Grundlagen der I/O-Software</a></li>
+<li data-lesson="06-03-hardware-komponenten"><a href="../../pages/06-eingabeausgabe/06-03-hardware-komponenten.html">Bemerkungen zu einzelnen Hardware-Komponenten</a></li>
+<li data-lesson="06-04-io-scheduling"><a href="../../pages/06-eingabeausgabe/06-04-io-scheduling.html">I/O-Scheduling und Optimierung</a></li>
+<li data-lesson="06-05-uebungen"><a href="../../pages/06-eingabeausgabe/06-05-uebungen.html">Übungen und Aufgaben</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>7. Sicherheitsaspekte</summary><ul>
+<li data-lesson="07-01-bedrohungen-grundlagen"><a href="../../pages/07-sicherheitsaspekte/07-01-bedrohungen-grundlagen.html">Bedrohungen und Grundlagen der Betriebssystemsicherheit</a></li>
+<li data-lesson="07-02-zugriffskontrolle"><a href="../../pages/07-sicherheitsaspekte/07-02-zugriffskontrolle.html">Zugriffskontrolle und Ressourcenverwaltung</a></li>
+<li data-lesson="07-03-authentifizierung"><a href="../../pages/07-sicherheitsaspekte/07-03-authentifizierung.html">Authentifizierungsmechanismen</a></li>
+<li data-lesson="07-04-sicherheitsluecken"><a href="../../pages/07-sicherheitsaspekte/07-04-sicherheitsluecken.html">Ausnutzen von Sicherheitslücken</a></li>
+<li data-lesson="07-05-uebungen"><a href="../../pages/07-sicherheitsaspekte/07-05-uebungen.html">Übungen und Aufgaben</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>8. Virtualisierung</summary><ul>
+<li data-lesson="08-01-vorteile"><a href="../../pages/08-virtualisierung/08-01-vorteile.html">Vorteile der Virtualisierung</a></li>
+<li data-lesson="08-02-typen"><a href="../../pages/08-virtualisierung/08-02-typen.html">Typen von Virtualisierung</a></li>
+<li data-lesson="08-03-bausteine"><a href="../../pages/08-virtualisierung/08-03-bausteine.html">Technische Bausteine der Virtualisierung</a></li>
+<li data-lesson="08-04-beispiele"><a href="../../pages/08-virtualisierung/08-04-beispiele.html">Beispiele für Virtualisierungslösungen</a></li>
+<li data-lesson="08-05-zusammenfassung"><a href="../../pages/08-virtualisierung/08-05-zusammenfassung.html">Zusammenfassung</a></li>
+<li data-lesson="08-06-uebungen"><a href="../../pages/08-virtualisierung/08-06-uebungen.html">Übungen und Aufgaben</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>9. Schlussbemerkungen</summary><ul>
+<li data-lesson="09-01-schlussbemerkungen"><a href="../../pages/09-schluss/09-01-schlussbemerkungen.html">Schlussbemerkungen</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>Anhang</summary><ul>
+<li data-lesson="99-01-kurseinfuehrung-c"><a href="../../pages/99-anhang/99-01-kurseinfuehrung-c.html">Kurzeinführung C</a></li>
+</ul></details>
+</nav>
+<main class="content">
+<article>
+<h1>Threads</h1>
+<p>Threads, auch als „leichtgewichtige Prozesse“ bezeichnet, stellen eine weitere Abstraktion in modernen Betriebssystemen dar. Ein Thread kann als ein unabhängiger Subprozess definiert werden, der innerhalb eines normalen Prozesses (Programms) abläuft. Im Gegensatz zu vollständigen Prozessen teilen sich alle Threads eines Prozesses denselben Adressraum, was ihnen ermöglicht, auf gemeinsame Variablen und Ressourcen zuzugreifen. Jeder Thread verfügt über einen eigenen Programmzähler, Stack sowie Zustandsinformationen, was als eigener „Ausführungsfaden“ (daher auch der Begriff <em>Thread</em>)bezeichnet wird.</p>
+<h3 id="unterschiede-zwischen-prozessen-und-threads">Unterschiede zwischen Prozessen und Threads</h3>
+<p>Threads haben gegenüber Prozessen einige Vorteile:</p>
+<ul><li>Vereinfachte Programmierung paralleler Aktionen innerhalb eines Anwendungsprogramms: es ist in vielen Programmiersprachen einfacher innerhalb des Prozesses neue Threads zu starten und mit ihnen zusammenzuarbeiten (etwa die Klasse <code>Thread</code> in Java).</li><li>Effiziente Zusammenarbeit über den gemeinsamen Speicher des Prozesses: da sich alle Threads den Adressraum des übergeordneten Prozesses teilen, können beispielsweise Variablen gemeinsam verwendet werden. Auch wenn hier Synchronisationsstrukturen eingesetzt werden müssen, ist diese Art der Kooperation für viele Problemstellungen effizienter als auf Prozessebene (z. B. über Pipes).</li><li>Beschleunigte Ausführung paralleler Aktionen durch schnellere Thread-Erzeugung und -Beendigung im Vergleich zu Prozessen: da bei der Erzeugung von Threads weniger Speicherbereiche (nur Stack) reserviert werden müssen, ist die Erzeugung von Threads oft schneller als von neuen Prozessen.</li><li>Schnelleres Umschalten zwischen Threads eines Prozesses als zwischen verschiedenen Prozessen: der Kontextwechsel zwischen Threads eines Prozesses gelingt etwas schneller, da im Prozessor im Grunde nur der Programmzähler, Stackpointer und die anderen Register gewechselt werden müssen.</li></ul>
+<p>Obwohl Threads und Prozesse beide Ausführungseinheiten darstellen, gibt es noch diese Aspekte zu beachten:</p>
+<ul><li>Ressourcennutzung: Ein Prozess ist ein Container für Ressourcen und kann mehrere Threads enthalten. Threads innerhalb eines Prozesses teilen sich diese Ressourcen, einschließlich des Adressraums, geöffneter Dateien und Systemressourcen.</li><li>Isolierung: Prozesse bieten eine stärkere Isolierung, da ein Fehler in einem Prozess in der Regel nicht direkt andere Prozesse beeinflusst. Bei Threads kann ein Fehler in einem Thread den gesamten Prozess beeinträchtigen.</li></ul>
+<p>Eine hilfreiche Analogie zur Veranschaulichung des Verhältnisses zwischen Prozessen und Threads ist der Vergleich mit einem Haus (Prozess) und seinen Bewohnern (Threads). Das Haus stellt die Einrichtungen (Ressourcen) für seine Bewohner bereit, während die Bewohner diese gemeinsam nutzen und innerhalb des Hauses agieren.</p>
+<h3 id="threadverwaltung-und-scheduling">Threadverwaltung und -scheduling</h3>
+<p>Die Verwaltung und das Scheduling von Threads können auf zwei grundlegenden Ebenen erfolgen: auf Betriebssystemebene (Kernel-Level Threads) oder auf Anwendungsebene (User-Level Threads). Bei Kernel-Level Threads übernimmt das Betriebssystem die vollständige Verwaltung. Dies ist der Normalfall für moderne Betriebssysteme. Dies ermöglicht es dem Betriebssystem, Threads direkt zu planen und zu verwalten, was nützlich ist, wenn ein Thread blockiert wird, da ein anderer Thread desselben Prozesses sofort die CPU nutzen kann.</p>
+<p>User-Level Threads werden dagegen vom Anwendungsprozess selbst verwaltet, ohne dass der Kernel davon Kenntnis hat. Dies kann in Systemen nützlich sein, die keine native Thread-Unterstützung bieten, hat aber den Nachteil, dass ein blockierender Thread den gesamten Prozess blockieren kann.</p>
+<p>Das Scheduling von Threads folgt ähnlichen Prinzipien wie das Prozess-Scheduling, mit Algorithmen wie Round-Robin oder prioritätsbasiertem Scheduling. In Multiprozessor-Systemen kommen spezielle Techniken wie <em>Gang</em>-Scheduling zum Einsatz, bei dem zusammengehörige Threads als Gruppe auf verschiedenen CPUs gleichzeitig ausgeführt werden. Damit wird verhindert, dass Prozesse mit vielen Threads mehr Ressourcen erhalten als Prozesse mit nur einem Thread.</p>
+<h3 id="probleme-beim-multi-threading">Probleme beim Multi-Threading</h3>
+<p><em>[in Arbeit]</em></p>
+<h3 id="threads-in-java">Threads in Java</h3>
+<p>Die Programmiersprache Java bietet eine integrierte Unterstützung für Threads. Die Hauptkonzepte der Thread-Programmierung in Java umfassen:</p>
+<ul><li>Die <code>Thread</code>-Klasse und das <code>Runnable</code>-Interface</li><li>Methoden zur Thread-Erstellung, -Steuerung und -Synchronisation</li><li>Das <code>synchronized</code>-Schlüsselwort für Thread-Sicherheit</li></ul>
+<p>Es existierende weitere Multithreading-Konzepte (z. B. ThreadPools) und Synchronisationsmechanismen in Jave, die wir hier an dieser Stelle aussparen.</p>
+<p>Ein Java-Thread kann durch Erweiterung der <code>Thread</code>-Klasse oder Implementierung des <code>Runnable</code>-Interfaces erstellt werden. Die <code>run()</code>-Methode definiert den Code, der im Thread ausgeführt wird. Threads werden mit der <code>start()</code>-Methode gestartet, die intern die <code>run()</code>-Methode aufruft. Typischerweise werden Java-Threads auf Betriebssystem-Threads abgebildet, zwingend vorgeschrieben ist dies nicht. Es ist denkbar (und JVMs für Embedded Systeme tun dies auch), Java-Threads als User-Level-Threads („Green“-Threads) zu implementieren.</p>
+<h3 id="posix-threads">POSIX-Threads</h3>
+<p>POSIX-Threads, oft als <code>pthreads</code> bezeichnet, sind ein standardisiertes C-Programmierinterface für die Erstellung und Verwaltung von Threads in C/C++ und damit kompatiblen Programmiersprachen. Sie bieten eine plattformübergreifende API für Thread-Programmierung in Unix-ähnlichen Betriebssystemen. Wichtige Funktionen der pthreads-API umfassen:</p>
+<ul><li><code>pthread_create()</code> zum Erstellen neuer Threads</li><li><code>pthread_join()</code> zum Warten auf die Beendigung eines Threads</li><li><code>pthread_mutex_lock()</code> und <code>pthread_mutex_unlock()</code> für die Thread-Synchronisation</li></ul>
+</article>
+<nav class="prev-next" aria-label="Weiter und zurück">
+<a class="prev" rel="prev" href="../../pages/02-prozesse/02-02-prozessverwaltung.html">&larr; Prozesszustände und -verwaltung</a>
+<a class="next" rel="next" href="../../pages/02-prozesse/02-04-implementierung.html">Implementierung von Prozessen und Threads &rarr;</a>
+</nav>
+<p class="source-note">Quelle: materials/Skript/Betriebssysteme/02_prozesse.tex</p>
+</main>
+</div>
+<footer class="site-footer">
+<p>Betriebssysteme · WiSe 2026/27 · Prof. Dr.-Ing. Christian Lins</p>
+</footer>
+<script src="../../assets/js/app.js"></script>
+</body>
+</html>

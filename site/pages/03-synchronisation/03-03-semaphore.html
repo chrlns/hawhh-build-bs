@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Semaphore – Betriebssysteme</title>
+<link rel="stylesheet" href="../../assets/css/site.css">
+</head>
+<body data-module="betriebssysteme" data-lesson="03-03-semaphore">
+<header class="site-header">
+<p class="module-line"><a href="../../index.html" class="module-title">Betriebssysteme</a>
+<span class="semester">WiSe 2026/27</span>
+<span class="progress-label" data-progress hidden></span></p>
+<nav class="breadcrumb" aria-label="Brotkrumen"><a href="../../index.html">Betriebssysteme</a> / <a href="../../index.html#03-synchronisation">Synchronisation und Deadlocks</a> / <span aria-current="page">Semaphore</span></nav>
+</header>
+<div class="layout">
+<nav class="sidebar-nav" aria-label="Modul-Navigation">
+<p class="sidebar-home"><a href="../../index.html">Startseite</a></p>
+<details class="nav-chapter">
+<summary>1. Einführung</summary><ul>
+<li data-lesson="01-01-was-ist-ein-betriebssystem"><a href="../../pages/01-einfuehrung/01-01-was-ist-ein-betriebssystem.html">Was ist ein Betriebssystem?</a></li>
+<li data-lesson="01-02-geschichte"><a href="../../pages/01-einfuehrung/01-02-geschichte.html">Geschichte der Betriebssysteme</a></li>
+<li data-lesson="01-03-konzepte"><a href="../../pages/01-einfuehrung/01-03-konzepte.html">Betriebssystem-Konzepte</a></li>
+<li data-lesson="01-04-strukturen"><a href="../../pages/01-einfuehrung/01-04-strukturen.html">Betriebssystem-Strukturen</a></li>
+<li data-lesson="01-05-linux-grundlagen"><a href="../../pages/01-einfuehrung/01-05-linux-grundlagen.html">Linux-Grundlagen</a></li>
+<li data-lesson="01-06-uebungen"><a href="../../pages/01-einfuehrung/01-06-uebungen.html">Übungen und Aufgaben</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>2. Prozesse</summary><ul>
+<li data-lesson="02-01-prozessmodell"><a href="../../pages/02-prozesse/02-01-prozessmodell.html">Prozessmodell</a></li>
+<li data-lesson="02-02-prozessverwaltung"><a href="../../pages/02-prozesse/02-02-prozessverwaltung.html">Prozesszustände und -verwaltung</a></li>
+<li data-lesson="02-03-threads"><a href="../../pages/02-prozesse/02-03-threads.html">Threads</a></li>
+<li data-lesson="02-04-implementierung"><a href="../../pages/02-prozesse/02-04-implementierung.html">Implementierung von Prozessen und Threads</a></li>
+<li data-lesson="02-05-prozess-scheduling"><a href="../../pages/02-prozesse/02-05-prozess-scheduling.html">Prozess-Scheduling</a></li>
+<li data-lesson="02-06-multiprozessor-scheduling"><a href="../../pages/02-prozesse/02-06-multiprozessor-scheduling.html">Multiprozessor-Scheduling</a></li>
+<li data-lesson="02-07-cfs"><a href="../../pages/02-prozesse/02-07-cfs.html">Completely Fair Scheduler (CFS)</a></li>
+<li data-lesson="02-08-echtzeit-scheduling"><a href="../../pages/02-prozesse/02-08-echtzeit-scheduling.html">Echtzeit-Scheduling</a></li>
+<li data-lesson="02-09-uebungen"><a href="../../pages/02-prozesse/02-09-uebungen.html">Übungen und Aufgaben</a></li>
+</ul></details>
+<details class="nav-chapter" open>
+<summary>3. Synchronisation und Deadlocks</summary><ul>
+<li data-lesson="03-01-grundlagen"><a href="../../pages/03-synchronisation/03-01-grundlagen.html">Einführung und Grundlagen</a></li>
+<li data-lesson="03-02-aktives-warten"><a href="../../pages/03-synchronisation/03-02-aktives-warten.html">Aktives Warten</a></li>
+<li data-lesson="03-03-semaphore"><a href="../../pages/03-synchronisation/03-03-semaphore.html" class="current" aria-current="page">Semaphore</a></li>
+<li data-lesson="03-04-barrieren"><a href="../../pages/03-synchronisation/03-04-barrieren.html">Barrieren</a></li>
+<li data-lesson="03-05-monitore"><a href="../../pages/03-synchronisation/03-05-monitore.html">Monitore</a></li>
+<li data-lesson="03-06-message-passing"><a href="../../pages/03-synchronisation/03-06-message-passing.html">Message Passing</a></li>
+<li data-lesson="03-07-posix-synchronisation"><a href="../../pages/03-synchronisation/03-07-posix-synchronisation.html">POSIX-Synchronisationsmechanismen</a></li>
+<li data-lesson="03-08-windows-synchronisation"><a href="../../pages/03-synchronisation/03-08-windows-synchronisation.html">Windows-Synchronisationsmechanismen</a></li>
+<li data-lesson="03-09-deadlocks"><a href="../../pages/03-synchronisation/03-09-deadlocks.html">Deadlocks</a></li>
+<li data-lesson="03-10-uebungen"><a href="../../pages/03-synchronisation/03-10-uebungen.html">Übungen und Aufgaben</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>4. Speicherverwaltung</summary><ul>
+<li data-lesson="04-01-grundlagen"><a href="../../pages/04-speicherverwaltung/04-01-grundlagen.html">Grundlagen</a></li>
+<li data-lesson="04-02-virtueller-speicher"><a href="../../pages/04-speicherverwaltung/04-02-virtueller-speicher.html">Virtueller Speicher</a></li>
+<li data-lesson="04-03-uebungen"><a href="../../pages/04-speicherverwaltung/04-03-uebungen.html">Übungen und Aufgaben</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>5. Dateisysteme</summary><ul>
+<li data-lesson="05-01-grundlagen"><a href="../../pages/05-dateisysteme/05-01-grundlagen.html">Grundlagen</a></li>
+<li data-lesson="05-02-implementierung"><a href="../../pages/05-dateisysteme/05-02-implementierung.html">Implementierung von Dateisystemen</a></li>
+<li data-lesson="05-03-geteilte-dateien"><a href="../../pages/05-dateisysteme/05-03-geteilte-dateien.html">Gemeinsam genutzte Dateien</a></li>
+<li data-lesson="05-04-dateisystem-beispiele"><a href="../../pages/05-dateisysteme/05-04-dateisystem-beispiele.html">Beispiele für Dateisysteme</a></li>
+<li data-lesson="05-05-zuverlaessigkeit"><a href="../../pages/05-dateisysteme/05-05-zuverlaessigkeit.html">Zuverlässigkeit von Dateisystemen</a></li>
+<li data-lesson="05-06-uebungen"><a href="../../pages/05-dateisysteme/05-06-uebungen.html">Übungen und Aufgaben</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>6. Input/Output</summary><ul>
+<li data-lesson="06-01-io-hardware"><a href="../../pages/06-eingabeausgabe/06-01-io-hardware.html">Grundlagen der I/O-Hardware</a></li>
+<li data-lesson="06-02-io-software"><a href="../../pages/06-eingabeausgabe/06-02-io-software.html">Grundlagen der I/O-Software</a></li>
+<li data-lesson="06-03-hardware-komponenten"><a href="../../pages/06-eingabeausgabe/06-03-hardware-komponenten.html">Bemerkungen zu einzelnen Hardware-Komponenten</a></li>
+<li data-lesson="06-04-io-scheduling"><a href="../../pages/06-eingabeausgabe/06-04-io-scheduling.html">I/O-Scheduling und Optimierung</a></li>
+<li data-lesson="06-05-uebungen"><a href="../../pages/06-eingabeausgabe/06-05-uebungen.html">Übungen und Aufgaben</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>7. Sicherheitsaspekte</summary><ul>
+<li data-lesson="07-01-bedrohungen-grundlagen"><a href="../../pages/07-sicherheitsaspekte/07-01-bedrohungen-grundlagen.html">Bedrohungen und Grundlagen der Betriebssystemsicherheit</a></li>
+<li data-lesson="07-02-zugriffskontrolle"><a href="../../pages/07-sicherheitsaspekte/07-02-zugriffskontrolle.html">Zugriffskontrolle und Ressourcenverwaltung</a></li>
+<li data-lesson="07-03-authentifizierung"><a href="../../pages/07-sicherheitsaspekte/07-03-authentifizierung.html">Authentifizierungsmechanismen</a></li>
+<li data-lesson="07-04-sicherheitsluecken"><a href="../../pages/07-sicherheitsaspekte/07-04-sicherheitsluecken.html">Ausnutzen von Sicherheitslücken</a></li>
+<li data-lesson="07-05-uebungen"><a href="../../pages/07-sicherheitsaspekte/07-05-uebungen.html">Übungen und Aufgaben</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>8. Virtualisierung</summary><ul>
+<li data-lesson="08-01-vorteile"><a href="../../pages/08-virtualisierung/08-01-vorteile.html">Vorteile der Virtualisierung</a></li>
+<li data-lesson="08-02-typen"><a href="../../pages/08-virtualisierung/08-02-typen.html">Typen von Virtualisierung</a></li>
+<li data-lesson="08-03-bausteine"><a href="../../pages/08-virtualisierung/08-03-bausteine.html">Technische Bausteine der Virtualisierung</a></li>
+<li data-lesson="08-04-beispiele"><a href="../../pages/08-virtualisierung/08-04-beispiele.html">Beispiele für Virtualisierungslösungen</a></li>
+<li data-lesson="08-05-zusammenfassung"><a href="../../pages/08-virtualisierung/08-05-zusammenfassung.html">Zusammenfassung</a></li>
+<li data-lesson="08-06-uebungen"><a href="../../pages/08-virtualisierung/08-06-uebungen.html">Übungen und Aufgaben</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>9. Schlussbemerkungen</summary><ul>
+<li data-lesson="09-01-schlussbemerkungen"><a href="../../pages/09-schluss/09-01-schlussbemerkungen.html">Schlussbemerkungen</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>Anhang</summary><ul>
+<li data-lesson="99-01-kurseinfuehrung-c"><a href="../../pages/99-anhang/99-01-kurseinfuehrung-c.html">Kurzeinführung C</a></li>
+</ul></details>
+</nav>
+<main class="content">
+<article>
+<h1>Semaphore</h1>
+<p>Semaphore sind ein Konzept zur Prozesssynchronisation, das 1965 von Edsger W. Dijkstra eingeführt wurde. Ein Semaphor ist ein Sperrmechanismus, der Prozesse unter bestimmten Bedingungen blockiert oder wieder freigibt. Die Grundstruktur eines Semaphors besteht aus einer Integer-Zählvariable S ≥ 0, einer Warteschlange für Prozesse und zwei atomaren Zugriffsfunktionen:</p>
+<ul><li>P(S) („Passieren"): Versucht, die Erlaubnis zum Passieren zu erhalten. Bei S == 0 wird der Prozess in die Warteschlange eingereiht, ansonsten wird S dekrementiert und der Prozess kann eintreten.</li><li>V(S) („Verlassen"): Signalisiert das Verlassen des kritischen Abschnitts, inkrementiert S und weckt ggf. einen wartenden Prozess auf.</li></ul>
+<p>Die Implementierung von Semaphoren erfolgt typischerweise durch das Betriebssystem, wobei die Nicht-Unterbrechbarkeit der Operationen durch Hardwareunterstützung (z. B. durch den „TestAndSet"-Befehl) gewährleistet wird.</p>
+<h3 id="allgemeine-semaphore">Allgemeine Semaphore</h3>
+<p>Allgemeine Semaphore werden mit einem Wert n &gt; 0 initialisiert und können zur Verwaltung von mehreren Ressourcen verwendet werden. Die Operationen P(S) und V(S) sind wie folgt definiert:</p>
+<pre><code>P(S): while (S == 0) {
+         &lt;blockieren und warten&gt;;
+      }
+      S--;
+
+V(S): S++;
+      if (&lt;mindestens ein Prozess wartet auf S&gt;) {
+         &lt;wecke einen wartenden Prozess&gt;;
+      }</code></pre>
+<p>Allgemeine Semaphore eignen sich besonders gut für die Verwaltung von Pufferspeichern und das Einhalten von Reihenfolgebedingungen, wie beim „Erzeuger-Verbraucher"-Problem.</p>
+<h3 id="binaere-semaphore-mutex">Binäre Semaphore (Mutex)</h3>
+<p>Ein binäres Semaphor, manchmal auch als Mutex (Mutual Exclusion) bezeichnet, ist ein Spezialfall des allgemeinen Semaphors, bei dem S nur die Werte 0 und 1 annehmen kann. Es wird typischerweise für den wechselseitigen Ausschluss beim Zugriff auf gemeinsam genutzte Ressourcen verwendet. Die Operationen sind ähnlich wie bei allgemeinen Semaphoren, jedoch wird S bei der V-Operation direkt auf 1 gesetzt:</p>
+<pre><code>P(S): while (S == 0) {
+         &lt;blockieren und warten&gt;;
+      }
+      S = 0;
+
+V(S): S = 1;
+      if (&lt;mindestens ein Prozess wartet auf S&gt;) {
+         &lt;wecke einen wartenden Prozess&gt;;
+      }</code></pre>
+<p>Mutexe sind häufig in Programmiersprachen oder in Threading-Bibliotheken wie pthreads implementiert.</p>
+<p>Zwar wird ein Mutex als ein Spezialfall eines Semaphores betrachtet, in Bibliotheken wie pthreads findet sich jedoch ein in der Praxis entscheidender Unterschied: Semaphore lassen sich üblicherweise von jedem Prozess ohne Einschränkungen benutzen. Jeder Prozess darf P oder S aufrufen. Ein Mutex darf üblicherweise nur von dem Prozess entsperrt werden, der es auch gesperrt hat.</p>
+<h3 id="verwaltung-von-pufferspeichern">Verwaltung von Pufferspeichern</h3>
+<p>Semaphore eignen sich hervorragend für die Verwaltung von Pufferspeichern, insbesondere beim Erzeuger-Verbraucher-Problem. Hierbei werden typischerweise drei Semaphore verwendet:</p>
+<ul><li>Ein Mutex S zur Synchronisation des Pufferzugriffs</li><li>Ein allgemeines Semaphor B zur Zählung der belegten Pufferplätze</li><li>Ein allgemeines Semaphor F zur Zählung der freien Pufferplätze</li></ul>
+<p>Diese Kombination ermöglicht eine effiziente und sichere Verwaltung des Puffers, indem Erzeuger und Verbraucher koordiniert werden und Überlauf- oder Unterlauffehler vermieden werden.</p>
+<p><strong>Erzeuger-Verbraucher-Problem</strong></p>
+<p>Das Erzeuger-Verbraucher-Problem ist ein klassisches Beispiel für die Anwendung von Semaphoren. Es beschreibt eine Situation, in der ein oder mehrere Erzeuger-Prozesse Daten in einen gemeinsamen Puffer legen, während ein oder mehrere Verbraucher-Prozesse diese Daten aus dem Puffer entnehmen. Die Herausforderung besteht darin, den Zugriff auf den Puffer zu synchronisieren und sicherzustellen, dass weder Überlauf (also zu viele Elemente für den Puffer) noch Unterlauf auftreten.</p>
+<p>Die Lösung mit Semaphoren sieht typischerweise wie folgt aus:</p>
+<pre><code>// Initialisierung
+mutex = 1; // Mutex für den Pufferzugriff
+full = 0;  // Zähler für belegte Plätze
+empty = n; // Zähler für freie Plätze, n = Puffergröße
+
+// Erzeuger-Prozess
+while (true) {
+    item = produce_item();
+    P(empty);
+    P(mutex);
+    insert_item(item);
+    V(mutex);
+    V(full);
+}
+
+// Verbraucher-Prozess
+while (true) {
+    P(full);
+    P(mutex);
+    item = remove_item();
+    V(mutex);
+    V(empty);
+    consume_item(item);
+}</code></pre>
+<p>Diese Implementierung gewährleistet, dass Erzeuger und Verbraucher koordiniert auf den Puffer zugreifen, ohne dass es zu Konflikten oder Datenverlusten kommt.</p>
+</article>
+<nav class="prev-next" aria-label="Weiter und zurück">
+<a class="prev" rel="prev" href="../../pages/03-synchronisation/03-02-aktives-warten.html">&larr; Aktives Warten</a>
+<a class="next" rel="next" href="../../pages/03-synchronisation/03-04-barrieren.html">Barrieren &rarr;</a>
+</nav>
+<p class="source-note">Quelle: materials/Skript/Betriebssysteme/03_synchronisation.tex</p>
+</main>
+</div>
+<footer class="site-footer">
+<p>Betriebssysteme · WiSe 2026/27 · Prof. Dr.-Ing. Christian Lins</p>
+</footer>
+<script src="../../assets/js/app.js"></script>
+</body>
+</html>

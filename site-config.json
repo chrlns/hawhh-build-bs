@@ -1,6 +1,6 @@
 {
   "module": {
-    "id": "evo-algorithms",
+    "id": "betriebssysteme",
     "title": {
       "de": "Betriebssysteme",
       "en": "Operating Systems"
@@ -25,6 +25,16 @@
     "tr"
   ],
   "chapter_order": [
+    "01-einfuehrung",
+    "02-prozesse",
+    "03-synchronisation",
+    "04-speicherverwaltung",
+    "05-dateisysteme",
+    "06-eingabeausgabe",
+    "07-sicherheitsaspekte",
+    "08-virtualisierung",
+    "09-schluss",
+    "99-anhang"
   ],
   "author": "Prof. Dr.-Ing. Christian Lins",
   "publish_dir": "site"

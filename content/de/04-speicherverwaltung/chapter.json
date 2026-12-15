@@ -1,0 +1,7 @@
+{
+  "id": "04-speicherverwaltung",
+  "title": "Speicherverwaltung",
+  "number": 4,
+  "description": "Adressberechnung, Paging und virtueller Speicher.",
+  "source": "materials/Skript/Betriebssysteme/04_speicherverwaltung.tex"
+}
