@@ -1,0 +1,7 @@
+{
+  "id": "05-dateisysteme",
+  "title": "Dateisysteme",
+  "number": 5,
+  "description": "Dateien und Verzeichnisse, Implementierung, ZFS und Zuverlässigkeit.",
+  "source": "materials/Skript/Betriebssysteme/05_dateisysteme.tex"
+}

@@ -1,0 +1,7 @@
+{
+  "id": "02-prozesse",
+  "title": "Prozesse",
+  "number": 2,
+  "description": "Prozessmodell, Prozesszustände, Threads und Scheduling.",
+  "source": "materials/Skript/Betriebssysteme/02_prozesse.tex"
+}

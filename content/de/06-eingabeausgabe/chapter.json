@@ -1,0 +1,7 @@
+{
+  "id": "06-eingabeausgabe",
+  "title": "Input/Output",
+  "number": 6,
+  "description": "I/O-Hardware, I/O-Software, Scheduling und Optimierung.",
+  "source": "materials/Skript/Betriebssysteme/06_eingabeausgabe.tex"
+}

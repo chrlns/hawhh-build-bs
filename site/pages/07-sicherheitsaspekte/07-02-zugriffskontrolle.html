@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zugriffskontrolle und Ressourcenverwaltung – Betriebssysteme</title>
+<link rel="stylesheet" href="../../assets/css/site.css">
+</head>
+<body data-module="betriebssysteme" data-lesson="07-02-zugriffskontrolle">
+<header class="site-header">
+<p class="module-line"><a href="../../index.html" class="module-title">Betriebssysteme</a>
+<span class="semester">WiSe 2026/27</span>
+<span class="progress-label" data-progress hidden></span></p>
+<nav class="breadcrumb" aria-label="Brotkrumen"><a href="../../index.html">Betriebssysteme</a> / <a href="../../index.html#07-sicherheitsaspekte">Sicherheitsaspekte</a> / <span aria-current="page">Zugriffskontrolle und Ressourcenverwaltung</span></nav>
+</header>
+<div class="layout">
+<nav class="sidebar-nav" aria-label="Modul-Navigation">
+<p class="sidebar-home"><a href="../../index.html">Startseite</a></p>
+<details class="nav-chapter">
+<summary>1. Einführung</summary><ul>
+<li data-lesson="01-01-was-ist-ein-betriebssystem"><a href="../../pages/01-einfuehrung/01-01-was-ist-ein-betriebssystem.html">Was ist ein Betriebssystem?</a></li>
+<li data-lesson="01-02-geschichte"><a href="../../pages/01-einfuehrung/01-02-geschichte.html">Geschichte der Betriebssysteme</a></li>
+<li data-lesson="01-03-konzepte"><a href="../../pages/01-einfuehrung/01-03-konzepte.html">Betriebssystem-Konzepte</a></li>
+<li data-lesson="01-04-strukturen"><a href="../../pages/01-einfuehrung/01-04-strukturen.html">Betriebssystem-Strukturen</a></li>
+<li data-lesson="01-05-linux-grundlagen"><a href="../../pages/01-einfuehrung/01-05-linux-grundlagen.html">Linux-Grundlagen</a></li>
+<li data-lesson="01-06-uebungen"><a href="../../pages/01-einfuehrung/01-06-uebungen.html">Übungen und Aufgaben</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>2. Prozesse</summary><ul>
+<li data-lesson="02-01-prozessmodell"><a href="../../pages/02-prozesse/02-01-prozessmodell.html">Prozessmodell</a></li>
+<li data-lesson="02-02-prozessverwaltung"><a href="../../pages/02-prozesse/02-02-prozessverwaltung.html">Prozesszustände und -verwaltung</a></li>
+<li data-lesson="02-03-threads"><a href="../../pages/02-prozesse/02-03-threads.html">Threads</a></li>
+<li data-lesson="02-04-implementierung"><a href="../../pages/02-prozesse/02-04-implementierung.html">Implementierung von Prozessen und Threads</a></li>
+<li data-lesson="02-05-prozess-scheduling"><a href="../../pages/02-prozesse/02-05-prozess-scheduling.html">Prozess-Scheduling</a></li>
+<li data-lesson="02-06-multiprozessor-scheduling"><a href="../../pages/02-prozesse/02-06-multiprozessor-scheduling.html">Multiprozessor-Scheduling</a></li>
+<li data-lesson="02-07-cfs"><a href="../../pages/02-prozesse/02-07-cfs.html">Completely Fair Scheduler (CFS)</a></li>
+<li data-lesson="02-08-echtzeit-scheduling"><a href="../../pages/02-prozesse/02-08-echtzeit-scheduling.html">Echtzeit-Scheduling</a></li>
+<li data-lesson="02-09-uebungen"><a href="../../pages/02-prozesse/02-09-uebungen.html">Übungen und Aufgaben</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>3. Synchronisation und Deadlocks</summary><ul>
+<li data-lesson="03-01-grundlagen"><a href="../../pages/03-synchronisation/03-01-grundlagen.html">Einführung und Grundlagen</a></li>
+<li data-lesson="03-02-aktives-warten"><a href="../../pages/03-synchronisation/03-02-aktives-warten.html">Aktives Warten</a></li>
+<li data-lesson="03-03-semaphore"><a href="../../pages/03-synchronisation/03-03-semaphore.html">Semaphore</a></li>
+<li data-lesson="03-04-barrieren"><a href="../../pages/03-synchronisation/03-04-barrieren.html">Barrieren</a></li>
+<li data-lesson="03-05-monitore"><a href="../../pages/03-synchronisation/03-05-monitore.html">Monitore</a></li>
+<li data-lesson="03-06-message-passing"><a href="../../pages/03-synchronisation/03-06-message-passing.html">Message Passing</a></li>
+<li data-lesson="03-07-posix-synchronisation"><a href="../../pages/03-synchronisation/03-07-posix-synchronisation.html">POSIX-Synchronisationsmechanismen</a></li>
+<li data-lesson="03-08-windows-synchronisation"><a href="../../pages/03-synchronisation/03-08-windows-synchronisation.html">Windows-Synchronisationsmechanismen</a></li>
+<li data-lesson="03-09-deadlocks"><a href="../../pages/03-synchronisation/03-09-deadlocks.html">Deadlocks</a></li>
+<li data-lesson="03-10-uebungen"><a href="../../pages/03-synchronisation/03-10-uebungen.html">Übungen und Aufgaben</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>4. Speicherverwaltung</summary><ul>
+<li data-lesson="04-01-grundlagen"><a href="../../pages/04-speicherverwaltung/04-01-grundlagen.html">Grundlagen</a></li>
+<li data-lesson="04-02-virtueller-speicher"><a href="../../pages/04-speicherverwaltung/04-02-virtueller-speicher.html">Virtueller Speicher</a></li>
+<li data-lesson="04-03-uebungen"><a href="../../pages/04-speicherverwaltung/04-03-uebungen.html">Übungen und Aufgaben</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>5. Dateisysteme</summary><ul>
+<li data-lesson="05-01-grundlagen"><a href="../../pages/05-dateisysteme/05-01-grundlagen.html">Grundlagen</a></li>
+<li data-lesson="05-02-implementierung"><a href="../../pages/05-dateisysteme/05-02-implementierung.html">Implementierung von Dateisystemen</a></li>
+<li data-lesson="05-03-geteilte-dateien"><a href="../../pages/05-dateisysteme/05-03-geteilte-dateien.html">Gemeinsam genutzte Dateien</a></li>
+<li data-lesson="05-04-dateisystem-beispiele"><a href="../../pages/05-dateisysteme/05-04-dateisystem-beispiele.html">Beispiele für Dateisysteme</a></li>
+<li data-lesson="05-05-zuverlaessigkeit"><a href="../../pages/05-dateisysteme/05-05-zuverlaessigkeit.html">Zuverlässigkeit von Dateisystemen</a></li>
+<li data-lesson="05-06-uebungen"><a href="../../pages/05-dateisysteme/05-06-uebungen.html">Übungen und Aufgaben</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>6. Input/Output</summary><ul>
+<li data-lesson="06-01-io-hardware"><a href="../../pages/06-eingabeausgabe/06-01-io-hardware.html">Grundlagen der I/O-Hardware</a></li>
+<li data-lesson="06-02-io-software"><a href="../../pages/06-eingabeausgabe/06-02-io-software.html">Grundlagen der I/O-Software</a></li>
+<li data-lesson="06-03-hardware-komponenten"><a href="../../pages/06-eingabeausgabe/06-03-hardware-komponenten.html">Bemerkungen zu einzelnen Hardware-Komponenten</a></li>
+<li data-lesson="06-04-io-scheduling"><a href="../../pages/06-eingabeausgabe/06-04-io-scheduling.html">I/O-Scheduling und Optimierung</a></li>
+<li data-lesson="06-05-uebungen"><a href="../../pages/06-eingabeausgabe/06-05-uebungen.html">Übungen und Aufgaben</a></li>
+</ul></details>
+<details class="nav-chapter" open>
+<summary>7. Sicherheitsaspekte</summary><ul>
+<li data-lesson="07-01-bedrohungen-grundlagen"><a href="../../pages/07-sicherheitsaspekte/07-01-bedrohungen-grundlagen.html">Bedrohungen und Grundlagen der Betriebssystemsicherheit</a></li>
+<li data-lesson="07-02-zugriffskontrolle"><a href="../../pages/07-sicherheitsaspekte/07-02-zugriffskontrolle.html" class="current" aria-current="page">Zugriffskontrolle und Ressourcenverwaltung</a></li>
+<li data-lesson="07-03-authentifizierung"><a href="../../pages/07-sicherheitsaspekte/07-03-authentifizierung.html">Authentifizierungsmechanismen</a></li>
+<li data-lesson="07-04-sicherheitsluecken"><a href="../../pages/07-sicherheitsaspekte/07-04-sicherheitsluecken.html">Ausnutzen von Sicherheitslücken</a></li>
+<li data-lesson="07-05-uebungen"><a href="../../pages/07-sicherheitsaspekte/07-05-uebungen.html">Übungen und Aufgaben</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>8. Virtualisierung</summary><ul>
+<li data-lesson="08-01-vorteile"><a href="../../pages/08-virtualisierung/08-01-vorteile.html">Vorteile der Virtualisierung</a></li>
+<li data-lesson="08-02-typen"><a href="../../pages/08-virtualisierung/08-02-typen.html">Typen von Virtualisierung</a></li>
+<li data-lesson="08-03-bausteine"><a href="../../pages/08-virtualisierung/08-03-bausteine.html">Technische Bausteine der Virtualisierung</a></li>
+<li data-lesson="08-04-beispiele"><a href="../../pages/08-virtualisierung/08-04-beispiele.html">Beispiele für Virtualisierungslösungen</a></li>
+<li data-lesson="08-05-zusammenfassung"><a href="../../pages/08-virtualisierung/08-05-zusammenfassung.html">Zusammenfassung</a></li>
+<li data-lesson="08-06-uebungen"><a href="../../pages/08-virtualisierung/08-06-uebungen.html">Übungen und Aufgaben</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>9. Schlussbemerkungen</summary><ul>
+<li data-lesson="09-01-schlussbemerkungen"><a href="../../pages/09-schluss/09-01-schlussbemerkungen.html">Schlussbemerkungen</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>Anhang</summary><ul>
+<li data-lesson="99-01-kurseinfuehrung-c"><a href="../../pages/99-anhang/99-01-kurseinfuehrung-c.html">Kurzeinführung C</a></li>
+</ul></details>
+</nav>
+<main class="content">
+<article>
+<h1>Zugriffskontrolle und Ressourcenverwaltung</h1>
+<p>Die effektive Kontrolle des Zugriffs auf Ressourcen und deren Verwaltung sind fundamentale Aspekte der Betriebssystemsicherheit. In diesem Abschnitt werden drei zentrale Konzepte behandelt: Schutzdomänen, Zugriffskontrolllisten und Capabilities. Diese Mechanismen bilden die Grundlage für die Implementierung von Sicherheitsrichtlinien in modernen Betriebssystemen.</p>
+<h3 id="schutzdomaenen">Schutzdomänen</h3>
+<p>Schutzdomänen stellen ein Konzept zur Strukturierung und Kontrolle von Zugriffsrechten in Betriebssystemen dar. Eine Domäne kann als eine Menge von (Objekt, Rechte)-Paaren definiert werden, wobei jedes Paar ein spezifisches Objekt und eine Teilmenge von Operationen spezifiziert, die auf diesem Objekt ausgeführt werden dürfen.</p>
+<p>In der Praxis wird oft für jeden Benutzer eine eigene Schutzdomäne eingerichtet, die festlegt, welche Aktionen dieser Benutzer ausführen darf. Ein wesentliches Merkmal von Schutzdomänen ist, dass ein Prozess stets innerhalb einer bestimmten Schutzdomäne ausgeführt wird. Dies ermöglicht eine granulare Kontrolle der Zugriffsrechte auf Systemebene.</p>
+<p>Ein anschauliches Beispiel für die Implementierung von Schutzdomänen findet sich in UNIX-basierten Systemen (einschließlich Linux). Hier wird eine Domäne durch die Kombination von User ID (UID) und Group ID (GID) definiert. Beim Anmeldevorgang werden dem Benutzer bzw. der Benutzershell diese IDs zugewiesen. Prozesse erben diese Werte, die dann zur Überprüfung von Zugriffsrechten verwendet werden.</p>
+<p>Die Verwendung von Schutzdomänen ermöglicht es Betriebssystemen, das Prinzip der geringsten Privilegien (Principle of Least Privilege) umzusetzen. Dieses Prinzip besagt, dass jeder Prozess nur mit den minimal notwendigen Rechten ausgestattet sein sollte, um seine Aufgaben zu erfüllen. Dadurch wird das potenzielle Schadensausmaß im Falle einer Kompromittierung erheblich reduziert.</p>
+<h3 id="zugriffskontrolllisten-access-control-lists">Zugriffskontrolllisten (Access Control Lists)</h3>
+<p>Zugriffskontrolllisten (ACLs) stellen einen flexiblen Mechanismus zur Implementierung feingranularer Zugriffskontrollen dar. Bei diesem Ansatz wird für jedes zu schützende Objekt eine Liste geführt, die festlegt, welche Subjekte (zugreifende Prozesse oder Benutzer) welche Rechte auf das Objekt haben.</p>
+<p>Ein wesentlicher Vorteil von ACLs liegt in ihrer Flexibilität. Sie ermöglichen die Definition sehr spezifischer Zugriffsrechte, die über die klassischen Lese-, Schreib- und Ausführungsrechte (RWX) hinausgehen können. Dies erlaubt eine präzise Anpassung der Zugriffsrechte an die Anforderungen komplexer Systeme und Anwendungen.</p>
+<p>Darüber hinaus unterstützen ACLs das Konzept der rollenbasierten Zugriffskontrolle (Role-Based Access Control, RBAC). Hierbei können Zugriffsrechte nicht nur einzelnen Benutzern, sondern auch Gruppen oder Rollen zugewiesen werden. Dies vereinfacht die Verwaltung von Zugriffsrechten in großen Organisationen erheblich, da Benutzer einfach Rollen zugewiesen werden können, anstatt individuelle Rechte für jeden Benutzer und jedes Objekt definieren zu müssen.</p>
+<p><em>[in Arbeit]</em></p>
+<p>Trotz ihrer Flexibilität haben ACLs auch Nachteile. Die Verwaltung von ACLs kann bei einer großen Anzahl von Objekten und Benutzern komplex werden. Zudem kann die Überprüfung von Zugriffsrechten bei umfangreichen ACLs zu Performanzeinbußen führen, da für jeden Zugriff die entsprechende Liste durchsucht werden muss.</p>
+<h3 id="capabilities">Capabilities</h3>
+<p>Capabilities stellen einen alternativen Ansatz zur Zugriffskontrolle dar, der sich von ACLs unterscheidet. Bei diesem Konzept werden die Zugriffsrechte nicht pro Objekt, sondern pro Subjekt (Prozess oder Benutzer) gespeichert. Jeder Prozess verfügt über eine Liste von Capabilities, die seine erlaubten Operationen auf bestimmte Objekte definieren.</p>
+<p>Ein wesentlicher Vorteil von Capabilities liegt in ihrer Effizienz bei der Ausführung. Da ein Prozess seine Zugriffsrechte direkt mit sich führt, ist kein zeitaufwändiges Durchsuchen von ACLs erforderlich. Dies kann insbesondere in Systemen mit häufigen Zugriffsüberprüfungen zu erheblichen Performanzverbesserungen führen.</p>
+<p>Darüber hinaus unterstützen Capabilities das Prinzip der Kapselung von Prozessen sehr gut. Ein Prozess kann nur auf die Objekte zugreifen, für die er explizit Capabilities besitzt. Dies erleichtert die Implementierung des Prinzips der geringsten Privilegien und kann die Sicherheit des Gesamtsystems erhöhen.</p>
+<p>Allerdings bringt der Capability-Ansatz auch Herausforderungen mit sich. Ein wesentlicher Nachteil ist die Schwierigkeit, Zugriffsrechte auf ein bestimmtes Objekt zu entziehen oder zu modifizieren. Da die Rechte dezentral bei den Prozessen gespeichert sind, erfordert eine solche Änderung potenziell das Durchsuchen und Aktualisieren aller Prozesse im System.</p>
+<p>Trotz dieser Herausforderungen finden Capabilities in verschiedenen modernen Betriebssystemen und Sicherheitsarchitekturen Anwendung, oft in Kombination mit anderen Zugriffskontrollmechanismen. Sie bieten insbesondere in verteilten Systemen und Mikrokernel-Architekturen interessante Möglichkeiten zur Implementierung feingranularer Zugriffskontrolle.</p>
+<p>Die Wahl zwischen ACLs und Capabilities - oder einer Kombination beider Ansätze - hängt von den spezifischen Anforderungen und Charakteristika des jeweiligen Systems ab. Moderne Betriebssysteme tendieren dazu, flexible Frameworks zu implementieren, die verschiedene Zugriffskontrollmechanismen unterstützen und so eine optimale Anpassung an unterschiedliche Sicherheitsanforderungen ermöglichen.</p>
+</article>
+<nav class="prev-next" aria-label="Weiter und zurück">
+<a class="prev" rel="prev" href="../../pages/07-sicherheitsaspekte/07-01-bedrohungen-grundlagen.html">&larr; Bedrohungen und Grundlagen der Betriebssystemsicherheit</a>
+<a class="next" rel="next" href="../../pages/07-sicherheitsaspekte/07-03-authentifizierung.html">Authentifizierungsmechanismen &rarr;</a>
+</nav>
+<p class="source-note">Quelle: materials/Skript/Betriebssysteme/07_sicherheitsaspekte.tex</p>
+</main>
+</div>
+<footer class="site-footer">
+<p>Betriebssysteme · WiSe 2026/27 · Prof. Dr.-Ing. Christian Lins</p>
+</footer>
+<script src="../../assets/js/app.js"></script>
+</body>
+</html>

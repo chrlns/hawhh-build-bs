@@ -1,0 +1,398 @@
+{
+  "generated_at": "2026-12-14T20:38:50Z",
+  "submodule": {
+    "path": "materials",
+    "commit": "b603db0b0ad62b1336e5108bd0bcd35f7c433d26",
+    "remote": "git@github.com:chrlns/hawhh-material-bs.git"
+  },
+  "layout_notes": "Freie Struktur, bei jedem Lauf neu entdeckt. Top-Level: 03_Vorlesung (Vorlesungs-Folien pptx), 04_Seminar (Seminar-Folien + beamer-Quellen), Skript/Betriebssysteme (LaTeX-Quelltext des Skripts, primaere Textquelle). Kein images/-Ordner im Submodule, obwohl die tex-Dateien Bilder darunter referenzieren.",
+  "files": [
+    {
+      "path": "03_Vorlesung/VL_BS_0_Syllabus.pptx",
+      "kind": "pptx",
+      "bytes": 6746375,
+      "sha256": "7827192af91936d967dbe7319109f2901509b990c8680413b2daffadffb2b731",
+      "role": "lecture-slides",
+      "consumed": false,
+      "consumed_as": "not yet converted; LaTeX script is primary source"
+    },
+    {
+      "path": "03_Vorlesung/VL_BS_1_Einfuehrung.pptx",
+      "kind": "pptx",
+      "bytes": 14713285,
+      "sha256": "2dc7e414cc3c79a56e389208288d0360508d011292743e1747a3d964c28f22c6",
+      "role": "lecture-slides",
+      "consumed": false,
+      "consumed_as": "not yet converted; LaTeX script is primary source"
+    },
+    {
+      "path": "03_Vorlesung/VL_BS_2_Prozesse.pptx",
+      "kind": "pptx",
+      "bytes": 5193002,
+      "sha256": "f740120a50d0c8edf83be5054b6add660d39565c933b8355cb46d7739a9b9edf",
+      "role": "lecture-slides",
+      "consumed": false,
+      "consumed_as": "not yet converted; LaTeX script is primary source"
+    },
+    {
+      "path": "03_Vorlesung/VL_BS_3_SynchronisationDeadlocks.pptx",
+      "kind": "pptx",
+      "bytes": 11000744,
+      "sha256": "a3375d10b4899771f3e82625d53b93a63768339e2efbb87ba781197f659465b9",
+      "role": "lecture-slides",
+      "consumed": false,
+      "consumed_as": "not yet converted; LaTeX script is primary source"
+    },
+    {
+      "path": "03_Vorlesung/VL_BS_4_Speicherverwaltung neu AT.pptx",
+      "kind": "pptx",
+      "bytes": 5742179,
+      "sha256": "1cc8c6039a3657f7e9e5aa01690b0721f11dedb22149b13fd01a378ca65ffb30",
+      "role": "lecture-slides",
+      "consumed": false,
+      "consumed_as": "not yet converted; LaTeX script is primary source"
+    },
+    {
+      "path": "03_Vorlesung/VL_BS_4_Speicherverwaltung.pptx",
+      "kind": "pptx",
+      "bytes": 591804,
+      "sha256": "af920d6dec71c96bbe8d1c09080b979c75ef0effb91b9f06595d410d63ef3dfb",
+      "role": "lecture-slides",
+      "consumed": false,
+      "consumed_as": "not yet converted; LaTeX script is primary source"
+    },
+    {
+      "path": "03_Vorlesung/VL_BS_5_Dateisysteme.pptx",
+      "kind": "pptx",
+      "bytes": 4721533,
+      "sha256": "b31ed285e0a5d4a62d52b851c025760db31bc9d6f6340208ef67f7f15a0d2b6e",
+      "role": "lecture-slides",
+      "consumed": false,
+      "consumed_as": "not yet converted; LaTeX script is primary source"
+    },
+    {
+      "path": "03_Vorlesung/VL_BS_6_InputOutput.pptx",
+      "kind": "pptx",
+      "bytes": 42733343,
+      "sha256": "735e030c20eb378dfd8c822d02e305f6f3be138c484495c6864d0d4a99b197ed",
+      "role": "lecture-slides",
+      "consumed": false,
+      "consumed_as": "not yet converted; LaTeX script is primary source"
+    },
+    {
+      "path": "03_Vorlesung/VL_BS_7_Sicherheitsaspekte.pptx",
+      "kind": "pptx",
+      "bytes": 18007183,
+      "sha256": "5de51d5575b42939fe24df9af2ef1334dd2f29c91f8905cecec35599d3b840af",
+      "role": "lecture-slides",
+      "consumed": false,
+      "consumed_as": "not yet converted; LaTeX script is primary source"
+    },
+    {
+      "path": "03_Vorlesung/VL_BS_8_Virtualisierung.pptx",
+      "kind": "pptx",
+      "bytes": 15463701,
+      "sha256": "8c48eb461d4dc748c13cdd514dcc40993a5d1c7d1006e5f250a18c0ff1eef16d",
+      "role": "lecture-slides",
+      "consumed": false,
+      "consumed_as": "not yet converted; LaTeX script is primary source"
+    },
+    {
+      "path": "03_Vorlesung/VL_BS_Uebungen.pptx",
+      "kind": "pptx",
+      "bytes": 1982791,
+      "sha256": "1d6694265060ece660cd00b76143317351ef844e181917d9d71b3fc5fcf85115",
+      "role": "lecture-slides",
+      "consumed": false,
+      "consumed_as": "not yet converted; LaTeX script is primary source"
+    },
+    {
+      "path": "04_Seminar/LaTeX/Dateisysteme_ZFS.tex",
+      "kind": "tex",
+      "bytes": 46295,
+      "sha256": "a054518191b0906340a814ed8e52e363a36a7d34ae1988abb09645481b5c7c5a",
+      "role": "seminar-slide-source",
+      "consumed": false,
+      "consumed_as": "beamer sources, superseded by compiled pptx"
+    },
+    {
+      "path": "04_Seminar/LaTeX/VL_BS_5_Dateisysteme_Seminar.tex",
+      "kind": "tex",
+      "bytes": 8651,
+      "sha256": "7ba804e8e30f5badab89fa569c40f3119dfe4339cd1d63c230500218a171767f",
+      "role": "seminar-slide-source",
+      "consumed": false,
+      "consumed_as": "beamer sources, superseded by compiled pptx"
+    },
+    {
+      "path": "04_Seminar/VL_BS_1_Einfuehrung_Seminar.pptx",
+      "kind": "pptx",
+      "bytes": 6283446,
+      "sha256": "8194e572958bcebd3b8b8807d9e1741671bda97e2b9329bdc61a7ad39b1ea363",
+      "role": "seminar-slides",
+      "consumed": false,
+      "consumed_as": "not yet converted"
+    },
+    {
+      "path": "04_Seminar/VL_BS_2_Prozesse_Seminar_Teil1.pptx",
+      "kind": "pptx",
+      "bytes": 1534875,
+      "sha256": "10579c8c146395658dbf6101c5d7dae1aa5311411eaf391cfbee1c8b0a85ba41",
+      "role": "seminar-slides",
+      "consumed": false,
+      "consumed_as": "not yet converted"
+    },
+    {
+      "path": "04_Seminar/VL_BS_2_Prozesse_Seminar_Teil2.pptx",
+      "kind": "pptx",
+      "bytes": 2397401,
+      "sha256": "edeb702984633686e3996c45b81f95f9d0b9e0218d57f7f0924f95bfc8a67bb2",
+      "role": "seminar-slides",
+      "consumed": false,
+      "consumed_as": "not yet converted"
+    },
+    {
+      "path": "04_Seminar/VL_BS_3_SynchronisationDeadlocks_Seminar_Teil1.pptx",
+      "kind": "pptx",
+      "bytes": 5223734,
+      "sha256": "e71bb2e4986607ff0e86f427cfb11566df93920085c77422893f2912e710b5f8",
+      "role": "seminar-slides",
+      "consumed": false,
+      "consumed_as": "not yet converted"
+    },
+    {
+      "path": "04_Seminar/VL_BS_3_SynchronisationDeadlocks_Seminar_Teil2.pptx",
+      "kind": "pptx",
+      "bytes": 1785975,
+      "sha256": "05373ce3abb7925e1c2ee7fda2deb930d6b1519cf4ecfeee980b13f66b214cd0",
+      "role": "seminar-slides",
+      "consumed": false,
+      "consumed_as": "not yet converted"
+    },
+    {
+      "path": "04_Seminar/VL_BS_3_SynchronisationDeadlocks_Übungen.pptx",
+      "kind": "pptx",
+      "bytes": 4168471,
+      "sha256": "9c70b7b472c6d615eb684ef57e632038c29da5fdbd0a14864d7e838cb7da550a",
+      "role": "seminar-slides",
+      "consumed": false,
+      "consumed_as": "not yet converted"
+    },
+    {
+      "path": "04_Seminar/VL_BS_4_Speicherverwaltung_Seminar_Teil1.pptx",
+      "kind": "pptx",
+      "bytes": 1171272,
+      "sha256": "d5c418b878201525af807b8de312c3ee57ed114119701dea3e8f0aa7d7737413",
+      "role": "seminar-slides",
+      "consumed": false,
+      "consumed_as": "not yet converted"
+    },
+    {
+      "path": "04_Seminar/VL_BS_4_Speicherverwaltung_Seminar_Teil2.pptx",
+      "kind": "pptx",
+      "bytes": 13197140,
+      "sha256": "da594c730f31b0bc1f1895577b03bc437cc5ab5099aff8c294cead2eaa451480",
+      "role": "seminar-slides",
+      "consumed": false,
+      "consumed_as": "not yet converted"
+    },
+    {
+      "path": "04_Seminar/VL_BS_6_InputOutput_Seminar_Teil1.pptx",
+      "kind": "pptx",
+      "bytes": 657600,
+      "sha256": "871a3aa0ef7b35ccdff8fdb10775689503a3b26a007c46ba22d19660a723feb0",
+      "role": "seminar-slides",
+      "consumed": false,
+      "consumed_as": "not yet converted"
+    },
+    {
+      "path": "04_Seminar/VL_BS_6_InputOutput_Seminar_Teil2.pptx",
+      "kind": "pptx",
+      "bytes": 1675852,
+      "sha256": "fb6fdc93aefced2dbd13b42312bacc53703d0c36c13931594d58f64ecf62a28d",
+      "role": "seminar-slides",
+      "consumed": false,
+      "consumed_as": "not yet converted"
+    },
+    {
+      "path": "04_Seminar/VL_BS_7_Sicherheitsaspekte_Seminar.pptx",
+      "kind": "pptx",
+      "bytes": 1293885,
+      "sha256": "7c8d841722f038347f6ce292d7db6ac41ef468a43eb3a9fcc2162e32ad27b4a5",
+      "role": "seminar-slides",
+      "consumed": false,
+      "consumed_as": "not yet converted"
+    },
+    {
+      "path": "04_Seminar/VL_BS_8_Virtualisierung_Seminar.pptx",
+      "kind": "pptx",
+      "bytes": 1130162,
+      "sha256": "c9ca743b9ae0ab43df3666d41b15d0139874ae3707d507f621bf15f8bf78a6aa",
+      "role": "seminar-slides",
+      "consumed": false,
+      "consumed_as": "not yet converted"
+    },
+    {
+      "path": "Skript/Betriebssysteme/00_book.tex",
+      "kind": "tex",
+      "bytes": 13902,
+      "sha256": "07d6fcbd05e7696e8d56bfb2db4050ad3725ce93d672ffec146f05647be4a3ee",
+      "role": "book-structure",
+      "consumed": true,
+      "consumed_as": "chapter order and layout reference"
+    },
+    {
+      "path": "Skript/Betriebssysteme/00_vorwort.tex",
+      "kind": "tex",
+      "bytes": 2277,
+      "sha256": "ef4c4dcb6fb4a589c7c4e075b59051038287c2f82925fbd724d0dca1094da4c8",
+      "role": "preface",
+      "consumed": true,
+      "consumed_as": "index page intro section"
+    },
+    {
+      "path": "Skript/Betriebssysteme/01_einfuehrung.tex",
+      "kind": "tex",
+      "bytes": 37981,
+      "sha256": "ac35dfbd7889297b647e08f87632f7c271258b3d3a2029b764b2fdf091558f4f",
+      "role": "chapter-text",
+      "consumed": true,
+      "consumed_as": "primary text source"
+    },
+    {
+      "path": "Skript/Betriebssysteme/02_prozesse.tex",
+      "kind": "tex",
+      "bytes": 42029,
+      "sha256": "c44b6113adef1b478f76fb6522bd6a4be8c51c01ce62131ea94ff7bc6de46b88",
+      "role": "chapter-text",
+      "consumed": true,
+      "consumed_as": "primary text source"
+    },
+    {
+      "path": "Skript/Betriebssysteme/03_synchronisation.tex",
+      "kind": "tex",
+      "bytes": 51454,
+      "sha256": "d95b660ea6da8fc560873a44923c1a6ef93f54eee22663e09e1d3ef7ec90c66a",
+      "role": "chapter-text",
+      "consumed": true,
+      "consumed_as": "primary text source"
+    },
+    {
+      "path": "Skript/Betriebssysteme/04_speicherverwaltung.tex",
+      "kind": "tex",
+      "bytes": 20165,
+      "sha256": "88b412cb4936c95ab8207a1be892363a2cbf04196000d4fb283a7722407b2bff",
+      "role": "chapter-text",
+      "consumed": true,
+      "consumed_as": "primary text source"
+    },
+    {
+      "path": "Skript/Betriebssysteme/05_dateisysteme.tex",
+      "kind": "tex",
+      "bytes": 28064,
+      "sha256": "5e86a5a2c8f74f4c8a45a0cabeb36494292df7c499d7433dd25efd1e29713648",
+      "role": "chapter-text",
+      "consumed": true,
+      "consumed_as": "primary text source"
+    },
+    {
+      "path": "Skript/Betriebssysteme/06_eingabeausgabe.tex",
+      "kind": "tex",
+      "bytes": 26276,
+      "sha256": "387e7a9f893f5b2e76ee863fc9f8123c0865489cda1ba0cbdbbd41fe7e0fdef3",
+      "role": "chapter-text",
+      "consumed": true,
+      "consumed_as": "primary text source"
+    },
+    {
+      "path": "Skript/Betriebssysteme/07_sicherheitsaspekte.tex",
+      "kind": "tex",
+      "bytes": 30112,
+      "sha256": "f7597752423caf78922862a30faafede7633c6ce15d0c556a6848dd28222713a",
+      "role": "chapter-text",
+      "consumed": true,
+      "consumed_as": "primary text source"
+    },
+    {
+      "path": "Skript/Betriebssysteme/08_virtualisierung.tex",
+      "kind": "tex",
+      "bytes": 9422,
+      "sha256": "d57a897e9afab3170a00c0982f6554377b9cdc5c629f2b83f4729bb20ded0c07",
+      "role": "chapter-text",
+      "consumed": true,
+      "consumed_as": "primary text source"
+    },
+    {
+      "path": "Skript/Betriebssysteme/09_schluss.tex",
+      "kind": "tex",
+      "bytes": 997,
+      "sha256": "96be8457795a0c2510915d50797cd0ee1dbdee253987dd4eaad7e317527f0d6d",
+      "role": "chapter-text",
+      "consumed": true,
+      "consumed_as": "primary text source"
+    },
+    {
+      "path": "Skript/Betriebssysteme/acknowledgement.tex",
+      "kind": "tex",
+      "bytes": 200,
+      "sha256": "1af1976dc3d25f256e32fc8c5b8f95ef7ab0885402b8d73cf5028dff80b37742",
+      "role": "formatting",
+      "consumed": false,
+      "consumed_as": "print formatting only"
+    },
+    {
+      "path": "Skript/Betriebssysteme/appendix.tex",
+      "kind": "tex",
+      "bytes": 3666,
+      "sha256": "9cffbfd31e143e9d696f69a8bfe5e3e3f09c05ad575dbd17d63d6c84b686888d",
+      "role": "appendix",
+      "consumed": true,
+      "consumed_as": "appendix lessons (partially complete)"
+    },
+    {
+      "path": "Skript/Betriebssysteme/deckblatt.tex",
+      "kind": "tex",
+      "bytes": 637,
+      "sha256": "ec8e3fb17309b1d63f90eaf362e0977dbd1ad60612c47b72392b116a15cbd39d",
+      "role": "formatting",
+      "consumed": false,
+      "consumed_as": "print formatting only"
+    },
+    {
+      "path": "Skript/Betriebssysteme/dedication.tex",
+      "kind": "tex",
+      "bytes": 279,
+      "sha256": "e863ab6e9162a87972b7f8230491e1c8292c72c7a60882f2e95f90eeaade3ae9",
+      "role": "formatting",
+      "consumed": false,
+      "consumed_as": "print formatting only"
+    },
+    {
+      "path": "Skript/Betriebssysteme/glossary.tex",
+      "kind": "tex",
+      "bytes": 190,
+      "sha256": "ab3ad569d4d081747c25d4bfaa2ac3b89b4d429897782f4275f5d1d52a69f893",
+      "role": "formatting",
+      "consumed": false,
+      "consumed_as": "print formatting only"
+    },
+    {
+      "path": "Skript/Betriebssysteme/hyphenation.tex",
+      "kind": "tex",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "role": "formatting",
+      "consumed": false,
+      "consumed_as": "print formatting only"
+    },
+    {
+      "path": "Skript/Betriebssysteme/quellen.bib",
+      "kind": "bib",
+      "bytes": 2684,
+      "sha256": "18114f7fafd4717f96ac17c0586cfb2416333513e6855fbc69daee7a5ba88f1e",
+      "role": "references",
+      "consumed": true,
+      "consumed_as": "citation sources"
+    }
+  ]
+}

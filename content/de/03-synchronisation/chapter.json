@@ -1,0 +1,7 @@
+{
+  "id": "03-synchronisation",
+  "title": "Synchronisation und Deadlocks",
+  "number": 3,
+  "description": "Wechselseitiger Ausschluss, Semaphore, Monitore, Message Passing und Deadlocks.",
+  "source": "materials/Skript/Betriebssysteme/03_synchronisation.tex"
+}
