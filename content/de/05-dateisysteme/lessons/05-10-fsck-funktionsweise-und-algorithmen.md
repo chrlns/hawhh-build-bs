@@ -6,7 +6,7 @@ order: 10
 ---
 ### fsck - Funktionsweise und Algorithmen
 
-Das Unix-Tool „fsck" (File System Consistency Check) ist ein besonders ausgereiftes Beispiel für ein Konsistenzprüfungswerkzeug. Seine Funktionsweise lässt sich in mehrere Phasen unterteilen:
+Das Unix-Tool „fsck“ (File System Consistency Check) ist ein besonders ausgereiftes Beispiel für ein Konsistenzprüfungswerkzeug. Seine Funktionsweise lässt sich in mehrere Phasen unterteilen:
 
 1. Superblock-Prüfung: Zunächst wird der Superblock auf Gültigkeit und Konsistenz überprüft. Bei schwerwiegenden Fehlern kann fsck auf eine Backup-Kopie des Superblocks zurückgreifen.
 
@@ -20,7 +20,7 @@ Das Unix-Tool „fsck" (File System Consistency Check) ist ein besonders ausgere
 
 Bei der Durchführung dieser Prüfungen können verschiedene Inkonsistenzen auftreten:
 
-- Fehlende Blöcke: Wenn ein Block weder als belegt noch als frei markiert ist, fügt fsck ihn der Freiliste hinzu oder erstellt eine neue Datei im „Lost+Found"-Verzeichnis.
+- Fehlende Blöcke: Wenn ein Block weder als belegt noch als frei markiert ist, fügt fsck ihn der Freiliste hinzu oder erstellt eine neue Datei im „Lost+Found“-Verzeichnis.
 - Doppelt vorhandene Blöcke in der Freiliste: fsck bereinigt die Freiliste, indem es Duplikate entfernt.
 - Blöcke, die mehreren Dateien zugeordnet sind: In diesem Fall kopiert fsck den Inhalt in einen neuen freien Block und passt einen der betroffenen I-Nodes entsprechend an.
 

@@ -24,7 +24,7 @@ Die Programmiersprache Java bietet eine integrierte Unterstützung für Threads.
 - Methoden zur Thread-Erstellung, -Steuerung und -Synchronisation
 - Das `synchronized`-Schlüsselwort für Thread-Sicherheit
 
-Es existierende weitere Multithreading-Konzepte (z. B. ThreadPools) und Synchronisationsmechanismen in Jave, die wir hier an dieser Stelle aussparen.
+Es existierende weitere Multithreading-Konzepte (z. B. ThreadPools) und Synchronisationsmechanismen in Java, die wir hier an dieser Stelle aussparen.
 
 Ein Java-Thread kann durch Erweiterung der `Thread`-Klasse oder Implementierung des `Runnable`-Interfaces erstellt werden. Die `run()`-Methode definiert den Code, der im Thread ausgeführt wird. Threads werden mit der `start()`-Methode gestartet, die intern die `run()`-Methode aufruft. Typischerweise werden Java-Threads auf Betriebssystem-Threads abgebildet, zwingend vorgeschrieben ist dies nicht. Es ist denkbar (und JVMs für Embedded Systeme tun dies auch), Java-Threads als User-Level-Threads („Green“-Threads) zu implementieren.
 

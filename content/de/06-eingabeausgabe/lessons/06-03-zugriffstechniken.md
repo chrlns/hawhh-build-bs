@@ -30,6 +30,7 @@ Dieser Code liest 12 Bytes (4 x 32 Bit) von einem I/O-Port. Der port-basierte Zu
 #### Memory-Mapped I/O
 
 Bei Memory-Mapped I/O werden die Register und der Speicher des Controllers in den Adressraum des virtuellen Speichers eingeblendet. Dies ermöglicht den Zugriff auf I/O-Geräte mit denselben Befehlen, die auch für normale Speicherzugriffe verwendet werden. Der Vorteil liegt in der einheitlichen Behandlung von Speicher- und I/O-Operationen, was die Programmierung vereinfacht und potenziell die Leistung verbessert.
+
 Gerade bei Geräten, die selbst über eigene Speicherbereiche verfügen, bspw. Grafikkarten mit ihrem Videospeicher, werden per MMIO angesprochen.
 
 #### Direct Memory Access (DMA)

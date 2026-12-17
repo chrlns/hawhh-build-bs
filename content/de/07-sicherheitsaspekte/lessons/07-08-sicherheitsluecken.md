@@ -16,7 +16,7 @@ Ein typisches Beispiel für einen Pufferüberlauf ist die Verwendung von unsiche
 
 Als Reaktion auf Pufferüberlaufangriffe wurde der Datenausführungsschutz (Data Execution Prevention, DEP) eingeführt. Moderne CPUs unterstützen dies durch das NX-Bit (No-eXecute), welches verhindert, dass Daten in Nicht-Code-Segmenten ausgeführt werden können. Dies macht es für Angreifer schwieriger, eingeschleusten Code direkt auszuführen.
 
-Als Antwort auf diese Schutzmaßnahme entwickelten Angreifer die „Return-to-libc"-Technik. Anstatt eigenen Code einzuschleusen, wird der Rücksprung so manipuliert, dass er auf eine bereits im Speicher vorhandene Bibliotheksfunktion zeigt. Ein häufiges Ziel ist die `system()`-Funktion in der C-Standardbibliothek, die es ermöglicht, beliebige Shellbefehle auszuführen.
+Als Antwort auf diese Schutzmaßnahme entwickelten Angreifer die „Return-to-libc“-Technik. Anstatt eigenen Code einzuschleusen, wird der Rücksprung so manipuliert, dass er auf eine bereits im Speicher vorhandene Bibliotheksfunktion zeigt. Ein häufiges Ziel ist die `system()`-Funktion in der C-Standardbibliothek, die es ermöglicht, beliebige Shellbefehle auszuführen.
 
 ### Code-Reuse-Angriffe
 
@@ -32,6 +32,6 @@ Während ASLR die Sicherheit erheblich verbessert, ist es nicht unüberwindbar. 
 
 ### Angriffe ohne Kontrollflussänderung
 
-Nicht alle Angriffe zielen darauf ab, den Kontrollfluss eines Programms zu verändern. Manche Angriffe manipulieren stattdessen Datenwerte, um das Verhalten des Programms zu beeinflussen oder sensible Informationen zu extrahieren. Diese Art von Angriffen, oft als „Data-Only Attacks" bezeichnet, sind besonders schwer zu erkennen und zu verhindern, da sie keine offensichtlichen Anomalien im Programmablauf verursachen.
+Nicht alle Angriffe zielen darauf ab, den Kontrollfluss eines Programms zu verändern. Manche Angriffe manipulieren stattdessen Datenwerte, um das Verhalten des Programms zu beeinflussen oder sensible Informationen zu extrahieren. Diese Art von Angriffen, oft als „Data-Only Attacks“ bezeichnet, sind besonders schwer zu erkennen und zu verhindern, da sie keine offensichtlichen Anomalien im Programmablauf verursachen.
 
 :::quiz{src="07-08-sicherheitsluecken.quiz.json"}:::

@@ -17,6 +17,7 @@ QEMU ist ein freier Emulator und Virtualisierer mit dynamischer Binary Translati
 Linux Containers[^fn1] (LXC) sind eine leichtgewichtige Möglichkeit auf einem Linux-System mehrere Systemumgebungen bereitzustellen, die von einander isoliert sich den Linux-Kernel des Host-Systems teilen können. LXC besteht aus einer Reihe von Tools und Bibliotheken und nutzt Kernel Namespaces, AppArmor/SELinux, chroots sowie cgroups, um separierte Systemumgebungen bereitzustellen.
 
 Die Container nutzen zwar den Kernel des Host-Systems, können damit auch auf die Hardware des Hosts zugreifen, müssen aber nicht die gleiche Linux-Distribution verwenden. Es ist denkbar auf einen Debian-Host mehrere RedHat-Linux-LXCs laufen zu lassen, sofern alle mit der Kernel-Version des Hosts zusammenarbeiten.
+
 LXC ist Bestandteil aller gängigen Linux-Distribution und kommt in der Regel mit einer Reihe von Templates, mit dem sich LXC mit unterschiedlichen Linux-Distributionen erzeugen lassen.
 
 :::try{title="LXC erstellen und starten"}

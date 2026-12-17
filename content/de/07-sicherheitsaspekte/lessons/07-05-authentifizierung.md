@@ -20,7 +20,7 @@ Um diesen Problemen zu begegnen, setzen moderne Systeme oft auf Passwortrichtlin
 
 Einmalpasswörter (OTP) stellen eine Verbesserung gegenüber statischen Passwörtern dar, indem sie für jede Authentifizierung ein neues, einmaliges Passwort verwenden. Ein klassischer Ansatz hierfür ist die Lamport-Methode, die auf einer Einweg-Hashkette basiert.
 
-Bei der Lamport-Methode wird zunächst ein geheimes Passwort „s" gewählt und eine Anzahl $n$ gewünschter Einmalpasswörter festgelegt. Die Einmalpasswörter werden dann durch wiederholtes Anwenden einer kryptografischen Hashfunktion $f$ generiert:
+Bei der Lamport-Methode wird zunächst ein geheimes Passwort „s“ gewählt und eine Anzahl $n$ gewünschter Einmalpasswörter festgelegt. Die Einmalpasswörter werden dann durch wiederholtes Anwenden einer kryptografischen Hashfunktion $f$ generiert:
 
 - $P_n = f(f(f(f(s))))$
 - $P_{n-1} = f(f(f(s)))$

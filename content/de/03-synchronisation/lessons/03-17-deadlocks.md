@@ -6,9 +6,9 @@ order: 17
 ---
 Ein Deadlock, auch als Verklemmung bezeichnet, ist ein Zustand in einem System mit mehreren Prozessen, bei dem eine Menge von Prozessen (mindestens zwei) blockiert ist und jeder Prozess auf ein Ereignis wartet, das nur ein anderer Prozess aus dieser Menge auslösen kann. Dieser Zustand führt zu einer Blockade des Systems, da keiner der beteiligten Prozesse fortschreiten kann.
 
-Ein klassisches Beispiel für einen Deadlock ist das bereits erwähnte  „Philosophenproblem".
+Ein klassisches Beispiel für einen Deadlock ist das bereits erwähnte  „Philosophenproblem“.
 
-Ein weiteres Beispiel ist der „Ressourcen-Deadlock" in Betriebssystemen:
+Ein weiteres Beispiel ist der „Ressourcen-Deadlock“ in Betriebssystemen:
 
 ```
 Prozess P1:              Prozess P2:

@@ -16,6 +16,7 @@ Diese Kombination aus technischer Leistungsfähigkeit und gemeinschaftlicher Ent
 Die Frage, in welcher Programmiersprache Betriebssystem-Kerne erstellt werden, kann recht schnell beantwortet werden: Fast immer C, mit etwas Assembler.
 
 Es gibt experimentelle Betriebssysteme, die beispielsweise Java versuchen in den Kernel zu integrieren, allerdings ist die praktische Tauglichkeit hier fraglich. Interessanter sind Ansätze, welche die vergleichsweise neue Programmiersprache Rust verwenden, die recht gut mit C-Modulen kompatibel ist. Linus Torvalds hat angekündigt, Rust-Code im Linux-Kernel zu akzeptieren.
+
 Es steht zu vermuten, dass Rust langfristig die Sprache C als Hauptsprache für die Systementwicklung ablösen wird.
 :::
 

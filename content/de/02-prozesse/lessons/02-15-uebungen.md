@@ -13,7 +13,7 @@ Aufgaben zum Thema Prozesse:
 5. Was versteht man unter „Pseudo-Parallelität“ bei Prozessen?
 6. Beschreiben Sie das typische Prozesslayout im Hauptspeicher.
 7. Erklären Sie die Funktionsweise des `fork()`-Systemaufrufs in Unix/Linux.
-8. Was ist der Zweck des `exec()`-Systemaufrufs und warum genügt nicht nur fork() zur Prozesserstellung?
+8. Was ist der Zweck des `exec()`-Systemaufrufs und warum genügt nicht nur `fork()` zur Prozesserstellung?
 9. Welche Vorteile bieten Threads gegenüber Prozessen?
 10. Erläutern Sie den Unterschied zwischen Kernel-Level-Threads und User-Level-Threads.
 11. Vergleichen Sie die Prozesserzeugung in Unix/Linux mit der in Windows.
@@ -21,7 +21,7 @@ Aufgaben zum Thema Prozesse:
 13. Beschreiben Sie die Funktionsweise des Round-Robin-Scheduling-Algorithmus und diskutieren Sie seine Vor- und Nachteile.
 14. Wie funktioniert das prioritätsbasierte Scheduling in Windows? Erläutern Sie die verschiedenen Prioritätsklassen.
 15. Erklären Sie das Konzept des Gang-Schedulings bei Multiprozessor-Systemen.
-16. Implementieren Sie in Java ein Programm, das mehrere Threads erstellt und deren Ausführung koordiniert. Verwenden Sie dabei die Methoden `sleep()`, `interrupt()` und join().
+16. Implementieren Sie in Java ein Programm, das mehrere Threads erstellt und deren Ausführung koordiniert. Verwenden Sie dabei die Methoden `sleep()`, `interrupt()` und `join()`.
 17. Erläutern Sie die Funktionsweise des Completely Fair Scheduler (CFS) in Linux. Wie wird dabei Fairness zwischen den Prozessen gewährleistet?
 18. Vergleichen Sie die verschiedenen Scheduling-Algorithmen (FCFS, SJF, SRTF, Round-Robin, Prioritätsbasiert) hinsichtlich ihrer Eignung für unterschiedliche Anwendungsszenarien (Batch-Verarbeitung, interaktive Systeme, Echtzeitsysteme).
 19. Entwerfen Sie ein Scheduling-Verfahren für ein Multiprozessor-System, das sowohl eine gute Lastverteilung als auch eine effiziente Nutzung von Cache-Inhalten gewährleistet.

@@ -14,7 +14,7 @@ Diese Art von Angriff ist besonders tückisch, da sie ohne Pufferüberlauf ausko
 
 Hängende Zeiger entstehen, wenn ein Pointer auf einen Speicherbereich verweist, der bereits freigegeben wurde. Wenn dieser Speicherbereich später neu allokiert und mit Daten gefüllt wird, kann der hängende Zeiger verwendet werden, um auf diese neuen Daten zuzugreifen oder sie zu manipulieren.
 
-Diese Art von Schwachstelle kann zu subtilen und schwer zu findenden Fehlern führen, die von Angreifern ausgenutzt werden können. Sorgfältiges Speichermanagement und die Verwendung von Techniken wie „Null-Setzen" von Zeigern nach der Freigabe können helfen, solche Probleme zu vermeiden.
+Diese Art von Schwachstelle kann zu subtilen und schwer zu findenden Fehlern führen, die von Angreifern ausgenutzt werden können. Sorgfältiges Speichermanagement und die Verwendung von Techniken wie „Null-Setzen“ von Zeigern nach der Freigabe können helfen, solche Probleme zu vermeiden.
 
 ### Angriffe durch Kommando-Injektion
 

@@ -6,10 +6,10 @@ order: 7
 ---
 Semaphore sind ein Konzept zur Prozesssynchronisation, das 1965 von Edsger W. Dijkstra eingeführt wurde. Ein Semaphor ist ein Sperrmechanismus, der Prozesse unter bestimmten Bedingungen blockiert oder wieder freigibt. Die Grundstruktur eines Semaphors besteht aus einer Integer-Zählvariable $S \geq 0$, einer Warteschlange für Prozesse und zwei atomaren Zugriffsfunktionen:
 
-- P(S) („Passieren"): Versucht, die Erlaubnis zum Passieren zu erhalten. Bei S == 0 wird der Prozess in die Warteschlange eingereiht, ansonsten wird S dekrementiert und der Prozess kann eintreten.
-- V(S) („Verlassen"): Signalisiert das Verlassen des kritischen Abschnitts, inkrementiert S und weckt ggf. einen wartenden Prozess auf.
+- P(S) („Passieren“): Versucht, die Erlaubnis zum Passieren zu erhalten. Bei S == 0 wird der Prozess in die Warteschlange eingereiht, ansonsten wird S dekrementiert und der Prozess kann eintreten.
+- V(S) („Verlassen“): Signalisiert das Verlassen des kritischen Abschnitts, inkrementiert S und weckt ggf. einen wartenden Prozess auf.
 
-Die Implementierung von Semaphoren erfolgt typischerweise durch das Betriebssystem, wobei die Nicht-Unterbrechbarkeit der Operationen durch Hardwareunterstützung (z. B. durch den „TestAndSet"-Befehl) gewährleistet wird.
+Die Implementierung von Semaphoren erfolgt typischerweise durch das Betriebssystem, wobei die Nicht-Unterbrechbarkeit der Operationen durch Hardwareunterstützung (z. B. durch den „TestAndSet“-Befehl) gewährleistet wird.
 
 ### Allgemeine Semaphore
 
@@ -27,7 +27,7 @@ V(S): S++;
       }
 ```
 
-Allgemeine Semaphore eignen sich besonders gut für die Verwaltung von Pufferspeichern und das Einhalten von Reihenfolgebedingungen, wie beim „Erzeuger-Verbraucher"-Problem.
+Allgemeine Semaphore eignen sich besonders gut für die Verwaltung von Pufferspeichern und das Einhalten von Reihenfolgebedingungen, wie beim „Erzeuger-Verbraucher“-Problem.
 
 ### Binäre Semaphore (Mutex)
 
