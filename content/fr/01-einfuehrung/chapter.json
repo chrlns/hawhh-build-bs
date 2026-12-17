@@ -1,0 +1,8 @@
+{
+  "id": "01-einfuehrung",
+  "title": "Introduction",
+  "number": 1,
+  "description": "Fondements, histoire, concepts, structures et bases de Linux.",
+  "source": "materials/Skript/Betriebssysteme/01_einfuehrung.tex",
+  "machine_translated": true
+}

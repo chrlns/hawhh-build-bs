@@ -1,0 +1,36 @@
+{
+  "lesson": "01-12-linux-grundlagen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Qui a développé Linux et en quelle année le développement a-t-il commencé, selon la leçon ?",
+      "options": [
+        "Le Prof. Tanenbaum, 1987",
+        "Linus Torvalds, 1985",
+        "Linus Torvalds, 1991",
+        "Le Prof. Tanenbaum, 1991"
+      ],
+      "correct": 2,
+      "explanation": "Selon la leçon, l'histoire de Linux commence en 1991 avec un jeune étudiant finlandais nommé Linus Torvalds."
+    },
+    {
+      "type": "single-choice",
+      "question": "Pour quel processeur Linux était-il d'abord spécifiquement conçu ?",
+      "options": [
+        "Intel 8086/8088",
+        "Intel 80386",
+        "Intel Pentium",
+        "ARM"
+      ],
+      "correct": 1,
+      "explanation": "Linux était d'abord spécifiquement conçu pour le processeur Intel 80386."
+    },
+    {
+      "type": "text-input",
+      "question": "Dans quel newsgroup, selon la leçon, l'annonce et les premières discussions sur Linux ont-elles eu lieu ?",
+      "answer": "comp.os.minix",
+      "explanation": "L'annonce et les premières discussions sur Linux eurent lieu dans le newsgroup comp.os.minix."
+    }
+  ]
+}

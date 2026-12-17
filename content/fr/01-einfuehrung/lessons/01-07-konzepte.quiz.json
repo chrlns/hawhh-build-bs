@@ -1,0 +1,42 @@
+{
+  "lesson": "01-07-konzepte",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quel composant forme, selon la leçon, la pièce maîtresse du système d'exploitation et opère en mode noyau privilégié ?",
+      "options": [
+        "La shell",
+        "Le noyau",
+        "Le pilote",
+        "L'ordonnanceur"
+      ],
+      "correct": 1,
+      "explanation": "Le noyau forme la pièce maîtresse du système d'exploitation et opère en mode noyau privilégié avec un accès direct au matériel."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quels niveaux de protection les systèmes d'exploitation modernes utilisent-ils en pratique sur les CPU x86 ?",
+      "options": [
+        "Les quatre anneaux, de Ring 0 à Ring 3",
+        "Uniquement Ring 0 et Ring 1",
+        "Uniquement Ring 0 (pour le noyau) et Ring 3 (pour les programmes d'application)",
+        "Uniquement Ring 3 (pour le noyau) et Ring 0 (pour les programmes d'application)"
+      ],
+      "correct": 2,
+      "explanation": "Dans la pratique, tous les systèmes d'exploitation modernes n'utilisent que Ring 0 (pour le noyau) et Ring 3 (pour les programmes d'application)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quelle est, selon la leçon, la tâche de la shell ?",
+      "options": [
+        "La gestion directe de la mémoire vive",
+        "L'exécution de programmes d'application en mode noyau",
+        "Le chiffrement des données utilisateur",
+        "Elle reçoit les commandes de l'utilisateur, les interprète et démarre ou arrête des processus"
+      ],
+      "correct": 3,
+      "explanation": "La shell reçoit les commandes de l'utilisateur, les interprète et démarre ou arrête des processus en conséquence."
+    }
+  ]
+}

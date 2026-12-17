@@ -1,0 +1,42 @@
+{
+  "lesson": "01-14-linux-kernel-development-community",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quel système de gestion de versions est né initialement pour le développement du noyau Linux ?",
+      "options": [
+        "Subversion",
+        "Git",
+        "Mercurial",
+        "CVS"
+      ],
+      "correct": 1,
+      "explanation": "Le système de gestion de versions Git est lui aussi né initialement pour le développement du noyau Linux."
+    },
+    {
+      "type": "single-choice",
+      "question": "Par quel médium la communication de la communauté Linux se fait-elle principalement, selon la leçon ?",
+      "options": [
+        "Par le système de commentaires sur kernel.org",
+        "Par le canal de chat #linux-kernel",
+        "Par le système de suivi de tickets (issue tracker) sur GitHub",
+        "Par la Linux Kernel Mailing List (lkml)"
+      ],
+      "correct": 3,
+      "explanation": "La communication de la communauté se fait principalement via la Linux Kernel Mailing List (lkml)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Dans quel langage de programmation les noyaux de systèmes d'exploitation sont-ils, selon la leçon, presque toujours créés, avec un peu d'assembleur ?",
+      "options": [
+        "Rust",
+        "Java",
+        "C",
+        "Python"
+      ],
+      "correct": 2,
+      "explanation": "La leçon répond à la question : presque toujours en C, avec un peu d'assembleur."
+    }
+  ]
+}

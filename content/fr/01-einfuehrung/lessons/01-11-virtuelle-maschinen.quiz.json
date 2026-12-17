@@ -1,0 +1,42 @@
+{
+  "lesson": "01-11-virtuelle-maschinen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Que gère, selon la leçon, l'attribution des ressources entre les différentes machines virtuelles ?",
+      "options": [
+        "La shell",
+        "Le noyau",
+        "Un hyperviseur (Virtual Machine Monitor)",
+        "Le BIOS/le micrologiciel"
+      ],
+      "correct": 2,
+      "explanation": "Un hyperviseur (ou Virtual Machine Monitor) gère l'attribution des ressources entre les différentes machines virtuelles."
+    },
+    {
+      "type": "single-choice",
+      "question": "Lesquelles des options suivantes sont citées dans la leçon comme exemples de noyaux hybrides ?",
+      "options": [
+        "MINIX et GNU Hurd",
+        "Windows NT et macOS (Darwin)",
+        "Les premières versions d'Unix et OS/360",
+        "CTSS et MULTICS"
+      ],
+      "correct": 1,
+      "explanation": "Windows NT et macOS (Darwin) sont, selon la leçon, d'autres exemples de noyaux hybrides."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quel noyau a repris, malgré une conception initialement monolithique, quelques propriétés d'un système modulaire grâce à l'introduction de modules noyau chargeables ?",
+      "options": [
+        "Le noyau Windows NT",
+        "Le noyau MINIX",
+        "OS/360",
+        "Le noyau Linux"
+      ],
+      "correct": 3,
+      "explanation": "Le noyau Linux était conçu à l'origine de manière monolithique, mais a repris avec des modules noyau chargeables quelques propriétés d'un système modulaire."
+    }
+  ]
+}

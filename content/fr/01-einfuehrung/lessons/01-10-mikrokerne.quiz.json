@@ -1,0 +1,42 @@
+{
+  "lesson": "01-10-mikrokerne",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Que contient le noyau, dans l'approche micro-noyau selon la leçon ?",
+      "options": [
+        "Tous les services du système d'exploitation comme un grand programme",
+        "Uniquement les fonctions minimales nécessaires",
+        "Uniquement les pilotes de périphériques et les protocoles réseau",
+        "L'interface graphique et la shell"
+      ],
+      "correct": 1,
+      "explanation": "Dans la structure micro-noyau, le noyau ne contient que les fonctions minimales nécessaires, tandis que la majeure partie des services du système d'exploitation est externalisée dans le mode utilisateur."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quels services s'exécutent, dans les systèmes à micro-noyau, comme des processus séparés en mode utilisateur ?",
+      "options": [
+        "La gestion des processus et la gestion de mémoire de base",
+        "Les ordonnanceurs et la gestion des modules noyau",
+        "Les systèmes de fichiers, les pilotes de périphériques et les protocoles réseau",
+        "Les appels système et les interruptions matérielles"
+      ],
+      "correct": 2,
+      "explanation": "D'autres services comme les systèmes de fichiers, les pilotes de périphériques et les protocoles réseau s'exécutent comme des processus séparés en mode utilisateur."
+    },
+    {
+      "type": "single-choice",
+      "question": "Lesquelles des options suivantes sont des exemples connus de systèmes à micro-noyau ?",
+      "options": [
+        "CTSS et MULTICS",
+        "OS/360 et CP/M",
+        "Windows NT et macOS (Darwin)",
+        "MINIX et GNU Hurd"
+      ],
+      "correct": 3,
+      "explanation": "Des exemples connus de systèmes à micro-noyau sont MINIX et GNU Hurd."
+    }
+  ]
+}

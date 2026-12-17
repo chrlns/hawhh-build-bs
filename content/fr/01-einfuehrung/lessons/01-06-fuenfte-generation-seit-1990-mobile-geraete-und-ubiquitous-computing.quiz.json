@@ -1,0 +1,42 @@
+{
+  "lesson": "01-06-fuenfte-generation-seit-1990-mobile-geraete-und-ubiquitous-computing",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quel système d'exploitation mobile repose, selon la leçon, sur Linux ?",
+      "options": [
+        "iOS",
+        "Windows",
+        "Android",
+        "macOS"
+      ],
+      "correct": 2,
+      "explanation": "La leçon cite des systèmes d'exploitation mobiles comme Android (sur la base de Linux) et iOS (probablement sur la base d'une variante d'Unix)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Le concept de l'ubiquitous computing signifie environ :",
+      "options": [
+        "Un traitement de l'information sécurisé dans des clusters",
+        "Un traitement de l'information omniprésent",
+        "Un traitement de l'information réparti dans des grands ordinateurs",
+        "Un traitement de l'information en temps réel dans des véhicules"
+      ],
+      "correct": 1,
+      "explanation": "La leçon traduit l'ubiquitous computing environ par « traitement de l'information omniprésent » et le relie aux systèmes embarqués et aux appareils IoT."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quelles exigences les systèmes embarqués et les appareils IoT doivent-ils souvent remplir, selon la leçon ?",
+      "options": [
+        "Beaucoup de mémoire vive et des interfaces graphiques",
+        "Une large bande passante réseau et des services cloud",
+        "Le multi-utilisateurs et les lecteurs réseau",
+        "Des capacités temps réel et une consommation minimale de ressources"
+      ],
+      "correct": 3,
+      "explanation": "Selon la leçon, les systèmes embarqués et les appareils IoT exigent souvent des capacités temps réel et une consommation minimale de ressources."
+    }
+  ]
+}

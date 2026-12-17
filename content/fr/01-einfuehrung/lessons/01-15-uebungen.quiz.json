@@ -1,0 +1,57 @@
+{
+  "lesson": "01-15-uebungen",
+  "generated": true,
+  "items": [
+    {
+      "type": "text-input",
+      "question": "Qui a développé Linux ?",
+      "answer": "Linus Torvalds",
+      "explanation": "Linux a été développé par l'étudiant finlandais Linus Torvalds (tâche 3 de la page d'exercices, attesté dans la leçon « Bases de Linux »)."
+    },
+    {
+      "type": "text-input",
+      "question": "En quelle année Linux est-il né ?",
+      "pattern": "^1991$",
+      "explanation": "L'histoire de Linux commence en 1991 (tâches 2/3 de la page d'exercices, attesté dans la leçon « Bases de Linux »)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qu'est-ce qu'un processus, essentiellement, selon la leçon ?",
+      "options": [
+        "Un emplacement de stockage durable pour des programmes sur le disque",
+        "Une composante matérielle du CPU qui exécute des commandes",
+        "Un programme exécutable chargé dans la mémoire",
+        "Une connexion réseau entre deux applications"
+      ],
+      "correct": 2,
+      "explanation": "Un processus est essentiellement un programme exécutable chargé dans la mémoire (pour la tâche 5 : différence programme/processus)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Que forment les appels système (Syscalls), selon la leçon ?",
+      "options": [
+        "Un système de fichiers standardisé pour tous les systèmes d'exploitation",
+        "Une frontière de sécurité critique entre le mode utilisateur et le mode noyau",
+        "Un protocole de communication entre différents ordinateurs",
+        "Une composante d'ordonnanceur du noyau"
+      ],
+      "correct": 1,
+      "explanation": "Les appels système permettent un accès contrôlé aux ressources système et forment une frontière de sécurité critique entre le mode utilisateur et le mode noyau (pour la tâche 6)."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Lesquelles des options suivantes sont, selon la leçon, des composants principaux d'un système d'exploitation moderne (tâche 7) ?",
+      "options": [
+        "Le noyau",
+        "La shell",
+        "L'hyperviseur",
+        "Le BIOS"
+      ],
+      "correct": [
+        0,
+        1
+      ],
+      "explanation": "Les composants principaux comprennent le noyau, la shell, les pilotes et différents ordonnanceurs ou gestionnaires ; l'hyperviseur et le BIOS ne sont pas des composants de système d'exploitation."
+    }
+  ]
+}
