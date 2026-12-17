@@ -1,0 +1,57 @@
+{
+  "lesson": "01-15-uebungen",
+  "generated": true,
+  "items": [
+    {
+      "type": "text-input",
+      "question": "Who developed Linux?",
+      "answer": "Linus Torvalds",
+      "explanation": "Linux was developed by the Finnish student Linus Torvalds (task 3 of the exercise page, covered in the lesson \"Linux Fundamentals\")."
+    },
+    {
+      "type": "text-input",
+      "question": "In which year did Linux emerge?",
+      "pattern": "^1991$",
+      "explanation": "The history of Linux begins in 1991 (task 2/3 of the exercise page, covered in the lesson \"Linux Fundamentals\")."
+    },
+    {
+      "type": "single-choice",
+      "question": "What is a process essentially, according to the lesson?",
+      "options": [
+        "A permanent storage location for programs on the hard disk",
+        "A hardware component of the CPU that executes instructions",
+        "An executable program loaded into memory",
+        "A network connection between two applications"
+      ],
+      "correct": 2,
+      "explanation": "A process is essentially an executable program loaded into memory (regarding task 5: difference program/process)."
+    },
+    {
+      "type": "single-choice",
+      "question": "What do system calls (syscalls) form, according to the lesson?",
+      "options": [
+        "A standardized file system for all operating systems",
+        "A critical security boundary between user mode and kernel mode",
+        "A communication protocol between different computers",
+        "A scheduler component of the kernel"
+      ],
+      "correct": 1,
+      "explanation": "System calls enable controlled access to system resources and form a critical security boundary between user mode and kernel mode (regarding task 6)."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which of the following are, according to the lesson, main components of a modern operating system (regarding task 7)?",
+      "options": [
+        "Kernel",
+        "Shell",
+        "Hypervisor",
+        "BIOS"
+      ],
+      "correct": [
+        0,
+        1
+      ],
+      "explanation": "The main components include the kernel, the shell, drivers, and various schedulers or managers; hypervisor and BIOS are not operating system components."
+    }
+  ]
+}

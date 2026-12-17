@@ -1,0 +1,42 @@
+{
+  "lesson": "03-03-zeitkritische-ablaeufe-race-conditions",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "According to the lesson, when does a race condition occur?",
+      "options": [
+        "When a process receives more CPU time than other processes",
+        "When the result of an operation depends on the temporal sequence or the timing of other, uncontrollable events",
+        "When two processes wait simultaneously for different resources",
+        "When the operating system kernel executes multiple threads on one core"
+      ],
+      "correct": 1,
+      "explanation": "A race condition occurs when the result of an operation depends on the temporal sequence or the timing of other, uncontrollable events."
+    },
+    {
+      "type": "single-choice",
+      "question": "What is the result in the example with the bank account from which Alice and Bob each withdraw 50 euros?",
+      "options": [
+        "The balance is 0 euros, because the account is overdrawn.",
+        "The balance is 100 euros, because both withdrawals are rejected.",
+        "The balance is 50 euros, even though a total of 100 euros was withdrawn.",
+        "The balance is 150 euros, because both updates are added."
+      ],
+      "correct": 2,
+      "explanation": "Due to the race condition, the balance is 50 euros at the end, even though a total of 100 euros was withdrawn – the results are inconsistent."
+    },
+    {
+      "type": "single-choice",
+      "question": "What measures does the lesson name for avoiding race conditions?",
+      "options": [
+        "Synchronization mechanisms such as mutex locks, semaphores, or atomic operations",
+        "Switching off multithreading during critical sections",
+        "Doubling the size of shared variables",
+        "Periodically saving all variables to the hard disk"
+      ],
+      "correct": 0,
+      "explanation": "To avoid race conditions, synchronization mechanisms such as mutex locks, semaphores, or atomic operations must be used so that critical sections are executed in a controlled manner."
+    }
+  ]
+}

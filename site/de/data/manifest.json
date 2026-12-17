@@ -1,0 +1,706 @@
+{
+  "module": {
+    "id": "betriebssysteme",
+    "title": {
+      "de": "Betriebssysteme",
+      "en": "Operating Systems"
+    },
+    "semester": "WiSe 2026/27"
+  },
+  "default_language": "de",
+  "language": "de",
+  "chapters": [
+    {
+      "id": "01-einfuehrung",
+      "title": "Einführung",
+      "number": 1,
+      "source": "materials/Skript/Betriebssysteme/01_einfuehrung.tex",
+      "lessons": [
+        {
+          "id": "01-01-was-ist-ein-betriebssystem",
+          "title": "Was ist ein Betriebssystem?",
+          "order": 1,
+          "has_quiz": true
+        },
+        {
+          "id": "01-02-betriebssystem-als-schnittstelle-zur-hardware",
+          "title": "Betriebssystem als Schnittstelle zur Hardware",
+          "order": 2,
+          "has_quiz": true
+        },
+        {
+          "id": "01-03-ressourcenverwaltung",
+          "title": "Ressourcenverwaltung",
+          "order": 3,
+          "has_quiz": true
+        },
+        {
+          "id": "01-04-geschichte",
+          "title": "Geschichte der Betriebssysteme",
+          "order": 4,
+          "has_quiz": true
+        },
+        {
+          "id": "01-05-dritte-generation-1965-1980-ics-und-mehrprogrammbetrieb",
+          "title": "Dritte Generation (1965-1980): ICs und Mehrprogrammbetrieb",
+          "order": 5,
+          "has_quiz": true
+        },
+        {
+          "id": "01-06-fuenfte-generation-seit-1990-mobile-geraete-und-ubiquitous-computing",
+          "title": "Fünfte Generation (seit 1990): Mobile Geräte und Ubiquitous Computing",
+          "order": 6,
+          "has_quiz": true
+        },
+        {
+          "id": "01-07-konzepte",
+          "title": "Betriebssystem-Konzepte",
+          "order": 7,
+          "has_quiz": true
+        },
+        {
+          "id": "01-08-prozesse-und-prozessmanagement",
+          "title": "Prozesse und Prozessmanagement",
+          "order": 8,
+          "has_quiz": true
+        },
+        {
+          "id": "01-09-strukturen",
+          "title": "Betriebssystem-Strukturen",
+          "order": 9,
+          "has_quiz": true
+        },
+        {
+          "id": "01-10-mikrokerne",
+          "title": "Mikrokerne",
+          "order": 10,
+          "has_quiz": true
+        },
+        {
+          "id": "01-11-virtuelle-maschinen",
+          "title": "Virtuelle Maschinen",
+          "order": 11,
+          "has_quiz": true
+        },
+        {
+          "id": "01-12-linux-grundlagen",
+          "title": "Linux-Grundlagen",
+          "order": 12,
+          "has_quiz": true
+        },
+        {
+          "id": "01-13-ueberblick-ueber-das-linux-system",
+          "title": "Überblick über das Linux-System",
+          "order": 13,
+          "has_quiz": true
+        },
+        {
+          "id": "01-14-linux-kernel-development-community",
+          "title": "Linux Kernel Development Community",
+          "order": 14,
+          "has_quiz": true
+        },
+        {
+          "id": "01-15-uebungen",
+          "title": "Übungen und Aufgaben",
+          "order": 15,
+          "has_quiz": true
+        },
+        {
+          "id": "01-16-quiz",
+          "title": "Wissens-Quiz",
+          "order": 16,
+          "has_quiz": true
+        }
+      ]
+    },
+    {
+      "id": "02-prozesse",
+      "title": "Prozesse",
+      "number": 2,
+      "source": "materials/Skript/Betriebssysteme/02_prozesse.tex",
+      "lessons": [
+        {
+          "id": "02-01-prozessmodell",
+          "title": "Prozessmodell",
+          "order": 1,
+          "has_quiz": true
+        },
+        {
+          "id": "02-02-typisches-prozesslayout-im-hauptspeicher",
+          "title": "Typisches Prozesslayout im Hauptspeicher",
+          "order": 2,
+          "has_quiz": true
+        },
+        {
+          "id": "02-03-prozessverwaltung",
+          "title": "Prozesszustände und -verwaltung",
+          "order": 3,
+          "has_quiz": true
+        },
+        {
+          "id": "02-04-prozesshierarchien",
+          "title": "Prozesshierarchien",
+          "order": 4,
+          "has_quiz": true
+        },
+        {
+          "id": "02-05-threads",
+          "title": "Threads",
+          "order": 5,
+          "has_quiz": true
+        },
+        {
+          "id": "02-06-threadverwaltung-und-scheduling",
+          "title": "Threadverwaltung und -scheduling",
+          "order": 6,
+          "has_quiz": false
+        },
+        {
+          "id": "02-07-implementierung",
+          "title": "Implementierung von Prozessen und Threads",
+          "order": 7,
+          "has_quiz": true
+        },
+        {
+          "id": "02-08-prozess-scheduling",
+          "title": "Prozess-Scheduling",
+          "order": 8,
+          "has_quiz": true
+        },
+        {
+          "id": "02-09-shortest-remaining-time-next",
+          "title": "Shortest Remaining Time Next",
+          "order": 9,
+          "has_quiz": true
+        },
+        {
+          "id": "02-10-multiprozessor-scheduling",
+          "title": "Multiprozessor-Scheduling",
+          "order": 10,
+          "has_quiz": false
+        },
+        {
+          "id": "02-11-gang-scheduling",
+          "title": "Gang-Scheduling",
+          "order": 11,
+          "has_quiz": true
+        },
+        {
+          "id": "02-12-cfs",
+          "title": "Completely Fair Scheduler (CFS)",
+          "order": 12,
+          "has_quiz": true
+        },
+        {
+          "id": "02-13-prioritaeten-und-gruppen-im-cfs",
+          "title": "Prioritäten und Gruppen im CFS",
+          "order": 13,
+          "has_quiz": true
+        },
+        {
+          "id": "02-14-echtzeit-scheduling",
+          "title": "Echtzeit-Scheduling",
+          "order": 14,
+          "has_quiz": false
+        },
+        {
+          "id": "02-15-uebungen",
+          "title": "Übungen und Aufgaben",
+          "order": 15,
+          "has_quiz": true
+        },
+        {
+          "id": "02-16-quiz",
+          "title": "Wissens-Quiz",
+          "order": 16,
+          "has_quiz": true
+        }
+      ]
+    },
+    {
+      "id": "03-synchronisation",
+      "title": "Synchronisation und Deadlocks",
+      "number": 3,
+      "source": "materials/Skript/Betriebssysteme/03_synchronisation.tex",
+      "lessons": [
+        {
+          "id": "03-01-grundlagen",
+          "title": "Einführung und Grundlagen",
+          "order": 1,
+          "has_quiz": true
+        },
+        {
+          "id": "03-02-das-philosophenproblem",
+          "title": "Das Philosophenproblem",
+          "order": 2,
+          "has_quiz": false
+        },
+        {
+          "id": "03-03-zeitkritische-ablaeufe-race-conditions",
+          "title": "Zeitkritische Abläufe (Race Conditions)",
+          "order": 3,
+          "has_quiz": true
+        },
+        {
+          "id": "03-04-aktives-warten",
+          "title": "Aktives Warten",
+          "order": 4,
+          "has_quiz": true
+        },
+        {
+          "id": "03-05-softwareloesungen-fuer-aktives-warten",
+          "title": "Softwarelösungen für aktives Warten",
+          "order": 5,
+          "has_quiz": true
+        },
+        {
+          "id": "03-06-hardwareunterstuetzung-test-and-set-befehl",
+          "title": "Hardwareunterstützung: Test-and-Set-Befehl",
+          "order": 6,
+          "has_quiz": true
+        },
+        {
+          "id": "03-07-semaphore",
+          "title": "Semaphore",
+          "order": 7,
+          "has_quiz": true
+        },
+        {
+          "id": "03-08-verwaltung-von-pufferspeichern",
+          "title": "Verwaltung von Pufferspeichern",
+          "order": 8,
+          "has_quiz": true
+        },
+        {
+          "id": "03-09-barrieren",
+          "title": "Barrieren",
+          "order": 9,
+          "has_quiz": true
+        },
+        {
+          "id": "03-10-monitore",
+          "title": "Monitore",
+          "order": 10,
+          "has_quiz": true
+        },
+        {
+          "id": "03-11-beispiel-erzeuger-verbraucher-problem-mit-monitoren",
+          "title": "Beispiel: Erzeuger-Verbraucher-Problem mit Monitoren",
+          "order": 11,
+          "has_quiz": true
+        },
+        {
+          "id": "03-12-message-passing",
+          "title": "Message Passing",
+          "order": 12,
+          "has_quiz": true
+        },
+        {
+          "id": "03-13-posix-synchronisation",
+          "title": "POSIX-Synchronisationsmechanismen",
+          "order": 13,
+          "has_quiz": true
+        },
+        {
+          "id": "03-14-pipes",
+          "title": "Pipes",
+          "order": 14,
+          "has_quiz": true
+        },
+        {
+          "id": "03-15-shared-memory",
+          "title": "Shared Memory",
+          "order": 15,
+          "has_quiz": true
+        },
+        {
+          "id": "03-16-windows-synchronisation",
+          "title": "Windows-Synchronisationsmechanismen",
+          "order": 16,
+          "has_quiz": true
+        },
+        {
+          "id": "03-17-deadlocks",
+          "title": "Deadlocks",
+          "order": 17,
+          "has_quiz": true
+        },
+        {
+          "id": "03-18-strategien-gegen-deadlocks",
+          "title": "Strategien gegen Deadlocks",
+          "order": 18,
+          "has_quiz": true
+        },
+        {
+          "id": "03-19-uebungen",
+          "title": "Übungen und Aufgaben",
+          "order": 19,
+          "has_quiz": true
+        },
+        {
+          "id": "03-20-quiz",
+          "title": "Wissens-Quiz",
+          "order": 20,
+          "has_quiz": true
+        }
+      ]
+    },
+    {
+      "id": "04-speicherverwaltung",
+      "title": "Speicherverwaltung",
+      "number": 4,
+      "source": "materials/Skript/Betriebssysteme/04_speicherverwaltung.tex",
+      "lessons": [
+        {
+          "id": "04-01-grundlagen",
+          "title": "Grundlagen",
+          "order": 1,
+          "has_quiz": true
+        },
+        {
+          "id": "04-02-adressberechnung",
+          "title": "Adressberechnung",
+          "order": 2,
+          "has_quiz": false
+        },
+        {
+          "id": "04-03-virtueller-speicher",
+          "title": "Virtueller Speicher",
+          "order": 3,
+          "has_quiz": false
+        },
+        {
+          "id": "04-04-seitentabellen-und-ihre-implementierung",
+          "title": "Seitentabellen und ihre Implementierung",
+          "order": 4,
+          "has_quiz": true
+        },
+        {
+          "id": "04-05-translation-lookaside-buffer-tlb",
+          "title": "Translation Lookaside Buffer (TLB)",
+          "order": 5,
+          "has_quiz": true
+        },
+        {
+          "id": "04-06-implementierung-in-unix-und-windows",
+          "title": "Implementierung in Unix und Windows",
+          "order": 6,
+          "has_quiz": true
+        },
+        {
+          "id": "04-07-uebungen",
+          "title": "Übungen und Aufgaben",
+          "order": 7,
+          "has_quiz": true
+        },
+        {
+          "id": "04-08-quiz",
+          "title": "Wissens-Quiz",
+          "order": 8,
+          "has_quiz": true
+        }
+      ]
+    },
+    {
+      "id": "05-dateisysteme",
+      "title": "Dateisysteme",
+      "number": 5,
+      "source": "materials/Skript/Betriebssysteme/05_dateisysteme.tex",
+      "lessons": [
+        {
+          "id": "05-01-grundlagen",
+          "title": "Grundlagen",
+          "order": 1,
+          "has_quiz": true
+        },
+        {
+          "id": "05-02-dateioperationen-und-verzeichnisoperationen",
+          "title": "Dateioperationen und Verzeichnisoperationen",
+          "order": 2,
+          "has_quiz": true
+        },
+        {
+          "id": "05-03-datentraeger-und-blockkonzept",
+          "title": "Datenträger und Blockkonzept",
+          "order": 3,
+          "has_quiz": true
+        },
+        {
+          "id": "05-04-implementierung",
+          "title": "Implementierung von Dateisystemen",
+          "order": 4,
+          "has_quiz": true
+        },
+        {
+          "id": "05-05-master-boot-record-und-partitionen",
+          "title": "Master Boot Record und Partitionen",
+          "order": 5,
+          "has_quiz": true
+        },
+        {
+          "id": "05-06-geteilte-dateien",
+          "title": "Gemeinsam genutzte Dateien",
+          "order": 6,
+          "has_quiz": true
+        },
+        {
+          "id": "05-07-virtuelle-dateisysteme",
+          "title": "Virtuelle Dateisysteme",
+          "order": 7,
+          "has_quiz": true
+        },
+        {
+          "id": "05-08-dateisystem-beispiele",
+          "title": "Beispiele für Dateisysteme",
+          "order": 8,
+          "has_quiz": false
+        },
+        {
+          "id": "05-09-zuverlaessigkeit",
+          "title": "Zuverlässigkeit von Dateisystemen",
+          "order": 9,
+          "has_quiz": true
+        },
+        {
+          "id": "05-10-fsck-funktionsweise-und-algorithmen",
+          "title": "fsck - Funktionsweise und Algorithmen",
+          "order": 10,
+          "has_quiz": true
+        },
+        {
+          "id": "05-11-uebungen",
+          "title": "Übungen und Aufgaben",
+          "order": 11,
+          "has_quiz": true
+        },
+        {
+          "id": "05-12-quiz",
+          "title": "Wissens-Quiz",
+          "order": 12,
+          "has_quiz": true
+        }
+      ]
+    },
+    {
+      "id": "06-eingabeausgabe",
+      "title": "Input/Output",
+      "number": 6,
+      "source": "materials/Skript/Betriebssysteme/06_eingabeausgabe.tex",
+      "lessons": [
+        {
+          "id": "06-01-io-hardware",
+          "title": "Grundlagen der I/O-Hardware",
+          "order": 1,
+          "has_quiz": true
+        },
+        {
+          "id": "06-02-block-devices-und-character-devices",
+          "title": "Block Devices und Character Devices",
+          "order": 2,
+          "has_quiz": true
+        },
+        {
+          "id": "06-03-zugriffstechniken",
+          "title": "Zugriffstechniken",
+          "order": 3,
+          "has_quiz": true
+        },
+        {
+          "id": "06-04-io-software",
+          "title": "Grundlagen der I/O-Software",
+          "order": 4,
+          "has_quiz": true
+        },
+        {
+          "id": "06-05-hardware-komponenten",
+          "title": "Bemerkungen zu einzelnen Hardware-Komponenten",
+          "order": 5,
+          "has_quiz": true
+        },
+        {
+          "id": "06-06-ausgabegeraete",
+          "title": "Ausgabegeräte",
+          "order": 6,
+          "has_quiz": true
+        },
+        {
+          "id": "06-07-io-scheduling",
+          "title": "I/O-Scheduling und Optimierung",
+          "order": 7,
+          "has_quiz": true
+        },
+        {
+          "id": "06-08-weitere-herausforderungen",
+          "title": "Weitere Herausforderungen",
+          "order": 8,
+          "has_quiz": false
+        },
+        {
+          "id": "06-09-uebungen",
+          "title": "Übungen und Aufgaben",
+          "order": 9,
+          "has_quiz": true
+        },
+        {
+          "id": "06-10-quiz",
+          "title": "Wissens-Quiz",
+          "order": 10,
+          "has_quiz": true
+        }
+      ]
+    },
+    {
+      "id": "07-sicherheitsaspekte",
+      "title": "Sicherheitsaspekte",
+      "number": 7,
+      "source": "materials/Skript/Betriebssysteme/07_sicherheitsaspekte.tex",
+      "lessons": [
+        {
+          "id": "07-01-bedrohungen-grundlagen",
+          "title": "Bedrohungen und Grundlagen der Betriebssystemsicherheit",
+          "order": 1,
+          "has_quiz": true
+        },
+        {
+          "id": "07-02-angreifertypen-und-ihre-motive",
+          "title": "Angreifertypen und ihre Motive",
+          "order": 2,
+          "has_quiz": true
+        },
+        {
+          "id": "07-03-zugriffskontrolle",
+          "title": "Zugriffskontrolle und Ressourcenverwaltung",
+          "order": 3,
+          "has_quiz": false
+        },
+        {
+          "id": "07-04-capabilities",
+          "title": "Capabilities",
+          "order": 4,
+          "has_quiz": true
+        },
+        {
+          "id": "07-05-authentifizierung",
+          "title": "Authentifizierungsmechanismen",
+          "order": 5,
+          "has_quiz": true
+        },
+        {
+          "id": "07-06-challenge-response-verfahren",
+          "title": "Challenge-Response-Verfahren",
+          "order": 6,
+          "has_quiz": true
+        },
+        {
+          "id": "07-07-webauthn-und-passkeys",
+          "title": "WebAuthn und Passkeys",
+          "order": 7,
+          "has_quiz": true
+        },
+        {
+          "id": "07-08-sicherheitsluecken",
+          "title": "Ausnutzen von Sicherheitslücken",
+          "order": 8,
+          "has_quiz": true
+        },
+        {
+          "id": "07-09-formatstring-angriffe",
+          "title": "Formatstring-Angriffe",
+          "order": 9,
+          "has_quiz": true
+        },
+        {
+          "id": "07-10-uebungen",
+          "title": "Übungen und Aufgaben",
+          "order": 10,
+          "has_quiz": true
+        },
+        {
+          "id": "07-11-quiz",
+          "title": "Wissens-Quiz",
+          "order": 11,
+          "has_quiz": true
+        }
+      ]
+    },
+    {
+      "id": "08-virtualisierung",
+      "title": "Virtualisierung",
+      "number": 8,
+      "source": "materials/Skript/Betriebssysteme/08_virtualisierung.tex",
+      "lessons": [
+        {
+          "id": "08-01-vorteile",
+          "title": "Vorteile der Virtualisierung",
+          "order": 1,
+          "has_quiz": false
+        },
+        {
+          "id": "08-02-typen",
+          "title": "Typen von Virtualisierung",
+          "order": 2,
+          "has_quiz": true
+        },
+        {
+          "id": "08-03-bausteine",
+          "title": "Technische Bausteine der Virtualisierung",
+          "order": 3,
+          "has_quiz": true
+        },
+        {
+          "id": "08-04-beispiele",
+          "title": "Beispiele für Virtualisierungslösungen",
+          "order": 4,
+          "has_quiz": true
+        },
+        {
+          "id": "08-05-zusammenfassung",
+          "title": "Zusammenfassung",
+          "order": 5,
+          "has_quiz": false
+        },
+        {
+          "id": "08-06-uebungen",
+          "title": "Übungen und Aufgaben",
+          "order": 6,
+          "has_quiz": true
+        },
+        {
+          "id": "08-07-quiz",
+          "title": "Wissens-Quiz",
+          "order": 7,
+          "has_quiz": true
+        }
+      ]
+    },
+    {
+      "id": "09-schluss",
+      "title": "Schlussbemerkungen",
+      "number": 9,
+      "source": "materials/Skript/Betriebssysteme/09_schluss.tex",
+      "lessons": [
+        {
+          "id": "09-01-schlussbemerkungen",
+          "title": "Schlussbemerkungen",
+          "order": 1,
+          "has_quiz": false
+        }
+      ]
+    },
+    {
+      "id": "99-anhang",
+      "title": "Anhang",
+      "number": null,
+      "source": "materials/Skript/Betriebssysteme/appendix.tex",
+      "lessons": [
+        {
+          "id": "99-01-kurseinfuehrung-c",
+          "title": "Kurzeinführung C",
+          "order": 1,
+          "has_quiz": false
+        }
+      ]
+    }
+  ]
+}

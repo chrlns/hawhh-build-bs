@@ -1,0 +1,46 @@
+{
+  "lesson": "01-03-ressourcenverwaltung",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Which of the following tasks belongs, according to the lesson, to the resource management of an operating system?",
+      "options": [
+        "Designing the computer case",
+        "CPU scheduling",
+        "The automatic backup of user documents",
+        "Compressing network packets"
+      ],
+      "correct": 1,
+      "explanation": "According to the lesson, resource management includes, among others, CPU scheduling, memory management, and the management of input and output devices."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which of the following aspects does the lesson name as part of resource management?",
+      "options": [
+        "Memory management (main memory and secondary storage)",
+        "Management of input and output devices",
+        "Coordination of competing processes and threads",
+        "Design of the graphical user interface"
+      ],
+      "correct": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "The lesson lists CPU scheduling, memory management, the management of input and output devices, and the coordination of competing processes and threads."
+    },
+    {
+      "type": "single-choice",
+      "question": "What does the operating system ensure, according to the lesson, when hardware resources are used?",
+      "options": [
+        "An exclusive allocation of the CPU to the first program",
+        "An unlimited use of the main memory by all programs",
+        "A fair distribution of the resources among the running programs",
+        "The automatic termination of competing programs"
+      ],
+      "correct": 2,
+      "explanation": "The operating system decides which program may access which resources when, and it ensures a fair distribution of the resources among the running programs."
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{"lesson":"08-04-beispiele","generated":true,"items":[
+  {"type":"single-choice","question":"Since which version is Oracle VirtualBox also available for MacOS/ARM hosts?","options":["Version 6.0","Version 6.1","Version 7.0","Version 7.1"],"correct":3,"explanation":"VirtualBox originally only offered x86 virtualization with host support, but has been available for MacOS/ARM hosts since version 7.1."},
+  {"type":"single-choice","question":"FreeBSD Jails are an extension of which system call?","options":["chroot","cgroups","Namespaces","AppArmor"],"correct":0,"explanation":"FreeBSD Jails are an extension of chroot, a system call for changing the root directory of a process and all child processes."},
+  {"type":"single-choice","question":"With what does QEMU support kernel-mode troubleshooting according to the lesson?","options":["With guest additions","With EXDI","With cgroups","With AppArmor"],"correct":1,"explanation":"QEMU supports kernel-mode debugging with EXDI."}
+]}

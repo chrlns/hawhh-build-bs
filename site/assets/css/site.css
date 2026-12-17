@@ -609,3 +609,57 @@ th { background: var(--haw-blue-soft); }
   .layout { grid-template-columns: 1fr; }
   body { font-size: 11pt; }
 }
+/* Sprachumschalter (Lektions- und Kapitelseiten) ------------------------ */
+
+.lang-switch {
+  display: flex; align-items: center; gap: .35rem; flex-wrap: wrap;
+  margin: 0 0 1.25rem; font-size: .82rem;
+}
+.lang-switch-label { color: var(--text-soft); margin-right: .15rem; }
+.lang-switch a, .lang-current {
+  padding: .12rem .5rem; border: 1px solid var(--border); border-radius: .4rem;
+  text-decoration: none; color: var(--haw-blue); background: var(--card-bg);
+  font-weight: 600;
+}
+.lang-switch a:hover { border-color: var(--haw-blue); background: var(--haw-blue-soft); }
+.lang-current {
+  background: var(--haw-blue); color: var(--on-blue); border-color: var(--haw-blue);
+}
+.lang-all { margin-left: auto; }
+
+/* Sprach-Landing-Seite (site/index.html) -------------------------------- */
+
+.landing { max-width: 46rem; margin: 0 auto; padding: 3rem 1.5rem 4rem; }
+.landing-kicker {
+  color: var(--text-soft); text-transform: uppercase; letter-spacing: .06em;
+  font-size: .8rem; margin: 0 0 .25rem;
+}
+.landing h1 { font-size: 2.1rem; margin: 0 0 1rem; }
+.theme-corner { text-align: right; margin: -0.5rem 0 1rem; }
+.landing-lead { color: var(--text-soft); }
+.lang-grid { margin: 2rem 0; }
+.lang-grid-title { font-weight: 700; color: var(--haw-blue); margin: 0 0 .6rem; }
+.lang-grid-list {
+  list-style: none; padding: 0; margin: 0;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr));
+  gap: .75rem;
+}
+.lang-card {
+  display: flex; flex-direction: column; gap: .15rem;
+  padding: .75rem 1rem; background: var(--card-bg); border: 1px solid var(--border);
+  border-radius: .6rem; text-decoration: none; color: var(--text);
+}
+.lang-card:hover { border-color: var(--haw-blue); background: var(--haw-blue-soft); }
+.lang-card-name { font-weight: 700; color: var(--haw-blue); }
+.lang-card-code { font-size: .78rem; color: var(--text-soft); letter-spacing: .05em; }
+.lang-badge {
+  align-self: flex-start; margin-top: .25rem;
+  font-size: .68rem; color: var(--text-soft); background: var(--bg-soft);
+  border: 1px solid var(--border); border-radius: .3rem; padding: .05rem .4rem;
+}
+.landing-note { margin-top: 2.25rem; }
+
+/* RTL (z. B. Arabisch): physikalische Eigenschaften spiegeln. */
+[dir="rtl"] .lang-switch-label { margin-right: 0; margin-left: .15rem; }
+[dir="rtl"] .lang-all { margin-left: 0; margin-right: auto; }
+[dir="rtl"] .theme-corner { text-align: left; }

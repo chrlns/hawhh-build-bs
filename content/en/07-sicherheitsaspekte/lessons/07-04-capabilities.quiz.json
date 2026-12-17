@@ -1,0 +1,42 @@
+{
+  "lesson": "07-04-capabilities",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Where are the access rights stored with capabilities?",
+      "options": [
+        "Per object in a central list of the operating system",
+        "Not per object, but per subject (process or user)",
+        "Exclusively in the processor hardware",
+        "Only once at system start in kernel memory"
+      ],
+      "correct": 1,
+      "explanation": "With capabilities, the access rights are not stored per object but per subject (process or user)."
+    },
+    {
+      "type": "single-choice",
+      "question": "What is a significant disadvantage of the capability approach?",
+      "options": [
+        "The need to maintain a separate ACL for each object",
+        "Performance disadvantages caused by searching long access control lists",
+        "The loss of all access rights at every program start",
+        "The difficulty of revoking or modifying access rights to a specific object"
+      ],
+      "correct": 3,
+      "explanation": "A significant disadvantage is the difficulty of revoking or modifying access rights to a specific object, since the rights are stored in a decentralized manner at the processes."
+    },
+    {
+      "type": "single-choice",
+      "question": "In which system architectures do capabilities offer, according to the lesson, particularly interesting possibilities for implementing fine-grained access control?",
+      "options": [
+        "In single-user systems with fixed partitioning",
+        "In systems without memory management",
+        "In distributed systems and microkernel architectures",
+        "In pure graphics systems without network connectivity"
+      ],
+      "correct": 2,
+      "explanation": "Capabilities offer, in particular in distributed systems and microkernel architectures, interesting possibilities for implementing fine-grained access control."
+    }
+  ]
+}

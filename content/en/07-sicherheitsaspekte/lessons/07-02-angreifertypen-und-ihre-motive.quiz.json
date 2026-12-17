@@ -1,0 +1,42 @@
+{
+  "lesson": "07-02-angreifertypen-und-ihre-motive",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "What motivation is attributed to hackers in the traditional sense of hacker ethics?",
+      "options": [
+        "Strategic interests of government organizations",
+        "Intellectual challenges or the desire to expose vulnerabilities",
+        "Financial interests of competing companies",
+        "Extortion through the theft of confidential data"
+      ],
+      "correct": 1,
+      "explanation": "According to the lesson, hackers in the traditional sense of hacker ethics may be motivated by intellectual challenges or by the desire to expose vulnerabilities."
+    },
+    {
+      "type": "single-choice",
+      "question": "What is the goal when implementing a Trusted Computing Base (TCB)?",
+      "options": [
+        "To keep the scope of the entire software as large as possible",
+        "To replace all hardware components through virtualization",
+        "To keep the number of security-critical components as small as possible",
+        "To enforce security decisions exclusively in the browser"
+      ],
+      "correct": 2,
+      "explanation": "The goal is to keep the number of security-critical components as small as possible in order to facilitate their thorough examination and protection."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "According to the lesson, which components does the Trusted Computing Base (TCB) typically comprise?",
+      "options": [
+        "The kernel of the operating system",
+        "Security-relevant parts of the hardware, such as, for example, mechanisms for memory management",
+        "The graphical user interfaces of all installed applications",
+        "Fundamental security services"
+      ],
+      "correct": [0, 1, 3],
+      "explanation": "The TCB typically comprises the kernel of the operating system, security-relevant parts of the hardware, and fundamental security services."
+    }
+  ]
+}

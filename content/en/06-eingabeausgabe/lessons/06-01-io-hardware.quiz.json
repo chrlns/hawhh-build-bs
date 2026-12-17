@@ -1,0 +1,42 @@
+{
+  "lesson": "06-01-io-hardware",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Which devices are named in the lesson as typical output devices?",
+      "options": [
+        "Keyboards, mice, and sensors",
+        "Hard disks and DVDs",
+        "Displays, printers, and robot arms",
+        "Network devices and sockets"
+      ],
+      "correct": 2,
+      "explanation": "The lesson names displays, printers, and robot arms as typical output devices (with the note that robot arms may not be so typical yet). Keyboards, mice, and sensors, in contrast, are listed as input devices."
+    },
+    {
+      "type": "single-choice",
+      "question": "According to which rough classification are input and output devices distinguished from a programming perspective?",
+      "options": [
+        "Into internal and external devices",
+        "Into block-oriented devices (Block Devices) and character-oriented devices (Character Devices)",
+        "Into analog and digital devices",
+        "Into processor-controlled and autonomous devices"
+      ],
+      "correct": 1,
+      "explanation": "According to the lesson, the rough classification distinguishes between block-oriented devices (Block Devices) and character-oriented devices (Character Devices), although there are also devices that cannot be assigned unambiguously."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which tasks does the operating system take on according to the lesson in the area of input and output?",
+      "options": [
+        "It initializes the hardware",
+        "It controls accesses to the devices",
+        "It develops the peripheral devices on the hardware side",
+        "It ensures a fair distribution of the resources"
+      ],
+      "correct": [0, 1, 3],
+      "explanation": "The lesson describes the operating system as the manager of the hardware, in that it initializes it, controls accesses, and ensures a secure as well as fair distribution of the resources. The hardware-side development of the peripheral devices is not one of its mentioned tasks."
+    }
+  ]
+}

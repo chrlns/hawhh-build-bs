@@ -16,6 +16,40 @@
   var THEME_KEY = MODULE_ID + ".theme.v1";
   var CURRENT_LESSON = document.body.getAttribute("data-lesson");
 
+  /* Laufzeit-UI-Texte: der Build bettet sie pro Sprache als JSON ein
+     (<script id="ui-strings">). Deutsche Texte sind Fallback, damit die
+     Seite auch ohne Einbettung vollstaendig funktioniert. */
+  var UI = {
+    progress_done: "{done} von {total} Lektionen erledigt",
+    done_mark: "Als erledigt markieren",
+    done_unmark: "Erledigt — anklicken zum Zurücksetzen",
+    quiz_solved: "Bereits gelöst.",
+    quiz_noanswer: "Bitte eine Antwort wählen.",
+    quiz_correct: "Richtig!",
+    quiz_wrong1: "Leider falsch. Nochmal versuchen.",
+    quiz_wrong2: "Leider falsch — die Erklärung steht unten."
+  };
+  (function () {
+    var el = document.getElementById("ui-strings");
+    if (!el) return;
+    try {
+      var parsed = JSON.parse(el.textContent);
+      Object.keys(parsed).forEach(function (k) {
+        if (typeof parsed[k] === "string") UI[k] = parsed[k];
+      });
+    } catch (e) { /* Fallback-Texte behalten */ }
+  })();
+
+  function t(key, vars) {
+    var s = UI[key] || key;
+    if (vars) {
+      Object.keys(vars).forEach(function (k) {
+        s = s.split("{" + k + "}").join(vars[k]);
+      });
+    }
+    return s;
+  }
+
   function loadJson(key, fallback) {
     try {
       var raw = window.localStorage.getItem(key);
@@ -66,7 +100,8 @@
 
     var label = document.querySelector("[data-progress]");
     if (label && total > 0) {
-      label.textContent = doneCount + " von " + total + " Lektionen erledigt";
+      label.textContent = t("progress_done",
+        { done: doneCount, total: total });
       label.hidden = false;
     }
   }
@@ -81,9 +116,7 @@
       var isDone = loadDone().indexOf(CURRENT_LESSON) !== -1;
       btn.setAttribute("aria-pressed", isDone ? "true" : "false");
       if (label) {
-        label.textContent = isDone
-          ? "Erledigt — anklicken zum Zurücksetzen"
-          : "Als erledigt markieren";
+        label.textContent = isDone ? t("done_unmark") : t("done_mark");
       }
     }
 
@@ -135,7 +168,7 @@
         if (state[idx]) {
           fieldset.classList.add("solved");
           if (feedback) {
-            feedback.textContent = "Bereits gelöst.";
+            feedback.textContent = t("quiz_solved");
             feedback.className = "quiz-feedback ok";
           }
           if (explanation) explanation.hidden = false;
@@ -148,7 +181,7 @@
         var result = grade(fieldset, item);
         if (result === null) {
           if (feedback) {
-            feedback.textContent = "Bitte eine Antwort wählen.";
+            feedback.textContent = t("quiz_noanswer");
             feedback.className = "quiz-feedback error";
           }
           return;
@@ -159,15 +192,15 @@
           saveJson(quizStateKey(quizSrc), state);
           fieldset.classList.add("solved");
           if (feedback) {
-            feedback.textContent = "Richtig!";
+            feedback.textContent = t("quiz_correct");
             feedback.className = "quiz-feedback ok";
           }
           if (explanation) explanation.hidden = false;
         } else {
           if (feedback) {
             feedback.textContent = attempts >= 2
-              ? "Leider falsch — die Erklärung steht unten."
-              : "Leider falsch. Nochmal versuchen.";
+              ? t("quiz_wrong2")
+              : t("quiz_wrong1");
             feedback.className = "quiz-feedback error";
           }
           /* Erklaerung erst nach einem zweiten Fehlversuch zeigen (§7). */

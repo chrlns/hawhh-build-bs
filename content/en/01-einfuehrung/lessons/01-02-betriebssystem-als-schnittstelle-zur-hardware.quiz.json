@@ -1,0 +1,42 @@
+{
+  "lesson": "01-02-betriebssystem-als-schnittstelle-zur-hardware",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "According to Tanenbaum in the lesson, what does the operating system serve as?",
+      "options": [
+        "A pure hardware abstraction without its own software components",
+        "A compiler for translating application programs",
+        "A kind of \"extended machine\"",
+        "A network protocol for distributed systems"
+      ],
+      "correct": 2,
+      "explanation": "The lesson describes the operating system as a kind of \"extended machine\" that makes the computer appear to applications and users as an abstract, easier-to-handle unit."
+    },
+    {
+      "type": "single-choice",
+      "question": "Which system functions does a text editor call, according to the lesson's example, in order to load a file?",
+      "options": [
+        "The system functions create and write",
+        "The system functions open and read",
+        "The system functions load and run",
+        "The system functions start and stop"
+      ],
+      "correct": 1,
+      "explanation": "In the example, a text editor calls the system function open followed by read to load a file."
+    },
+    {
+      "type": "single-choice",
+      "question": "What does the POSIX API define, according to the lesson?",
+      "options": [
+        "The graphical design of the Unix interface",
+        "The file system layout of the Intel 80386",
+        "The network protocols of the Internet",
+        "In particular, system calls and shell functions"
+      ],
+      "correct": 3,
+      "explanation": "The POSIX API is a standardized operating system interface that is used primarily in Unix-like systems and that defines, in particular, system calls and shell functions."
+    }
+  ]
+}

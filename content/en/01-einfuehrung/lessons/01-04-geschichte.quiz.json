@@ -1,0 +1,42 @@
+{
+  "lesson": "01-04-geschichte",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Which technology characterized the first generation of computer systems (1945-1955)?",
+      "options": [
+        "Transistors and batch processing",
+        "Vacuum tubes and relays",
+        "Integrated circuits and multiprogramming",
+        "Microprocessors and graphical interfaces"
+      ],
+      "correct": 1,
+      "explanation": "According to the lesson, the first generation was characterized by vacuum tubes and relays; operating systems in the modern sense did not yet exist."
+    },
+    {
+      "type": "single-choice",
+      "question": "Which method was introduced in the second generation in order to increase efficiency?",
+      "options": [
+        "Multiprogramming",
+        "Time-sharing",
+        "The virtual machine",
+        "Batch processing"
+      ],
+      "correct": 3,
+      "explanation": "With the transistors, batch processing was introduced in the second generation in order to increase efficiency."
+    },
+    {
+      "type": "single-choice",
+      "question": "Which computers dominated the epoch of the first generation, according to the lesson?",
+      "options": [
+        "IBM System/360 and CTSS",
+        "ENIAC and MULTICS",
+        "Zuse Z3 and ENIAC",
+        "Intel 8086 and IBM PC"
+      ],
+      "correct": 2,
+      "explanation": "Computers such as the Zuse Z3 and ENIAC dominated the epoch of the first generation."
+    }
+  ]
+}

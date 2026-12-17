@@ -1,0 +1,30 @@
+{
+  "lesson": "03-11-beispiel-erzeuger-verbraucher-problem-mit-monitoren",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "When does the \"put\" method block in the shown BoundedBuffer?",
+      "options": [
+        "When the buffer is empty (count == 0)",
+        "When the consumer clears the buffer",
+        "When the buffer is full (count == buffer.length)",
+        "When two threads call put at the same time"
+      ],
+      "correct": 2,
+      "explanation": "The wait() calls block the thread when the buffer is full (for producers) or empty (for consumers); put therefore waits when count == buffer.length holds."
+    },
+    {
+      "type": "single-choice",
+      "question": "What is the purpose of the \"notifyAll()\" calls in the implementation?",
+      "options": [
+        "They terminate all waiting threads after each operation",
+        "They inform waiting threads about changes in the buffer state",
+        "They completely reset the buffer after each operation",
+        "They create a copy of the buffer for each thread"
+      ],
+      "correct": 1,
+      "explanation": "The notifyAll() calls inform waiting threads about changes in the buffer state."
+    }
+  ]
+}

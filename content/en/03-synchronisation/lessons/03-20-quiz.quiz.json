@@ -1,0 +1,84 @@
+{
+  "lesson": "03-20-quiz",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Who first formulated the dining philosophers problem?",
+      "options": [
+        "Gary L. Peterson",
+        "Edsger Dijkstra",
+        "C.A.R. Hoare",
+        "Per Brinch Hansen"
+      ],
+      "correct": 1,
+      "explanation": "The dining philosophers problem was first formulated by Edsger Dijkstra; it illustrates the challenges of resource allocation and avoiding deadlocks."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which of the following belong to the requirements for solutions to mutual exclusion?",
+      "options": [
+        "Preemption of resources",
+        "Progress",
+        "Fairness",
+        "Bounded waiting time"
+      ],
+      "correct": [1, 2, 3],
+      "explanation": "The lesson names, among others, mutual exclusion, progress, bounded waiting time, performance, fairness, and scalability as requirements; preemption of resources, by contrast, is a deadlock strategy."
+    },
+    {
+      "type": "single-choice",
+      "question": "According to the lesson, what does a thread acquire when it enters a synchronized method or a synchronized block?",
+      "options": [
+        "A new thread queue",
+        "An additional semaphore counter",
+        "The monitor lock of the corresponding object",
+        "Exclusive access to the entire address space"
+      ],
+      "correct": 2,
+      "explanation": "When a thread enters a synchronized method or a synchronized block, it acquires the monitor lock of the corresponding object; other threads are blocked until it leaves the monitor."
+    },
+    {
+      "type": "single-choice",
+      "question": "How many pages does Linux use by default as the buffer for pipes according to the lesson?",
+      "options": [
+        "4 pages",
+        "16 pages",
+        "32 pages",
+        "64 pages"
+      ],
+      "correct": 1,
+      "explanation": "Linux uses 16 pages as the buffer for pipes by default (see PIPE_DEF_BUFFERS in include/linux/pipe_fs_i.h)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Which function releases a mutex in Windows?",
+      "options": [
+        "SetEvent",
+        "ReleaseSemaphore",
+        "WaitForSingleObject",
+        "ReleaseMutex"
+      ],
+      "correct": 3,
+      "explanation": "In Windows, the mutex is released via the ReleaseMutex function."
+    },
+    {
+      "type": "text-input",
+      "question": "What is the 1:1 relationship in message passing, in which the message is transmitted as a byte stream, called?",
+      "answer": "Pipe",
+      "explanation": "Among the forms of indirect addressing, the lesson names the 1:1 relationship as a pipe (message as a byte stream)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Which values can S take for a binary semaphore (mutex)?",
+      "options": [
+        "Any negative integer",
+        "Only the values 0 and 1",
+        "Any positive integer",
+        "The values -1, 0, and 1"
+      ],
+      "correct": 1,
+      "explanation": "A binary semaphore is a special case of the general semaphore in which S can only take the values 0 and 1."
+    }
+  ]
+}

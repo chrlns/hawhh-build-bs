@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(function(){var d=document.documentElement;d.className+=" js";try{var t=localStorage.getItem("betriebssysteme.theme.v1");if(t==="light"||t==="dark")d.setAttribute("data-theme",t);}catch(e){}})();</script>
+<title>Fundamentals – Operating Systems</title>
+<link rel="stylesheet" href="../../assets/css/site.css">
+</head>
+<body data-module="betriebssysteme" data-lesson="05-01-grundlagen">
+<header class="site-header">
+<p class="module-line"><a href="../../index.html" class="module-title">Operating Systems</a>
+<span class="semester">WiSe 2026/27</span>
+<span class="progress-label" data-progress hidden></span>
+<span class="theme-switch" data-theme-switch role="group" aria-label="Appearance"><button type="button" data-theme-set="auto" aria-pressed="true">Auto</button><button type="button" data-theme-set="dark" aria-pressed="false">Dark</button><button type="button" data-theme-set="light" aria-pressed="false">Light</button></span></p>
+<nav class="lang-switch" aria-label="Language"><span class="lang-switch-label">Language</span> <a href="../../../de/pages/05-dateisysteme/05-01-grundlagen.html" hreflang="de" title="Deutsch">DE</a> <span class="lang-current" aria-current="page" title="English">EN</span> <a class="lang-all" href="../../../index.html">All languages</a></nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Operating Systems</a> / <a href="../../index.html#05-dateisysteme">File Systems</a> / <span aria-current="page">5.1 Fundamentals</span></nav>
+</header>
+<div class="layout">
+<nav class="sidebar-nav" aria-label="Module navigation">
+<p class="sidebar-home"><a href="../../index.html">Home</a></p>
+<details class="nav-chapter">
+<summary>1. Introduction</summary><ul>
+<li data-lesson="01-01-was-ist-ein-betriebssystem"><a href="../../pages/01-einfuehrung/01-01-was-ist-ein-betriebssystem.html"><span class="lesson-num">1.1</span> What Is an Operating System?</a></li>
+<li data-lesson="01-02-betriebssystem-als-schnittstelle-zur-hardware"><a href="../../pages/01-einfuehrung/01-02-betriebssystem-als-schnittstelle-zur-hardware.html"><span class="lesson-num">1.2</span> Operating System as an Interface to the Hardware</a></li>
+<li data-lesson="01-03-ressourcenverwaltung"><a href="../../pages/01-einfuehrung/01-03-ressourcenverwaltung.html"><span class="lesson-num">1.3</span> Resource Management</a></li>
+<li data-lesson="01-04-geschichte"><a href="../../pages/01-einfuehrung/01-04-geschichte.html"><span class="lesson-num">1.4</span> History of Operating Systems</a></li>
+<li data-lesson="01-05-dritte-generation-1965-1980-ics-und-mehrprogrammbetrieb"><a href="../../pages/01-einfuehrung/01-05-dritte-generation-1965-1980-ics-und-mehrprogrammbetrieb.html"><span class="lesson-num">1.5</span> Third Generation (1965-1980): ICs and Multiprogramming</a></li>
+<li data-lesson="01-06-fuenfte-generation-seit-1990-mobile-geraete-und-ubiquitous-computing"><a href="../../pages/01-einfuehrung/01-06-fuenfte-generation-seit-1990-mobile-geraete-und-ubiquitous-computing.html"><span class="lesson-num">1.6</span> Fifth Generation (since 1990): Mobile Devices and Ubiquitous Computing</a></li>
+<li data-lesson="01-07-konzepte"><a href="../../pages/01-einfuehrung/01-07-konzepte.html"><span class="lesson-num">1.7</span> Operating System Concepts</a></li>
+<li data-lesson="01-08-prozesse-und-prozessmanagement"><a href="../../pages/01-einfuehrung/01-08-prozesse-und-prozessmanagement.html"><span class="lesson-num">1.8</span> Processes and Process Management</a></li>
+<li data-lesson="01-09-strukturen"><a href="../../pages/01-einfuehrung/01-09-strukturen.html"><span class="lesson-num">1.9</span> Operating System Structures</a></li>
+<li data-lesson="01-10-mikrokerne"><a href="../../pages/01-einfuehrung/01-10-mikrokerne.html"><span class="lesson-num">1.10</span> Microkernels</a></li>
+<li data-lesson="01-11-virtuelle-maschinen"><a href="../../pages/01-einfuehrung/01-11-virtuelle-maschinen.html"><span class="lesson-num">1.11</span> Virtual Machines</a></li>
+<li data-lesson="01-12-linux-grundlagen"><a href="../../pages/01-einfuehrung/01-12-linux-grundlagen.html"><span class="lesson-num">1.12</span> Linux Fundamentals</a></li>
+<li data-lesson="01-13-ueberblick-ueber-das-linux-system"><a href="../../pages/01-einfuehrung/01-13-ueberblick-ueber-das-linux-system.html"><span class="lesson-num">1.13</span> Overview of the Linux System</a></li>
+<li data-lesson="01-14-linux-kernel-development-community"><a href="../../pages/01-einfuehrung/01-14-linux-kernel-development-community.html"><span class="lesson-num">1.14</span> Linux Kernel Development Community</a></li>
+<li data-lesson="01-15-uebungen"><a href="../../pages/01-einfuehrung/01-15-uebungen.html"><span class="lesson-num">1.15</span> Exercises and Tasks</a></li>
+<li data-lesson="01-16-quiz"><a href="../../pages/01-einfuehrung/01-16-quiz.html"><span class="lesson-num">1.16</span> Knowledge Quiz</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>2. Processes</summary><ul>
+<li data-lesson="02-01-prozessmodell"><a href="../../pages/02-prozesse/02-01-prozessmodell.html"><span class="lesson-num">2.1</span> Process Model</a></li>
+<li data-lesson="02-02-typisches-prozesslayout-im-hauptspeicher"><a href="../../pages/02-prozesse/02-02-typisches-prozesslayout-im-hauptspeicher.html"><span class="lesson-num">2.2</span> Typical Process Layout in Main Memory</a></li>
+<li data-lesson="02-03-prozessverwaltung"><a href="../../pages/02-prozesse/02-03-prozessverwaltung.html"><span class="lesson-num">2.3</span> Process States and Management</a></li>
+<li data-lesson="02-04-prozesshierarchien"><a href="../../pages/02-prozesse/02-04-prozesshierarchien.html"><span class="lesson-num">2.4</span> Process Hierarchies</a></li>
+<li data-lesson="02-05-threads"><a href="../../pages/02-prozesse/02-05-threads.html"><span class="lesson-num">2.5</span> Threads</a></li>
+<li data-lesson="02-06-threadverwaltung-und-scheduling"><a href="../../pages/02-prozesse/02-06-threadverwaltung-und-scheduling.html"><span class="lesson-num">2.6</span> Thread Management and Scheduling</a></li>
+<li data-lesson="02-07-implementierung"><a href="../../pages/02-prozesse/02-07-implementierung.html"><span class="lesson-num">2.7</span> Implementation of Processes and Threads</a></li>
+<li data-lesson="02-08-prozess-scheduling"><a href="../../pages/02-prozesse/02-08-prozess-scheduling.html"><span class="lesson-num">2.8</span> Process Scheduling</a></li>
+<li data-lesson="02-09-shortest-remaining-time-next"><a href="../../pages/02-prozesse/02-09-shortest-remaining-time-next.html"><span class="lesson-num">2.9</span> Shortest Remaining Time Next</a></li>
+<li data-lesson="02-10-multiprozessor-scheduling"><a href="../../pages/02-prozesse/02-10-multiprozessor-scheduling.html"><span class="lesson-num">2.10</span> Multiprocessor Scheduling</a></li>
+<li data-lesson="02-11-gang-scheduling"><a href="../../pages/02-prozesse/02-11-gang-scheduling.html"><span class="lesson-num">2.11</span> Gang Scheduling</a></li>
+<li data-lesson="02-12-cfs"><a href="../../pages/02-prozesse/02-12-cfs.html"><span class="lesson-num">2.12</span> Completely Fair Scheduler (CFS)</a></li>
+<li data-lesson="02-13-prioritaeten-und-gruppen-im-cfs"><a href="../../pages/02-prozesse/02-13-prioritaeten-und-gruppen-im-cfs.html"><span class="lesson-num">2.13</span> Priorities and Groups in the CFS</a></li>
+<li data-lesson="02-14-echtzeit-scheduling"><a href="../../pages/02-prozesse/02-14-echtzeit-scheduling.html"><span class="lesson-num">2.14</span> Real-Time Scheduling</a></li>
+<li data-lesson="02-15-uebungen"><a href="../../pages/02-prozesse/02-15-uebungen.html"><span class="lesson-num">2.15</span> Exercises and Tasks</a></li>
+<li data-lesson="02-16-quiz"><a href="../../pages/02-prozesse/02-16-quiz.html"><span class="lesson-num">2.16</span> Knowledge Quiz</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>3. Synchronization and Deadlocks</summary><ul>
+<li data-lesson="03-01-grundlagen"><a href="../../pages/03-synchronisation/03-01-grundlagen.html"><span class="lesson-num">3.1</span> Introduction and Fundamentals</a></li>
+<li data-lesson="03-02-das-philosophenproblem"><a href="../../pages/03-synchronisation/03-02-das-philosophenproblem.html"><span class="lesson-num">3.2</span> The Dining Philosophers Problem</a></li>
+<li data-lesson="03-03-zeitkritische-ablaeufe-race-conditions"><a href="../../pages/03-synchronisation/03-03-zeitkritische-ablaeufe-race-conditions.html"><span class="lesson-num">3.3</span> Time-Critical Execution (Race Conditions)</a></li>
+<li data-lesson="03-04-aktives-warten"><a href="../../pages/03-synchronisation/03-04-aktives-warten.html"><span class="lesson-num">3.4</span> Busy Waiting</a></li>
+<li data-lesson="03-05-softwareloesungen-fuer-aktives-warten"><a href="../../pages/03-synchronisation/03-05-softwareloesungen-fuer-aktives-warten.html"><span class="lesson-num">3.5</span> Software Solutions for Busy Waiting</a></li>
+<li data-lesson="03-06-hardwareunterstuetzung-test-and-set-befehl"><a href="../../pages/03-synchronisation/03-06-hardwareunterstuetzung-test-and-set-befehl.html"><span class="lesson-num">3.6</span> Hardware Support: Test-and-Set Instruction</a></li>
+<li data-lesson="03-07-semaphore"><a href="../../pages/03-synchronisation/03-07-semaphore.html"><span class="lesson-num">3.7</span> Semaphores</a></li>
+<li data-lesson="03-08-verwaltung-von-pufferspeichern"><a href="../../pages/03-synchronisation/03-08-verwaltung-von-pufferspeichern.html"><span class="lesson-num">3.8</span> Managing Buffer Memory</a></li>
+<li data-lesson="03-09-barrieren"><a href="../../pages/03-synchronisation/03-09-barrieren.html"><span class="lesson-num">3.9</span> Barriers</a></li>
+<li data-lesson="03-10-monitore"><a href="../../pages/03-synchronisation/03-10-monitore.html"><span class="lesson-num">3.10</span> Monitors</a></li>
+<li data-lesson="03-11-beispiel-erzeuger-verbraucher-problem-mit-monitoren"><a href="../../pages/03-synchronisation/03-11-beispiel-erzeuger-verbraucher-problem-mit-monitoren.html"><span class="lesson-num">3.11</span> Example: Producer-Consumer Problem with Monitors</a></li>
+<li data-lesson="03-12-message-passing"><a href="../../pages/03-synchronisation/03-12-message-passing.html"><span class="lesson-num">3.12</span> Message Passing</a></li>
+<li data-lesson="03-13-posix-synchronisation"><a href="../../pages/03-synchronisation/03-13-posix-synchronisation.html"><span class="lesson-num">3.13</span> POSIX Synchronization Mechanisms</a></li>
+<li data-lesson="03-14-pipes"><a href="../../pages/03-synchronisation/03-14-pipes.html"><span class="lesson-num">3.14</span> Pipes</a></li>
+<li data-lesson="03-15-shared-memory"><a href="../../pages/03-synchronisation/03-15-shared-memory.html"><span class="lesson-num">3.15</span> Shared Memory</a></li>
+<li data-lesson="03-16-windows-synchronisation"><a href="../../pages/03-synchronisation/03-16-windows-synchronisation.html"><span class="lesson-num">3.16</span> Windows Synchronization Mechanisms</a></li>
+<li data-lesson="03-17-deadlocks"><a href="../../pages/03-synchronisation/03-17-deadlocks.html"><span class="lesson-num">3.17</span> Deadlocks</a></li>
+<li data-lesson="03-18-strategien-gegen-deadlocks"><a href="../../pages/03-synchronisation/03-18-strategien-gegen-deadlocks.html"><span class="lesson-num">3.18</span> Strategies against Deadlocks</a></li>
+<li data-lesson="03-19-uebungen"><a href="../../pages/03-synchronisation/03-19-uebungen.html"><span class="lesson-num">3.19</span> Exercises and Tasks</a></li>
+<li data-lesson="03-20-quiz"><a href="../../pages/03-synchronisation/03-20-quiz.html"><span class="lesson-num">3.20</span> Knowledge Quiz</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>4. Memory Management</summary><ul>
+<li data-lesson="04-01-grundlagen"><a href="../../pages/04-speicherverwaltung/04-01-grundlagen.html"><span class="lesson-num">4.1</span> Fundamentals</a></li>
+<li data-lesson="04-02-adressberechnung"><a href="../../pages/04-speicherverwaltung/04-02-adressberechnung.html"><span class="lesson-num">4.2</span> Address Calculation</a></li>
+<li data-lesson="04-03-virtueller-speicher"><a href="../../pages/04-speicherverwaltung/04-03-virtueller-speicher.html"><span class="lesson-num">4.3</span> Virtual Memory</a></li>
+<li data-lesson="04-04-seitentabellen-und-ihre-implementierung"><a href="../../pages/04-speicherverwaltung/04-04-seitentabellen-und-ihre-implementierung.html"><span class="lesson-num">4.4</span> Page Tables and Their Implementation</a></li>
+<li data-lesson="04-05-translation-lookaside-buffer-tlb"><a href="../../pages/04-speicherverwaltung/04-05-translation-lookaside-buffer-tlb.html"><span class="lesson-num">4.5</span> Translation Lookaside Buffer (TLB)</a></li>
+<li data-lesson="04-06-implementierung-in-unix-und-windows"><a href="../../pages/04-speicherverwaltung/04-06-implementierung-in-unix-und-windows.html"><span class="lesson-num">4.6</span> Implementation in Unix and Windows</a></li>
+<li data-lesson="04-07-uebungen"><a href="../../pages/04-speicherverwaltung/04-07-uebungen.html"><span class="lesson-num">4.7</span> Exercises and Tasks</a></li>
+<li data-lesson="04-08-quiz"><a href="../../pages/04-speicherverwaltung/04-08-quiz.html"><span class="lesson-num">4.8</span> Knowledge Quiz</a></li>
+</ul></details>
+<details class="nav-chapter" open>
+<summary>5. File Systems</summary><ul>
+<li data-lesson="05-01-grundlagen"><a href="../../pages/05-dateisysteme/05-01-grundlagen.html" class="current" aria-current="page"><span class="lesson-num">5.1</span> Fundamentals</a></li>
+<li data-lesson="05-02-dateioperationen-und-verzeichnisoperationen"><a href="../../pages/05-dateisysteme/05-02-dateioperationen-und-verzeichnisoperationen.html"><span class="lesson-num">5.2</span> File Operations and Directory Operations</a></li>
+<li data-lesson="05-03-datentraeger-und-blockkonzept"><a href="../../pages/05-dateisysteme/05-03-datentraeger-und-blockkonzept.html"><span class="lesson-num">5.3</span> Storage Devices and the Block Concept</a></li>
+<li data-lesson="05-04-implementierung"><a href="../../pages/05-dateisysteme/05-04-implementierung.html"><span class="lesson-num">5.4</span> Implementation of File Systems</a></li>
+<li data-lesson="05-05-master-boot-record-und-partitionen"><a href="../../pages/05-dateisysteme/05-05-master-boot-record-und-partitionen.html"><span class="lesson-num">5.5</span> Master Boot Record and Partitions</a></li>
+<li data-lesson="05-06-geteilte-dateien"><a href="../../pages/05-dateisysteme/05-06-geteilte-dateien.html"><span class="lesson-num">5.6</span> Shared Files</a></li>
+<li data-lesson="05-07-virtuelle-dateisysteme"><a href="../../pages/05-dateisysteme/05-07-virtuelle-dateisysteme.html"><span class="lesson-num">5.7</span> Virtual File Systems</a></li>
+<li data-lesson="05-08-dateisystem-beispiele"><a href="../../pages/05-dateisysteme/05-08-dateisystem-beispiele.html"><span class="lesson-num">5.8</span> Examples of File Systems</a></li>
+<li data-lesson="05-09-zuverlaessigkeit"><a href="../../pages/05-dateisysteme/05-09-zuverlaessigkeit.html"><span class="lesson-num">5.9</span> Reliability of File Systems</a></li>
+<li data-lesson="05-10-fsck-funktionsweise-und-algorithmen"><a href="../../pages/05-dateisysteme/05-10-fsck-funktionsweise-und-algorithmen.html"><span class="lesson-num">5.10</span> fsck - Functionality and Algorithms</a></li>
+<li data-lesson="05-11-uebungen"><a href="../../pages/05-dateisysteme/05-11-uebungen.html"><span class="lesson-num">5.11</span> Exercises and Tasks</a></li>
+<li data-lesson="05-12-quiz"><a href="../../pages/05-dateisysteme/05-12-quiz.html"><span class="lesson-num">5.12</span> Knowledge Quiz</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>6. Input/Output</summary><ul>
+<li data-lesson="06-01-io-hardware"><a href="../../pages/06-eingabeausgabe/06-01-io-hardware.html"><span class="lesson-num">6.1</span> Fundamentals of I/O Hardware</a></li>
+<li data-lesson="06-02-block-devices-und-character-devices"><a href="../../pages/06-eingabeausgabe/06-02-block-devices-und-character-devices.html"><span class="lesson-num">6.2</span> Block Devices and Character Devices</a></li>
+<li data-lesson="06-03-zugriffstechniken"><a href="../../pages/06-eingabeausgabe/06-03-zugriffstechniken.html"><span class="lesson-num">6.3</span> Access Techniques</a></li>
+<li data-lesson="06-04-io-software"><a href="../../pages/06-eingabeausgabe/06-04-io-software.html"><span class="lesson-num">6.4</span> Fundamentals of I/O Software</a></li>
+<li data-lesson="06-05-hardware-komponenten"><a href="../../pages/06-eingabeausgabe/06-05-hardware-komponenten.html"><span class="lesson-num">6.5</span> Remarks on Individual Hardware Components</a></li>
+<li data-lesson="06-06-ausgabegeraete"><a href="../../pages/06-eingabeausgabe/06-06-ausgabegeraete.html"><span class="lesson-num">6.6</span> Output Devices</a></li>
+<li data-lesson="06-07-io-scheduling"><a href="../../pages/06-eingabeausgabe/06-07-io-scheduling.html"><span class="lesson-num">6.7</span> I/O Scheduling and Optimization</a></li>
+<li data-lesson="06-08-weitere-herausforderungen"><a href="../../pages/06-eingabeausgabe/06-08-weitere-herausforderungen.html"><span class="lesson-num">6.8</span> Further Challenges</a></li>
+<li data-lesson="06-09-uebungen"><a href="../../pages/06-eingabeausgabe/06-09-uebungen.html"><span class="lesson-num">6.9</span> Exercises and Tasks</a></li>
+<li data-lesson="06-10-quiz"><a href="../../pages/06-eingabeausgabe/06-10-quiz.html"><span class="lesson-num">6.10</span> Knowledge Quiz</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>7. Security Aspects</summary><ul>
+<li data-lesson="07-01-bedrohungen-grundlagen"><a href="../../pages/07-sicherheitsaspekte/07-01-bedrohungen-grundlagen.html"><span class="lesson-num">7.1</span> Threats and Fundamentals of Operating System Security</a></li>
+<li data-lesson="07-02-angreifertypen-und-ihre-motive"><a href="../../pages/07-sicherheitsaspekte/07-02-angreifertypen-und-ihre-motive.html"><span class="lesson-num">7.2</span> Attacker Types and Their Motives</a></li>
+<li data-lesson="07-03-zugriffskontrolle"><a href="../../pages/07-sicherheitsaspekte/07-03-zugriffskontrolle.html"><span class="lesson-num">7.3</span> Access Control and Resource Management</a></li>
+<li data-lesson="07-04-capabilities"><a href="../../pages/07-sicherheitsaspekte/07-04-capabilities.html"><span class="lesson-num">7.4</span> Capabilities</a></li>
+<li data-lesson="07-05-authentifizierung"><a href="../../pages/07-sicherheitsaspekte/07-05-authentifizierung.html"><span class="lesson-num">7.5</span> Authentication Mechanisms</a></li>
+<li data-lesson="07-06-challenge-response-verfahren"><a href="../../pages/07-sicherheitsaspekte/07-06-challenge-response-verfahren.html"><span class="lesson-num">7.6</span> Challenge-Response Procedures</a></li>
+<li data-lesson="07-07-webauthn-und-passkeys"><a href="../../pages/07-sicherheitsaspekte/07-07-webauthn-und-passkeys.html"><span class="lesson-num">7.7</span> WebAuthn and Passkeys</a></li>
+<li data-lesson="07-08-sicherheitsluecken"><a href="../../pages/07-sicherheitsaspekte/07-08-sicherheitsluecken.html"><span class="lesson-num">7.8</span> Exploiting Security Vulnerabilities</a></li>
+<li data-lesson="07-09-formatstring-angriffe"><a href="../../pages/07-sicherheitsaspekte/07-09-formatstring-angriffe.html"><span class="lesson-num">7.9</span> Format String Attacks</a></li>
+<li data-lesson="07-10-uebungen"><a href="../../pages/07-sicherheitsaspekte/07-10-uebungen.html"><span class="lesson-num">7.10</span> Exercises and Assignments</a></li>
+<li data-lesson="07-11-quiz"><a href="../../pages/07-sicherheitsaspekte/07-11-quiz.html"><span class="lesson-num">7.11</span> Knowledge Quiz</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>8. Virtualization</summary><ul>
+<li data-lesson="08-01-vorteile"><a href="../../pages/08-virtualisierung/08-01-vorteile.html"><span class="lesson-num">8.1</span> Advantages of Virtualization</a></li>
+<li data-lesson="08-02-typen"><a href="../../pages/08-virtualisierung/08-02-typen.html"><span class="lesson-num">8.2</span> Types of Virtualization</a></li>
+<li data-lesson="08-03-bausteine"><a href="../../pages/08-virtualisierung/08-03-bausteine.html"><span class="lesson-num">8.3</span> Technical Building Blocks of Virtualization</a></li>
+<li data-lesson="08-04-beispiele"><a href="../../pages/08-virtualisierung/08-04-beispiele.html"><span class="lesson-num">8.4</span> Examples of Virtualization Solutions</a></li>
+<li data-lesson="08-05-zusammenfassung"><a href="../../pages/08-virtualisierung/08-05-zusammenfassung.html"><span class="lesson-num">8.5</span> Summary</a></li>
+<li data-lesson="08-06-uebungen"><a href="../../pages/08-virtualisierung/08-06-uebungen.html"><span class="lesson-num">8.6</span> Exercises and Tasks</a></li>
+<li data-lesson="08-07-quiz"><a href="../../pages/08-virtualisierung/08-07-quiz.html"><span class="lesson-num">8.7</span> Knowledge Quiz</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>9. Closing Remarks</summary><ul>
+<li data-lesson="09-01-schlussbemerkungen"><a href="../../pages/09-schluss/09-01-schlussbemerkungen.html"><span class="lesson-num">9.1</span> Closing Remarks</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>Appendix</summary><ul>
+<li data-lesson="99-01-kurseinfuehrung-c"><a href="../../pages/99-anhang/99-01-kurseinfuehrung-c.html"><span class="lesson-num">1</span> Short Introduction to C</a></li>
+</ul></details>
+</nav>
+<main class="content">
+<article>
+<h1>Fundamentals</h1>
+<h2 id="overview">Overview</h2>
+<p>File systems represent the interface between the abstract conception of data in application programs and the physical storage on storage devices. They enable the efficient organization, storage, and access of data, while at the same time hiding the complexity of the underlying hardware structures from the user and the applications.</p>
+<p>In this chapter, we will examine in detail the fundamental concepts and implementation techniques of file systems. We begin with a look at the elementary building blocks - files and directories - and the operations that can be performed on them. Subsequently, we will devote ourselves to the various methods for organizing data on storage media, including the concepts of contiguous allocation, linked lists, and index-based structures such as I-nodes.</p>
+<p>A particular focus lies on the implementation of (simple) file systems, on which we examine basic principles and properties, for example the layout of typical file systems, the significance of the block size, and the role of the Master Boot Record and of partitions.</p>
+<p>To illustrate the theoretical concepts, we will examine two concrete examples of file systems in detail: the historically significant UNIX-V7 file system and the somewhat more modern (though by now also old) Linux ext2 file system. These examples will help us understand the practical implementation of the discussed principles.</p>
+<p>Finally, we address the question of the reliability of file systems. We examine methods for consistency checking and recovery, in particular the fsck tool, and discuss how file systems deal with potential inconsistencies that can arise from system crashes or hardware errors.</p>
+<h3 id="files-and-directories">Files and Directories</h3>
+<p>File systems form the basis for the persistent storage of data in modern operating systems. They organize information in the form of files, which can be regarded as logical units of data. Files serve both as a data source for applications and as long-term storage for application data. To enable efficient management, files are organized in directories, which form a hierarchical structure.</p>
+<p>A directory, also referred to as a "Directory" or folder, fulfills several important functions. It establishes a mapping between file names and the corresponding files and contains a list of all file names along with associated management information. This information typically includes the attributes size, storage date, status, possibly file type, as well as ownership and access rights. Directories themselves are also special files that in most file systems are part of a hierarchical tree structure.</p>
+<p>The naming of files generally follows a scheme in which a file name consists of a name and an extension, although this is not strictly required. To more precisely identify the file type, MIME types are often used. Files can have different types, whereby the most fundamental form is a stream of bytes.</p>
+<p>In UNIX operating systems, special device files are also a common form of making hardware available in user mode; for example, storage devices such as hard disks are also accessible as <em>a</em> file. In the <a href="../../pages/06-eingabeausgabe/06-01-io-hardware.html">Input/Output</a> chapter, this aspect is discussed in more detail.</p>
+<section class="quiz" data-quiz="05-01-grundlagen.quiz.json">
+<script type="application/json">{"lesson": "05-01-grundlagen", "generated": true, "items": [{"type": "single-choice", "question": "Which task does a directory fulfill according to the lesson?", "options": ["It stores the file contents in consecutive data blocks", "It contains the bootloader code for starting the system", "It establishes a mapping between file names and the corresponding files", "It manages the checksums of all blocks stored on the storage device"], "correct": 2, "explanation": "A directory establishes a mapping between file names and the corresponding files and contains a list of all file names along with associated management information."}, {"type": "single-choice", "question": "How is the most fundamental form of a file described according to the lesson?", "options": ["A table of block numbers", "A pointer to a partition table", "A list of all directory entries", "A stream of bytes"], "correct": 3, "explanation": "Files can have different types, whereby the most fundamental form is a stream of bytes."}, {"type": "multiple-choice", "question": "Which of the following items belong to the typical management information that a directory contains for files?", "options": ["Size", "Encryption key", "Ownership and access rights", "Bootloader code"], "correct": [0, 2], "explanation": "The management information typically includes the attributes size, storage date, status, possibly file type, as well as ownership and access rights."}]}</script>
+<h2>Quiz</h2>
+<fieldset class="quiz-item" data-item="0" data-type="single-choice">
+<legend>Question 1: Which task does a directory fulfill according to the lesson?</legend>
+<label class="quiz-option"><input type="radio" name="q0" value="0"> <span>It stores the file contents in consecutive data blocks</span></label>
+<label class="quiz-option"><input type="radio" name="q0" value="1"> <span>It contains the bootloader code for starting the system</span></label>
+<label class="quiz-option"><input type="radio" name="q0" value="2"> <span>It establishes a mapping between file names and the corresponding files</span></label>
+<label class="quiz-option"><input type="radio" name="q0" value="3"> <span>It manages the checksums of all blocks stored on the storage device</span></label>
+<button type="button" class="quiz-check" disabled>Check</button>
+<p class="quiz-feedback" role="status"></p>
+<div class="quiz-explanation" hidden>A directory establishes a mapping between file names and the corresponding files and contains a list of all file names along with associated management information.</div>
+</fieldset>
+<fieldset class="quiz-item" data-item="1" data-type="single-choice">
+<legend>Question 2: How is the most fundamental form of a file described according to the lesson?</legend>
+<label class="quiz-option"><input type="radio" name="q1" value="0"> <span>A table of block numbers</span></label>
+<label class="quiz-option"><input type="radio" name="q1" value="1"> <span>A pointer to a partition table</span></label>
+<label class="quiz-option"><input type="radio" name="q1" value="2"> <span>A list of all directory entries</span></label>
+<label class="quiz-option"><input type="radio" name="q1" value="3"> <span>A stream of bytes</span></label>
+<button type="button" class="quiz-check" disabled>Check</button>
+<p class="quiz-feedback" role="status"></p>
+<div class="quiz-explanation" hidden>Files can have different types, whereby the most fundamental form is a stream of bytes.</div>
+</fieldset>
+<fieldset class="quiz-item" data-item="2" data-type="multiple-choice">
+<legend>Question 3: Which of the following items belong to the typical management information that a directory contains for files?</legend>
+<label class="quiz-option"><input type="checkbox" name="q2" value="0"> <span>Size</span></label>
+<label class="quiz-option"><input type="checkbox" name="q2" value="1"> <span>Encryption key</span></label>
+<label class="quiz-option"><input type="checkbox" name="q2" value="2"> <span>Ownership and access rights</span></label>
+<label class="quiz-option"><input type="checkbox" name="q2" value="3"> <span>Bootloader code</span></label>
+<button type="button" class="quiz-check" disabled>Check</button>
+<p class="quiz-feedback" role="status"></p>
+<div class="quiz-explanation" hidden>The management information typically includes the attributes size, storage date, status, possibly file type, as well as ownership and access rights.</div>
+</fieldset>
+</section>
+</article>
+<div class="done-box" data-done-toggle hidden><button type="button" class="done-toggle" data-done aria-pressed="false"><span class="done-check" aria-hidden="true">✓</span><span data-done-label>Mark as completed</span></button></div>
+<nav class="prev-next" aria-label="Previous and next">
+<a class="prev" rel="prev" href="../../pages/04-speicherverwaltung/04-08-quiz.html">&larr; Knowledge Quiz</a>
+<a class="next" rel="next" href="../../pages/05-dateisysteme/05-02-dateioperationen-und-verzeichnisoperationen.html">File Operations and Directory Operations &rarr;</a>
+</nav>
+<p class="source-note">Source: materials/Skript/Betriebssysteme/05_dateisysteme.tex</p>
+</main>
+</div>
+<footer class="site-footer">
+<p>Operating Systems · WiSe 2026/27 · Prof. Dr.-Ing. Christian Lins</p>
+</footer>
+<script id="ui-strings" type="application/json">{"progress_done": "{done} of {total} lessons completed", "done_mark": "Mark as completed", "done_unmark": "Completed — click to reset", "quiz_solved": "Already solved.", "quiz_noanswer": "Please choose an answer.", "quiz_correct": "Correct!", "quiz_wrong1": "Wrong. Try again.", "quiz_wrong2": "Wrong — the explanation is shown below."}</script>
+<script src="../../assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+{
+  "lesson": "04-07-uebungen",
+  "generated": true,
+  "items": [
+    {
+      "type": "text-input",
+      "question": "What is the short form for the memory management unit?",
+      "answer": "MMU",
+      "explanation": "The memory management unit is abbreviated as MMU; according to the chapter, it maps logical addresses to real main memory addresses."
+    },
+    {
+      "type": "text-input",
+      "question": "What do you call the set of pages of a process that are currently needed?",
+      "answer": "Working Set",
+      "explanation": "The working set of a process is, according to the lesson, the set of pages currently needed; a process can work efficiently if this working set is in main memory."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which replacement strategies are named for comparison in the exercises (task 13)?",
+      "options": [
+        "FIFO",
+        "LRU",
+        "Clock",
+        "Scan"
+      ],
+      "correct": [0, 1, 2],
+      "explanation": "Task 13 of the exercises reads: \"Discuss the advantages and disadvantages of the FIFO, LRU, and clock replacement strategies.\" Scan is not named in the exercises."
+    },
+    {
+      "type": "single-choice",
+      "question": "Which operating systems are contrasted in task 16 of the exercises when comparing memory management strategies?",
+      "options": [
+        "Linux and macOS",
+        "Windows and MS-DOS",
+        "UNIX and Windows",
+        "Unix and Linux"
+      ],
+      "correct": 2,
+      "explanation": "Task 16 of the exercises reads: \"Compare the memory management strategies of UNIX and Windows.\" This corresponds to the lesson on implementation in Unix and Windows."
+    }
+  ]
+}

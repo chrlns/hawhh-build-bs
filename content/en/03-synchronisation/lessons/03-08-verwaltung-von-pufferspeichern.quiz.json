@@ -1,0 +1,42 @@
+{
+  "lesson": "03-08-verwaltung-von-pufferspeichern",
+  "generated": true,
+  "items": [
+    {
+      "type": "multiple-choice",
+      "question": "Which semaphores are typically used in the producer-consumer problem with buffers according to the lesson?",
+      "options": [
+        "A mutex to synchronize access to the buffer",
+        "A counting semaphore to count the occupied buffer slots",
+        "A counting semaphore to count the free buffer slots",
+        "A binary semaphore to count the active producer processes"
+      ],
+      "correct": [0, 1, 2],
+      "explanation": "Typically three semaphores are used: a mutex for buffer access, a counting semaphore for the occupied buffer slots, and a counting semaphore for the free buffer slots."
+    },
+    {
+      "type": "single-choice",
+      "question": "In the solution with semaphores, what is the counter for free slots initialized with?",
+      "options": [
+        "0",
+        "1",
+        "n, the buffer size",
+        "The number of producer processes"
+      ],
+      "correct": 2,
+      "explanation": "In the initialization: \"empty = n; // Zähler für freie Plätze, n = Puffergröße\"."
+    },
+    {
+      "type": "single-choice",
+      "question": "What is to be avoided in the producer-consumer problem according to the lesson?",
+      "options": [
+        "Both overflow (too many elements for the buffer) and underflow",
+        "A too-high priority of the consumer processes",
+        "All producers writing into the buffer simultaneously",
+        "Blocking reads on an empty buffer"
+      ],
+      "correct": 0,
+      "explanation": "The challenge consists in synchronizing access and ensuring that neither overflow nor underflow occurs."
+    }
+  ]
+}

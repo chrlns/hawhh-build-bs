@@ -1,0 +1,42 @@
+{
+  "lesson": "01-01-was-ist-ein-betriebssystem",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "According to the definition in the lesson, what is an operating system?",
+      "options": [
+        "A hardware module that directly controls the CPU",
+        "Complex software that acts as an interface between a computer's hardware and the application programs",
+        "A programming language for developing device drivers",
+        "A network protocol for connecting application programs"
+      ],
+      "correct": 1,
+      "explanation": "The lesson defines: an operating system is complex software that acts as an interface between a computer's hardware and the application programs."
+    },
+    {
+      "type": "single-choice",
+      "question": "Which of the following tasks is named in the lesson as a core task of an operating system?",
+      "options": [
+        "Designing the graphical user interface",
+        "Replacing defective hardware components",
+        "Coordinating concurrently running processes (applications)",
+        "Creating text documents for the user"
+      ],
+      "correct": 2,
+      "explanation": "The central tasks include, among others, the coordination of concurrently running processes (applications)."
+    },
+    {
+      "type": "single-choice",
+      "question": "According to the notes on applying, what does the character \"#\" in front of a shell command mean?",
+      "options": [
+        "The command requires only normal user privileges",
+        "The command is a comment and is ignored",
+        "The command starts the graphical interface",
+        "The command requires root privileges"
+      ],
+      "correct": 3,
+      "explanation": "The lesson points out: \"# This is a command that requires root privileges\", while \"$\" requires only normal user privileges."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "lesson": "03-16-windows-synchronisation",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Which Windows function enables waiting for multiple synchronization objects at the same time?",
+      "options": [
+        "WaitForSingleObject",
+        "SignalObjectAndWait",
+        "SetEvent",
+        "WaitForMultipleObjects"
+      ],
+      "correct": 3,
+      "explanation": "WaitForMultipleObjects enables waiting for multiple synchronization objects at the same time; WaitForSingleObject only waits for a single object."
+    },
+    {
+      "type": "single-choice",
+      "question": "Which function implements the V operation (signal) for a semaphore?",
+      "options": [
+        "WaitForSingleObject",
+        "ReleaseMutex",
+        "ReleaseSemaphore",
+        "SetEvent"
+      ],
+      "correct": 2,
+      "explanation": "The corresponding V operation is implemented by the ReleaseSemaphore function; it increments the semaphore counter and signals waiting threads."
+    },
+    {
+      "type": "single-choice",
+      "question": "What does the \"SignalObjectAndWait\" function combine according to the lesson?",
+      "options": [
+        "Creating and binding a synchronization object",
+        "Waiting for an object with an additional timeout",
+        "Resetting multiple events in a loop",
+        "Signaling an object with waiting for another one in an atomic operation"
+      ],
+      "correct": 3,
+      "explanation": "SignalObjectAndWait combines signaling an object with waiting for another one in an atomic operation."
+    }
+  ]
+}

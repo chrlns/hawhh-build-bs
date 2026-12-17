@@ -1,0 +1,7 @@
+{"lesson":"02-15-uebungen","generated":true,"items":[
+  {"type":"multiple-choice","question":"Name the three main states of a process (see task 2): Which three states belong to them?","options":["Ready","Running","Blocked (Waiting)","Frozen","Archived"],"correct":[0,1,2],"explanation":"The fundamental states of a process are Ready, Running, and Blocked (Waiting)."},
+  {"type":"text-input","question":"What is the abbreviation for process control block (see task 3)?","answer":"PCB","explanation":"The process control block (PCB) is the data structure that stores all relevant information about a process."},
+  {"type":"text-input","question":"Through which system call does process creation traditionally take place in Unix/Linux (see task 7)?","pattern":"^fork(\\(\\))?$","explanation":"Process creation in Unix/Linux traditionally takes place through the fork() system call."},
+  {"type":"single-choice","question":"In which concept are threads belonging together executed simultaneously as a group on different CPUs (see task 15)?","options":["Multilevel feedback queueing","Gang scheduling","Round robin with a fixed time slice","First-Come First-Served"],"correct":1,"explanation":"In gang scheduling, threads belonging together are considered as a group and executed simultaneously on different CPUs."},
+  {"type":"text-input","question":"Up to which number do the variable priority classes reach in Windows NT (see task 14)?","pattern":"^15$","explanation":"Windows NT uses 32 priority classes, divided into \"Real-Time\" (16-31) and \"Variable\" (0-15)."}
+]}

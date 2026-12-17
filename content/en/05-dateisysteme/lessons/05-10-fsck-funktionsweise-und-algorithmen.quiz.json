@@ -1,0 +1,42 @@
+{
+  "lesson": "05-10-fsck-funktionsweise-und-algorithmen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Which check does fsck perform first?",
+      "options": [
+        "Checking the directory structure",
+        "Superblock check",
+        "Checking the link counters",
+        "Cleaning up the free list"
+      ],
+      "correct": 1,
+      "explanation": "First, the superblock is checked for validity and consistency; in the event of serious errors, fsck can fall back on a backup copy."
+    },
+    {
+      "type": "single-choice",
+      "question": "What does fsck do if a block is marked neither as allocated nor as free?",
+      "options": [
+        "It deletes all directory entries of the affected file",
+        "It ignores the block and continues without checking",
+        "It adds it to the free list or creates a new file in the \"Lost+Found\" directory",
+        "It writes a copy of the superblock to the block"
+      ],
+      "correct": 2,
+      "explanation": "If a block is marked neither as allocated nor as free, fsck adds it to the free list or creates a new file in the \"Lost+Found\" directory."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which techniques do file systems such as ext4 or ZFS implement according to the lesson in order to reduce the probability of inconsistencies?",
+      "options": [
+        "Journaling",
+        "Copy-on-Write",
+        "Fragmentation",
+        "Doubling the block size"
+      ],
+      "correct": [0, 1],
+      "explanation": "File systems such as ext4 or ZFS implement additional techniques such as journaling or copy-on-write in order to reduce the probability of inconsistencies and to speed up recovery."
+    }
+  ]
+}

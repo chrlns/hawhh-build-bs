@@ -1,0 +1,42 @@
+{
+  "lesson": "01-10-mikrokerne",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "What does the kernel contain in the microkernel approach, according to the lesson?",
+      "options": [
+        "All operating system services as one large program",
+        "Only the minimally necessary functions",
+        "Only the device drivers and network protocols",
+        "The graphical interface and the shell"
+      ],
+      "correct": 1,
+      "explanation": "In the microkernel structure, the kernel contains only the minimally necessary functions, while the greater part of the operating system services is outsourced to user mode."
+    },
+    {
+      "type": "single-choice",
+      "question": "Which services run as separate processes in user mode in microkernel systems?",
+      "options": [
+        "Process management and basic memory management",
+        "Schedulers and kernel module management",
+        "File systems, device drivers, and network protocols",
+        "System calls and hardware interrupts"
+      ],
+      "correct": 2,
+      "explanation": "Other services such as file systems, device drivers, and network protocols run as separate processes in user mode."
+    },
+    {
+      "type": "single-choice",
+      "question": "Which of the following are well-known examples of microkernel systems?",
+      "options": [
+        "CTSS and MULTICS",
+        "OS/360 and CP/M",
+        "Windows NT and macOS (Darwin)",
+        "MINIX and GNU Hurd"
+      ],
+      "correct": 3,
+      "explanation": "Well-known examples of microkernel systems are MINIX and GNU Hurd."
+    }
+  ]
+}

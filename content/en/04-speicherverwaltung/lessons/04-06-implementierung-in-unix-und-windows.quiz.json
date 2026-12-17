@@ -1,0 +1,42 @@
+{
+  "lesson": "04-06-implementierung-in-unix-und-windows",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Which operating system uses a global replacement strategy and a \"page daemon\" according to the lesson?",
+      "options": [
+        "Windows",
+        "Unix",
+        "Both Unix and Windows",
+        "Neither Unix nor Windows"
+      ],
+      "correct": 1,
+      "explanation": "In Unix-based systems, a global replacement strategy is used and a \"page daemon\" is employed that periodically checks the memory state and swaps out pages when needed."
+    },
+    {
+      "type": "single-choice",
+      "question": "What is the task of a \"swapper\" process in Unix-based systems?",
+      "options": [
+        "It adjusts the size of the processes' working sets",
+        "It periodically checks the system state",
+        "It swaps whole processes in and out in order to regulate memory pressure",
+        "It simulates a clock hand over the pages for the replacement strategy"
+      ],
+      "correct": 2,
+      "explanation": "The \"swapper\" process in Unix-based systems swaps whole processes in and out in order to regulate memory pressure."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which statements apply to Windows according to the lesson?",
+      "options": [
+        "Each process has a minimal and a maximal working set",
+        "A \"balance set manager\" periodically checks the system state",
+        "A \"page daemon\" swaps out pages when needed",
+        "A global replacement strategy is used"
+      ],
+      "correct": [0, 1],
+      "explanation": "In Windows, a local replacement strategy based on the working set model is used; each process has a minimal and a maximal working set, and a \"balance set manager\" periodically checks the system state. Page daemon and global strategy belong to Unix."
+    }
+  ]
+}

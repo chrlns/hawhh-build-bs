@@ -1,0 +1,90 @@
+{
+  "lesson": "04-08-quiz",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Which phenomenon should be avoided according to the chapter overview through suitable memory management strategies?",
+      "options": [
+        "Paging",
+        "Thrashing",
+        "Swapping",
+        "Relocation"
+      ],
+      "correct": 1,
+      "explanation": "In the chapter overview, it is discussed how replacement and allocation strategies affect the performance of the system and how phenomena such as thrashing can be avoided."
+    },
+    {
+      "type": "single-choice",
+      "question": "In the historical method with base and limit registers, how is the real address calculated?",
+      "options": [
+        "By subtracting the limit register from the logical address",
+        "By directly adopting the logical address as the real address",
+        "By adding the logical address to the value of the base register",
+        "By multiplying the logical address by the start address of the area"
+      ],
+      "correct": 2,
+      "explanation": "The base register contains the start address of the process memory area; the real address is calculated by adding the logical address to the value of the base register."
+    },
+    {
+      "type": "single-choice",
+      "question": "Which placement strategy in dynamic partitioning searches for the partition with the smallest fragmentation?",
+      "options": [
+        "First-fit (first partition that fits)",
+        "Best-fit (partition with the smallest fragmentation)",
+        "Next-fit (next fitting partition from the last allocation)",
+        "Worst-fit (partition with the largest fragmentation)"
+      ],
+      "correct": 1,
+      "explanation": "The placement strategies of dynamic partitioning include first-fit, next-fit, and best-fit, whereby best-fit selects the partition with the smallest fragmentation."
+    },
+    {
+      "type": "single-choice",
+      "question": "Which page sizes are named as typical in the lesson on virtual memory?",
+      "options": [
+        "4 KiB, 8 KiB, or 16 KiB",
+        "1 KiB, 2 KiB, or 4 KiB",
+        "64 KiB, 128 KiB, or 256 KiB",
+        "1 MiB, 4 MiB, or 16 MiB"
+      ],
+      "correct": 0,
+      "explanation": "With paging, the memory is divided into blocks of equal size; typical page sizes according to the lesson are 4 KiB, 8 KiB, or 16 KiB."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which advantages of virtual memory are named in the lesson?",
+      "options": [
+        "Larger address spaces than are physically available",
+        "Programs no longer need secondary storage",
+        "Improved multitasking, because more processes can be kept in memory at the same time",
+        "Processes access the memory of other processes directly without isolation"
+      ],
+      "correct": [0, 2],
+      "explanation": "Among the main advantages, larger address spaces and improved multitasking are named, among others. The secondary storage is still needed for storing the program parts that are not needed, and each process receives its own virtual address space for protection."
+    },
+    {
+      "type": "single-choice",
+      "question": "According to the lesson, on what principle is the efficiency of the translation lookaside buffer (TLB) based?",
+      "options": [
+        "On the fragmentation of the physical memory",
+        "On multiprogramming",
+        "On the relocation of program code",
+        "On the principle of locality"
+      ],
+      "correct": 3,
+      "explanation": "The efficiency of the TLB is based on the principle of locality, since programs tend to access a relatively small number of pages over short periods of time."
+    },
+    {
+      "type": "single-choice",
+      "question": "What is, according to the lesson, a common consequence of fixed partitioning of main memory?",
+      "options": [
+        "A compact representation through bitmaps",
+        "More complex management algorithms",
+        "Inefficient memory usage due to internal fragmentation",
+        "An automatic swapping out to secondary storage"
+      ],
+      "correct": 2,
+      "explanation": "With fixed partitioning, each process does enable simple management, but it often leads to inefficient memory usage due to internal fragmentation."
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "lesson": "06-09-uebungen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "What is an essential feature of Block Devices?",
+      "options": [
+        "Random access, since each block is directly addressable",
+        "Character-by-character access without addressability of the data",
+        "Continuous stream of characters without buffering",
+        "Access exclusively via the port-based address space"
+      ],
+      "correct": 0,
+      "explanation": "On Exercise 2 (difference between block-oriented and character-oriented devices): The lesson names random access as an essential feature of Block Devices, since each block is directly addressable."
+    },
+    {
+      "type": "single-choice",
+      "question": "What is the main task of a controller in the I/O architecture?",
+      "options": [
+        "It replaces the device driver in the operating system",
+        "It manages the partitioning of the hard disks",
+        "It acts as an intermediary between the main processor and the input/output devices",
+        "It takes over the video encoding for the graphics output"
+      ],
+      "correct": 2,
+      "explanation": "On Exercise 3 (What is a controller): The lesson describes controllers as intermediaries between the main processor and the input/output devices, whose main tasks lie in the control and monitoring of the connected devices."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which of the following devices are classic examples of Block Devices according to the lesson?",
+      "options": [
+        "Hard disks",
+        "Solid-state drives (SSDs)",
+        "Keyboards",
+        "Mice"
+      ],
+      "correct": [0, 1],
+      "explanation": "On Exercise 4 (examples of block-oriented devices): The lesson names hard disks and SSDs as classic examples of Block Devices, while keyboards and mice belong to the Character Devices."
+    },
+    {
+      "type": "single-choice",
+      "question": "What distinguishes memory-mapped I/O from port-based access?",
+      "options": [
+        "With memory-mapped I/O, a separate I/O address space is used",
+        "With memory-mapped I/O, the same instructions as for normal memory accesses are used",
+        "With memory-mapped I/O, the need for a controller is eliminated",
+        "With memory-mapped I/O, data is transferred exclusively via DMA"
+      ],
+      "correct": 1,
+      "explanation": "On Exercise 5 (port-based access vs. memory-mapped I/O): In port-based access, a separate I/O address space is used, whereas with memory-mapped I/O the controller registers are mapped into the virtual memory and addressed with the same instructions as for normal memory accesses."
+    },
+    {
+      "type": "single-choice",
+      "question": "What is an advantage of Direct Memory Access (DMA)?",
+      "options": [
+        "Large amounts of data can then only be transferred without buffers",
+        "Interrupts are no longer needed for DMA transfers",
+        "The CPU is not tied up for every data transfer",
+        "The device driver is no longer needed with DMA"
+      ],
+      "correct": 2,
+      "explanation": "On Exercise 6 (What is DMA): The lesson explains that DMA transfers large amounts of data directly between I/O devices and the main memory, without tying up the CPU for every data transfer."
+    }
+  ]
+}

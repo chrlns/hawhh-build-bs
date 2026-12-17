@@ -1,0 +1,42 @@
+{
+  "lesson": "07-09-formatstring-angriffe",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Which format specifier can an attacker use in a format string attack to overwrite arbitrary memory locations?",
+      "options": [
+        "%d",
+        "%x",
+        "%n",
+        "%s"
+      ],
+      "correct": 2,
+      "explanation": "An attacker can use special format specifiers like %n to overwrite arbitrary memory locations."
+    },
+    {
+      "type": "single-choice",
+      "question": "Which function is named in the lesson as a secure alternative for handling format strings more carefully?",
+      "options": [
+        "puts",
+        "snprintf",
+        "scanf",
+        "strcat"
+      ],
+      "correct": 1,
+      "explanation": "Careful handling of format strings and the use of secure alternatives such as snprintf are important countermeasures."
+    },
+    {
+      "type": "single-choice",
+      "question": "Which technique helps avoid problems caused by dangling pointers, according to the lesson?",
+      "options": [
+        "Randomising the memory addresses at every program start",
+        "Moving all pointers into the heap area",
+        "\"Nulling out\" pointers after freeing them",
+        "Checking the buffer size before every write"
+      ],
+      "correct": 2,
+      "explanation": "Careful memory management and techniques such as \"nulling out\" pointers after freeing them can help avoid such problems."
+    }
+  ]
+}

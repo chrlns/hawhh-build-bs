@@ -1,0 +1,42 @@
+{
+  "lesson": "05-02-dateioperationen-und-verzeichnisoperationen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "What function does the file operation `seek` have?",
+      "options": [
+        "It deletes an existing file from the storage device",
+        "It sets the read/write position",
+        "It changes the access rights of a file",
+        "It renames a file"
+      ],
+      "correct": 1,
+      "explanation": "The basic file operations include, among others, setting the read/write position (`seek`)."
+    },
+    {
+      "type": "single-choice",
+      "question": "What is a property of memory mapped files?",
+      "options": [
+        "They can only be opened for writing",
+        "They only work with a single process each",
+        "They require that the entire file is already in main memory",
+        "They enable the opening of very large files that would otherwise not fit in main memory"
+      ],
+      "correct": 3,
+      "explanation": "With memory mapped files, files are mapped directly into virtual memory; in addition, very large files that would otherwise not fit in main memory can be opened and edited in this way."
+    },
+    {
+      "type": "single-choice",
+      "question": "Which operation is used according to the lesson to open a directory?",
+      "options": [
+        "readdir",
+        "mkdir",
+        "opendir",
+        "closedir"
+      ],
+      "correct": 2,
+      "explanation": "The directory operations include creating (`mkdir`), deleting (`rmdir`), opening (`opendir`), closing (`closedir`), and reading (`readdir`) of directories."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "lesson": "04-01-grundlagen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Which requirement on main memory management requires dynamic address calculation at runtime?",
+      "options": [
+        "The automatic allocation and release of main memory for processes",
+        "The encapsulation of each process through separate address spaces",
+        "The relocatability (relocation) of program code in main memory",
+        "The automatic swapping out of processes"
+      ],
+      "correct": 2,
+      "explanation": "The relocatability (relocation) of program code in main memory enables flexible use of the available memory but, however, requires dynamic address calculation at runtime."
+    },
+    {
+      "type": "single-choice",
+      "question": "According to the lesson, what does the encapsulation of each process through separate address spaces lead to?",
+      "options": [
+        "It relieves the memory management unit (MMU) in address translation",
+        "It dynamically adapts the page size to the process size",
+        "It lowers the page fault rate while multitasking",
+        "It ensures protection and access control"
+      ],
+      "correct": 3,
+      "explanation": "The encapsulation of each process through separate address spaces is essential in order to ensure protection and access control; it prevents processes from accessing the memory area of other processes without authorization."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which requirements on main memory management are named in the lesson?",
+      "options": [
+        "Automatic allocation and release of main memory for processes",
+        "Manual memory management by the programmer",
+        "Automatic swapping out of processes",
+        "A fixed partition size for all processes"
+      ],
+      "correct": [0, 2],
+      "explanation": "Named are, among others, the automatic allocation and release of main memory, relocation, separate address spaces, and the automatic swapping out of processes. Manual management is eliminated precisely so that the programmer is relieved."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "lesson": "06-04-io-software",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Which layer directly follows the device driver in the described layered architecture of the input/output software?",
+      "options": [
+        "Hardware layer (physical devices and controllers)",
+        "Interrupt handler",
+        "Device-independent I/O software",
+        "User processes and applications"
+      ],
+      "correct": 2,
+      "explanation": "The lesson lists the layers from bottom to top: hardware layer, interrupt handler, device driver, device-independent I/O software, user processes and applications. The device-independent I/O software thus directly follows the device driver."
+    },
+    {
+      "type": "single-choice",
+      "question": "With which commands can a device driver module be loaded into the running kernel in Linux?",
+      "options": [
+        "loadmod or kerneladd",
+        "insmod or modprobe",
+        "mkmod or devload",
+        "drvinit or sysmod"
+      ],
+      "correct": 1,
+      "explanation": "The lesson states for Linux that device drivers are frequently implemented as kernel modules that can be loaded into the running kernel with the commands `insmod` or `modprobe`."
+    },
+    {
+      "type": "single-choice",
+      "question": "Which additional function does the UNIX I/O concept offer for device-specific operations?",
+      "options": [
+        "mmap()",
+        "fstat()",
+        "select()",
+        "ioctl()"
+      ],
+      "correct": 3,
+      "explanation": "In addition to the standard functions `open()`, `close()`, `read()`, and `write()`, the lesson names the additional `ioctl()` function for device-specific operations."
+    }
+  ]
+}

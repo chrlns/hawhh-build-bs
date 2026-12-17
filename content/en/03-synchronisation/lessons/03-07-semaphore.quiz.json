@@ -1,0 +1,42 @@
+{
+  "lesson": "03-07-semaphore",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Who introduced the concept of semaphores in 1965?",
+      "options": [
+        "Gary L. Peterson",
+        "C.A.R. Hoare",
+        "Edsger W. Dijkstra",
+        "Per Brinch Hansen"
+      ],
+      "correct": 2,
+      "explanation": "Semaphores are a concept for process synchronization that was introduced by Edsger W. Dijkstra in 1965."
+    },
+    {
+      "type": "single-choice",
+      "question": "What happens during the P operation P(S) when S == 0?",
+      "options": [
+        "S is set to 1 and the process may enter",
+        "The process is queued in the wait queue",
+        "S is decremented and the process can enter",
+        "The process is terminated and its resources are released"
+      ],
+      "correct": 1,
+      "explanation": "P(S) (\"pass\") tries to obtain permission to pass: if S == 0, the process is queued in the wait queue; otherwise S is decremented."
+    },
+    {
+      "type": "single-choice",
+      "question": "According to the lesson, what is a decisive practical difference between semaphores and mutexes (e.g. in pthreads)?",
+      "options": [
+        "Semaphores can only be used by the operating system kernel",
+        "Mutexes can only be used by threads, never by processes",
+        "Semaphores cannot manage a wait queue",
+        "A mutex may usually only be unlocked by the process that also locked it"
+      ],
+      "correct": 3,
+      "explanation": "Semaphores can usually be used by any process without restrictions, whereas a mutex may usually only be unlocked by the process that also locked it."
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "lesson": "05-12-quiz",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "In which year was the UNIX-V7 file system introduced?",
+      "options": [
+        "1969",
+        "1979",
+        "1989",
+        "1991"
+      ],
+      "correct": 1,
+      "explanation": "The UNIX-V7 file system was introduced in the year 1979 and defined basic principles that are still applied today in many modern file systems."
+    },
+    {
+      "type": "single-choice",
+      "question": "How does ext2 organize the storage device in order to facilitate the management of large file systems?",
+      "options": [
+        "In cylinders",
+        "In sectors",
+        "In segments",
+        "In block groups"
+      ],
+      "correct": 3,
+      "explanation": "Ext2 organizes the storage device in block groups, which facilitates the management of large file systems and improves performance."
+    },
+    {
+      "type": "single-choice",
+      "question": "Which tool does ext2 offer for checking and repairing the file system after unexpected system failures?",
+      "options": [
+        "chkdsk",
+        "scandisk",
+        "e2fsck",
+        "fsck"
+      ],
+      "correct": 2,
+      "explanation": "Ext2 offers tools such as `e2fsck` for checking and repairing the file system after unexpected system failures."
+    },
+    {
+      "type": "single-choice",
+      "question": "What does each I-node of the UNIX-V7 file system contain according to the lesson?",
+      "options": [
+        "The attributes of a file as well as pointers to the associated data blocks",
+        "Exclusively the name of the associated file",
+        "A copy of the partition table of the partition",
+        "The bootloader code of the partition"
+      ],
+      "correct": 0,
+      "explanation": "Each I-node contains the attributes of a file as well as pointers to the associated data blocks."
+    },
+    {
+      "type": "single-choice",
+      "question": "Which allocation method uses a separate table that contains an entry for each block of the storage device (comparison with exercise task 5)?",
+      "options": [
+        "Contiguous allocation",
+        "File Allocation Table (FAT)",
+        "Allocation by means of a linked list",
+        "I-node system"
+      ],
+      "correct": 1,
+      "explanation": "The FAT contains an entry for each block of the storage device that either refers to the next block of a file or marks the end of the file."
+    },
+    {
+      "type": "single-choice",
+      "question": "Which block size is named in the lesson as a frequently used standard size?",
+      "options": [
+        "4 KiB",
+        "1 KiB",
+        "8 KiB",
+        "64 KiB"
+      ],
+      "correct": 0,
+      "explanation": "Typical block sizes range from 1 KiB (classic UNIX) up to 64 KiB (MS-DOS/Windows), with 4 KiB being a frequently used standard size."
+    },
+    {
+      "type": "single-choice",
+      "question": "What problem arises with allocation by means of a linked list with random access?",
+      "options": [
+        "Wasted space inevitably arises for every file",
+        "The file must be loaded entirely into main memory",
+        "The entire chain must be traversed, which leads to performance losses",
+        "No large files can be created"
+      ],
+      "correct": 2,
+      "explanation": "Allocation by means of a linked list can lead to performance losses with random access, since the entire chain must be traversed."
+    }
+  ]
+}

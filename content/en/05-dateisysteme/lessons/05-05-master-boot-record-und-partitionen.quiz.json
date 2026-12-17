@@ -1,0 +1,42 @@
+{
+  "lesson": "05-05-master-boot-record-und-partitionen",
+  "generated": true,
+  "items": [
+    {
+      "type": "multiple-choice",
+      "question": "Which elements does the Master Boot Record (MBR) typically consist of according to the lesson?",
+      "options": [
+        "Bootloader code",
+        "A partition table",
+        "A copy of the superblock",
+        "A signature for the identification of the MBR"
+      ],
+      "correct": [0, 1, 3],
+      "explanation": "The MBR typically consists of a bootloader code, a partition table, and a signature for the identification of the MBR."
+    },
+    {
+      "type": "single-choice",
+      "question": "What happens according to the lesson after the MBR code has identified the active partition?",
+      "options": [
+        "It creates a new partition table",
+        "It copies the superblock into main memory",
+        "It loads its boot block and hands over control to the operating system stored there",
+        "It checks all data blocks for their allocation"
+      ],
+      "correct": 2,
+      "explanation": "The MBR code identifies the active partition, loads its boot block, and hands over control to the operating system stored there."
+    },
+    {
+      "type": "single-choice",
+      "question": "What is started with the bootloader code of the MBR according to the lesson?",
+      "options": [
+        "Directly only the kernel",
+        "Either the kernel or a system loader such as GRUB",
+        "The free list of the file system",
+        "The partition table of the storage device"
+      ],
+      "correct": 1,
+      "explanation": "The bootloader code is executable code with which either the kernel or (more frequently) more powerful system loaders such as GRUB is started."
+    }
+  ]
+}

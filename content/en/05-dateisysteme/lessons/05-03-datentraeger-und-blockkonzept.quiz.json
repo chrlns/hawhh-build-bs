@@ -1,0 +1,42 @@
+{
+  "lesson": "05-03-datentraeger-und-blockkonzept",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "How large is a block typically, as stated in the lesson?",
+      "options": [
+        "32 bytes or 1 kilobyte",
+        "512 bytes or 4 kilobytes",
+        "8 kilobytes or 16 kilobytes",
+        "1 MiB or 4 MiB"
+      ],
+      "correct": 1,
+      "explanation": "A block is the smallest addressable unit and typically has a size of 512 bytes or 4 kilobytes."
+    },
+    {
+      "type": "single-choice",
+      "question": "What effect does a block size that is too large have according to the lesson?",
+      "options": [
+        "It leads to wasted space for small files",
+        "It prevents addressing via block numbers",
+        "It increases the management overhead, in particular for large files",
+        "It makes copies of the superblock superfluous"
+      ],
+      "correct": 0,
+      "explanation": "A block size that is too large can lead to wasted space for small files, while a block size that is too small causes a high management overhead, in particular for large files."
+    },
+    {
+      "type": "single-choice",
+      "question": "Why do file systems often store copies of the superblock at various places?",
+      "options": [
+        "In order to be able to double the block size if needed",
+        "In order to be able to search directory entries faster",
+        "In order to protect the FAT entries from manipulation",
+        "In order to be able to reconstitute the file system in the event of hardware defects such as surface errors"
+      ],
+      "correct": 3,
+      "explanation": "File systems often store copies of the superblock in order to be able to reconstitute the file system in the event of hardware defects such as surface errors on hard disks."
+    }
+  ]
+}

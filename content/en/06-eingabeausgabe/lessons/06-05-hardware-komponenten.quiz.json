@@ -1,0 +1,42 @@
+{
+  "lesson": "06-05-hardware-komponenten",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Which problem of SSDs must be addressed by wear leveling?",
+      "options": [
+        "Random access to data is not possible on SSDs",
+        "Memory cells have a limited number of write cycles",
+        "SSDs require rotating platters for data access",
+        "The controller of an SSD cannot distribute accesses"
+      ],
+      "correct": 1,
+      "explanation": "The lesson explains that memory cells in SSDs have a limited number of write cycles, which is why controller algorithms must ensure a homogeneous distribution of the write accesses as part of wear leveling."
+    },
+    {
+      "type": "single-choice",
+      "question": "How is the frequency of the system timer interrupt defined in the Linux kernel?",
+      "options": [
+        "By the number of processor cores",
+        "By the size of the main memory",
+        "By the constant HZ",
+        "By the number of run queues"
+      ],
+      "correct": 2,
+      "explanation": "According to the lesson, the system timer interrupt is triggered with a fixed frequency, which is referred to as the tick rate and is defined by the constant HZ; typical values lie between 100 and 1000 Hz."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which tasks does the timer interrupt fulfill according to the lesson?",
+      "options": [
+        "Updating the system uptime and the system clock",
+        "Initializing the file system at system startup",
+        "Checking the time slices of processes and initiating task switches",
+        "Balancing the run queues on multiprocessor systems"
+      ],
+      "correct": [0, 2, 3],
+      "explanation": "The lesson names, among others, updating the system uptime and the system clock, balancing the run queues on multiprocessor systems, and checking the time slices of processes with initiating task switches. Initializing the file system is not named as a task of the timer interrupt."
+    }
+  ]
+}

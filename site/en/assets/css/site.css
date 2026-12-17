@@ -1,0 +1,665 @@
+/* Betriebssysteme-Lernplattform — eigenes Stylesheet, keine externen Abhaengigkeiten.
+   Farben orientieren sich an den HAW-Farben aus dem Skript (HAWBlue, PennRed). */
+
+:root {
+  color-scheme: light;
+  --haw-blue: #003ca0;
+  --haw-light-blue: #a0bedc;
+  --haw-blue-soft: #e8eef7;
+  --blue-hover: #002d78;
+  --on-blue: #ffffff;
+  --penn-red: #990000;
+  --text: #1a1a1a;
+  --text-soft: #4a4a4a;
+  --bg: #ffffff;
+  --bg-soft: #f6f7f9;
+  --card-bg: #ffffff;
+  --border: #d7dbe0;
+  --code-bg: #f2f3f5;
+  --option-hover: rgba(255, 255, 255, 0.7);
+  --ok: #1a7f37;
+  --warn: #9a6700;
+  --warn-bg: #fff8e6;
+  --error: #b3261e;
+  --sidebar-w: 300px;
+}
+
+/* Dark Mode: explizite Wahl ueber den Umschalter ([data-theme]) oder
+   System-Präferenz (prefers-color-scheme, Standard "Auto").
+   Hinweis: Die beiden Dark-Bloecke muessen identisch bleiben. */
+[data-theme="dark"] {
+  color-scheme: dark;
+  --haw-blue: #8fb3f2;
+  --haw-light-blue: #48648c;
+  --haw-blue-soft: #1d2b45;
+  --blue-hover: #aac6f7;
+  --on-blue: #101b30;
+  --penn-red: #e08a8a;
+  --text: #e6e8ea;
+  --text-soft: #a7aeb6;
+  --bg: #14171a;
+  --bg-soft: #1b2025;
+  --card-bg: #232930;
+  --border: #343b43;
+  --code-bg: #22282e;
+  --option-hover: rgba(255, 255, 255, 0.08);
+  --ok: #57ab5a;
+  --warn: #d29922;
+  --warn-bg: #332a12;
+  --error: #e57368;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --haw-blue: #8fb3f2;
+    --haw-light-blue: #48648c;
+    --haw-blue-soft: #1d2b45;
+    --blue-hover: #aac6f7;
+    --on-blue: #101b30;
+    --penn-red: #e08a8a;
+    --text: #e6e8ea;
+    --text-soft: #a7aeb6;
+    --bg: #14171a;
+    --bg-soft: #1b2025;
+    --card-bg: #232930;
+    --border: #343b43;
+    --code-bg: #22282e;
+    --option-hover: rgba(255, 255, 255, 0.08);
+    --ok: #57ab5a;
+    --warn: #d29922;
+    --warn-bg: #332a12;
+    --error: #e57368;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--text);
+  background: var(--bg);
+}
+
+/* Kopfzeile ------------------------------------------------------------ */
+
+.site-header {
+  border-bottom: 3px solid var(--haw-blue);
+  padding: 0.9rem 1.2rem 0.7rem;
+  background: var(--bg);
+}
+
+.module-line {
+  margin: 0 0 0.4rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.6rem;
+}
+
+.module-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--haw-blue);
+  text-decoration: none;
+}
+
+a.module-title:hover { text-decoration: underline; }
+
+.semester {
+  color: var(--text-soft);
+  font-size: 0.9rem;
+}
+
+.progress-label {
+  margin-left: auto;
+  font-size: 0.85rem;
+  color: var(--text-soft);
+  background: var(--haw-blue-soft);
+  border-radius: 999px;
+  padding: 0.15rem 0.7rem;
+  white-space: nowrap;
+}
+
+.breadcrumb {
+  font-size: 0.85rem;
+  color: var(--text-soft);
+}
+
+/* Farbschema-Umschalter (Auto/Dunkel/Hell); ohne JS ausgeblendet,
+   dann greift allein die System-Präferenz (prefers-color-scheme). */
+[data-theme-switch] { display: none; }
+.js [data-theme-switch] {
+  margin-left: auto;
+  display: inline-flex;
+  align-self: center;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--card-bg);
+  overflow: hidden;
+}
+
+.js .theme-switch button {
+  background: none;
+  border: none;
+  color: var(--text-soft);
+  font-size: 0.78rem;
+  padding: 0.2rem 0.6rem;
+  cursor: pointer;
+}
+
+.js .theme-switch button:hover { background: var(--haw-blue-soft); color: var(--text); }
+.js .theme-switch button[aria-pressed="true"] {
+  background: var(--haw-blue);
+  color: var(--on-blue);
+  font-weight: 600;
+}
+
+.breadcrumb a { color: var(--haw-blue); text-decoration: none; }
+.breadcrumb a:hover { text-decoration: underline; }
+
+/* Layout --------------------------------------------------------------- */
+
+.layout {
+  display: grid;
+  grid-template-columns: var(--sidebar-w) minmax(0, 1fr);
+  gap: 0;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+@media (max-width: 900px) {
+  .layout { grid-template-columns: 1fr; }
+}
+
+/* Sidebar -------------------------------------------------------------- */
+
+.sidebar-nav {
+  border-right: 1px solid var(--border);
+  background: var(--bg-soft);
+  padding: 1rem 0.8rem 2rem;
+  font-size: 0.92rem;
+}
+
+@media (max-width: 900px) {
+  .sidebar-nav {
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+  }
+}
+
+.sidebar-home { margin: 0 0 0.8rem; }
+.sidebar-home a { font-weight: 600; color: var(--haw-blue); text-decoration: none; }
+
+.nav-chapter { margin-bottom: 0.4rem; }
+
+.nav-chapter > summary {
+  cursor: pointer;
+  font-weight: 700;
+  padding: 0.35rem 0.4rem;
+  border-radius: 6px;
+  color: var(--text);
+  list-style-position: inside;
+}
+
+.nav-chapter > summary:hover { background: var(--haw-blue-soft); }
+
+.nav-chapter ul {
+  list-style: none;
+  margin: 0.2rem 0 0.6rem;
+  padding-left: 0.9rem;
+}
+
+.nav-chapter li { margin: 0.1rem 0; }
+
+.nav-chapter a {
+  display: block;
+  padding: 0.2rem 0.45rem;
+  border-radius: 6px;
+  color: var(--text-soft);
+  text-decoration: none;
+}
+
+.nav-chapter a:hover { background: var(--haw-blue-soft); color: var(--text); }
+
+.nav-chapter a.current {
+  background: var(--haw-blue);
+  color: var(--on-blue);
+  font-weight: 600;
+}
+
+.nav-chapter li.done > a:not(.current) {
+  border-left: 3px solid var(--ok);
+  padding-left: calc(0.45rem - 3px);
+}
+
+.lesson-num {
+  color: var(--text-soft);
+  font-weight: 600;
+  font-size: 0.85em;
+  margin-right: 0.15rem;
+}
+
+.nav-chapter a.current .lesson-num { color: inherit; }
+
+/* Inhalt --------------------------------------------------------------- */
+
+.content {
+  padding: 1.5rem 2rem 3rem;
+  min-width: 0;
+}
+
+@media (max-width: 900px) {
+  .content { padding: 1rem 1rem 2.5rem; }
+}
+
+.content h1 {
+  font-size: 1.9rem;
+  line-height: 1.25;
+  margin: 0 0 1.2rem;
+  color: var(--haw-blue);
+}
+
+.content h2 {
+  font-size: 1.35rem;
+  margin: 2rem 0 0.7rem;
+  padding-bottom: 0.25rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.content h3 { font-size: 1.12rem; margin: 1.6rem 0 0.5rem; }
+.content h4 { font-size: 1rem; margin: 1.3rem 0 0.4rem; }
+
+.content p { margin: 0 0 0.9rem; }
+
+.content a { color: var(--haw-blue); }
+
+.subtitle { color: var(--text-soft); margin-top: -0.8rem; }
+
+/* Textbausteine -------------------------------------------------------- */
+
+.box {
+  border-radius: 8px;
+  padding: 0.8rem 1rem;
+  margin: 1.2rem 0;
+  border: 1px solid;
+}
+
+.box-title {
+  margin: 0 0 0.4rem;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.box-info {
+  background: var(--bg-soft);
+  border-color: var(--border);
+}
+
+.box-info .box-title { color: var(--text-soft); }
+
+.box-try {
+  background: var(--haw-blue-soft);
+  border-color: var(--haw-light-blue);
+}
+
+.box-try .box-title { color: var(--haw-blue); }
+
+.box > :last-child { margin-bottom: 0; }
+
+blockquote {
+  margin: 1rem 0;
+  padding: 0.4rem 1rem;
+  border-left: 4px solid var(--haw-light-blue);
+  color: var(--text-soft);
+}
+
+/* Code ----------------------------------------------------------------- */
+
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas,
+    "Liberation Mono", monospace;
+  font-size: 0.88em;
+  background: var(--code-bg);
+  padding: 0.1em 0.35em;
+  border-radius: 4px;
+}
+
+pre {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.8rem 1rem;
+  overflow-x: auto;
+  margin: 1rem 0;
+}
+
+pre code { background: none; padding: 0; font-size: 0.85rem; }
+
+/* Bilder und Medien ---------------------------------------------------- */
+
+figure {
+  margin: 1.4rem 0;
+  text-align: center;
+}
+
+figure img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+}
+
+figcaption {
+  font-size: 0.85rem;
+  color: var(--text-soft);
+  margin-top: 0.4rem;
+}
+
+.media-missing {
+  color: var(--warn);
+  background: var(--warn-bg);
+  border: 1px dashed var(--warn);
+  border-radius: 6px;
+  padding: 0.6rem 0.9rem;
+  font-size: 0.9rem;
+}
+
+video, audio { max-width: 100%; }
+
+/* Tabellen ------------------------------------------------------------- */
+
+.table-wrap { overflow-x: auto; margin: 1rem 0; }
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 0.92rem;
+}
+
+th, td {
+  border: 1px solid var(--border);
+  padding: 0.4rem 0.6rem;
+  text-align: left;
+}
+
+th { background: var(--haw-blue-soft); }
+
+/* Mathe-Minimaldarstellung --------------------------------------------- */
+
+.math-display {
+  margin: 1rem 0;
+  padding: 0.6rem 1rem;
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  text-align: center;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.95rem;
+}
+
+.frac {
+  display: inline-flex;
+  flex-direction: column;
+  vertical-align: middle;
+  text-align: center;
+  font-size: 0.9em;
+  line-height: 1.1;
+}
+
+.frac-num { border-bottom: 1px solid currentColor; padding: 0 0.2em; }
+.frac-den { padding: 0 0.2em; }
+
+/* Fussnoten ------------------------------------------------------------ */
+
+.footref { font-size: 0.75em; }
+.footref a { text-decoration: none; }
+
+.footnotes {
+  margin-top: 2.5rem;
+  border-top: 1px solid var(--border);
+  font-size: 0.88rem;
+  color: var(--text-soft);
+}
+
+.footnotes h2 { font-size: 1rem; border-bottom: none; }
+
+.fn-back { text-decoration: none; margin-left: 0.3em; }
+
+/* Vor/Zurueck ---------------------------------------------------------- */
+
+.prev-next {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 2.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
+
+.prev-next a {
+  max-width: 45%;
+  text-decoration: none;
+  color: var(--haw-blue);
+  font-weight: 600;
+}
+
+.prev-next a:hover { text-decoration: underline; }
+.prev-next .next { text-align: right; }
+
+.source-note {
+  margin-top: 1.5rem;
+  font-size: 0.8rem;
+  color: var(--text-soft);
+}
+
+/* Startseite ----------------------------------------------------------- */
+
+.chapter-overview .chapter-entry {
+  margin-bottom: 1.6rem;
+  padding: 1rem 1.2rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg-soft);
+}
+
+.chapter-entry h3 { margin: 0 0 0.4rem; color: var(--haw-blue); }
+.chapter-entry ul { margin: 0.4rem 0 0; padding-left: 1.2rem; }
+.chapter-entry li { margin: 0.15rem 0; }
+
+.literature { margin-top: 2rem; }
+.literature li { margin-bottom: 0.5rem; font-size: 0.92rem; }
+
+/* Quiz ----------------------------------------------------------------- */
+
+.quiz {
+  margin: 2rem 0;
+  border: 1px solid var(--haw-light-blue);
+  border-radius: 10px;
+  padding: 1rem 1.2rem;
+  background: var(--haw-blue-soft);
+}
+
+.quiz h2 { border-bottom: none; margin-top: 0; }
+
+.quiz-item {
+  border: none;
+  margin: 0 0 1.2rem;
+  padding: 0;
+}
+
+.quiz-item legend { font-weight: 600; margin-bottom: 0.5rem; }
+
+.quiz-option {
+  display: block;
+  padding: 0.35rem 0.5rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.quiz-option:hover { background: var(--option-hover); }
+
+.quiz-text {
+  width: 100%;
+  max-width: 420px;
+  padding: 0.4rem 0.6rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.quiz-check {
+  display: block;
+  margin-top: 0.6rem;
+  padding: 0.4rem 1rem;
+  border: none;
+  border-radius: 6px;
+  background: var(--haw-blue);
+  color: var(--on-blue);
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.quiz-check:disabled { background: var(--border); color: var(--text-soft); cursor: not-allowed; }
+.quiz-check:not(:disabled):hover { background: var(--blue-hover); }
+
+.quiz-feedback { margin: 0.5rem 0 0; font-weight: 600; min-height: 1.2em; }
+.quiz-feedback.ok { color: var(--ok); }
+.quiz-feedback.error { color: var(--error); }
+
+.quiz-explanation {
+  margin-top: 0.5rem;
+  padding: 0.5rem 0.8rem;
+  background: var(--card-bg);
+  border-left: 4px solid var(--haw-blue);
+  border-radius: 0 6px 6px 0;
+  font-size: 0.92rem;
+}
+
+.quiz-item.solved .quiz-option { opacity: 0.75; }
+
+/* Erledigt-Markierung pro Seite (expliziter Umschalter am Seitenende;
+   ohne JS ausgeblendet, da die Markierung sonst nicht gespeichert wuerde) */
+
+.done-box { margin: 2.25rem 0 0; text-align: end; }
+
+.done-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  background: var(--card-bg);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 0.35rem 0.9rem;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.done-toggle:hover { border-color: var(--haw-blue); }
+
+.done-check {
+  width: 1.1em;
+  height: 1.1em;
+  border: 2px solid var(--border);
+  border-radius: 4px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8em;
+  color: transparent;
+}
+
+.done-toggle[aria-pressed="true"] .done-check {
+  background: var(--ok);
+  border-color: var(--ok);
+  color: #fff;
+}
+
+/* Abgehakte Lektionen in der Kapiteluebersicht markieren */
+.chapter-overview li.done > a::before {
+  content: "✓ ";
+  color: var(--ok);
+  font-weight: 700;
+}
+
+/* Footer --------------------------------------------------------------- */
+
+.site-footer {
+  border-top: 1px solid var(--border);
+  margin-top: 2rem;
+  padding: 1rem 1.2rem 2rem;
+  font-size: 0.85rem;
+  color: var(--text-soft);
+  text-align: center;
+}
+
+/* Druck ---------------------------------------------------------------- */
+
+@media print {
+  .sidebar-nav, .prev-next, .quiz-check, .progress-label,
+  [data-theme-switch], .done-box { display: none; }
+  .layout { grid-template-columns: 1fr; }
+  body { font-size: 11pt; }
+}
+/* Sprachumschalter (Lektions- und Kapitelseiten) ------------------------ */
+
+.lang-switch {
+  display: flex; align-items: center; gap: .35rem; flex-wrap: wrap;
+  margin: 0 0 1.25rem; font-size: .82rem;
+}
+.lang-switch-label { color: var(--text-soft); margin-right: .15rem; }
+.lang-switch a, .lang-current {
+  padding: .12rem .5rem; border: 1px solid var(--border); border-radius: .4rem;
+  text-decoration: none; color: var(--haw-blue); background: var(--card-bg);
+  font-weight: 600;
+}
+.lang-switch a:hover { border-color: var(--haw-blue); background: var(--haw-blue-soft); }
+.lang-current {
+  background: var(--haw-blue); color: var(--on-blue); border-color: var(--haw-blue);
+}
+.lang-all { margin-left: auto; }
+
+/* Sprach-Landing-Seite (site/index.html) -------------------------------- */
+
+.landing { max-width: 46rem; margin: 0 auto; padding: 3rem 1.5rem 4rem; }
+.landing-kicker {
+  color: var(--text-soft); text-transform: uppercase; letter-spacing: .06em;
+  font-size: .8rem; margin: 0 0 .25rem;
+}
+.landing h1 { font-size: 2.1rem; margin: 0 0 1rem; }
+.theme-corner { text-align: right; margin: -0.5rem 0 1rem; }
+.landing-lead { color: var(--text-soft); }
+.lang-grid { margin: 2rem 0; }
+.lang-grid-title { font-weight: 700; color: var(--haw-blue); margin: 0 0 .6rem; }
+.lang-grid-list {
+  list-style: none; padding: 0; margin: 0;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr));
+  gap: .75rem;
+}
+.lang-card {
+  display: flex; flex-direction: column; gap: .15rem;
+  padding: .75rem 1rem; background: var(--card-bg); border: 1px solid var(--border);
+  border-radius: .6rem; text-decoration: none; color: var(--text);
+}
+.lang-card:hover { border-color: var(--haw-blue); background: var(--haw-blue-soft); }
+.lang-card-name { font-weight: 700; color: var(--haw-blue); }
+.lang-card-code { font-size: .78rem; color: var(--text-soft); letter-spacing: .05em; }
+.lang-badge {
+  align-self: flex-start; margin-top: .25rem;
+  font-size: .68rem; color: var(--text-soft); background: var(--bg-soft);
+  border: 1px solid var(--border); border-radius: .3rem; padding: .05rem .4rem;
+}
+.landing-note { margin-top: 2.25rem; }
+
+/* RTL (z. B. Arabisch): physikalische Eigenschaften spiegeln. */
+[dir="rtl"] .lang-switch-label { margin-right: 0; margin-left: .15rem; }
+[dir="rtl"] .lang-all { margin-left: 0; margin-right: auto; }
+[dir="rtl"] .theme-corner { text-align: left; }
