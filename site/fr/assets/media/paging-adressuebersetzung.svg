@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="system-ui, 'Segoe UI', Arial, sans-serif" role="img" aria-label="Adressübersetzung beim Paging">
+<defs>
+<marker id="pfeil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+</marker>
+</defs>
+<rect x="1" y="1" width="758" height="328" rx="10" fill="#f8fafc" stroke="#d7dbe0"/>
+<text x="380" y="34" text-anchor="middle" font-size="18" font-weight="700" fill="#1a2433">Adressübersetzung beim Paging</text>
+
+<!-- Virtuelle Adresse -->
+<text x="130" y="76" text-anchor="middle" font-size="14" fill="#475569">virtuelle Adresse</text>
+<rect x="40" y="86" width="180" height="44" fill="#003ca0"/>
+<text x="130" y="114" text-anchor="middle" font-size="15" fill="#ffffff">Seitennummer</text>
+<rect x="220" y="86" width="90" height="44" fill="#a0bedc"/>
+<text x="265" y="114" text-anchor="middle" font-size="15" fill="#101b30">Offset</text>
+
+<!-- Pfeil zur Seitentabelle -->
+<line x1="130" y1="134" x2="130" y2="196" stroke="#334155" stroke-width="2" marker-end="url(#pfeil)"/>
+<text x="140" y="170" font-size="13" fill="#475569">Nachschlagen</text>
+
+<!-- Seitentabelle -->
+<rect x="40" y="204" width="270" height="96" rx="8" fill="#ffffff" stroke="#003ca0" stroke-width="2"/>
+<text x="175" y="228" text-anchor="middle" font-size="14" font-weight="600" fill="#003ca0">Seitentabelle (pro Prozess)</text>
+<line x1="40" y1="240" x2="310" y2="240" stroke="#d7dbe0"/>
+<text x="60" y="262" font-size="13" fill="#334155">gültig | Schutzrechte | Referenz | Dirty</text>
+<text x="60" y="284" font-size="13" fill="#334155">→ Seitenrahmennummer</text>
+
+<!-- Pfeil zur physischen Adresse -->
+<line x1="330" y1="250" x2="470" y2="250" stroke="#334155" stroke-width="2" marker-end="url(#pfeil)"/>
+<text x="400" y="238" text-anchor="middle" font-size="13" fill="#475569">Rahmennummer + Offset</text>
+
+<!-- Physische Adresse -->
+<text x="600" y="76" text-anchor="middle" font-size="14" fill="#475569">physische Adresse</text>
+<rect x="480" y="86" width="170" height="44" fill="#1a7f37"/>
+<text x="565" y="114" text-anchor="middle" font-size="15" fill="#ffffff">Rahmennummer</text>
+<rect x="650" y="86" width="70" height="44" fill="#a0bedc"/>
+<text x="685" y="114" text-anchor="middle" font-size="15" fill="#101b30">Offset</text>
+
+<line x1="565" y1="242" x2="565" y2="140" stroke="#334155" stroke-width="2" marker-end="url(#pfeil)"/>
+<text x="480" y="310" font-size="12" fill="#64748b">Bei einem Seitenfehler (page fault) lädt das BS die Seite erst von der SSD in den Hauptspeicher.</text>
+</svg>

@@ -13,7 +13,7 @@
 <span class="semester">WiSe 2026/27</span>
 <span class="progress-label" data-progress hidden></span>
 <span class="theme-switch" data-theme-switch role="group" aria-label="Erscheinungsbild"><button type="button" data-theme-set="auto" aria-pressed="true">Auto</button><button type="button" data-theme-set="dark" aria-pressed="false">Dunkel</button><button type="button" data-theme-set="light" aria-pressed="false">Hell</button></span></p>
-<nav class="lang-switch" aria-label="Sprache"><span class="lang-switch-label">Sprache</span> <span class="lang-current" aria-current="page" title="Deutsch">DE</span> <a href="../../../en/pages/03-synchronisation/03-10-monitore.html" hreflang="en" title="English">EN</a> <a class="lang-all" href="../../../index.html">Alle Sprachen</a></nav>
+<nav class="lang-switch" aria-label="Sprache"><span class="lang-switch-label">Sprache</span> <span class="lang-current" aria-current="page" title="Deutsch">DE</span> <a href="../../../en/pages/03-synchronisation/03-10-monitore.html" hreflang="en" title="English">EN</a> <a href="../../../fr/pages/03-synchronisation/03-10-monitore.html" hreflang="fr" title="Français">FR</a> <a class="lang-all" href="../../../index.html">Alle Sprachen</a></nav>
 <nav class="breadcrumb" aria-label="Brotkrumen"><a href="../../index.html">Betriebssysteme</a> / <a href="../../index.html#03-synchronisation">Synchronisation und Deadlocks</a> / <span aria-current="page">3.10 Monitore</span></nav>
 </header>
 <div class="layout">
@@ -160,8 +160,8 @@
 <ul><li>Vereinfachung der Synchronisationsprogrammierung durch Kapselung der Synchronisationslogik</li><li>Automatische Gewährleistung des wechselseitigen Ausschlusses</li><li>Höhere Abstraktion im Vergleich zu niedrigeren Synchronisationsmechanismen wie Semaphoren</li></ul>
 <p>Monitore bieten zusätzlich zu den synchronisierten Methoden auch Bedingungsvariablen, die es Threads ermöglichen, auf bestimmte Bedingungen zu warten und andere Threads zu benachrichtigen, wenn diese Bedingungen erfüllt sind.</p>
 <h3 id="monitore-in-java">Monitore in Java</h3>
-<p>In Java ist das Monitor-Konzept direkt in die Sprache integriert. Jedes Java-Objekt besitzt implizit einen Monitor, der durch das Schlüsselwort „synchronized" aktiviert werden kann. Die Verwendung von Monitoren in Java erfolgt auf zwei Arten:</p>
-<ol><li>Synchronisierte Methoden: Durch Voranstellen des Schlüsselworts „synchronized" vor eine Methodendeklaration wird der gesamte Methodenrumpf (zusammen mit allen anderen entsprechenden synchronisierten Methoden der Klasse) zu einem kritischen Abschnitt.</li><li>Synchronisierte Blöcke: Durch Verwendung des „synchronized"-Blocks innerhalb einer Methode kann ein bestimmter Codeabschnitt als kritischer Bereich definiert werden.</li></ol>
+<p>In Java ist das Monitor-Konzept direkt in die Sprache integriert. Jedes Java-Objekt besitzt implizit einen Monitor, der durch das Schlüsselwort „synchronized“ aktiviert werden kann. Die Verwendung von Monitoren in Java erfolgt auf zwei Arten:</p>
+<ol><li>Synchronisierte Methoden: Durch Voranstellen des Schlüsselworts „synchronized“ vor eine Methodendeklaration wird der gesamte Methodenrumpf (zusammen mit allen anderen entsprechenden synchronisierten Methoden der Klasse) zu einem kritischen Abschnitt.</li><li>Synchronisierte Blöcke: Durch Verwendung des „synchronized“-Blocks innerhalb einer Methode kann ein bestimmter Codeabschnitt als kritischer Bereich definiert werden.</li></ol>
 <p>Beispiel für eine synchronisierte Methode:</p>
 <pre><code class="language-java">public synchronized void criticalSection() {
     // Kritischer Abschnitt

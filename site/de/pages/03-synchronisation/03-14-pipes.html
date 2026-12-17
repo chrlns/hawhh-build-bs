@@ -13,7 +13,7 @@
 <span class="semester">WiSe 2026/27</span>
 <span class="progress-label" data-progress hidden></span>
 <span class="theme-switch" data-theme-switch role="group" aria-label="Erscheinungsbild"><button type="button" data-theme-set="auto" aria-pressed="true">Auto</button><button type="button" data-theme-set="dark" aria-pressed="false">Dunkel</button><button type="button" data-theme-set="light" aria-pressed="false">Hell</button></span></p>
-<nav class="lang-switch" aria-label="Sprache"><span class="lang-switch-label">Sprache</span> <span class="lang-current" aria-current="page" title="Deutsch">DE</span> <a href="../../../en/pages/03-synchronisation/03-14-pipes.html" hreflang="en" title="English">EN</a> <a class="lang-all" href="../../../index.html">Alle Sprachen</a></nav>
+<nav class="lang-switch" aria-label="Sprache"><span class="lang-switch-label">Sprache</span> <span class="lang-current" aria-current="page" title="Deutsch">DE</span> <a href="../../../en/pages/03-synchronisation/03-14-pipes.html" hreflang="en" title="English">EN</a> <a href="../../../fr/pages/03-synchronisation/03-14-pipes.html" hreflang="fr" title="Français">FR</a> <a class="lang-all" href="../../../index.html">Alle Sprachen</a></nav>
 <nav class="breadcrumb" aria-label="Brotkrumen"><a href="../../index.html">Betriebssysteme</a> / <a href="../../index.html#03-synchronisation">Synchronisation und Deadlocks</a> / <span aria-current="page">3.14 Pipes</span></nav>
 </header>
 <div class="layout">
@@ -160,7 +160,7 @@
 <p>Pipes haben eine feste Kapazität (interner Puffer), mindestens 512 Bytes (laut POSIX Standard), typischerweise ein Vielfaches der Pagegröße. Linux verwendet standardmäßig 16 Pages als Puffer (siehe <code>PIPE_DEF_BUFFERS</code> in <code>include/linux/pipe_fs_i.h</code>), also  je nach Pagegröße z. B. 64 KiB. Die Größe kann mit der Funktion <code>fcntl</code> abgefragt und geändert werden.</p>
 <p>Sie unterstützen blockierende Operationen für Lesen und Schreiben. UNIX gewährleistet dabei den wechselseitigen Ausschluss beim Zugriff auf Pipes.</p>
 <p>Es gibt zwei Arten von Pipes in UNIX:</p>
-<ol><li>Unbenannte Pipes: Diese können nur zwischen verwandten Prozessen verwendet werden und werden mit dem „pipe"-Systemaufruf erstellt.</li><li>Benannte Pipes (FIFOs): Diese erlauben die Kommunikation zwischen nicht verwandten Prozessen und sind im Dateisystem sichtbar.</li></ol>
+<ol><li>Unbenannte Pipes: Diese können nur zwischen verwandten Prozessen verwendet werden und werden mit dem „pipe“-Systemaufruf erstellt.</li><li>Benannte Pipes (FIFOs): Diese erlauben die Kommunikation zwischen nicht verwandten Prozessen und sind im Dateisystem sichtbar.</li></ol>
 <p>Die Funktionsweise von Pipes lässt sich wie folgt beschreiben:</p>
 <ul><li>Ein schreibender Prozess wird sofort ausgeführt, wenn noch genügend Platz in der Pipe ist. Andernfalls wird er blockiert.</li><li>Ein lesender Prozess wird blockiert, wenn er mehr Bytes lesen will, als aktuell in der Pipe vorhanden sind.</li></ul>
 <p>Pipes sind besonders nützlich für die Implementierung von Pipelines in Shell-Skripten und für einfache Formen der Interprozesskommunikation in UNIX-Systemen.</p>

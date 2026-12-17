@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(function(){var d=document.documentElement;d.className+=" js";try{var t=localStorage.getItem("betriebssysteme.theme.v1");if(t==="light"||t==="dark")d.setAttribute("data-theme",t);}catch(e){}})();</script>
+<title>Fiabilité des systèmes de fichiers – Systèmes d'exploitation</title>
+<link rel="stylesheet" href="../../assets/css/site.css">
+</head>
+<body data-module="betriebssysteme" data-lesson="05-09-zuverlaessigkeit">
+<header class="site-header">
+<p class="module-line"><a href="../../index.html" class="module-title">Systèmes d'exploitation</a>
+<span class="semester">WiSe 2026/27</span>
+<span class="progress-label" data-progress hidden></span>
+<span class="theme-switch" data-theme-switch role="group" aria-label="Apparence"><button type="button" data-theme-set="auto" aria-pressed="true">Auto</button><button type="button" data-theme-set="dark" aria-pressed="false">Sombre</button><button type="button" data-theme-set="light" aria-pressed="false">Clair</button></span></p>
+<nav class="lang-switch" aria-label="Langue"><span class="lang-switch-label">Langue</span> <a href="../../../de/pages/05-dateisysteme/05-09-zuverlaessigkeit.html" hreflang="de" title="Deutsch">DE</a> <a href="../../../en/pages/05-dateisysteme/05-09-zuverlaessigkeit.html" hreflang="en" title="English">EN</a> <span class="lang-current" aria-current="page" title="Français">FR</span> <a class="lang-all" href="../../../index.html">Toutes les langues</a></nav>
+<nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="../../index.html">Systèmes d'exploitation</a> / <a href="../../index.html#05-dateisysteme">Systèmes de fichiers</a> / <span aria-current="page">5.9 Fiabilité des systèmes de fichiers</span></nav>
+</header>
+<div class="layout">
+<nav class="sidebar-nav" aria-label="Navigation du module">
+<p class="sidebar-home"><a href="../../index.html">Accueil</a></p>
+<details class="nav-chapter">
+<summary>1. Introduction</summary><ul>
+<li data-lesson="01-01-was-ist-ein-betriebssystem"><a href="../../pages/01-einfuehrung/01-01-was-ist-ein-betriebssystem.html"><span class="lesson-num">1.1</span> Qu'est-ce qu'un système d'exploitation ?</a></li>
+<li data-lesson="01-02-betriebssystem-als-schnittstelle-zur-hardware"><a href="../../pages/01-einfuehrung/01-02-betriebssystem-als-schnittstelle-zur-hardware.html"><span class="lesson-num">1.2</span> Le système d'exploitation comme interface vers le matériel</a></li>
+<li data-lesson="01-03-ressourcenverwaltung"><a href="../../pages/01-einfuehrung/01-03-ressourcenverwaltung.html"><span class="lesson-num">1.3</span> Gestion des ressources</a></li>
+<li data-lesson="01-04-geschichte"><a href="../../pages/01-einfuehrung/01-04-geschichte.html"><span class="lesson-num">1.4</span> Histoire des systèmes d'exploitation</a></li>
+<li data-lesson="01-05-dritte-generation-1965-1980-ics-und-mehrprogrammbetrieb"><a href="../../pages/01-einfuehrung/01-05-dritte-generation-1965-1980-ics-und-mehrprogrammbetrieb.html"><span class="lesson-num">1.5</span> Troisième génération (1965-1980) : CI et multiprogrammation</a></li>
+<li data-lesson="01-06-fuenfte-generation-seit-1990-mobile-geraete-und-ubiquitous-computing"><a href="../../pages/01-einfuehrung/01-06-fuenfte-generation-seit-1990-mobile-geraete-und-ubiquitous-computing.html"><span class="lesson-num">1.6</span> Cinquième génération (depuis 1990) : appareils mobiles et ubiquitous computing</a></li>
+<li data-lesson="01-07-konzepte"><a href="../../pages/01-einfuehrung/01-07-konzepte.html"><span class="lesson-num">1.7</span> Concepts de système d'exploitation</a></li>
+<li data-lesson="01-08-prozesse-und-prozessmanagement"><a href="../../pages/01-einfuehrung/01-08-prozesse-und-prozessmanagement.html"><span class="lesson-num">1.8</span> Processus et gestion des processus</a></li>
+<li data-lesson="01-09-strukturen"><a href="../../pages/01-einfuehrung/01-09-strukturen.html"><span class="lesson-num">1.9</span> Structures de système d'exploitation</a></li>
+<li data-lesson="01-10-mikrokerne"><a href="../../pages/01-einfuehrung/01-10-mikrokerne.html"><span class="lesson-num">1.10</span> Micro-noyaux</a></li>
+<li data-lesson="01-11-virtuelle-maschinen"><a href="../../pages/01-einfuehrung/01-11-virtuelle-maschinen.html"><span class="lesson-num">1.11</span> Machines virtuelles</a></li>
+<li data-lesson="01-12-linux-grundlagen"><a href="../../pages/01-einfuehrung/01-12-linux-grundlagen.html"><span class="lesson-num">1.12</span> Bases de Linux</a></li>
+<li data-lesson="01-13-ueberblick-ueber-das-linux-system"><a href="../../pages/01-einfuehrung/01-13-ueberblick-ueber-das-linux-system.html"><span class="lesson-num">1.13</span> Aperçu du système Linux</a></li>
+<li data-lesson="01-14-linux-kernel-development-community"><a href="../../pages/01-einfuehrung/01-14-linux-kernel-development-community.html"><span class="lesson-num">1.14</span> Linux Kernel Development Community</a></li>
+<li data-lesson="01-15-uebungen"><a href="../../pages/01-einfuehrung/01-15-uebungen.html"><span class="lesson-num">1.15</span> Exercices et tâches</a></li>
+<li data-lesson="01-16-quiz"><a href="../../pages/01-einfuehrung/01-16-quiz.html"><span class="lesson-num">1.16</span> Quiz de connaissances</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>2. Processus</summary><ul>
+<li data-lesson="02-01-prozessmodell"><a href="../../pages/02-prozesse/02-01-prozessmodell.html"><span class="lesson-num">2.1</span> Modèle de processus</a></li>
+<li data-lesson="02-02-typisches-prozesslayout-im-hauptspeicher"><a href="../../pages/02-prozesse/02-02-typisches-prozesslayout-im-hauptspeicher.html"><span class="lesson-num">2.2</span> Agencement typique d'un processus dans la mémoire centrale</a></li>
+<li data-lesson="02-03-prozessverwaltung"><a href="../../pages/02-prozesse/02-03-prozessverwaltung.html"><span class="lesson-num">2.3</span> États et gestion des processus</a></li>
+<li data-lesson="02-04-prozesshierarchien"><a href="../../pages/02-prozesse/02-04-prozesshierarchien.html"><span class="lesson-num">2.4</span> Hiérarchies de processus</a></li>
+<li data-lesson="02-05-threads"><a href="../../pages/02-prozesse/02-05-threads.html"><span class="lesson-num">2.5</span> Threads</a></li>
+<li data-lesson="02-06-threadverwaltung-und-scheduling"><a href="../../pages/02-prozesse/02-06-threadverwaltung-und-scheduling.html"><span class="lesson-num">2.6</span> Gestion et ordonnancement des threads</a></li>
+<li data-lesson="02-07-implementierung"><a href="../../pages/02-prozesse/02-07-implementierung.html"><span class="lesson-num">2.7</span> Implémentation des processus et des threads</a></li>
+<li data-lesson="02-08-prozess-scheduling"><a href="../../pages/02-prozesse/02-08-prozess-scheduling.html"><span class="lesson-num">2.8</span> Ordonnancement des processus</a></li>
+<li data-lesson="02-09-shortest-remaining-time-next"><a href="../../pages/02-prozesse/02-09-shortest-remaining-time-next.html"><span class="lesson-num">2.9</span> Shortest Remaining Time Next</a></li>
+<li data-lesson="02-10-multiprozessor-scheduling"><a href="../../pages/02-prozesse/02-10-multiprozessor-scheduling.html"><span class="lesson-num">2.10</span> Ordonnancement multiprocesseur</a></li>
+<li data-lesson="02-11-gang-scheduling"><a href="../../pages/02-prozesse/02-11-gang-scheduling.html"><span class="lesson-num">2.11</span> Gang-Scheduling</a></li>
+<li data-lesson="02-12-cfs"><a href="../../pages/02-prozesse/02-12-cfs.html"><span class="lesson-num">2.12</span> Completely Fair Scheduler (CFS)</a></li>
+<li data-lesson="02-13-prioritaeten-und-gruppen-im-cfs"><a href="../../pages/02-prozesse/02-13-prioritaeten-und-gruppen-im-cfs.html"><span class="lesson-num">2.13</span> Priorités et groupes dans le CFS</a></li>
+<li data-lesson="02-14-echtzeit-scheduling"><a href="../../pages/02-prozesse/02-14-echtzeit-scheduling.html"><span class="lesson-num">2.14</span> Ordonnancement temps réel</a></li>
+<li data-lesson="02-15-uebungen"><a href="../../pages/02-prozesse/02-15-uebungen.html"><span class="lesson-num">2.15</span> Exercices et questions</a></li>
+<li data-lesson="02-16-quiz"><a href="../../pages/02-prozesse/02-16-quiz.html"><span class="lesson-num">2.16</span> Quiz de connaissances</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>3. Synchronisation et interblocages</summary><ul>
+<li data-lesson="03-01-grundlagen"><a href="../../pages/03-synchronisation/03-01-grundlagen.html"><span class="lesson-num">3.1</span> Introduction et bases</a></li>
+<li data-lesson="03-02-das-philosophenproblem"><a href="../../pages/03-synchronisation/03-02-das-philosophenproblem.html"><span class="lesson-num">3.2</span> Le problème des philosophes</a></li>
+<li data-lesson="03-03-zeitkritische-ablaeufe-race-conditions"><a href="../../pages/03-synchronisation/03-03-zeitkritische-ablaeufe-race-conditions.html"><span class="lesson-num">3.3</span> Déroulements temporellement critiques (Race Conditions)</a></li>
+<li data-lesson="03-04-aktives-warten"><a href="../../pages/03-synchronisation/03-04-aktives-warten.html"><span class="lesson-num">3.4</span> Attente active</a></li>
+<li data-lesson="03-05-softwareloesungen-fuer-aktives-warten"><a href="../../pages/03-synchronisation/03-05-softwareloesungen-fuer-aktives-warten.html"><span class="lesson-num">3.5</span> Solutions logicielles pour l'attente active</a></li>
+<li data-lesson="03-06-hardwareunterstuetzung-test-and-set-befehl"><a href="../../pages/03-synchronisation/03-06-hardwareunterstuetzung-test-and-set-befehl.html"><span class="lesson-num">3.6</span> Prise en charge matérielle : commande Test-and-Set</a></li>
+<li data-lesson="03-07-semaphore"><a href="../../pages/03-synchronisation/03-07-semaphore.html"><span class="lesson-num">3.7</span> Sémaphores</a></li>
+<li data-lesson="03-08-verwaltung-von-pufferspeichern"><a href="../../pages/03-synchronisation/03-08-verwaltung-von-pufferspeichern.html"><span class="lesson-num">3.8</span> Gestion des mémoires tampons</a></li>
+<li data-lesson="03-09-barrieren"><a href="../../pages/03-synchronisation/03-09-barrieren.html"><span class="lesson-num">3.9</span> Barrières</a></li>
+<li data-lesson="03-10-monitore"><a href="../../pages/03-synchronisation/03-10-monitore.html"><span class="lesson-num">3.10</span> Moniteurs</a></li>
+<li data-lesson="03-11-beispiel-erzeuger-verbraucher-problem-mit-monitoren"><a href="../../pages/03-synchronisation/03-11-beispiel-erzeuger-verbraucher-problem-mit-monitoren.html"><span class="lesson-num">3.11</span> Exemple : problème du producteur/consommateur avec des moniteurs</a></li>
+<li data-lesson="03-12-message-passing"><a href="../../pages/03-synchronisation/03-12-message-passing.html"><span class="lesson-num">3.12</span> Passage de messages</a></li>
+<li data-lesson="03-13-posix-synchronisation"><a href="../../pages/03-synchronisation/03-13-posix-synchronisation.html"><span class="lesson-num">3.13</span> Mécanismes de synchronisation POSIX</a></li>
+<li data-lesson="03-14-pipes"><a href="../../pages/03-synchronisation/03-14-pipes.html"><span class="lesson-num">3.14</span> Pipes</a></li>
+<li data-lesson="03-15-shared-memory"><a href="../../pages/03-synchronisation/03-15-shared-memory.html"><span class="lesson-num">3.15</span> Mémoire partagée</a></li>
+<li data-lesson="03-16-windows-synchronisation"><a href="../../pages/03-synchronisation/03-16-windows-synchronisation.html"><span class="lesson-num">3.16</span> Mécanismes de synchronisation Windows</a></li>
+<li data-lesson="03-17-deadlocks"><a href="../../pages/03-synchronisation/03-17-deadlocks.html"><span class="lesson-num">3.17</span> Interblocages</a></li>
+<li data-lesson="03-18-strategien-gegen-deadlocks"><a href="../../pages/03-synchronisation/03-18-strategien-gegen-deadlocks.html"><span class="lesson-num">3.18</span> Stratégies contre les interblocages</a></li>
+<li data-lesson="03-19-uebungen"><a href="../../pages/03-synchronisation/03-19-uebungen.html"><span class="lesson-num">3.19</span> Exercices et problèmes</a></li>
+<li data-lesson="03-20-quiz"><a href="../../pages/03-synchronisation/03-20-quiz.html"><span class="lesson-num">3.20</span> Quiz de connaissances</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>4. Gestion de la mémoire</summary><ul>
+<li data-lesson="04-01-grundlagen"><a href="../../pages/04-speicherverwaltung/04-01-grundlagen.html"><span class="lesson-num">4.1</span> Bases</a></li>
+<li data-lesson="04-02-adressberechnung"><a href="../../pages/04-speicherverwaltung/04-02-adressberechnung.html"><span class="lesson-num">4.2</span> Calcul d'adresses</a></li>
+<li data-lesson="04-03-virtueller-speicher"><a href="../../pages/04-speicherverwaltung/04-03-virtueller-speicher.html"><span class="lesson-num">4.3</span> Mémoire virtuelle</a></li>
+<li data-lesson="04-04-seitentabellen-und-ihre-implementierung"><a href="../../pages/04-speicherverwaltung/04-04-seitentabellen-und-ihre-implementierung.html"><span class="lesson-num">4.4</span> Tables de pages et leur implémentation</a></li>
+<li data-lesson="04-05-translation-lookaside-buffer-tlb"><a href="../../pages/04-speicherverwaltung/04-05-translation-lookaside-buffer-tlb.html"><span class="lesson-num">4.5</span> Translation Lookaside Buffer (TLB)</a></li>
+<li data-lesson="04-06-implementierung-in-unix-und-windows"><a href="../../pages/04-speicherverwaltung/04-06-implementierung-in-unix-und-windows.html"><span class="lesson-num">4.6</span> Implémentation dans Unix et Windows</a></li>
+<li data-lesson="04-07-uebungen"><a href="../../pages/04-speicherverwaltung/04-07-uebungen.html"><span class="lesson-num">4.7</span> Exercices et questions</a></li>
+<li data-lesson="04-08-quiz"><a href="../../pages/04-speicherverwaltung/04-08-quiz.html"><span class="lesson-num">4.8</span> Quiz de connaissances</a></li>
+</ul></details>
+<details class="nav-chapter" open>
+<summary>5. Systèmes de fichiers</summary><ul>
+<li data-lesson="05-01-grundlagen"><a href="../../pages/05-dateisysteme/05-01-grundlagen.html"><span class="lesson-num">5.1</span> Bases</a></li>
+<li data-lesson="05-02-dateioperationen-und-verzeichnisoperationen"><a href="../../pages/05-dateisysteme/05-02-dateioperationen-und-verzeichnisoperationen.html"><span class="lesson-num">5.2</span> Opérations sur les fichiers et opérations sur les répertoires</a></li>
+<li data-lesson="05-03-datentraeger-und-blockkonzept"><a href="../../pages/05-dateisysteme/05-03-datentraeger-und-blockkonzept.html"><span class="lesson-num">5.3</span> Supports de données et concept de bloc</a></li>
+<li data-lesson="05-04-implementierung"><a href="../../pages/05-dateisysteme/05-04-implementierung.html"><span class="lesson-num">5.4</span> Implémentation de systèmes de fichiers</a></li>
+<li data-lesson="05-05-master-boot-record-und-partitionen"><a href="../../pages/05-dateisysteme/05-05-master-boot-record-und-partitionen.html"><span class="lesson-num">5.5</span> Master Boot Record et partitions</a></li>
+<li data-lesson="05-06-geteilte-dateien"><a href="../../pages/05-dateisysteme/05-06-geteilte-dateien.html"><span class="lesson-num">5.6</span> Fichiers partagés</a></li>
+<li data-lesson="05-07-virtuelle-dateisysteme"><a href="../../pages/05-dateisysteme/05-07-virtuelle-dateisysteme.html"><span class="lesson-num">5.7</span> Systèmes de fichiers virtuels</a></li>
+<li data-lesson="05-08-dateisystem-beispiele"><a href="../../pages/05-dateisysteme/05-08-dateisystem-beispiele.html"><span class="lesson-num">5.8</span> Exemples de systèmes de fichiers</a></li>
+<li data-lesson="05-09-zuverlaessigkeit"><a href="../../pages/05-dateisysteme/05-09-zuverlaessigkeit.html" class="current" aria-current="page"><span class="lesson-num">5.9</span> Fiabilité des systèmes de fichiers</a></li>
+<li data-lesson="05-10-fsck-funktionsweise-und-algorithmen"><a href="../../pages/05-dateisysteme/05-10-fsck-funktionsweise-und-algorithmen.html"><span class="lesson-num">5.10</span> fsck - Mode de fonctionnement et algorithmes</a></li>
+<li data-lesson="05-11-uebungen"><a href="../../pages/05-dateisysteme/05-11-uebungen.html"><span class="lesson-num">5.11</span> Exercices et tâches</a></li>
+<li data-lesson="05-12-quiz"><a href="../../pages/05-dateisysteme/05-12-quiz.html"><span class="lesson-num">5.12</span> Quiz de connaissances</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>6. Entrée/Sortie</summary><ul>
+<li data-lesson="06-01-io-hardware"><a href="../../pages/06-eingabeausgabe/06-01-io-hardware.html"><span class="lesson-num">6.1</span> Principes du matériel d'entrées/sorties</a></li>
+<li data-lesson="06-02-block-devices-und-character-devices"><a href="../../pages/06-eingabeausgabe/06-02-block-devices-und-character-devices.html"><span class="lesson-num">6.2</span> Block Devices et Character Devices</a></li>
+<li data-lesson="06-03-zugriffstechniken"><a href="../../pages/06-eingabeausgabe/06-03-zugriffstechniken.html"><span class="lesson-num">6.3</span> Techniques d'accès</a></li>
+<li data-lesson="06-04-io-software"><a href="../../pages/06-eingabeausgabe/06-04-io-software.html"><span class="lesson-num">6.4</span> Principes du logiciel d'E/S</a></li>
+<li data-lesson="06-05-hardware-komponenten"><a href="../../pages/06-eingabeausgabe/06-05-hardware-komponenten.html"><span class="lesson-num">6.5</span> Remarques sur certains composants matériels</a></li>
+<li data-lesson="06-06-ausgabegeraete"><a href="../../pages/06-eingabeausgabe/06-06-ausgabegeraete.html"><span class="lesson-num">6.6</span> Périphériques de sortie</a></li>
+<li data-lesson="06-07-io-scheduling"><a href="../../pages/06-eingabeausgabe/06-07-io-scheduling.html"><span class="lesson-num">6.7</span> Ordonnancement E/S et optimisation</a></li>
+<li data-lesson="06-08-weitere-herausforderungen"><a href="../../pages/06-eingabeausgabe/06-08-weitere-herausforderungen.html"><span class="lesson-num">6.8</span> Autres défis</a></li>
+<li data-lesson="06-09-uebungen"><a href="../../pages/06-eingabeausgabe/06-09-uebungen.html"><span class="lesson-num">6.9</span> Exercices et questions</a></li>
+<li data-lesson="06-10-quiz"><a href="../../pages/06-eingabeausgabe/06-10-quiz.html"><span class="lesson-num">6.10</span> Quiz de connaissances</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>7. Aspects de sécurité</summary><ul>
+<li data-lesson="07-01-bedrohungen-grundlagen"><a href="../../pages/07-sicherheitsaspekte/07-01-bedrohungen-grundlagen.html"><span class="lesson-num">7.1</span> Menaces et bases de la sécurité des systèmes d'exploitation</a></li>
+<li data-lesson="07-02-angreifertypen-und-ihre-motive"><a href="../../pages/07-sicherheitsaspekte/07-02-angreifertypen-und-ihre-motive.html"><span class="lesson-num">7.2</span> Types d'assaillants et leurs motivations</a></li>
+<li data-lesson="07-03-zugriffskontrolle"><a href="../../pages/07-sicherheitsaspekte/07-03-zugriffskontrolle.html"><span class="lesson-num">7.3</span> Contrôle d'accès et gestion des ressources</a></li>
+<li data-lesson="07-04-capabilities"><a href="../../pages/07-sicherheitsaspekte/07-04-capabilities.html"><span class="lesson-num">7.4</span> Capabilities</a></li>
+<li data-lesson="07-05-authentifizierung"><a href="../../pages/07-sicherheitsaspekte/07-05-authentifizierung.html"><span class="lesson-num">7.5</span> Mécanismes d'authentification</a></li>
+<li data-lesson="07-06-challenge-response-verfahren"><a href="../../pages/07-sicherheitsaspekte/07-06-challenge-response-verfahren.html"><span class="lesson-num">7.6</span> Procédés Challenge-Response</a></li>
+<li data-lesson="07-07-webauthn-und-passkeys"><a href="../../pages/07-sicherheitsaspekte/07-07-webauthn-und-passkeys.html"><span class="lesson-num">7.7</span> WebAuthn et Passkeys</a></li>
+<li data-lesson="07-08-sicherheitsluecken"><a href="../../pages/07-sicherheitsaspekte/07-08-sicherheitsluecken.html"><span class="lesson-num">7.8</span> Exploitation des vulnérabilités</a></li>
+<li data-lesson="07-09-formatstring-angriffe"><a href="../../pages/07-sicherheitsaspekte/07-09-formatstring-angriffe.html"><span class="lesson-num">7.9</span> Attaques par chaîne de formatage</a></li>
+<li data-lesson="07-10-uebungen"><a href="../../pages/07-sicherheitsaspekte/07-10-uebungen.html"><span class="lesson-num">7.10</span> Exercices et tâches</a></li>
+<li data-lesson="07-11-quiz"><a href="../../pages/07-sicherheitsaspekte/07-11-quiz.html"><span class="lesson-num">7.11</span> Quiz de connaissances</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>8. Virtualisation</summary><ul>
+<li data-lesson="08-01-vorteile"><a href="../../pages/08-virtualisierung/08-01-vorteile.html"><span class="lesson-num">8.1</span> Avantages de la virtualisation</a></li>
+<li data-lesson="08-02-typen"><a href="../../pages/08-virtualisierung/08-02-typen.html"><span class="lesson-num">8.2</span> Types de virtualisation</a></li>
+<li data-lesson="08-03-bausteine"><a href="../../pages/08-virtualisierung/08-03-bausteine.html"><span class="lesson-num">8.3</span> Composants techniques de la virtualisation</a></li>
+<li data-lesson="08-04-beispiele"><a href="../../pages/08-virtualisierung/08-04-beispiele.html"><span class="lesson-num">8.4</span> Exemples de solutions de virtualisation</a></li>
+<li data-lesson="08-05-zusammenfassung"><a href="../../pages/08-virtualisierung/08-05-zusammenfassung.html"><span class="lesson-num">8.5</span> Résumé</a></li>
+<li data-lesson="08-06-uebungen"><a href="../../pages/08-virtualisierung/08-06-uebungen.html"><span class="lesson-num">8.6</span> Exercices et tâches</a></li>
+<li data-lesson="08-07-quiz"><a href="../../pages/08-virtualisierung/08-07-quiz.html"><span class="lesson-num">8.7</span> Quiz de connaissances</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>9. Remarques finales</summary><ul>
+<li data-lesson="09-01-schlussbemerkungen"><a href="../../pages/09-schluss/09-01-schlussbemerkungen.html"><span class="lesson-num">9.1</span> Remarques finales</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>Annexe</summary><ul>
+<li data-lesson="99-01-kurseinfuehrung-c"><a href="../../pages/99-anhang/99-01-kurseinfuehrung-c.html"><span class="lesson-num">1</span> Introduction rapide au C</a></li>
+</ul></details>
+</nav>
+<main class="content">
+<article>
+<h1>Fiabilité des systèmes de fichiers</h1>
+<p>La fiabilité des systèmes de fichiers est un aspect important, car des pertes ou corruptions de données peuvent avoir des conséquences graves pour les utilisateurs et les applications. En particulier, des plantages système ou des coupures de courant inattendus peuvent conduire à des incohérences dans le système de fichiers, si des données en cache n'ont pas encore été écrites sur le support de données. Pour relever ces défis, différents mécanismes de vérification et de restauration de la cohérence ont été développés.</p>
+<h3 id="v-rification-et-restauration-de-la-coh-rence">Vérification et restauration de la cohérence</h3>
+<p>L'idée fondamentale de la vérification de la cohérence consiste à comparer l'état actuel du système de fichiers à l'état cohérent attendu et, en cas d'écart, d'intervenir de manière corrective. Cela se fait typiquement au moyen d'outils spéciaux adaptés à la structure respective du système de fichiers. En voici des exemples : <code>scandisk</code> pour les systèmes de fichiers FAT, <code>chkdsk</code> pour NTFS et <code>fsck</code> pour les systèmes basés sur Unix.</p>
+<p>Ces outils effectuent une série de vérifications afin de détecter et de corriger différents types d'incohérences. Parmi les problèmes les plus fréquents figurent :</p>
+<ul><li>Des blocs perdus, qui ne sont marqués ni comme occupés ni comme libres</li><li>Des blocs alloués en double, incorrectement attribués à plusieurs fichiers</li><li>Des incohérences dans les structures de répertoires</li><li>Des attributs de fichiers ou des métadonnées défectueux</li></ul>
+<p>Certains outils vérifient également les blocs de données en calculant des sommes de contrôle et en les comparant aux sommes de contrôle stockées dans les métadonnées. C'est parfaitement pertinent, car les disques des disques durs mécaniques développent, avec le temps, des défauts de surface. Ces défauts empêchent la lecture de blocs individuels du disque dur. Comme les données utiles (c'est-à-dire les blocs de données) représentent une part bien plus grande des données totales que les métadonnées du système de fichiers, il est plus probable que ces erreurs apparaissent d'abord dans les données utiles, qui ne seraient pas détectées lors de la vérification de cohérence décrite ci-dessus. Les Solid State Disks (SSD) vieillissent eux aussi avec le temps, de sorte que les blocs de données deviennent avec le temps de plus en plus difficiles à lire. Les systèmes de fichiers actuels tels que ZFS ou btrfs stockent donc en principe des sommes de contrôle pour tous les blocs de données, afin que ces erreurs soient au moins détectées (même si elles ne sont pas encore corrigées).</p>
+<section class="quiz" data-quiz="05-09-zuverlaessigkeit.quiz.json">
+<script type="application/json">{"lesson": "05-09-zuverlaessigkeit", "generated": true, "items": [{"type": "single-choice", "question": "Quel outil de vérification de la cohérence, selon la leçon, est utilisé pour les systèmes de fichiers NTFS ?", "options": ["fsck", "scandisk", "chkdsk", "e2fsck"], "correct": 2, "explanation": "La leçon mentionne `scandisk` pour les systèmes de fichiers FAT, `chkdsk` pour NTFS et `fsck` pour les systèmes basés sur Unix."}, {"type": "single-choice", "question": "Pourquoi les systèmes de fichiers actuels tels que ZFS ou btrfs stockent-ils en principe des sommes de contrôle pour tous les blocs de données ?", "options": ["Pour augmenter la vitesse de lecture des blocs de données", "Pour pouvoir au moins détecter les erreurs de lisibilité des blocs de données", "Pour nettoyer automatiquement les blocs en double", "Pour protéger le Superblock en cas de plantage système"], "correct": 1, "explanation": "Parce que les SSD vieillissent eux aussi avec le temps et que les blocs de données deviennent de plus en plus difficiles à lire, de tels systèmes de fichiers stockent des sommes de contrôle, afin que les erreurs soient au moins détectées (même si elles ne sont pas encore corrigées)."}, {"type": "single-choice", "question": "Quels effets les défauts de surface sur un disque dur mécanique ont-ils, selon la leçon ?", "options": ["La table de partitions devient illisible", "Le Superblock du système de fichiers est endommagé", "Des blocs individuels du disque dur ne peuvent plus être lus", "Toutes les métadonnées sont perdues de manière irrémédiable"], "correct": 2, "explanation": "Les défauts de surface qui apparaissent avec le temps empêchent la lecture de blocs individuels du disque dur."}]}</script>
+<h2>Quiz</h2>
+<fieldset class="quiz-item" data-item="0" data-type="single-choice">
+<legend>Question 1 : Quel outil de vérification de la cohérence, selon la leçon, est utilisé pour les systèmes de fichiers NTFS ?</legend>
+<label class="quiz-option"><input type="radio" name="q0" value="0"> <span>fsck</span></label>
+<label class="quiz-option"><input type="radio" name="q0" value="1"> <span>scandisk</span></label>
+<label class="quiz-option"><input type="radio" name="q0" value="2"> <span>chkdsk</span></label>
+<label class="quiz-option"><input type="radio" name="q0" value="3"> <span>e2fsck</span></label>
+<button type="button" class="quiz-check" disabled>Vérifier</button>
+<p class="quiz-feedback" role="status"></p>
+<div class="quiz-explanation" hidden>La leçon mentionne `scandisk` pour les systèmes de fichiers FAT, `chkdsk` pour NTFS et `fsck` pour les systèmes basés sur Unix.</div>
+</fieldset>
+<fieldset class="quiz-item" data-item="1" data-type="single-choice">
+<legend>Question 2 : Pourquoi les systèmes de fichiers actuels tels que ZFS ou btrfs stockent-ils en principe des sommes de contrôle pour tous les blocs de données ?</legend>
+<label class="quiz-option"><input type="radio" name="q1" value="0"> <span>Pour augmenter la vitesse de lecture des blocs de données</span></label>
+<label class="quiz-option"><input type="radio" name="q1" value="1"> <span>Pour pouvoir au moins détecter les erreurs de lisibilité des blocs de données</span></label>
+<label class="quiz-option"><input type="radio" name="q1" value="2"> <span>Pour nettoyer automatiquement les blocs en double</span></label>
+<label class="quiz-option"><input type="radio" name="q1" value="3"> <span>Pour protéger le Superblock en cas de plantage système</span></label>
+<button type="button" class="quiz-check" disabled>Vérifier</button>
+<p class="quiz-feedback" role="status"></p>
+<div class="quiz-explanation" hidden>Parce que les SSD vieillissent eux aussi avec le temps et que les blocs de données deviennent de plus en plus difficiles à lire, de tels systèmes de fichiers stockent des sommes de contrôle, afin que les erreurs soient au moins détectées (même si elles ne sont pas encore corrigées).</div>
+</fieldset>
+<fieldset class="quiz-item" data-item="2" data-type="single-choice">
+<legend>Question 3 : Quels effets les défauts de surface sur un disque dur mécanique ont-ils, selon la leçon ?</legend>
+<label class="quiz-option"><input type="radio" name="q2" value="0"> <span>La table de partitions devient illisible</span></label>
+<label class="quiz-option"><input type="radio" name="q2" value="1"> <span>Le Superblock du système de fichiers est endommagé</span></label>
+<label class="quiz-option"><input type="radio" name="q2" value="2"> <span>Des blocs individuels du disque dur ne peuvent plus être lus</span></label>
+<label class="quiz-option"><input type="radio" name="q2" value="3"> <span>Toutes les métadonnées sont perdues de manière irrémédiable</span></label>
+<button type="button" class="quiz-check" disabled>Vérifier</button>
+<p class="quiz-feedback" role="status"></p>
+<div class="quiz-explanation" hidden>Les défauts de surface qui apparaissent avec le temps empêchent la lecture de blocs individuels du disque dur.</div>
+</fieldset>
+</section>
+</article>
+<div class="done-box" data-done-toggle hidden><button type="button" class="done-toggle" data-done aria-pressed="false"><span class="done-check" aria-hidden="true">✓</span><span data-done-label>Marquer comme terminée</span></button></div>
+<nav class="prev-next" aria-label="Précédent et suivant">
+<a class="prev" rel="prev" href="../../pages/05-dateisysteme/05-08-dateisystem-beispiele.html">&larr; Exemples de systèmes de fichiers</a>
+<a class="next" rel="next" href="../../pages/05-dateisysteme/05-10-fsck-funktionsweise-und-algorithmen.html">fsck - Mode de fonctionnement et algorithmes &rarr;</a>
+</nav>
+<p class="source-note">Source : materials/Skript/Betriebssysteme/05_dateisysteme.tex</p>
+</main>
+</div>
+<footer class="site-footer">
+<p>Systèmes d'exploitation · WiSe 2026/27 · Prof. Dr.-Ing. Christian Lins</p>
+</footer>
+<script id="ui-strings" type="application/json">{"progress_done": "{done} leçons sur {total} terminées", "done_mark": "Marquer comme terminée", "done_unmark": "Terminée — cliquer pour réinitialiser", "quiz_solved": "Déjà résolu.", "quiz_noanswer": "Veuillez choisir une réponse.", "quiz_correct": "Correct !", "quiz_wrong1": "Incorrect. Réessayez.", "quiz_wrong2": "Incorrect — l'explication est affichée ci-dessous."}</script>
+<script src="../../assets/js/app.js"></script>
+</body>
+</html>

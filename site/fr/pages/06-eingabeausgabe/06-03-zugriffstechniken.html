@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(function(){var d=document.documentElement;d.className+=" js";try{var t=localStorage.getItem("betriebssysteme.theme.v1");if(t==="light"||t==="dark")d.setAttribute("data-theme",t);}catch(e){}})();</script>
+<title>Techniques d'accès – Systèmes d'exploitation</title>
+<link rel="stylesheet" href="../../assets/css/site.css">
+</head>
+<body data-module="betriebssysteme" data-lesson="06-03-zugriffstechniken">
+<header class="site-header">
+<p class="module-line"><a href="../../index.html" class="module-title">Systèmes d'exploitation</a>
+<span class="semester">WiSe 2026/27</span>
+<span class="progress-label" data-progress hidden></span>
+<span class="theme-switch" data-theme-switch role="group" aria-label="Apparence"><button type="button" data-theme-set="auto" aria-pressed="true">Auto</button><button type="button" data-theme-set="dark" aria-pressed="false">Sombre</button><button type="button" data-theme-set="light" aria-pressed="false">Clair</button></span></p>
+<nav class="lang-switch" aria-label="Langue"><span class="lang-switch-label">Langue</span> <a href="../../../de/pages/06-eingabeausgabe/06-03-zugriffstechniken.html" hreflang="de" title="Deutsch">DE</a> <a href="../../../en/pages/06-eingabeausgabe/06-03-zugriffstechniken.html" hreflang="en" title="English">EN</a> <span class="lang-current" aria-current="page" title="Français">FR</span> <a class="lang-all" href="../../../index.html">Toutes les langues</a></nav>
+<nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="../../index.html">Systèmes d'exploitation</a> / <a href="../../index.html#06-eingabeausgabe">Entrée/Sortie</a> / <span aria-current="page">6.3 Techniques d'accès</span></nav>
+</header>
+<div class="layout">
+<nav class="sidebar-nav" aria-label="Navigation du module">
+<p class="sidebar-home"><a href="../../index.html">Accueil</a></p>
+<details class="nav-chapter">
+<summary>1. Introduction</summary><ul>
+<li data-lesson="01-01-was-ist-ein-betriebssystem"><a href="../../pages/01-einfuehrung/01-01-was-ist-ein-betriebssystem.html"><span class="lesson-num">1.1</span> Qu'est-ce qu'un système d'exploitation ?</a></li>
+<li data-lesson="01-02-betriebssystem-als-schnittstelle-zur-hardware"><a href="../../pages/01-einfuehrung/01-02-betriebssystem-als-schnittstelle-zur-hardware.html"><span class="lesson-num">1.2</span> Le système d'exploitation comme interface vers le matériel</a></li>
+<li data-lesson="01-03-ressourcenverwaltung"><a href="../../pages/01-einfuehrung/01-03-ressourcenverwaltung.html"><span class="lesson-num">1.3</span> Gestion des ressources</a></li>
+<li data-lesson="01-04-geschichte"><a href="../../pages/01-einfuehrung/01-04-geschichte.html"><span class="lesson-num">1.4</span> Histoire des systèmes d'exploitation</a></li>
+<li data-lesson="01-05-dritte-generation-1965-1980-ics-und-mehrprogrammbetrieb"><a href="../../pages/01-einfuehrung/01-05-dritte-generation-1965-1980-ics-und-mehrprogrammbetrieb.html"><span class="lesson-num">1.5</span> Troisième génération (1965-1980) : CI et multiprogrammation</a></li>
+<li data-lesson="01-06-fuenfte-generation-seit-1990-mobile-geraete-und-ubiquitous-computing"><a href="../../pages/01-einfuehrung/01-06-fuenfte-generation-seit-1990-mobile-geraete-und-ubiquitous-computing.html"><span class="lesson-num">1.6</span> Cinquième génération (depuis 1990) : appareils mobiles et ubiquitous computing</a></li>
+<li data-lesson="01-07-konzepte"><a href="../../pages/01-einfuehrung/01-07-konzepte.html"><span class="lesson-num">1.7</span> Concepts de système d'exploitation</a></li>
+<li data-lesson="01-08-prozesse-und-prozessmanagement"><a href="../../pages/01-einfuehrung/01-08-prozesse-und-prozessmanagement.html"><span class="lesson-num">1.8</span> Processus et gestion des processus</a></li>
+<li data-lesson="01-09-strukturen"><a href="../../pages/01-einfuehrung/01-09-strukturen.html"><span class="lesson-num">1.9</span> Structures de système d'exploitation</a></li>
+<li data-lesson="01-10-mikrokerne"><a href="../../pages/01-einfuehrung/01-10-mikrokerne.html"><span class="lesson-num">1.10</span> Micro-noyaux</a></li>
+<li data-lesson="01-11-virtuelle-maschinen"><a href="../../pages/01-einfuehrung/01-11-virtuelle-maschinen.html"><span class="lesson-num">1.11</span> Machines virtuelles</a></li>
+<li data-lesson="01-12-linux-grundlagen"><a href="../../pages/01-einfuehrung/01-12-linux-grundlagen.html"><span class="lesson-num">1.12</span> Bases de Linux</a></li>
+<li data-lesson="01-13-ueberblick-ueber-das-linux-system"><a href="../../pages/01-einfuehrung/01-13-ueberblick-ueber-das-linux-system.html"><span class="lesson-num">1.13</span> Aperçu du système Linux</a></li>
+<li data-lesson="01-14-linux-kernel-development-community"><a href="../../pages/01-einfuehrung/01-14-linux-kernel-development-community.html"><span class="lesson-num">1.14</span> Linux Kernel Development Community</a></li>
+<li data-lesson="01-15-uebungen"><a href="../../pages/01-einfuehrung/01-15-uebungen.html"><span class="lesson-num">1.15</span> Exercices et tâches</a></li>
+<li data-lesson="01-16-quiz"><a href="../../pages/01-einfuehrung/01-16-quiz.html"><span class="lesson-num">1.16</span> Quiz de connaissances</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>2. Processus</summary><ul>
+<li data-lesson="02-01-prozessmodell"><a href="../../pages/02-prozesse/02-01-prozessmodell.html"><span class="lesson-num">2.1</span> Modèle de processus</a></li>
+<li data-lesson="02-02-typisches-prozesslayout-im-hauptspeicher"><a href="../../pages/02-prozesse/02-02-typisches-prozesslayout-im-hauptspeicher.html"><span class="lesson-num">2.2</span> Agencement typique d'un processus dans la mémoire centrale</a></li>
+<li data-lesson="02-03-prozessverwaltung"><a href="../../pages/02-prozesse/02-03-prozessverwaltung.html"><span class="lesson-num">2.3</span> États et gestion des processus</a></li>
+<li data-lesson="02-04-prozesshierarchien"><a href="../../pages/02-prozesse/02-04-prozesshierarchien.html"><span class="lesson-num">2.4</span> Hiérarchies de processus</a></li>
+<li data-lesson="02-05-threads"><a href="../../pages/02-prozesse/02-05-threads.html"><span class="lesson-num">2.5</span> Threads</a></li>
+<li data-lesson="02-06-threadverwaltung-und-scheduling"><a href="../../pages/02-prozesse/02-06-threadverwaltung-und-scheduling.html"><span class="lesson-num">2.6</span> Gestion et ordonnancement des threads</a></li>
+<li data-lesson="02-07-implementierung"><a href="../../pages/02-prozesse/02-07-implementierung.html"><span class="lesson-num">2.7</span> Implémentation des processus et des threads</a></li>
+<li data-lesson="02-08-prozess-scheduling"><a href="../../pages/02-prozesse/02-08-prozess-scheduling.html"><span class="lesson-num">2.8</span> Ordonnancement des processus</a></li>
+<li data-lesson="02-09-shortest-remaining-time-next"><a href="../../pages/02-prozesse/02-09-shortest-remaining-time-next.html"><span class="lesson-num">2.9</span> Shortest Remaining Time Next</a></li>
+<li data-lesson="02-10-multiprozessor-scheduling"><a href="../../pages/02-prozesse/02-10-multiprozessor-scheduling.html"><span class="lesson-num">2.10</span> Ordonnancement multiprocesseur</a></li>
+<li data-lesson="02-11-gang-scheduling"><a href="../../pages/02-prozesse/02-11-gang-scheduling.html"><span class="lesson-num">2.11</span> Gang-Scheduling</a></li>
+<li data-lesson="02-12-cfs"><a href="../../pages/02-prozesse/02-12-cfs.html"><span class="lesson-num">2.12</span> Completely Fair Scheduler (CFS)</a></li>
+<li data-lesson="02-13-prioritaeten-und-gruppen-im-cfs"><a href="../../pages/02-prozesse/02-13-prioritaeten-und-gruppen-im-cfs.html"><span class="lesson-num">2.13</span> Priorités et groupes dans le CFS</a></li>
+<li data-lesson="02-14-echtzeit-scheduling"><a href="../../pages/02-prozesse/02-14-echtzeit-scheduling.html"><span class="lesson-num">2.14</span> Ordonnancement temps réel</a></li>
+<li data-lesson="02-15-uebungen"><a href="../../pages/02-prozesse/02-15-uebungen.html"><span class="lesson-num">2.15</span> Exercices et questions</a></li>
+<li data-lesson="02-16-quiz"><a href="../../pages/02-prozesse/02-16-quiz.html"><span class="lesson-num">2.16</span> Quiz de connaissances</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>3. Synchronisation et interblocages</summary><ul>
+<li data-lesson="03-01-grundlagen"><a href="../../pages/03-synchronisation/03-01-grundlagen.html"><span class="lesson-num">3.1</span> Introduction et bases</a></li>
+<li data-lesson="03-02-das-philosophenproblem"><a href="../../pages/03-synchronisation/03-02-das-philosophenproblem.html"><span class="lesson-num">3.2</span> Le problème des philosophes</a></li>
+<li data-lesson="03-03-zeitkritische-ablaeufe-race-conditions"><a href="../../pages/03-synchronisation/03-03-zeitkritische-ablaeufe-race-conditions.html"><span class="lesson-num">3.3</span> Déroulements temporellement critiques (Race Conditions)</a></li>
+<li data-lesson="03-04-aktives-warten"><a href="../../pages/03-synchronisation/03-04-aktives-warten.html"><span class="lesson-num">3.4</span> Attente active</a></li>
+<li data-lesson="03-05-softwareloesungen-fuer-aktives-warten"><a href="../../pages/03-synchronisation/03-05-softwareloesungen-fuer-aktives-warten.html"><span class="lesson-num">3.5</span> Solutions logicielles pour l'attente active</a></li>
+<li data-lesson="03-06-hardwareunterstuetzung-test-and-set-befehl"><a href="../../pages/03-synchronisation/03-06-hardwareunterstuetzung-test-and-set-befehl.html"><span class="lesson-num">3.6</span> Prise en charge matérielle : commande Test-and-Set</a></li>
+<li data-lesson="03-07-semaphore"><a href="../../pages/03-synchronisation/03-07-semaphore.html"><span class="lesson-num">3.7</span> Sémaphores</a></li>
+<li data-lesson="03-08-verwaltung-von-pufferspeichern"><a href="../../pages/03-synchronisation/03-08-verwaltung-von-pufferspeichern.html"><span class="lesson-num">3.8</span> Gestion des mémoires tampons</a></li>
+<li data-lesson="03-09-barrieren"><a href="../../pages/03-synchronisation/03-09-barrieren.html"><span class="lesson-num">3.9</span> Barrières</a></li>
+<li data-lesson="03-10-monitore"><a href="../../pages/03-synchronisation/03-10-monitore.html"><span class="lesson-num">3.10</span> Moniteurs</a></li>
+<li data-lesson="03-11-beispiel-erzeuger-verbraucher-problem-mit-monitoren"><a href="../../pages/03-synchronisation/03-11-beispiel-erzeuger-verbraucher-problem-mit-monitoren.html"><span class="lesson-num">3.11</span> Exemple : problème du producteur/consommateur avec des moniteurs</a></li>
+<li data-lesson="03-12-message-passing"><a href="../../pages/03-synchronisation/03-12-message-passing.html"><span class="lesson-num">3.12</span> Passage de messages</a></li>
+<li data-lesson="03-13-posix-synchronisation"><a href="../../pages/03-synchronisation/03-13-posix-synchronisation.html"><span class="lesson-num">3.13</span> Mécanismes de synchronisation POSIX</a></li>
+<li data-lesson="03-14-pipes"><a href="../../pages/03-synchronisation/03-14-pipes.html"><span class="lesson-num">3.14</span> Pipes</a></li>
+<li data-lesson="03-15-shared-memory"><a href="../../pages/03-synchronisation/03-15-shared-memory.html"><span class="lesson-num">3.15</span> Mémoire partagée</a></li>
+<li data-lesson="03-16-windows-synchronisation"><a href="../../pages/03-synchronisation/03-16-windows-synchronisation.html"><span class="lesson-num">3.16</span> Mécanismes de synchronisation Windows</a></li>
+<li data-lesson="03-17-deadlocks"><a href="../../pages/03-synchronisation/03-17-deadlocks.html"><span class="lesson-num">3.17</span> Interblocages</a></li>
+<li data-lesson="03-18-strategien-gegen-deadlocks"><a href="../../pages/03-synchronisation/03-18-strategien-gegen-deadlocks.html"><span class="lesson-num">3.18</span> Stratégies contre les interblocages</a></li>
+<li data-lesson="03-19-uebungen"><a href="../../pages/03-synchronisation/03-19-uebungen.html"><span class="lesson-num">3.19</span> Exercices et problèmes</a></li>
+<li data-lesson="03-20-quiz"><a href="../../pages/03-synchronisation/03-20-quiz.html"><span class="lesson-num">3.20</span> Quiz de connaissances</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>4. Gestion de la mémoire</summary><ul>
+<li data-lesson="04-01-grundlagen"><a href="../../pages/04-speicherverwaltung/04-01-grundlagen.html"><span class="lesson-num">4.1</span> Bases</a></li>
+<li data-lesson="04-02-adressberechnung"><a href="../../pages/04-speicherverwaltung/04-02-adressberechnung.html"><span class="lesson-num">4.2</span> Calcul d'adresses</a></li>
+<li data-lesson="04-03-virtueller-speicher"><a href="../../pages/04-speicherverwaltung/04-03-virtueller-speicher.html"><span class="lesson-num">4.3</span> Mémoire virtuelle</a></li>
+<li data-lesson="04-04-seitentabellen-und-ihre-implementierung"><a href="../../pages/04-speicherverwaltung/04-04-seitentabellen-und-ihre-implementierung.html"><span class="lesson-num">4.4</span> Tables de pages et leur implémentation</a></li>
+<li data-lesson="04-05-translation-lookaside-buffer-tlb"><a href="../../pages/04-speicherverwaltung/04-05-translation-lookaside-buffer-tlb.html"><span class="lesson-num">4.5</span> Translation Lookaside Buffer (TLB)</a></li>
+<li data-lesson="04-06-implementierung-in-unix-und-windows"><a href="../../pages/04-speicherverwaltung/04-06-implementierung-in-unix-und-windows.html"><span class="lesson-num">4.6</span> Implémentation dans Unix et Windows</a></li>
+<li data-lesson="04-07-uebungen"><a href="../../pages/04-speicherverwaltung/04-07-uebungen.html"><span class="lesson-num">4.7</span> Exercices et questions</a></li>
+<li data-lesson="04-08-quiz"><a href="../../pages/04-speicherverwaltung/04-08-quiz.html"><span class="lesson-num">4.8</span> Quiz de connaissances</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>5. Systèmes de fichiers</summary><ul>
+<li data-lesson="05-01-grundlagen"><a href="../../pages/05-dateisysteme/05-01-grundlagen.html"><span class="lesson-num">5.1</span> Bases</a></li>
+<li data-lesson="05-02-dateioperationen-und-verzeichnisoperationen"><a href="../../pages/05-dateisysteme/05-02-dateioperationen-und-verzeichnisoperationen.html"><span class="lesson-num">5.2</span> Opérations sur les fichiers et opérations sur les répertoires</a></li>
+<li data-lesson="05-03-datentraeger-und-blockkonzept"><a href="../../pages/05-dateisysteme/05-03-datentraeger-und-blockkonzept.html"><span class="lesson-num">5.3</span> Supports de données et concept de bloc</a></li>
+<li data-lesson="05-04-implementierung"><a href="../../pages/05-dateisysteme/05-04-implementierung.html"><span class="lesson-num">5.4</span> Implémentation de systèmes de fichiers</a></li>
+<li data-lesson="05-05-master-boot-record-und-partitionen"><a href="../../pages/05-dateisysteme/05-05-master-boot-record-und-partitionen.html"><span class="lesson-num">5.5</span> Master Boot Record et partitions</a></li>
+<li data-lesson="05-06-geteilte-dateien"><a href="../../pages/05-dateisysteme/05-06-geteilte-dateien.html"><span class="lesson-num">5.6</span> Fichiers partagés</a></li>
+<li data-lesson="05-07-virtuelle-dateisysteme"><a href="../../pages/05-dateisysteme/05-07-virtuelle-dateisysteme.html"><span class="lesson-num">5.7</span> Systèmes de fichiers virtuels</a></li>
+<li data-lesson="05-08-dateisystem-beispiele"><a href="../../pages/05-dateisysteme/05-08-dateisystem-beispiele.html"><span class="lesson-num">5.8</span> Exemples de systèmes de fichiers</a></li>
+<li data-lesson="05-09-zuverlaessigkeit"><a href="../../pages/05-dateisysteme/05-09-zuverlaessigkeit.html"><span class="lesson-num">5.9</span> Fiabilité des systèmes de fichiers</a></li>
+<li data-lesson="05-10-fsck-funktionsweise-und-algorithmen"><a href="../../pages/05-dateisysteme/05-10-fsck-funktionsweise-und-algorithmen.html"><span class="lesson-num">5.10</span> fsck - Mode de fonctionnement et algorithmes</a></li>
+<li data-lesson="05-11-uebungen"><a href="../../pages/05-dateisysteme/05-11-uebungen.html"><span class="lesson-num">5.11</span> Exercices et tâches</a></li>
+<li data-lesson="05-12-quiz"><a href="../../pages/05-dateisysteme/05-12-quiz.html"><span class="lesson-num">5.12</span> Quiz de connaissances</a></li>
+</ul></details>
+<details class="nav-chapter" open>
+<summary>6. Entrée/Sortie</summary><ul>
+<li data-lesson="06-01-io-hardware"><a href="../../pages/06-eingabeausgabe/06-01-io-hardware.html"><span class="lesson-num">6.1</span> Principes du matériel d'entrées/sorties</a></li>
+<li data-lesson="06-02-block-devices-und-character-devices"><a href="../../pages/06-eingabeausgabe/06-02-block-devices-und-character-devices.html"><span class="lesson-num">6.2</span> Block Devices et Character Devices</a></li>
+<li data-lesson="06-03-zugriffstechniken"><a href="../../pages/06-eingabeausgabe/06-03-zugriffstechniken.html" class="current" aria-current="page"><span class="lesson-num">6.3</span> Techniques d'accès</a></li>
+<li data-lesson="06-04-io-software"><a href="../../pages/06-eingabeausgabe/06-04-io-software.html"><span class="lesson-num">6.4</span> Principes du logiciel d'E/S</a></li>
+<li data-lesson="06-05-hardware-komponenten"><a href="../../pages/06-eingabeausgabe/06-05-hardware-komponenten.html"><span class="lesson-num">6.5</span> Remarques sur certains composants matériels</a></li>
+<li data-lesson="06-06-ausgabegeraete"><a href="../../pages/06-eingabeausgabe/06-06-ausgabegeraete.html"><span class="lesson-num">6.6</span> Périphériques de sortie</a></li>
+<li data-lesson="06-07-io-scheduling"><a href="../../pages/06-eingabeausgabe/06-07-io-scheduling.html"><span class="lesson-num">6.7</span> Ordonnancement E/S et optimisation</a></li>
+<li data-lesson="06-08-weitere-herausforderungen"><a href="../../pages/06-eingabeausgabe/06-08-weitere-herausforderungen.html"><span class="lesson-num">6.8</span> Autres défis</a></li>
+<li data-lesson="06-09-uebungen"><a href="../../pages/06-eingabeausgabe/06-09-uebungen.html"><span class="lesson-num">6.9</span> Exercices et questions</a></li>
+<li data-lesson="06-10-quiz"><a href="../../pages/06-eingabeausgabe/06-10-quiz.html"><span class="lesson-num">6.10</span> Quiz de connaissances</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>7. Aspects de sécurité</summary><ul>
+<li data-lesson="07-01-bedrohungen-grundlagen"><a href="../../pages/07-sicherheitsaspekte/07-01-bedrohungen-grundlagen.html"><span class="lesson-num">7.1</span> Menaces et bases de la sécurité des systèmes d'exploitation</a></li>
+<li data-lesson="07-02-angreifertypen-und-ihre-motive"><a href="../../pages/07-sicherheitsaspekte/07-02-angreifertypen-und-ihre-motive.html"><span class="lesson-num">7.2</span> Types d'assaillants et leurs motivations</a></li>
+<li data-lesson="07-03-zugriffskontrolle"><a href="../../pages/07-sicherheitsaspekte/07-03-zugriffskontrolle.html"><span class="lesson-num">7.3</span> Contrôle d'accès et gestion des ressources</a></li>
+<li data-lesson="07-04-capabilities"><a href="../../pages/07-sicherheitsaspekte/07-04-capabilities.html"><span class="lesson-num">7.4</span> Capabilities</a></li>
+<li data-lesson="07-05-authentifizierung"><a href="../../pages/07-sicherheitsaspekte/07-05-authentifizierung.html"><span class="lesson-num">7.5</span> Mécanismes d'authentification</a></li>
+<li data-lesson="07-06-challenge-response-verfahren"><a href="../../pages/07-sicherheitsaspekte/07-06-challenge-response-verfahren.html"><span class="lesson-num">7.6</span> Procédés Challenge-Response</a></li>
+<li data-lesson="07-07-webauthn-und-passkeys"><a href="../../pages/07-sicherheitsaspekte/07-07-webauthn-und-passkeys.html"><span class="lesson-num">7.7</span> WebAuthn et Passkeys</a></li>
+<li data-lesson="07-08-sicherheitsluecken"><a href="../../pages/07-sicherheitsaspekte/07-08-sicherheitsluecken.html"><span class="lesson-num">7.8</span> Exploitation des vulnérabilités</a></li>
+<li data-lesson="07-09-formatstring-angriffe"><a href="../../pages/07-sicherheitsaspekte/07-09-formatstring-angriffe.html"><span class="lesson-num">7.9</span> Attaques par chaîne de formatage</a></li>
+<li data-lesson="07-10-uebungen"><a href="../../pages/07-sicherheitsaspekte/07-10-uebungen.html"><span class="lesson-num">7.10</span> Exercices et tâches</a></li>
+<li data-lesson="07-11-quiz"><a href="../../pages/07-sicherheitsaspekte/07-11-quiz.html"><span class="lesson-num">7.11</span> Quiz de connaissances</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>8. Virtualisation</summary><ul>
+<li data-lesson="08-01-vorteile"><a href="../../pages/08-virtualisierung/08-01-vorteile.html"><span class="lesson-num">8.1</span> Avantages de la virtualisation</a></li>
+<li data-lesson="08-02-typen"><a href="../../pages/08-virtualisierung/08-02-typen.html"><span class="lesson-num">8.2</span> Types de virtualisation</a></li>
+<li data-lesson="08-03-bausteine"><a href="../../pages/08-virtualisierung/08-03-bausteine.html"><span class="lesson-num">8.3</span> Composants techniques de la virtualisation</a></li>
+<li data-lesson="08-04-beispiele"><a href="../../pages/08-virtualisierung/08-04-beispiele.html"><span class="lesson-num">8.4</span> Exemples de solutions de virtualisation</a></li>
+<li data-lesson="08-05-zusammenfassung"><a href="../../pages/08-virtualisierung/08-05-zusammenfassung.html"><span class="lesson-num">8.5</span> Résumé</a></li>
+<li data-lesson="08-06-uebungen"><a href="../../pages/08-virtualisierung/08-06-uebungen.html"><span class="lesson-num">8.6</span> Exercices et tâches</a></li>
+<li data-lesson="08-07-quiz"><a href="../../pages/08-virtualisierung/08-07-quiz.html"><span class="lesson-num">8.7</span> Quiz de connaissances</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>9. Remarques finales</summary><ul>
+<li data-lesson="09-01-schlussbemerkungen"><a href="../../pages/09-schluss/09-01-schlussbemerkungen.html"><span class="lesson-num">9.1</span> Remarques finales</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>Annexe</summary><ul>
+<li data-lesson="99-01-kurseinfuehrung-c"><a href="../../pages/99-anhang/99-01-kurseinfuehrung-c.html"><span class="lesson-num">1</span> Introduction rapide au C</a></li>
+</ul></details>
+</nav>
+<main class="content">
+<article>
+<h1>Techniques d'accès</h1>
+<h3 id="techniques-d-acc-s">Techniques d'accès</h3>
+<p>Différentes techniques existent pour accéder aux périphériques E/S et à leurs contrôleurs ; elles se distinguent par leur efficacité et leur complexité. Les trois méthodes principales sont l'accès basé sur les ports, le Memory-Mapped I/O et le Direct Memory Access (DMA).</p>
+<h4 id="acc-s-bas-sur-les-ports">Accès basé sur les ports</h4>
+<p>Lors de l'accès basé sur les ports, également connu sous le nom de Programmed I/O, le CPU utilise des instructions spéciales pour accéder aux registres du contrôleur. Cette méthode utilise un espace d'adresses E/S séparé, distinct de l'espace d'adresses de la mémoire principale. Les instructions typiques sont <code>in</code> pour lire et <code>out</code> pour écrire des données.</p>
+<p>Un exemple en assembleur x86 pourrait ressembler à ceci :</p>
+<pre><code>mov ecx, 4
+loop: jz end
+  in eax, 0x10  # Lese 32 Bit von Port 16 (0x10)
+  mov [ebx], eax
+  add ebx, 1
+  sub ecx, 1
+  jmp loop
+end:</code></pre>
+<p>Ce code lit 12 octets (4 x 32 bits) à partir d'un port E/S. L'accès basé sur les ports est relativement simple à implémenter, mais nécessite beaucoup de travail de la part du CPU.</p>
+<h4 id="memory-mapped-i-o">Memory-Mapped I/O</h4>
+<p>Avec le Memory-Mapped I/O, les registres et la mémoire du contrôleur sont mappés dans l'espace d'adresses de la mémoire virtuelle. Cela permet d'accéder aux périphériques E/S avec les mêmes instructions que celles utilisées pour les accès mémoire normaux. L'avantage réside dans le traitement unifié des opérations mémoire et E/S, ce qui simplifie la programmation et améliore potentiellement les performances. C'est tout particulièrement le cas pour les appareils qui disposent de leurs propres zones de mémoire, par ex. les cartes graphiques avec leur mémoire vidéo, qui sont adressées par MMIO.</p>
+<h4 id="direct-memory-access-dma">Direct Memory Access (DMA)</h4>
+<p>DMA est une technique avancée qui permet de transférer de grandes quantités de données directement entre les périphériques E/S et la mémoire principale, sans solliciter le CPU pour chaque transfert de données. Avec cette méthode, le système d'exploitation transmet au contrôleur DMA l'adresse de départ et la taille de la zone de mémoire principale concernée. Le contrôleur DMA pilote ensuite de manière autonome le transfert de données entre le contrôleur de périphérique et la mémoire principale.</p>
+<p>Une fois l'opération terminée, le contrôleur DMA informe le système d'exploitation de la fin du transfert au moyen d'une interruption. DMA est particulièrement efficace pour le transfert de grandes quantités de données, car il décharge le CPU et permet un traitement parallèle.</p>
+<p>Le choix de la technique d'accès appropriée dépend de différents facteurs, tels que le type d'appareil, la vitesse de transmission requise et l'architecture du système. Les systèmes d'exploitation modernes implémentent souvent une combinaison de ces techniques afin d'optimiser l'efficacité des opérations E/S et d'utiliser au mieux les ressources du système.</p>
+<section class="quiz" data-quiz="06-03-zugriffstechniken.quiz.json">
+<script type="application/json">{"lesson": "06-03-zugriffstechniken", "generated": true, "items": [{"type": "single-choice", "question": "Quelles instructions CPU sont utilisées, selon la leçon, pour lire et écrire des données lors de l'accès basé sur les ports ?", "options": ["load et store", "in et out", "read et write", "mov et jmp"], "correct": 1, "explanation": "La leçon cite comme instructions typiques de l'accès basé sur les ports `in` pour lire et `out` pour écrire des données."}, {"type": "single-choice", "question": "Que le système d'exploitation transmet-il au contrôleur DMA lors d'un transfert DMA ?", "options": ["Le port et l'horloge de l'appareil", "Une liste de tous les fichiers ouverts du processus", "L'adresse de départ et la taille de la zone de mémoire principale concernée", "Le vecteur d'interruption complet du contrôleur de périphérique"], "correct": 2, "explanation": "Selon la leçon, le système d'exploitation transmet au contrôleur DMA l'adresse de départ et la taille de la zone de mémoire principale concernée, puis le contrôleur DMA pilote ensuite de manière autonome le transfert."}, {"type": "multiple-choice", "question": "Quelles affirmations sur le Memory-Mapped I/O sont correctes selon la leçon ?", "options": ["L'accès utilise un espace d'adresses E/S séparé comme lors de l'accès basé sur les ports", "Les registres du contrôleur sont mappés dans l'espace d'adresses de la mémoire virtuelle", "Pour l'accès, les mêmes instructions sont utilisées que pour les accès mémoire normaux", "Les appareils avec leurs propres zones de mémoire, par ex. les cartes graphiques, sont adressés ainsi"], "correct": [1, 2, 3], "explanation": "Avec le Memory-Mapped I/O, les registres et la mémoire du contrôleur sont mappés dans l'espace d'adresses de la mémoire virtuelle, de sorte que les mêmes instructions que pour les accès mémoire normaux peuvent être utilisées ; les cartes graphiques avec leur mémoire vidéo sont également adressées ainsi. L'espace d'adresses E/S séparé, en revanche, relève de l'accès basé sur les ports."}]}</script>
+<h2>Quiz</h2>
+<fieldset class="quiz-item" data-item="0" data-type="single-choice">
+<legend>Question 1 : Quelles instructions CPU sont utilisées, selon la leçon, pour lire et écrire des données lors de l'accès basé sur les ports ?</legend>
+<label class="quiz-option"><input type="radio" name="q0" value="0"> <span>load et store</span></label>
+<label class="quiz-option"><input type="radio" name="q0" value="1"> <span>in et out</span></label>
+<label class="quiz-option"><input type="radio" name="q0" value="2"> <span>read et write</span></label>
+<label class="quiz-option"><input type="radio" name="q0" value="3"> <span>mov et jmp</span></label>
+<button type="button" class="quiz-check" disabled>Vérifier</button>
+<p class="quiz-feedback" role="status"></p>
+<div class="quiz-explanation" hidden>La leçon cite comme instructions typiques de l'accès basé sur les ports `in` pour lire et `out` pour écrire des données.</div>
+</fieldset>
+<fieldset class="quiz-item" data-item="1" data-type="single-choice">
+<legend>Question 2 : Que le système d'exploitation transmet-il au contrôleur DMA lors d'un transfert DMA ?</legend>
+<label class="quiz-option"><input type="radio" name="q1" value="0"> <span>Le port et l'horloge de l'appareil</span></label>
+<label class="quiz-option"><input type="radio" name="q1" value="1"> <span>Une liste de tous les fichiers ouverts du processus</span></label>
+<label class="quiz-option"><input type="radio" name="q1" value="2"> <span>L'adresse de départ et la taille de la zone de mémoire principale concernée</span></label>
+<label class="quiz-option"><input type="radio" name="q1" value="3"> <span>Le vecteur d'interruption complet du contrôleur de périphérique</span></label>
+<button type="button" class="quiz-check" disabled>Vérifier</button>
+<p class="quiz-feedback" role="status"></p>
+<div class="quiz-explanation" hidden>Selon la leçon, le système d'exploitation transmet au contrôleur DMA l'adresse de départ et la taille de la zone de mémoire principale concernée, puis le contrôleur DMA pilote ensuite de manière autonome le transfert.</div>
+</fieldset>
+<fieldset class="quiz-item" data-item="2" data-type="multiple-choice">
+<legend>Question 3 : Quelles affirmations sur le Memory-Mapped I/O sont correctes selon la leçon ?</legend>
+<label class="quiz-option"><input type="checkbox" name="q2" value="0"> <span>L'accès utilise un espace d'adresses E/S séparé comme lors de l'accès basé sur les ports</span></label>
+<label class="quiz-option"><input type="checkbox" name="q2" value="1"> <span>Les registres du contrôleur sont mappés dans l'espace d'adresses de la mémoire virtuelle</span></label>
+<label class="quiz-option"><input type="checkbox" name="q2" value="2"> <span>Pour l'accès, les mêmes instructions sont utilisées que pour les accès mémoire normaux</span></label>
+<label class="quiz-option"><input type="checkbox" name="q2" value="3"> <span>Les appareils avec leurs propres zones de mémoire, par ex. les cartes graphiques, sont adressés ainsi</span></label>
+<button type="button" class="quiz-check" disabled>Vérifier</button>
+<p class="quiz-feedback" role="status"></p>
+<div class="quiz-explanation" hidden>Avec le Memory-Mapped I/O, les registres et la mémoire du contrôleur sont mappés dans l'espace d'adresses de la mémoire virtuelle, de sorte que les mêmes instructions que pour les accès mémoire normaux peuvent être utilisées ; les cartes graphiques avec leur mémoire vidéo sont également adressées ainsi. L'espace d'adresses E/S séparé, en revanche, relève de l'accès basé sur les ports.</div>
+</fieldset>
+</section>
+</article>
+<div class="done-box" data-done-toggle hidden><button type="button" class="done-toggle" data-done aria-pressed="false"><span class="done-check" aria-hidden="true">✓</span><span data-done-label>Marquer comme terminée</span></button></div>
+<nav class="prev-next" aria-label="Précédent et suivant">
+<a class="prev" rel="prev" href="../../pages/06-eingabeausgabe/06-02-block-devices-und-character-devices.html">&larr; Block Devices et Character Devices</a>
+<a class="next" rel="next" href="../../pages/06-eingabeausgabe/06-04-io-software.html">Principes du logiciel d'E/S &rarr;</a>
+</nav>
+<p class="source-note">Source : materials/Skript/Betriebssysteme/06_eingabeausgabe.tex</p>
+</main>
+</div>
+<footer class="site-footer">
+<p>Systèmes d'exploitation · WiSe 2026/27 · Prof. Dr.-Ing. Christian Lins</p>
+</footer>
+<script id="ui-strings" type="application/json">{"progress_done": "{done} leçons sur {total} terminées", "done_mark": "Marquer comme terminée", "done_unmark": "Terminée — cliquer pour réinitialiser", "quiz_solved": "Déjà résolu.", "quiz_noanswer": "Veuillez choisir une réponse.", "quiz_correct": "Correct !", "quiz_wrong1": "Incorrect. Réessayez.", "quiz_wrong2": "Incorrect — l'explication est affichée ci-dessous."}</script>
+<script src="../../assets/js/app.js"></script>
+</body>
+</html>
