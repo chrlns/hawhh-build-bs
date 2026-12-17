@@ -4,7 +4,7 @@ chapter: 02-prozesse
 lesson: 02-08-prozess-scheduling
 order: 8
 ---
-Prozess-Scheduling ist eine wichtige Aufgabe von Betriebssystemem, die darauf abzielt, die verfügbaren Ressourcen, insbesondere die CPU-Zeit, effizient zwischen konkurrierenden Prozessen aufzuteilen. Der Prozess-Scheduler ist die Komponente des Betriebssystems, die entscheidet, welcher Prozess wann und für wie lange die CPU zugeteilt bekommt. Diese Entscheidungen haben einen großen Einfluss auf die Gesamtleistung und Effizienz des Systems.
+Prozess-Scheduling ist eine wichtige Aufgabe von Betriebssystemen, die darauf abzielt, die verfügbaren Ressourcen, insbesondere die CPU-Zeit, effizient zwischen konkurrierenden Prozessen aufzuteilen. Der Prozess-Scheduler ist die Komponente des Betriebssystems, die entscheidet, welcher Prozess wann und für wie lange die CPU zugeteilt bekommt. Diese Entscheidungen haben einen großen Einfluss auf die Gesamtleistung und Effizienz des Systems.
 
 Die Ziele des Prozess-Schedulings variieren je nach Art des Systems:
 
@@ -25,7 +25,7 @@ Der FCFS-Algorithmus ist ein einfacher, nicht-unterbrechender Scheduling-Algorit
 
 #### Shortest Job First (SJF)
 
-SJF ist ein nicht-unterbrechender Algorithmus, der den Prozess mit der kürzesten erwarteten Ausführungszeit als nächstes auswählt. Dieser Ansatz minimiert die durchschnittliche Wartezeit für eine gegebene Menge von Prozessen. Allerdings setzt SJF voraus, dass die Ausführungszeiten der Prozesse im Voraus bekannt sind, was in der Praxis oft nicht der Fall ist (typischerweise nur auf Batch-Processing-Systemen wie Großrechnern oder Echtzeitsystemen). Zudem besteht die Gefahr, dass Prozesse mit langer Ausführungszeit verhungern, wenn ständig kürzere Jobs eintreffen. SJF alleine ist daher fast nie praktikabel, sofern nicht Regeln bspw. die Maximalwartezeit beschränken.
+SJF ist ein nicht-unterbrechender Algorithmus, der den Prozess mit der kürzesten erwarteten Ausführungszeit als nächstes auswählt. Dieser Ansatz minimiert die durchschnittliche Wartezeit für eine gegebene Menge von Prozessen. Allerdings setzt SJF voraus, dass die Ausführungszeiten der Prozesse im Voraus bekannt sind, was in der Praxis oft nicht der Fall ist (typischerweise nur auf Batch-Processing-Systemen wie Großrechnern; in Echtzeitsystemen kommt stattdessen die unterbrechbare Variante Shortest Remaining Time Next zum Einsatz, siehe nächste Lektion). Zudem besteht die Gefahr, dass Prozesse mit langer Ausführungszeit verhungern, wenn ständig kürzere Jobs eintreffen. SJF alleine ist daher fast nie praktikabel, sofern nicht Regeln bspw. die Maximalwartezeit beschränken.
 
 :::image{src="../media/scheduling-gantt.svg" alt="Gantt-Diagramm: FCFS mit langer Wartezeit im Konvoi gegenüber SJF mit kurzen Jobs zuerst" caption="Warum SJF eine kleinere mittlere Wartezeit ergibt als FCFS (Beispielwerte)"}:::
 

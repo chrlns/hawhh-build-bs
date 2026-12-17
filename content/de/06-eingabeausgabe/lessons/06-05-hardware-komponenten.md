@@ -46,6 +46,6 @@ Der Timer-Interrupt erfüllt mehrere wichtige Aufgaben:
 - Starten von anderen, software-basierten Timern
 - Aktualisierung von Systemstatistiken
 
-Die Wahl der optimalen Tick-Rate ist ein Kompromiss zwischen Genauigkeit der Zeitmessung und Systemoverhead durch häufige Interrupts. Ist die Tick-Rate niedrig, laufen die Timer mit hoher Genauigkeit, das System reagiert interaktiver, allerdings wird der Gesamtdurchsatz des Systems verringert sein. Bei einer eher hohe Tick-Rate laufen Timer zunehmend ungenauer und das System reagiert nicht mehr so interaktiv auf externe Eingaben. Dafür wird der Gesamtdurchsatz bei rechenintensiven Prozessen höher sein.
+Die Wahl der optimalen Tick-Rate ist ein Kompromiss zwischen Genauigkeit der Zeitmessung und Systemoverhead durch häufige Interrupts. Bei einer hohen Tick-Rate laufen die Timer genauer ab, das System reagiert interaktiver auf externe Eingaben; der Gesamtdurchsatz wird durch den höheren Interrupt-Overhead allerdings geringer sein. Bei einer niedrigen Tick-Rate laufen Timer zunehmend ungenauer ab und das System reagiert nicht mehr so interaktiv. Dafür wird der Gesamtdurchsatz bei rechenintensiven Prozessen höher sein.
 
 :::quiz{src="06-05-hardware-komponenten.quiz.json"}:::

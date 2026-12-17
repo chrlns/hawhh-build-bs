@@ -15,7 +15,7 @@ Ein einfaches Beispiel für ein solches Verfahren könnte wie folgt aussehen:
 3. Der Server sendet die Challenge $y_1 = 7$ an den Client.
 4. Der Client, der den Algorithmus kennt, berechnet ebenfalls $f(7) = 7^2 = 49$.
 5. Der Client sendet die Response $y_2 = 49$ an den Server.
-6. Der Server vergleicht $y_1$ und $y_2$ und gewährt bei Übereinstimmung den Zugang.
+6. Der Server vergleicht die Response $y_2$ mit dem in Schritt 2 vorberechneten erwarteten Wert $f(7) = 49$ und gewährt bei Übereinstimmung den Zugang.
 
 In der Praxis werden natürlich komplexere Funktionen verwendet, oft kryptografische Hashfunktionen, die je nach Tageszeit oder anderen Faktoren variieren können. Dieses Verfahren bietet den Vorteil, dass das eigentliche Geheimnis (der Algorithmus) nie über das Netzwerk übertragen wird.
 

@@ -7,7 +7,7 @@ order: 19
 Übungen und Aufgaben zum Thema Synchronisation:
 
 1. Was versteht man unter einem kritischen Abschnitt?
-2. Nennen Sie die vier Anforderungen an Lösungen für wechselseitigen Ausschluss.
+2. Nennen Sie die sechs Kriterien, die Lösungen für wechselseitigen Ausschluss erfüllen müssen.
 3. Erklären Sie den Unterschied zwischen einem Semaphor und einem Mutex.
 4. Was sind die grundlegenden Operationen eines Semaphors?
 

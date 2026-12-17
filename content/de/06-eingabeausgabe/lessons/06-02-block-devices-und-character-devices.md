@@ -8,7 +8,7 @@ order: 2
 
 *Block Devices* übertragen Daten immer blockweise, typischerweise in Größen von 512 bis 32768 Bytes. Ein wesentliches Merkmal ist der wahlfreie Zugriff auf diese Datenblöcke, da jeder Block direkt adressierbar ist. Festplatten und SSDs sind klassische Beispiele für Block Devices.
 
-*Character Devices* hingegen senden oder empfangen einen kontinuierlichen Strom von Zeichen, wobei diese nicht einzeln adressierbar sind. Typische Vertreter sind Mäuse, Tastaturen und Netzwerkgeräte. Der Zugriff auf ein Character Device, beispielsweise das Lesen von einem Socket, erfolgt zeichenweise, wobei an vielen Stellen natürlich Puffer eingesetzt werden (können), die uns auch das Block-weise verarbeiten der Daten erlauben. Allerdings sind diese Blöcke nicht adressierbar und wir erhalten immer nur den nächsten Block.
+*Character Devices* hingegen senden oder empfangen einen kontinuierlichen Strom von Zeichen, wobei diese nicht einzeln adressierbar sind. Typische Vertreter sind Mäuse, Tastaturen und Netzwerkgeräte. Der Zugriff auf ein Character Device, beispielsweise das Lesen von einem Socket, erfolgt zeichenweise, wobei an vielen Stellen natürlich Puffer eingesetzt werden (können), die uns auch das blockweise Verarbeiten der Daten erlauben. Allerdings sind diese Blöcke nicht adressierbar und wir erhalten immer nur den nächsten Block.
 
 Es ist wichtig zu beachten, dass diese Einteilung nicht immer eindeutig ist. Manche Geräte, wie USB-Speichersticks, können je nach Kontext sowohl als Block Device als auch als Character Device fungieren.
 

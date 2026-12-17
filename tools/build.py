@@ -974,6 +974,7 @@ def main():
 
     flat = [les for chap in chapters for les in chap["lessons"]]
     write(os.path.join(SITE, "index.html"), render_index(cfg, chapters, lang))
+    expected = {}
     for fi, les in enumerate(flat):
         prev_les = flat[fi - 1] if fi > 0 else None
         next_les = flat[fi + 1] if fi + 1 < len(flat) else None
@@ -981,6 +982,29 @@ def main():
         page = render_page(cfg, chap, les, chapters, prev_les, next_les)
         write(os.path.join(SITE, "pages", chap["id"], les["id"] + ".html"),
               page)
+        expected.setdefault(chap["id"], set()).add(les["id"] + ".html")
+
+    # Stale-Cleanup: Seiten unter site/pages/, die im aktuellen content/-Stand
+    # nicht mehr existieren (umbenannte/verschobene Lektionen), werden entfernt.
+    # Gelöschte Dateien werden geloggt; git zeigt die Loeschungen im Diff.
+    pages_root = os.path.join(SITE, "pages")
+    removed = []
+    if os.path.isdir(pages_root):
+        for chap_dir in sorted(os.listdir(pages_root)):
+            cdir = os.path.join(pages_root, chap_dir)
+            if not os.path.isdir(cdir):
+                continue
+            keep = expected.get(chap_dir, set())
+            for name in sorted(os.listdir(cdir)):
+                if name.endswith(".html") and name not in keep:
+                    os.remove(os.path.join(cdir, name))
+                    removed.append(f"{chap_dir}/{name}")
+            if not os.listdir(cdir):
+                os.rmdir(cdir)
+    if removed:
+        print("Stale-Cleanup, entfernt:")
+        for rel in removed:
+            print("  - site/pages/" + rel)
 
     write_manifest(cfg, chapters)
 

@@ -8,7 +8,7 @@ order: 5
 
 Der Master Boot Record (MBR) ist ein spezieller Bereich am Anfang eines Datenträgers, der grundlegende Informationen über die Partitionierung und den Bootvorgang enthält. Er besteht typischerweise aus:
 
-- Einem Bootloader-Code: ausführbarer Code, mit dem entweder der Kernel oder (häufiger) leistungsfähigerer Systemloader wie GRUB gestartet wird.
+- Einem Bootloader-Code: ausführbarer Code, mit dem entweder der Kernel oder (häufiger) leistungsfähigere Systemloader wie GRUB gestartet wird.
 - Einer Partitionstabelle
 - Einer Signatur zur Identifikation des MBR
 
@@ -16,7 +16,7 @@ Partitionen ermöglichen die Unterteilung eines physischen Datenträgers in logi
 
 :::image{src="../media/plattenlayout.svg" alt="Aufbau eines blockorientierten Datenträgers: MBR mit Bootloader und Partitionstabelle, dahinter Partitionen und freie Bereiche" caption="Blockorientierter Datenträger: MBR, Partitionstabelle und Partitionen"}:::
 
-Der Bootvorgang eines PC-Systems beginnt mit dem UEFI (früher BIOS), das den MBR einliest und ausführt. Der MBR-Code identifiziert die aktive Partition, lädt deren Bootblock und übergibt die Kontrolle an das dort gespeicherte Betriebssystem.
+Der klassische Bootvorgang (Legacy Boot) beginnt mit dem BIOS, das den MBR einliest und dessen Boot-Code ausführt. Der MBR-Code identifiziert die aktive Partition, lädt deren Bootblock und übergibt die Kontrolle an das dort gespeicherte Betriebssystem. Moderne Systeme nutzen UEFI: Dieses bootet üblicherweise nicht über den MBR, sondern über die GUID Partition Table (GPT) und die EFI-Systempartition; aus Kompatibilitätsgründen kann UEFI aber auch von MBR-Disks booten (CSM/„Legacy Support“).
 
 Modernere Dateisysteme wie ext4 oder NTFS bauen auf den hier diskutierten Grundprinzipien auf und erweitern sie um fortgeschrittene Funktionen wie Journaling, Verschlüsselung und dynamische I-Node-Allokation.
 

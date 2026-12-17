@@ -170,6 +170,12 @@ Every item must be tagged `added`, `generated`, `changed`, `translated`, `fixed`
 
 Feedback der Dozentin/des Dozenten aus Review-Runden. Diese Punkte sind verbindlich für alle weiteren Läufe und haben Vorrang vor übersehbaren Default-Interpretationen. Neuste Einträge oben.
 
+### 2026-12-17 (Review-Runde 2, nach Merge von PR #3)
+
+- **PR #3 gemergt** auf Anweisung des Dozenten („Sieht gut aus, bitte merge den PR zu main").
+- **Korrektur-Freigabe erteilt** („Ok Vorschlag ist gut A + B + D"): (A) eindeutige Tipp-/Grammatikfehler dürfen direkt korrigiert und als `fixed` protokolliert werden; (B) die gemeldeten sachlichen Korrekturen (6.5 Tick-Rate, 7.6 Challenge-Response, 3.7 P/V, 5.5 MBR/UEFI, 3.19 sechs Kriterien, 3.10 Monitore, 2.8 SJF) plus Thrashing-Ergänzung in 4.1 sind freigegeben; (D) Stale-Cleanup im Build ist erwünscht.
+- Merge-Regel bleibt: Merge nur auf explizite Anweisung.
+
 ### 2026-12-15 (Review-Runde 1, nach Merge von PR #2)
 
 - **Farbschema-Umschalter** Hell/Dunkel/Auto oben rechts: umgesetzt und abgenommen (PR #2). Muster bleibt das Nachbarrepo `hawhh-build-evoalg`.

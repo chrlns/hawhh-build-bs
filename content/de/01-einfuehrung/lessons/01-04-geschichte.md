@@ -12,7 +12,7 @@ Die erste Generation der Computersysteme war geprägt von Vakuumröhren und Rela
 
 :::image{src="images/ENIAC1.jpeg" alt="ENIAC auf einem Bild der US-Armee, im Vordergrund eine der ersten Programmiererinnen" caption="ENIAC auf einem Bild der US-Armee (gemeinfrei), im Vordergrund ist eine der ersten Programmiererinnen zu sehen, Betty Holberton."}:::
 
-Jeder Benutzer hatte exklusiven Zugriff auf den gesamten Computer für einen bestimmten Zeitraum. Die Bedienung erforderte tiefgreifendes technisches Wissen und war äußerst zeitaufwendig. Die Leistung dieser frühen Computer sehr gering, aber sie legten den Grundstein für die kommenden Entwicklungen.
+Jeder Benutzer hatte exklusiven Zugriff auf den gesamten Computer für einen bestimmten Zeitraum. Die Bedienung erforderte tiefgreifendes technisches Wissen und war äußerst zeitaufwendig. Die Leistung dieser frühen Computer war sehr gering, aber sie legten den Grundstein für die kommenden Entwicklungen.
 
 ### Zweite Generation (1955-1965): Transistoren und Stapelverarbeitung
 

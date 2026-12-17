@@ -4,7 +4,7 @@ chapter: 06-eingabeausgabe
 lesson: 06-07-io-scheduling
 order: 7
 ---
-Die effiziente Verwaltung von Ein- und Ausgabeoperationen ist ein weiterer Aspekt von Betriebssysteme. I/O-Scheduling und Optimierung zielen darauf ab, die Leistung des Gesamtsystems zu verbessern, indem sie die Latenz minimieren, den Durchsatz maximieren und die Ressourcennutzung optimieren.
+Die effiziente Verwaltung von Ein- und Ausgabeoperationen ist ein weiterer Aspekt von Betriebssystemen. I/O-Scheduling und Optimierung zielen darauf ab, die Leistung des Gesamtsystems zu verbessern, indem sie die Latenz minimieren, den Durchsatz maximieren und die Ressourcennutzung optimieren.
 
 ### Grundlagen des I/O-Schedulings
 
