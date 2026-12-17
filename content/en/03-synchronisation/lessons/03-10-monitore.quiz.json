@@ -1,0 +1,42 @@
+{
+  "lesson": "03-10-monitore",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "By whom were monitors introduced according to the lesson?",
+      "options": [
+        "Edsger W. Dijkstra and Gary L. Peterson",
+        "C.A.R. Hoare and Per Brinch Hansen",
+        "Coffman and Shoshani",
+        "Gary L. Peterson and Per Brinch Hansen"
+      ],
+      "correct": 1,
+      "explanation": "Monitors are a synchronization concept that was introduced in 1974 by C.A.R. Hoare and Per Brinch Hansen."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which methods does Java provide for waiting and notifying within a monitor according to the lesson?",
+      "options": [
+        "wait()",
+        "notify()",
+        "notifyAll()",
+        "sleep()"
+      ],
+      "correct": [0, 1, 2],
+      "explanation": "Monitors offer condition variables: wait() releases the monitor and waits, notify() wakes up a single thread, and notifyAll() wakes up all waiting threads."
+    },
+    {
+      "type": "single-choice",
+      "question": "Which of the two variants of using monitors in Java is preferred for performance reasons according to the lesson?",
+      "options": [
+        "Synchronized methods",
+        "Both variants are equivalent",
+        "Synchronized blocks",
+        "Non-synchronized methods with manual semaphores"
+      ],
+      "correct": 2,
+      "explanation": "In the vast majority of cases, the second variant with synchronized blocks is to be preferred for performance reasons."
+    }
+  ]
+}

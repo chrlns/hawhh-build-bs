@@ -1,0 +1,5 @@
+{"lesson":"02-07-implementierung","generated":true,"items":[
+  {"type":"single-choice","question":"What does the fork() call return as the return value in the newly created child process?","options":["0","-1","The PID of the parent process","The PID of the child process"],"correct":0,"explanation":"The fork() call returns twice; if the return value is 0, we are in the child process."},
+  {"type":"single-choice","question":"Which system call in Windows combines the functionalities of fork() and exec() in a single call?","options":["CreateThread()","CreateProcess()","CreateJobObject()","posix_spawn()"],"correct":1,"explanation":"CreateProcess() is more extensive than the Unix fork() and combines the functionalities of fork() and exec() in a single call."},
+  {"type":"single-choice","question":"What makes it possible today not to actually copy the memory of the parent process with fork()?","options":["The timer interrupt","The process table","Job objects","Virtual memory (copy on write)"],"correct":3,"explanation":"Thanks to virtual memory, it is possible to share the memory with the parent process until a write access occurs (copy on write)."}
+]}

@@ -1,0 +1,42 @@
+{
+  "lesson": "03-04-aktives-warten",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "What does busy waiting mean according to the lesson?",
+      "options": [
+        "A process is put into a dormant state by the operating system kernel",
+        "A process releases its resources to another process",
+        "A process continuously checks the state of a condition until it is fulfilled",
+        "A process waits for a notification via a signal"
+      ],
+      "correct": 2,
+      "explanation": "Busy waiting means that a process continuously checks the state of a condition until it is fulfilled."
+    },
+    {
+      "type": "single-choice",
+      "question": "What applies to the waiting process during busy waiting?",
+      "options": [
+        "It returns its resources completely to the kernel.",
+        "It consumes CPU time without performing productive work.",
+        "It is queued in the wait queue of a semaphore.",
+        "It receives a higher priority in the scheduler."
+      ],
+      "correct": 1,
+      "explanation": "During busy waiting, the process consumes CPU time without performing productive work; therefore the method is often inefficient."
+    },
+    {
+      "type": "single-choice",
+      "question": "When is busy waiting used in the Linux kernel according to the lesson?",
+      "options": [
+        "When a more advanced synchronization technique would cause too much overhead",
+        "When many threads want to access the same resource simultaneously",
+        "When the kernel receives a signal from a user process",
+        "When a process waits longer than one second for a condition"
+      ],
+      "correct": 0,
+      "explanation": "In Linux, busy waiting is used in the kernel in only a few places, when a more advanced synchronization technique would cause too much overhead, e.g. when the kernel only has to wait a few CPU cycles."
+    }
+  ]
+}

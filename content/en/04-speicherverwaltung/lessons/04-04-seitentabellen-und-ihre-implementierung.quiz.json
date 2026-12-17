@@ -1,0 +1,42 @@
+{
+  "lesson": "04-04-seitentabellen-und-ihre-implementierung",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Which component of an entry in the page table indicates whether the page is in main memory?",
+      "options": [
+        "The reference bit",
+        "The valid bit",
+        "The dirty bit",
+        "The access rights (read, write, execute)"
+      ],
+      "correct": 1,
+      "explanation": "The valid bit indicates whether the page is in main memory. The reference bit, in contrast, is set when the page is accessed."
+    },
+    {
+      "type": "single-choice",
+      "question": "What does an inverted page table contain an entry for?",
+      "options": [
+        "For each virtual page of the address space",
+        "For each running process in the system",
+        "For each virtual page number with process ID",
+        "For each physical page frame"
+      ],
+      "correct": 3,
+      "explanation": "In contrast to conventional page tables, an inverted page table contains an entry for each physical page frame, which makes the size of the table proportional to the physical memory."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which statements about multilevel (two-level) page tables are true?",
+      "options": [
+        "The virtual address is divided into outer index, inner index, and offset",
+        "Not all of the second-level tables have to be kept in memory all the time",
+        "They reduce the time for address translation to a minimum",
+        "Each virtual page has an entry in a single large table"
+      ],
+      "correct": [0, 1],
+      "explanation": "In a two-level system, the address is divided into three parts, and memory space is saved because not all of the second-level tables have to be in memory all the time. However, the time for address translation can potentially increase with this approach."
+    }
+  ]
+}

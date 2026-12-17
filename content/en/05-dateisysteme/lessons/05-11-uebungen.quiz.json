@@ -1,0 +1,60 @@
+{
+  "lesson": "05-11-uebungen",
+  "generated": true,
+  "items": [
+    {
+      "type": "multiple-choice",
+      "question": "Which of the following items belong to the typical file attributes (comparison with task 3)?",
+      "options": [
+        "Size",
+        "Access rights",
+        "Encryption key",
+        "Boot sector"
+      ],
+      "correct": [0, 1],
+      "explanation": "The management information of a file includes, according to the lesson, among others size, storage date, status, possibly file type, as well as ownership and access rights."
+    },
+    {
+      "type": "single-choice",
+      "question": "What does the abbreviation FAT stand for (comparison with task 5)?",
+      "options": [
+        "File Attribute Table",
+        "File Allocation Table",
+        "File Access Table",
+        "Fragment Allocation Table"
+      ],
+      "correct": 1,
+      "explanation": "FAT stands for File Allocation Table; the chaining information is stored there in a separate table that contains an entry for each block of the storage device."
+    },
+    {
+      "type": "single-choice",
+      "question": "Which statement about soft links in Unix systems is correct (comparison with task 7)?",
+      "options": [
+        "They can only be created within the same file system",
+        "They cannot refer to directories",
+        "They can be created across file system boundaries",
+        "They point directly to the same I-node as the original file"
+      ],
+      "correct": 2,
+      "explanation": "Soft links can be created across file system boundaries and can refer to directories; hard links, however, only within the same file system."
+    },
+    {
+      "type": "single-choice",
+      "question": "What is meant by a virtual file system (VFS) (comparison with task 8)?",
+      "options": [
+        "An abstraction layer that provides a uniform interface for different file systems",
+        "A file system that is operated exclusively in main memory",
+        "A partition table for virtual machines",
+        "A method for compressing data blocks"
+      ],
+      "correct": 0,
+      "explanation": "VFS stands for virtual file systems: an abstraction layer between the application software and the various implementations of file systems with a uniform interface."
+    },
+    {
+      "type": "text-input",
+      "question": "What is the name of the Unix tool for checking the consistency of a file system (comparison with task 12)?",
+      "answer": "fsck",
+      "explanation": "fsck (File System Consistency Check) is the Unix tool described in the lesson for consistency checking and recovery for Unix-based systems."
+    }
+  ]
+}

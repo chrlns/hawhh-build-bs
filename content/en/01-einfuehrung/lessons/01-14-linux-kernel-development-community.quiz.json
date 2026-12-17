@@ -1,0 +1,42 @@
+{
+  "lesson": "01-14-linux-kernel-development-community",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Which version control system originally emerged for the development of the Linux kernel?",
+      "options": [
+        "Subversion",
+        "Git",
+        "Mercurial",
+        "CVS"
+      ],
+      "correct": 1,
+      "explanation": "The version control system Git also originally emerged for the development of the Linux kernel."
+    },
+    {
+      "type": "single-choice",
+      "question": "Over which medium does the communication of the Linux community run mainly, according to the lesson?",
+      "options": [
+        "Over the comment system on kernel.org",
+        "Over the chat channel #linux-kernel",
+        "Over the issue tracker system on GitHub",
+        "Over the Linux Kernel Mailing List (lkml)"
+      ],
+      "correct": 3,
+      "explanation": "The communication of the community runs mainly over the Linux Kernel Mailing List (lkml)."
+    },
+    {
+      "type": "single-choice",
+      "question": "In which programming language are operating system kernels almost always created, according to the lesson, with a bit of assembler?",
+      "options": [
+        "Rust",
+        "Java",
+        "C",
+        "Python"
+      ],
+      "correct": 2,
+      "explanation": "The lesson answers the question: almost always C, with a bit of assembler."
+    }
+  ]
+}

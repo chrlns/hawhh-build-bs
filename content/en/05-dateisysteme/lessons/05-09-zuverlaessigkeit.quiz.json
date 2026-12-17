@@ -1,0 +1,42 @@
+{
+  "lesson": "05-09-zuverlaessigkeit",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Which consistency checking tool is used according to the lesson for NTFS file systems?",
+      "options": [
+        "fsck",
+        "scandisk",
+        "chkdsk",
+        "e2fsck"
+      ],
+      "correct": 2,
+      "explanation": "The lesson mentions `scandisk` for FAT file systems, `chkdsk` for NTFS, and `fsck` for Unix-based systems."
+    },
+    {
+      "type": "single-choice",
+      "question": "Why do current file systems such as ZFS or btrfs fundamentally store checksums for all data blocks?",
+      "options": [
+        "In order to increase the read speed of the data blocks",
+        "In order to at least be able to detect errors in the readability of the data blocks",
+        "In order to automatically clean up duplicate blocks",
+        "In order to protect the superblock in the event of a system crash"
+      ],
+      "correct": 1,
+      "explanation": "Because SSDs also age over time and data blocks become increasingly difficult to read, such file systems store checksums so that the errors are at least detected (even if not yet fixed)."
+    },
+    {
+      "type": "single-choice",
+      "question": "What do surface defects on a mechanical hard disk cause according to the lesson?",
+      "options": [
+        "The partition table becomes unreadable",
+        "The superblock of the file system is damaged",
+        "Individual blocks of the hard disk can no longer be read",
+        "All metadata is irrevocably lost"
+      ],
+      "correct": 2,
+      "explanation": "The surface defects that develop over time ensure that individual blocks of the hard disk can no longer be read."
+    }
+  ]
+}

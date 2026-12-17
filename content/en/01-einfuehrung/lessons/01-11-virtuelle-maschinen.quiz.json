@@ -1,0 +1,42 @@
+{
+  "lesson": "01-11-virtuelle-maschinen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "What manages the resource allocation between the different virtual machines, according to the lesson?",
+      "options": [
+        "The shell",
+        "The kernel",
+        "A hypervisor (virtual machine monitor)",
+        "The BIOS/firmware"
+      ],
+      "correct": 2,
+      "explanation": "A hypervisor (or virtual machine monitor) manages the resource allocation between the different virtual machines."
+    },
+    {
+      "type": "single-choice",
+      "question": "Which of the following are named in the lesson as examples of hybrid kernels?",
+      "options": [
+        "MINIX and GNU Hurd",
+        "Windows NT and macOS (Darwin)",
+        "Early Unix versions and OS/360",
+        "CTSS and MULTICS"
+      ],
+      "correct": 1,
+      "explanation": "According to the lesson, Windows NT and macOS (Darwin) are further examples of hybrid kernels."
+    },
+    {
+      "type": "single-choice",
+      "question": "Which kernel has, despite its originally monolithic conception, taken on properties of a modular system through the introduction of loadable kernel modules?",
+      "options": [
+        "The Windows NT kernel",
+        "The MINIX kernel",
+        "OS/360",
+        "The Linux kernel"
+      ],
+      "correct": 3,
+      "explanation": "The Linux kernel was originally conceived as monolithic, but has taken on some properties of a modular system through loadable kernel modules."
+    }
+  ]
+}

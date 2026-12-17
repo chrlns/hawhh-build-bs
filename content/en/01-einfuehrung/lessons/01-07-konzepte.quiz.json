@@ -1,0 +1,42 @@
+{
+  "lesson": "01-07-konzepte",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Which component forms the heart of the operating system and operates in privileged kernel mode, according to the lesson?",
+      "options": [
+        "The shell",
+        "The kernel",
+        "The driver",
+        "The scheduler"
+      ],
+      "correct": 1,
+      "explanation": "The kernel forms the heart of the operating system and operates in privileged kernel mode with direct access to the hardware."
+    },
+    {
+      "type": "single-choice",
+      "question": "Which protection levels do modern operating systems actually use on x86 CPUs?",
+      "options": [
+        "All four rings from Ring 0 to Ring 3",
+        "Only Ring 0 and Ring 1",
+        "Only Ring 0 (for the kernel) and Ring 3 (for application programs)",
+        "Only Ring 3 (for the kernel) and Ring 0 (for application programs)"
+      ],
+      "correct": 2,
+      "explanation": "In practice, all modern operating systems use only Ring 0 (for the kernel) and Ring 3 (for application programs)."
+    },
+    {
+      "type": "single-choice",
+      "question": "What is the task of the shell, according to the lesson?",
+      "options": [
+        "The direct management of the main memory",
+        "The execution of application programs in kernel mode",
+        "The encryption of the user data",
+        "It receives commands from the user, interprets them, and starts or stops processes"
+      ],
+      "correct": 3,
+      "explanation": "The shell receives commands from the user, interprets them, and starts or stops processes accordingly."
+    }
+  ]
+}

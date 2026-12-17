@@ -1,0 +1,42 @@
+{
+  "lesson": "03-09-barrieren",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "What describes the basic concept of a barrier?",
+      "options": [
+        "Every thread may continue immediately once it has completed its phase",
+        "A fixed number of threads stops until all participating threads have reached this point; only then are all threads allowed to continue simultaneously",
+        "Only one thread may pass the barrier, all others wait individually",
+        "Threads are terminated as soon as they have reached a barrier"
+      ],
+      "correct": 1,
+      "explanation": "With a barrier, a fixed number of threads stop at a point and wait until all participating threads have reached this point; only then are all threads allowed to continue simultaneously."
+    },
+    {
+      "type": "single-choice",
+      "question": "Which class from the Java standard library is used in practice instead of a custom barrier implementation according to the lesson?",
+      "options": [
+        "Semaphore",
+        "ReentrantLock",
+        "CyclicBarrier",
+        "Thread"
+      ],
+      "correct": 2,
+      "explanation": "In practice, one would not use the Java implementation shown, but rather the CyclicBarrier class from the Java standard library."
+    },
+    {
+      "type": "single-choice",
+      "question": "What is the binary semaphore \"mutex\" used for in the implementation shown?",
+      "options": [
+        "To protect the critical section in which the counter variable count is updated",
+        "To prevent the threads from the gate wait queue",
+        "To double the number of threads in the barrier",
+        "To protect the Java standard library against accesses"
+      ],
+      "correct": 0,
+      "explanation": "A binary semaphore \"mutex\" is used to protect the critical section in which the counter variable count is updated."
+    }
+  ]
+}

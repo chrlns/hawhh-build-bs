@@ -1,0 +1,42 @@
+{
+  "lesson": "07-06-challenge-response-verfahren",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "What happens to the private key of a smart card with authentication by possession?",
+      "options": [
+        "It is transmitted to the server at every login",
+        "It is deleted by the microchip of the smart card after every use",
+        "It is stored on a backup server for recovery",
+        "It never leaves the smart card"
+      ],
+      "correct": 3,
+      "explanation": "The advantage lies in the fact that the private key never leaves the smart card, which increases security."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which of the following are named in the lesson as biometric characteristics?",
+      "options": [
+        "Fingerprints",
+        "Face recognition",
+        "Handwriting",
+        "Gait analysis"
+      ],
+      "correct": [0, 1, 3],
+      "explanation": "The biometric characteristics named include fingerprints, face recognition, iris patterns, voice profiles, hand geometry, and gait analysis; handwriting is not named."
+    },
+    {
+      "type": "single-choice",
+      "question": "What advantage does the described challenge-response procedure offer?",
+      "options": [
+        "Costly certificate checks are eliminated entirely",
+        "The actual secret (the algorithm) is never transmitted over the network",
+        "It works without any secret algorithm",
+        "The challenge can be reused any number of times"
+      ],
+      "correct": 1,
+      "explanation": "This procedure has the advantage that the actual secret (the algorithm) is never transmitted over the network."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "lesson": "01-09-strukturen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "How does the operating system run in monolithic systems, according to the lesson?",
+      "options": [
+        "As separate processes in user mode",
+        "As \"one program\" in kernel mode, with all functions sharing a common address space",
+        "As a collection of services distributed over a network",
+        "As a virtual machine on a hypervisor"
+      ],
+      "correct": 1,
+      "explanation": "In monolithic systems, the entire operating system runs as \"one program\" in kernel mode; all functions share a common address space."
+    },
+    {
+      "type": "single-choice",
+      "question": "Which of the following are examples of monolithic systems, according to the lesson?",
+      "options": [
+        "MINIX and GNU Hurd",
+        "Windows NT and macOS (Darwin)",
+        "Early versions of Unix and the Linux kernel",
+        "CTSS and MULTICS"
+      ],
+      "correct": 2,
+      "explanation": "Early versions of Unix and the Linux kernel are named in the lesson as examples of monolithic systems."
+    },
+    {
+      "type": "single-choice",
+      "question": "What is a disadvantage of monolithic systems, according to the lesson?",
+      "options": [
+        "Function calls can only be made with large overhead",
+        "The components cannot use a common address space",
+        "Direct access to hardware resources is not possible",
+        "A fault in one part of the system can potentially bring the entire system down"
+      ],
+      "correct": 3,
+      "explanation": "In monolithic systems, a fault in one part of the system can potentially bring the entire system down, which impairs stability and reliability."
+    }
+  ]
+}

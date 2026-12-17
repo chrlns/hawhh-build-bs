@@ -4,6 +4,9 @@
 Lauf:  python3 tools/build.py [--force]
 
 Regeln (siehe AGENTS.md):
+- Mehrsprachig (AGENTS.md §5): pro Sprache in content/<lang>/ wird
+  site/<lang>/ erzeugt; site/index.html ist die Sprach-Landing-Seite.
+  Gebaut werden nur Sprachen mit eigenem content/-Verzeichnis.
 - Keine externen Abhaengigkeiten; Ausgabe ist reines Vanilla-HTML/CSS/JS.
 - Deterministisch: gleiche Eingaben -> byte-identische Ausgaben (keine
   Zeitstempel im Output).
@@ -27,6 +30,172 @@ REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENT = os.path.join(REPO, "content")
 SITE = os.path.join(REPO, "site")
 MATERIALS = os.path.join(REPO, "materials")
+HANDWRITTEN = os.path.join(REPO, "tools", "site")  # css/js-Quellen des Builds
+
+# --------------------------------------------------------------------------
+# Mehrsprachigkeit (AGENTS.md §5): UI-Texte pro Sprache.
+# STRINGS wird pro Sprache via set_strings() gesetzt; t() faellt auf
+# Deutsch zurueck. Ein Teil davon wird zusaetzlich als JSON in die Seiten
+# eingebettet, damit app.js (Fortschritt, Quiz) die Sprache kennt.
+# --------------------------------------------------------------------------
+
+UI_STRINGS = {
+    "de": {
+        "note_default_title": "Hinweis",
+        "try_default_title": "Selbst ausprobieren",
+        "quiz_heading": "Quiz",
+        "question_n": "Frage {n}:",
+        "quiz_check": "Prüfen",
+        "footnotes_heading": "Anmerkungen",
+        "source_label": "Quelle:",
+        "chapters_heading": "Kapitel",
+        "literature_heading": "Literatur",
+        "literature_note": "Alle im Skript verwendeten Literaturquellen "
+                           "(aus <code>quellen.bib</code>).",
+        "edition_suffix": " Auflage",
+        "doi_link": "DOI/Link",
+        "home": "Startseite",
+        "nav_aria": "Modul-Navigation",
+        "breadcrumb_aria": "Brotkrumen",
+        "prevnext_aria": "Weiter und zurück",
+        "theme_label": "Erscheinungsbild",
+        "theme_auto": "Auto",
+        "theme_dark": "Dunkel",
+        "theme_light": "Hell",
+        "media_img_missing": "— Bild nicht verfügbar (Quelldatei fehlt im "
+                             "materials-Submodule)",
+        "media_missing": "{kind} {src} nicht verfügbar (Quelldatei fehlt im "
+                         "materials-Submodule).",
+        "quiz_missing": "Quiz-Datei {src} fehlt.",
+        "media_download": "{kind} herunterladen",
+        "lang_label": "Sprache",
+        "lang_all": "Alle Sprachen",
+        "original_badge": "Originalfassung",
+        "mt_badge": "maschinell übersetzt",
+        "creation_notice_title": "Hinweis zur Erstellung",
+        "creation_notice_body": "Diese Lernplattform wurde mit Hilfe eines "
+                                "Sprachmodells erstellt und kann Fehler "
+                                "enthalten. Bitte Informationen kritisch "
+                                "hinterfragen und Verbesserungshinweise an "
+                                "den Dozenten senden.",
+        "landing_lead": "Willkommen zur Lernplattform. Wählen Sie eine "
+                        "Sprache — alle Sprachversionen sind jederzeit "
+                        "wechselseitig verfügbar; Lernfortschritt und "
+                        "Quizstände gelten geräte- und "
+                        "sprachenübergreifend.",
+        # Laufzeit-Texte (app.js)
+        "progress_done": "{done} von {total} Lektionen erledigt",
+        "done_mark": "Als erledigt markieren",
+        "done_unmark": "Erledigt — anklicken zum Zurücksetzen",
+        "quiz_solved": "Bereits gelöst.",
+        "quiz_noanswer": "Bitte eine Antwort wählen.",
+        "quiz_correct": "Richtig!",
+        "quiz_wrong1": "Leider falsch. Nochmal versuchen.",
+        "quiz_wrong2": "Leider falsch — die Erklärung steht unten.",
+    },
+    "en": {
+        "note_default_title": "Note",
+        "try_default_title": "Try it yourself",
+        "quiz_heading": "Quiz",
+        "question_n": "Question {n}:",
+        "quiz_check": "Check",
+        "footnotes_heading": "Notes",
+        "source_label": "Source:",
+        "chapters_heading": "Chapters",
+        "literature_heading": "Literature",
+        "literature_note": "All literature sources used in the script "
+                           "(from <code>quellen.bib</code>).",
+        "edition_suffix": " edition",
+        "doi_link": "DOI/link",
+        "home": "Home",
+        "nav_aria": "Module navigation",
+        "breadcrumb_aria": "Breadcrumb",
+        "prevnext_aria": "Previous and next",
+        "theme_label": "Appearance",
+        "theme_auto": "Auto",
+        "theme_dark": "Dark",
+        "theme_light": "Light",
+        "media_img_missing": "— image not available (source file missing in "
+                             "the materials submodule)",
+        "media_missing": "{kind} {src} is not available (source file missing "
+                         "in the materials submodule).",
+        "quiz_missing": "Quiz file {src} is missing.",
+        "media_download": "Download {kind}",
+        "lang_label": "Language",
+        "lang_all": "All languages",
+        "original_badge": "Original version",
+        "mt_badge": "machine-translated",
+        "creation_notice_title": "Note on creation",
+        "creation_notice_body": "This learning platform was created with the "
+                                "help of a language model and may contain "
+                                "errors. Please evaluate the information "
+                                "critically and send suggestions for "
+                                "improvement to the instructor.",
+        "landing_lead": "Welcome to the learning platform. Choose a language "
+                        "— all language versions are mutually available at "
+                        "any time; progress and quiz states are shared "
+                        "across devices and languages.",
+        "progress_done": "{done} of {total} lessons completed",
+        "done_mark": "Mark as completed",
+        "done_unmark": "Completed — click to reset",
+        "quiz_solved": "Already solved.",
+        "quiz_noanswer": "Please choose an answer.",
+        "quiz_correct": "Correct!",
+        "quiz_wrong1": "Wrong. Try again.",
+        "quiz_wrong2": "Wrong — the explanation is shown below.",
+    },
+}
+
+# Laufzeit-Teilmenge fuer app.js (Fortschritt + Quiz-Feedback).
+RUNTIME_KEYS = ["progress_done", "done_mark", "done_unmark", "quiz_solved",
+                "quiz_noanswer", "quiz_correct", "quiz_wrong1", "quiz_wrong2"]
+
+LANG_NAMES = {
+    "de": "Deutsch", "en": "English", "fr": "Français", "es": "Español",
+    "it": "Italiano", "pt": "Português", "nl": "Nederlands",
+    "ru": "Русский", "uk": "Українська", "zh": "中文", "ja": "日本語",
+    "ko": "한국어", "pl": "Polski", "cs": "Čeština", "tr": "Türkçe",
+    "ar": "العربية",
+}
+
+STRINGS = dict(UI_STRINGS["de"])
+
+
+def set_strings(lang, default_lang="de"):
+    global STRINGS
+    STRINGS = dict(UI_STRINGS.get(default_lang, UI_STRINGS["de"]))
+    STRINGS.update(UI_STRINGS.get(lang, {}))
+
+
+def t(key):
+    return STRINGS.get(key, UI_STRINGS["de"].get(key, key))
+
+
+def runtime_strings(lang, default_lang="de"):
+    """Teilmenge der UI-Texte fuer app.js; fehlende Sprachen fallen auf DE zurueck."""
+    base = dict(UI_STRINGS.get(default_lang, UI_STRINGS["de"]))
+    base.update(UI_STRINGS.get(lang, {}))
+    return {k: base[k] for k in RUNTIME_KEYS if k in base}
+
+
+def module_title(cfg, lang):
+    titles = cfg["module"].get("title", {})
+    default = cfg.get("default_language", "de")
+    return titles.get(lang) or titles.get(default) or next(iter(titles.values()), "")
+
+
+def semester_for(cfg, lang):
+    """Semester-Bezeichnung pro Sprache (config kann Objekt oder String enthalten)."""
+    sem = cfg["module"].get("semester", "")
+    if isinstance(sem, dict):
+        default = cfg.get("default_language", "de")
+        return sem.get(lang) or sem.get(default) or next(iter(sem.values()), "")
+    return sem
+
+
+def dir_attr_for(lang):
+    """RTL-Sprachen bekommen dir=\"rtl\" am <html>-Tag."""
+    return ' dir="rtl"' if lang == "ar" else ""
 
 
 # --------------------------------------------------------------------------
@@ -362,7 +531,7 @@ def render_list(entries, ctx, indent):
 
 def render_component(name, attrs, body_lines, ctx):
     if name in ("info", "try"):
-        default = "Hinweis" if name == "info" else "Selbst ausprobieren"
+        default = t("note_default_title") if name == "info" else t("try_default_title")
         cls = "box-info" if name == "info" else "box-try"
         inner = render_blocks(body_lines, ctx)
         return (f'<aside class="box {cls}"><h3 class="box-title">'
@@ -381,11 +550,24 @@ def render_component(name, attrs, body_lines, ctx):
 
 
 def resolve_media(src, ctx):
-    """Medienpfad aufloesen: erst relativ zur Lesson-Datei, dann per Basename
-    in materials/ suchen. Kopiert nach site/assets/media/."""
+    """Medienpfad aufloesen: erst relativ zur Lesson-Datei, dann am gleichen
+    relativen Pfad unterhalb der Standard-Sprache (Medien sind sprachneutral
+    und liegen nur in content/<default>/.../media/), dann per Basename in
+    materials/ suchen. Kopiert nach site/<lang>/assets/media/ (ctx['media_dir'])."""
     lesson_dir = ctx["lesson_dir"]
+    default_lang = ctx.get("default_lang", "de")
     direct = os.path.normpath(os.path.join(lesson_dir, src))
     found = direct if os.path.isfile(direct) else None
+    if found is None and default_lang != "":
+        # Gleicher Relativpfad unter der Standard-Sprache (z. B.
+        # content/de/06-eingabeausgabe/media/x.svg fuer eine en-Lektion):
+        # lesson_dir liegt unter content/<lang>/<chap>/lessons/; das
+        # Gegenstueck unter content/<default>/<chap>/lessons/ wird gesucht.
+        rel = os.path.relpath(lesson_dir, os.path.join(CONTENT, ctx["lang"]))
+        fallback = os.path.normpath(os.path.join(
+            CONTENT, default_lang, rel, src))
+        if os.path.isfile(fallback):
+            found = fallback
     if found is None:
         basename = os.path.basename(src)
         for root, _dirs, names in os.walk(MATERIALS):
@@ -394,7 +576,7 @@ def resolve_media(src, ctx):
                 break
     if found is None:
         return None
-    dest = os.path.join(SITE, "assets", "media", os.path.basename(found))
+    dest = os.path.join(ctx["media_dir"], os.path.basename(found))
     os.makedirs(os.path.dirname(dest), exist_ok=True)
     with open(found, "rb") as fa:
         data = fa.read()
@@ -423,8 +605,7 @@ def render_image(attrs, ctx):
     published = resolve_media(src, ctx)
     if published is None:
         return ('<figure class="media-missing"><figcaption>'
-                + esc(alt or src)
-                + " — Bild nicht verfügbar (Quelldatei fehlt im materials-Submodule)"
+                + esc(alt or src) + " " + esc(t("media_img_missing"))
                 + "</figcaption></figure>")
     cap = f"<figcaption>{esc(caption)}</figcaption>" if caption else ""
     alt_html = f' alt="{esc(alt)}"' if alt else ' alt=""'
@@ -436,12 +617,15 @@ def render_media_player(kind, attrs, ctx):
     src = attrs.get("src", "")
     published = resolve_media(src, ctx)
     if published is None:
-        return (f'<p class="media-missing">{esc(kind)} {esc(src)} nicht '
-                f"verfügbar (Quelldatei fehlt im materials-Submodule).</p>")
+        return ('<p class="media-missing">'
+                + esc(t("media_missing").format(kind=kind, src=src))
+                + "</p>")
+    kind_name = "audio" if kind == "audio" else "video"
     if kind == "audio":
         return f'<audio controls src="{published}"></audio>'
     return (f'<video controls preload="metadata" src="{published}"></video>'
-            f'<p><a href="{published}">{esc(kind)} herunterladen</a></p>')
+            f'<p><a href="{published}">'
+            f'{esc(t("media_download").format(kind=kind_name))}</a></p>')
 
 
 def render_quiz(src, lesson_dir, ctx):
@@ -450,7 +634,8 @@ def render_quiz(src, lesson_dir, ctx):
     bewertbar (der Pruef-Button bleibt disabled)."""
     path = os.path.join(lesson_dir, src)
     if not os.path.isfile(path):
-        return f'<p class="media-missing">Quiz-Datei {esc(src)} fehlt.</p>'
+        return ('<p class="media-missing">'
+                + esc(t("quiz_missing").format(src=src)) + "</p>")
     data = json.loads(read(path))
     items = data.get("items", [])
     if not items:
@@ -458,7 +643,7 @@ def render_quiz(src, lesson_dir, ctx):
     quiz_json = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
     parts = [f'<section class="quiz" data-quiz="{esc(src)}">']
     parts.append(f'<script type="application/json">{quiz_json}</script>')
-    parts.append("<h2>Quiz</h2>")
+    parts.append(f"<h2>{esc(t('quiz_heading'))}</h2>")
     for idx, item in enumerate(items):
         parts.append(render_quiz_item(idx, item))
     parts.append("</section>")
@@ -470,7 +655,7 @@ def render_quiz_item(idx, item):
     q = esc(item.get("question", ""))
     out = [f'<fieldset class="quiz-item" data-item="{idx}" '
            f'data-type="{esc(typ)}">',
-           f"<legend>Frage {idx + 1}: {q}</legend>"]
+           f"<legend>{esc(t('question_n').format(n=idx + 1))} {q}</legend>"]
     if typ in ("single-choice", "multiple-choice"):
         input_type = "radio" if typ == "single-choice" else "checkbox"
         for oi, opt in enumerate(item.get("options", [])):
@@ -480,7 +665,8 @@ def render_quiz_item(idx, item):
     else:
         out.append(f'<input type="text" class="quiz-text" name="q{idx}" '
                    f'autocomplete="off">')
-    out.append('<button type="button" class="quiz-check" disabled>Prüfen</button>')
+    out.append(f'<button type="button" class="quiz-check" disabled>'
+               f'{esc(t("quiz_check"))}</button>')
     out.append('<p class="quiz-feedback" role="status"></p>')
     explanation = item.get("explanation", "")
     if explanation:
@@ -557,7 +743,7 @@ def load_lang(lang):
 # --------------------------------------------------------------------------
 
 PAGE_TEMPLATE = """<!DOCTYPE html>
-<html lang="@@LANG@@">
+<html lang="@@LANG@@"@@DIRATTR@@>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -571,6 +757,7 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
 <span class="semester">@@SEMESTER@@</span>
 <span class="progress-label" data-progress hidden></span>
 @@THEME_SWITCH@@</p>
+@@LANGSWITCH@@
 @@BREADCRUMB@@
 </header>
 <div class="layout">
@@ -582,19 +769,20 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
 </article>
 @@DONETOGGLE@@
 @@PREVNEXT@@
-<p class="source-note">Quelle: @@SOURCE@@</p>
+<p class="source-note">@@SOURCELABEL@@ @@SOURCE@@</p>
 </main>
 </div>
 <footer class="site-footer">
 <p>@@MODULE_TITLE@@ · @@SEMESTER@@ · @@AUTHOR@@</p>
 </footer>
+@@UISTRINGS@@
 <script src="@@PREFIX@@assets/js/app.js"></script>
 </body>
 </html>
 """
 
 INDEX_TEMPLATE = """<!DOCTYPE html>
-<html lang="@@LANG@@">
+<html lang="@@LANG@@"@@DIRATTR@@>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -608,6 +796,7 @@ INDEX_TEMPLATE = """<!DOCTYPE html>
 <span class="semester">@@SEMESTER@@</span>
 <span class="progress-label" data-progress hidden></span>
 @@THEME_SWITCH@@</p>
+@@LANGSWITCH@@
 </header>
 <div class="layout">
 @@NAV@@
@@ -616,14 +805,50 @@ INDEX_TEMPLATE = """<!DOCTYPE html>
 <h1>@@MODULE_TITLE@@</h1>
 <p class="subtitle">@@SEMESTER@@ · @@AUTHOR@@</p>
 @@INTRO@@
-<section class="chapter-overview" aria-label="Kapitel">
-<h2>Kapitel</h2>
+<section class="chapter-overview" aria-label="@@CHAPTERS_HEADING@@">
+<h2>@@CHAPTERS_HEADING@@</h2>
 @@CHAPTERS@@
 </section>
 @@LITERATURE@@
 </article>
 </main>
 </div>
+<footer class="site-footer">
+<p>@@MODULE_TITLE@@ · @@SEMESTER@@ · @@AUTHOR@@</p>
+</footer>
+@@UISTRINGS@@
+<script src="assets/js/app.js"></script>
+</body>
+</html>
+"""
+
+# Sprachauswahl-Landing unter site/index.html (siehe AGENTS.md §5/§6).
+LANDING_TEMPLATE = """<!DOCTYPE html>
+<html lang="@@LANG@@">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+@@THEME_SNIPPET@@
+<title>@@MODULE_TITLE@@</title>
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body data-module="@@MODULE_ID@@" data-lesson="">
+<main class="landing">
+<p class="landing-kicker">@@SEMESTER@@ · @@AUTHOR@@</p>
+<h1>@@MODULE_TITLE@@</h1>
+<div class="theme-corner">@@THEME_SWITCH@@</div>
+<p class="landing-lead">@@LEAD@@</p>
+<section class="lang-grid" aria-label="@@LANG_LABEL@@">
+<h2 class="lang-grid-title">@@LANG_LABEL@@</h2>
+<ul class="lang-grid-list">
+@@LANGCARDS@@
+</ul>
+</section>
+<section class="landing-note">
+<h2>@@NOTICE_TITLE@@</h2>
+<p>@@NOTICE_BODY@@</p>
+</section>
+</main>
 <footer class="site-footer">
 <p>@@MODULE_TITLE@@ · @@SEMESTER@@ · @@AUTHOR@@</p>
 </footer>
@@ -642,31 +867,86 @@ THEME_SNIPPET = (
     'if(t==="light"||t==="dark")d.setAttribute("data-theme",t);}'
     'catch(e){}})();</script>')
 
-THEME_SWITCH = (
-    '<span class="theme-switch" data-theme-switch role="group" '
-    'aria-label="Erscheinungsbild">'
-    '<button type="button" data-theme-set="auto" aria-pressed="true">Auto</button>'
-    '<button type="button" data-theme-set="dark" aria-pressed="false">Dunkel</button>'
-    '<button type="button" data-theme-set="light" aria-pressed="false">Hell</button>'
-    '</span>')
+def theme_switch_html():
+    """Farbschema-Umschalter (Auto/Dunkel/Hell), lokalisiert. Ohne JS
+    bleibt der Schalter verborgen (CSS) und allein die System-Präferenz
+    (prefers-color-scheme) wirkt."""
+    return (
+        '<span class="theme-switch" data-theme-switch role="group" '
+        f'aria-label="{esc(t("theme_label"))}">'
+        f'<button type="button" data-theme-set="auto" aria-pressed="true">'
+        f'{esc(t("theme_auto"))}</button>'
+        f'<button type="button" data-theme-set="dark" aria-pressed="false">'
+        f'{esc(t("theme_dark"))}</button>'
+        f'<button type="button" data-theme-set="light" aria-pressed="false">'
+        f'{esc(t("theme_light"))}</button>'
+        '</span>')
+
 
 # Explizite Erledigt-Markierung pro Seite (Dozenten-Auftrag 2026-12-15):
 # kein automatisches Abhaken beim Besuchen. Ohne JS ausgeblendet, da die
 # Markierung sonst nicht gespeichert werden koennte.
-DONE_BOX = (
-    '<div class="done-box" data-done-toggle hidden>'
-    '<button type="button" class="done-toggle" data-done aria-pressed="false">'
-    '<span class="done-check" aria-hidden="true">✓</span>'
-    '<span data-done-label>Als erledigt markieren</span>'
-    '</button></div>')
+def done_box_html():
+    return (
+        '<div class="done-box" data-done-toggle hidden>'
+        '<button type="button" class="done-toggle" data-done aria-pressed="false">'
+        '<span class="done-check" aria-hidden="true">✓</span>'
+        f'<span data-done-label>{esc(t("done_mark"))}</span>'
+        '</button></div>')
+
+
+def lang_switch_html(lang, built_langs, root_prefix, kind,
+                     chap=None, les=None, lessons_by_lang=None):
+    """Sprachumschalter. kind='page' (gleiche Lektion in anderer Sprache,
+    sonst deren Sprach-Startseite) oder kind='home' (Sprach-Übersichten).
+
+    root_prefix: relativer Pfad zur site-Wurzel von der aktuellen Seite aus
+    ('../../../' auf Lektionsseiten, '../' auf Sprach-Übersichten).
+    lessons_by_lang: {lang: {Lektions-Ids}} fuer Ziel-Pruefung.
+    """
+    label = esc(t("lang_label"))
+    links = []
+    for other in built_langs:
+        name = html.escape(LANG_NAMES.get(other, other.upper()), quote=False)
+        if other == lang:
+            links.append(f'<span class="lang-current" aria-current="page" '
+                         f'title="{name}">{other.upper()}</span>')
+            continue
+        if kind == "page":
+            exists = other in (lessons_by_lang or {}) and les is not None \
+                and les["id"] in lessons_by_lang[other]
+            if exists:
+                href = (f"{root_prefix}{other}/pages/"
+                        f"{chap}/{les['id']}.html")
+            else:
+                href = f"{root_prefix}{other}/index.html"
+        else:
+            href = f"{root_prefix}{other}/index.html"
+        links.append(f'<a href="{href}" hreflang="{other}" '
+                     f'title="{name}">{other.upper()}</a>')
+    all_href = (f"{root_prefix}index.html")
+    all_link = (f'<a class="lang-all" href="{all_href}">'
+                f'{esc(t("lang_all"))}</a>')
+    return (f'<nav class="lang-switch" aria-label="{label}">'
+            f'<span class="lang-switch-label">{label}</span> '
+            + " ".join(links) + " " + all_link + "</nav>")
+
+
+def ui_strings_script(lang, default_lang):
+    """Laufzeit-UI-Texte als JSON fuer app.js einbetten (kein fetch,
+    funktioniert per file://)."""
+    payload = json.dumps(runtime_strings(lang, default_lang),
+                         ensure_ascii=False).replace("</", "<\\/")
+    return ('<script id="ui-strings" type="application/json">'
+            + payload + "</script>")
 
 
 def render_nav(chapters, current_lesson_id, current_chapter_id, base):
     """Statisches Navigations-HTML. `base` ist der relative Pfad-Prefix von
     der aktuellen Seite aus ("../../" auf Lektionsseiten, "" auf der Startseite)."""
-    parts = ['<nav class="sidebar-nav" aria-label="Modul-Navigation">']
+    parts = [f'<nav class="sidebar-nav" aria-label="{esc(t("nav_aria"))}">']
     parts.append(f'<p class="sidebar-home"><a href="{base}index.html">'
-                 "Startseite</a></p>")
+                 f'{esc(t("home"))}</a></p>')
     for chap in chapters:
         title = chap["meta"].get("title", chap["id"])
         number = chap["meta"].get("number", "")
@@ -701,9 +981,14 @@ def lesson_label(chap, les):
     return les["title"]
 
 
-def render_page(cfg, chap, les, chapters, prev_les, next_les):
+def render_page(cfg, lang, built_langs, lessons_by_lang,
+                chap, les, chapters, prev_les, next_les):
+    base = "../../"      # Sprach-Wurzel (site/<lang>/) ab Lektionsseite
+    root = "../../../"   # site-Wurzel (fuer Landing + Sprachwechsel)
+    media_dir = os.path.join(SITE, lang, "assets", "media")
     ctx = {"footnotes": {}, "footnote_defs": {}, "media_map": {},
-           "quiz_refs": [], "lesson_dir": les["dir"]}
+           "quiz_refs": [], "lesson_dir": les["dir"], "lang": lang,
+           "default_lang": cfg["default_language"], "media_dir": media_dir}
     body = render_blocks(les["body_md"].splitlines(), ctx)
 
     for src in ctx["quiz_refs"]:
@@ -717,19 +1002,24 @@ def render_page(cfg, chap, les, chapters, prev_les, next_les):
             text = ctx["footnote_defs"].get(key, "")
             items.append(f'<li id="fn-{esc(key)}">{inline(text, ctx)} '
                          f'<a href="#fnref-{esc(key)}" class="fn-back">↩</a></li>')
-        body += ('<section class="footnotes"><h2>Anmerkungen</h2><ol>'
+        body += (f'<section class="footnotes"><h2>'
+                 f'{esc(t("footnotes_heading"))}</h2><ol>'
                  + "".join(items) + "</ol></section>")
 
-    module_title = cfg["module"]["title"][cfg["default_language"]]
-    base = "../../"  # Lektionsseiten liegen zwei Ebenen unterhalb der Wurzel
+    m_title = module_title(cfg, lang)
     breadcrumb = (
-        '<nav class="breadcrumb" aria-label="Brotkrumen">'
-        f'<a href="{base}index.html">{esc(module_title)}</a> / '
+        f'<nav class="breadcrumb" aria-label="{esc(t("breadcrumb_aria"))}">'
+        f'<a href="{base}index.html">{esc(m_title)}</a> / '
         f'<a href="{base}index.html#{esc(chap["id"])}">'
         f'{esc(chap["meta"].get("title", chap["id"]))}</a> / '
         f'<span aria-current="page">{esc(lesson_label(chap, les))}</span></nav>')
 
-    prev_next = ['<nav class="prev-next" aria-label="Weiter und zurück">']
+    lang_switch = lang_switch_html(lang, built_langs, root, "page",
+                                   chap=chap["id"], les=les,
+                                   lessons_by_lang=lessons_by_lang)
+
+    prev_next = [f'<nav class="prev-next" '
+                 f'aria-label="{esc(t("prevnext_aria"))}">']
     if prev_les:
         prev_next.append(
             f'<a class="prev" rel="prev" '
@@ -748,30 +1038,38 @@ def render_page(cfg, chap, les, chapters, prev_les, next_les):
     source = chap["meta"].get("source", "")
     return (PAGE_TEMPLATE
             .replace("@@TITLE@@", esc(les["title"]))
-            .replace("@@MODULE_TITLE@@", esc(module_title))
-            .replace("@@SEMESTER@@", esc(cfg["module"].get("semester", "")))
+            .replace("@@MODULE_TITLE@@", esc(m_title))
+            .replace("@@SEMESTER@@", esc(semester_for(cfg, lang)))
             .replace("@@AUTHOR@@", esc(cfg.get("author", "")))
             .replace("@@BREADCRUMB@@", breadcrumb)
-            .replace("@@DONETOGGLE@@", DONE_BOX)
+            .replace("@@LANGSWITCH@@", lang_switch)
+            .replace("@@DONETOGGLE@@", done_box_html())
             .replace("@@NAV@@", render_nav(chapters, les["id"], chap["id"], base))
             .replace("@@BODY@@", body)
             .replace("@@PREVNEXT@@", prev_next)
+            .replace("@@SOURCELABEL@@", esc(t("source_label")))
             .replace("@@SOURCE@@", esc(source))
-            .replace("@@LANG@@", cfg["default_language"])
+            .replace("@@LANG@@", lang)
+            .replace("@@DIRATTR@@", dir_attr_for(lang))
             .replace("@@THEME_SNIPPET@@", THEME_SNIPPET)
-            .replace("@@THEME_SWITCH@@", THEME_SWITCH)
+            .replace("@@THEME_SWITCH@@", theme_switch_html())
+            .replace("@@UISTRINGS@@",
+                     ui_strings_script(lang, cfg["default_language"]))
             .replace("@@MODULE_ID@@", esc(cfg["module"]["id"]))
             .replace("@@LESSON_ID@@", esc(les["id"]))
             .replace("@@PREFIX@@", base))
 
 
-def render_index(cfg, chapters, lang):
+def render_index(cfg, lang, built_langs, chapters):
+    media_dir = os.path.join(SITE, lang, "assets", "media")
     intro = ""
     vorwort_path = os.path.join(CONTENT, lang, "vorwort.md")
     if os.path.isfile(vorwort_path):
         _fm, vorwort_md = parse_frontmatter(read(vorwort_path))
         ctx = {"footnotes": {}, "footnote_defs": {}, "media_map": {},
-               "quiz_refs": [], "lesson_dir": os.path.dirname(vorwort_path)}
+               "quiz_refs": [], "lesson_dir": os.path.dirname(vorwort_path),
+               "lang": lang, "default_lang": cfg["default_language"],
+               "media_dir": media_dir}
         intro = render_blocks(vorwort_md.splitlines(), ctx)
         if ctx["footnote_defs"]:
             items = []
@@ -779,7 +1077,8 @@ def render_index(cfg, chapters, lang):
                 text = ctx["footnote_defs"].get(key, "")
                 items.append(f'<li id="fn-{esc(key)}">{inline(text, ctx)} '
                              f'<a href="#fnref-{esc(key)}" class="fn-back">↩</a></li>')
-            intro += ('<section class="footnotes"><h2>Anmerkungen</h2><ol>'
+            intro += (f'<section class="footnotes"><h2>'
+                      f'{esc(t("footnotes_heading"))}</h2><ol>'
                       + "".join(items) + "</ol></section>")
 
     chap_parts = []
@@ -801,18 +1100,55 @@ def render_index(cfg, chapters, lang):
     chapters_html = "\n".join(chap_parts)
 
     literature = render_literature(cfg)
-    module_title = cfg["module"]["title"][cfg["default_language"]]
+    m_title = module_title(cfg, lang)
     return (INDEX_TEMPLATE
-            .replace("@@MODULE_TITLE@@", esc(module_title))
-            .replace("@@SEMESTER@@", esc(cfg["module"].get("semester", "")))
+            .replace("@@MODULE_TITLE@@", esc(m_title))
+            .replace("@@SEMESTER@@", esc(semester_for(cfg, lang)))
             .replace("@@AUTHOR@@", esc(cfg.get("author", "")))
             .replace("@@NAV@@", render_nav(chapters, "", "", ""))
+            .replace("@@LANGSWITCH@@",
+                     lang_switch_html(lang, built_langs, "../", "home"))
             .replace("@@INTRO@@", intro)
             .replace("@@CHAPTERS@@", chapters_html)
             .replace("@@LITERATURE@@", literature)
-            .replace("@@LANG@@", cfg["default_language"])
+            .replace("@@CHAPTERS_HEADING@@", esc(t("chapters_heading")))
+            .replace("@@LANG@@", lang)
+            .replace("@@DIRATTR@@", dir_attr_for(lang))
             .replace("@@THEME_SNIPPET@@", THEME_SNIPPET)
-            .replace("@@THEME_SWITCH@@", THEME_SWITCH)
+            .replace("@@THEME_SWITCH@@", theme_switch_html())
+            .replace("@@UISTRINGS@@",
+                     ui_strings_script(lang, cfg["default_language"]))
+            .replace("@@MODULE_ID@@", esc(cfg["module"]["id"])))
+
+
+def render_landing(cfg, built_langs):
+    """Sprachauswahl unter site/index.html."""
+    m_title = module_title(cfg, cfg["default_language"])
+    default_lang = cfg["default_language"]
+    cards = []
+    for lang in built_langs:
+        name = html.escape(LANG_NAMES.get(lang, lang.upper()), quote=False)
+        href = f"{lang}/index.html"
+        if lang == default_lang:
+            badge = html.escape(t("original_badge"), quote=False)
+        else:
+            badge = html.escape(t("mt_badge"), quote=False)
+        cards.append(
+            f'<li><a class="lang-card" href="{href}" hreflang="{lang}" '
+            f'lang="{lang}"><span class="lang-card-name">{name}</span>'
+            f'<span class="lang-card-code">{lang.upper()}</span>'
+            f'<span class="lang-badge">{badge}</span></a></li>')
+    return (LANDING_TEMPLATE
+            .replace("@@MODULE_TITLE@@", esc(m_title))
+            .replace("@@SEMESTER@@", esc(semester_for(cfg, default_lang)))
+            .replace("@@AUTHOR@@", esc(cfg.get("author", "")))
+            .replace("@@LEAD@@", esc(t("landing_lead")))
+            .replace("@@LANGCARDS@@", "\n".join(cards))
+            .replace("@@LANG_LABEL@@", esc(t("lang_label")))
+            .replace("@@NOTICE_TITLE@@", esc(t("creation_notice_title")))
+            .replace("@@NOTICE_BODY@@", esc(t("creation_notice_body")))
+            .replace("@@THEME_SNIPPET@@", THEME_SNIPPET)
+            .replace("@@THEME_SWITCH@@", theme_switch_html())
             .replace("@@MODULE_ID@@", esc(cfg["module"]["id"])))
 
 
@@ -873,7 +1209,8 @@ def render_literature(cfg):
     entries = parse_bib(read(bib_path))
     if not entries:
         return ""
-    parts = ['<section class="literature" id="literatur"><h2>Literatur</h2><ul>']
+    parts = [f'<section class="literature" id="literatur">'
+             f'<h2>{esc(t("literature_heading"))}</h2><ul>']
     for e in sorted(entries, key=lambda e: e.get("key", "")):
         bits = []
         if e.get("author"):
@@ -886,7 +1223,7 @@ def render_literature(cfg):
         if e.get("publisher"):
             detail.append(e["publisher"])
         if e.get("edition"):
-            detail.append(f"{e['edition']} Auflage")
+            detail.append(f"{e['edition']} {esc(t('edition_suffix'))}")
         if e.get("journal"):
             detail.append(e["journal"])
         if detail:
@@ -895,11 +1232,11 @@ def render_literature(cfg):
         if doi:
             if not doi.startswith("http"):
                 doi = "https://doi.org/" + doi
-            bits.append(f'<a href="{esc(doi)}">DOI/Link</a>')
+            bits.append(f'<a href="{esc(doi)}">{esc(t("doi_link"))}</a>')
         parts.append("<li>" + " ".join(esc(b) if not b.startswith("<") else b
                                       for b in bits) + "</li>")
-    parts.append("</ul><p>Alle im Skript verwendeten Literaturquellen "
-                 "(aus <code>quellen.bib</code>).</p></section>")
+    # literature_note enthaelt absichtlich <code>-Markup -> unbearbeitet einsetzen
+    parts.append(f"</ul><p>{t('literature_note')}</p></section>")
     return "\n".join(parts)
 
 
@@ -907,10 +1244,11 @@ def render_literature(cfg):
 # Manifest + Main
 # --------------------------------------------------------------------------
 
-def write_manifest(cfg, chapters):
+def write_manifest(cfg, lang, chapters):
     data = {
         "module": cfg["module"],
         "default_language": cfg["default_language"],
+        "language": lang,
         "chapters": [],
     }
     for chap in chapters:
@@ -927,18 +1265,17 @@ def write_manifest(cfg, chapters):
                     os.path.join(les["dir"], les["id"] + ".quiz.json")),
             } for les in chap["lessons"]],
         })
-    write(os.path.join(SITE, "data", "manifest.json"),
+    write(os.path.join(SITE, lang, "data", "manifest.json"),
           json.dumps(data, ensure_ascii=False, indent=2) + "\n")
 
 
 def git_guard():
-    """Bricht ab, wenn generierte Dateien unter site/ manuell geaendert wurden
-    (AGENTS.md §9.2). Assets unter site/assets/css|js sind handgeschriebene,
-    committete Quellen und werden vom Build nicht beruehrt; sie werden durch
-    Git selbst abgesichert."""
+    """Bricht ab, wenn Dateien unter site/ manuell geaendert wurden
+    (AGENTS.md §9.2). Der gesamte Inhalt von site/ ist generiert; die
+    handgeschriebenen Quellen liegen unter tools/site/ und werden durch Git
+    selbst abgesichert."""
     res = subprocess.run(
-        ["git", "-C", REPO, "status", "--porcelain", "--",
-         "site/index.html", "site/pages", "site/data"],
+        ["git", "-C", REPO, "status", "--porcelain", "--", "site"],
         capture_output=True, text=True)
     if res.returncode != 0:
         return True  # kein git -> keine Pruefung moeglich
@@ -966,47 +1303,85 @@ def main():
         return 1
 
     cfg = json.loads(read(os.path.join(REPO, "site-config.json")))
-    lang = cfg["default_language"]
-    chapters = load_lang(lang)
-    if not chapters:
+    default_lang = cfg["default_language"]
+
+    # Nur Sprachen mit eigenem content/<lang>/-Verzeichnis bauen (Reihenfolge
+    # aus site-config.json). Fehlt die Default-Sprache, abbrechen.
+    available = [l for l in cfg.get("languages", [default_lang])
+                 if os.path.isdir(os.path.join(CONTENT, l))]
+    if default_lang not in available:
+        print(f"ABBRUCH: content/{default_lang}/ fehlt — Default-Sprache "
+              f"nicht buildbar.", file=sys.stderr)
+        return 1
+
+    built_langs = []
+    lessons_by_lang = {}
+    per_lang = []
+    for lang in available:
+        chapters = load_lang(lang)
+        if not chapters:
+            print(f"WARNUNG: content/{lang}/ hat keine verwertbaren Kapitel "
+                  f"— Sprache wird uebersprungen.", file=sys.stderr)
+            continue
+        built_langs.append(lang)
+        lessons_by_lang[lang] = {les["id"] for chap in chapters
+                                 for les in chap["lessons"]}
+        per_lang.append((lang, chapters))
+
+    if not per_lang:
         print("Keine Kapitel in content/ gefunden.", file=sys.stderr)
         return 1
 
-    flat = [les for chap in chapters for les in chap["lessons"]]
-    write(os.path.join(SITE, "index.html"), render_index(cfg, chapters, lang))
-    expected = {}
-    for fi, les in enumerate(flat):
-        prev_les = flat[fi - 1] if fi > 0 else None
-        next_les = flat[fi + 1] if fi + 1 < len(flat) else None
-        chap = next(c for c in chapters if c["id"] == les["chapter"])
-        page = render_page(cfg, chap, les, chapters, prev_les, next_les)
-        write(os.path.join(SITE, "pages", chap["id"], les["id"] + ".html"),
-              page)
-        expected.setdefault(chap["id"], set()).add(les["id"] + ".html")
+    # Sprachwechsel-Links zeigen auf die Wurzel des jeweiligen Sprachpfads;
+    # bei Lektionsseiten ../../../<lang>/..., auf der Sprach-Startseite
+    # ../<lang>/... bzw. "" fuer die eigene Startseite.
+    for lang, chapters in per_lang:
+        set_strings(lang, default_lang)
+        flat = [les for chap in chapters for les in chap["lessons"]]
+        write(os.path.join(SITE, lang, "index.html"),
+              render_index(cfg, lang, built_langs, chapters))
+        expected = {}
+        for fi, les in enumerate(flat):
+            prev_les = flat[fi - 1] if fi > 0 else None
+            next_les = flat[fi + 1] if fi + 1 < len(flat) else None
+            chap = next(c for c in chapters if c["id"] == les["chapter"])
+            page = render_page(cfg, lang, built_langs, lessons_by_lang,
+                               chap, les, chapters, prev_les, next_les)
+            write(os.path.join(SITE, lang, "pages", chap["id"],
+                               les["id"] + ".html"), page)
+            expected.setdefault(chap["id"], set()).add(les["id"] + ".html")
 
-    # Stale-Cleanup: Seiten unter site/pages/, die im aktuellen content/-Stand
-    # nicht mehr existieren (umbenannte/verschobene Lektionen), werden entfernt.
-    # Gelöschte Dateien werden geloggt; git zeigt die Loeschungen im Diff.
-    pages_root = os.path.join(SITE, "pages")
-    removed = []
-    if os.path.isdir(pages_root):
-        for chap_dir in sorted(os.listdir(pages_root)):
-            cdir = os.path.join(pages_root, chap_dir)
-            if not os.path.isdir(cdir):
-                continue
-            keep = expected.get(chap_dir, set())
-            for name in sorted(os.listdir(cdir)):
-                if name.endswith(".html") and name not in keep:
-                    os.remove(os.path.join(cdir, name))
-                    removed.append(f"{chap_dir}/{name}")
-            if not os.listdir(cdir):
-                os.rmdir(cdir)
-    if removed:
-        print("Stale-Cleanup, entfernt:")
-        for rel in removed:
-            print("  - site/pages/" + rel)
+        # Stale-Cleanup: Seiten unter site/<lang>/pages/, die im aktuellen
+        # content/-Stand nicht mehr existieren, werden entfernt. Gelöschte
+        # Dateien werden geloggt; git zeigt die Loeschungen im Diff.
+        pages_root = os.path.join(SITE, lang, "pages")
+        removed = []
+        if os.path.isdir(pages_root):
+            for chap_dir in sorted(os.listdir(pages_root)):
+                cdir = os.path.join(pages_root, chap_dir)
+                if not os.path.isdir(cdir):
+                    continue
+                keep = expected.get(chap_dir, set())
+                for name in sorted(os.listdir(cdir)):
+                    if name.endswith(".html") and name not in keep:
+                        os.remove(os.path.join(cdir, name))
+                        removed.append(f"{chap_dir}/{name}")
+                if not os.listdir(cdir):
+                    os.rmdir(cdir)
+        if removed:
+            print("Stale-Cleanup, entfernt:")
+            for rel in removed:
+                print(f"  - site/{lang}/pages/{rel}")
 
-    write_manifest(cfg, chapters)
+        write_manifest(cfg, lang, chapters)
+
+        # Handgeschriebene Assets pro Sprache ausrollen.
+        for sname, sub in (("site.css", "css"), ("app.js", "js")):
+            write(os.path.join(SITE, lang, "assets", sub, sname),
+                  read(os.path.join(HANDWRITTEN, sname)))
+
+    # Sprach-Landing-Seite unter site/index.html
+    write(os.path.join(SITE, "index.html"), render_landing(cfg, built_langs))
 
     # Media-Zuordnungen aus diesem Build-Lauf mergen (resolve_media hat sie in
     # MEDIA_MAP gesammelt) und dauerhaft unter site/data/media-map.json fuehren.
@@ -1018,7 +1393,11 @@ def main():
     write(media_map_path, json.dumps(existing, ensure_ascii=False, indent=2)
           + "\n")
 
-    print(f"Build fertig: {len(chapters)} Kapitel, {len(flat)} Lektionen "
+    for lang, chapters in per_lang:
+        n = sum(len(c["lessons"]) for c in chapters)
+        print(f"  {lang}: {len(chapters)} Kapitel, {n} Lektionen "
+              f"-> site/{lang}/")
+    print(f"Build fertig ({len(per_lang)} Sprachen) "
           f"-> {os.path.relpath(SITE, REPO)}/")
     return 0
 

@@ -1,0 +1,42 @@
+{
+  "lesson": "04-05-translation-lookaside-buffer-tlb",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "What happens on a TLB miss?",
+      "options": [
+        "The physical address is returned directly",
+        "A new page is loaded from the disk into main memory",
+        "The page table is consulted and the TLB is updated",
+        "The clock algorithm replaces a page in main memory"
+      ],
+      "correct": 2,
+      "explanation": "According to the lesson, on a TLB miss the page table is consulted and the TLB is updated. Only on a hit is the physical address returned directly."
+    },
+    {
+      "type": "single-choice",
+      "question": "Which replacement strategy uses a \"reference bit\" for each page and simulates a clock hand that moves over the pages?",
+      "options": [
+        "LRU (least recently used)",
+        "Random",
+        "FIFO (first-in-first-out)",
+        "Clock algorithm"
+      ],
+      "correct": 3,
+      "explanation": "The clock algorithm is an approximation of LRU, uses a \"reference bit\" for each page, and simulates a clock hand that moves over the pages."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which statements about memory allocation strategies are correct?",
+      "options": [
+        "In proportional allocation, the allocation is based on the size of the process",
+        "Fixed allocation adapts dynamically to the process's needs",
+        "Page fault frequency (PFF) assigns more page frames when the page fault rate is too high",
+        "The working set model takes all pages away from the process except the largest page"
+      ],
+      "correct": [0, 2],
+      "explanation": "Proportional allocation is based on the size of the process, and PFF adjusts the allocation based on the page fault rate: when the rate is too high, more page frames are assigned. Fixed allocation, in contrast, is simple but inflexible."
+    }
+  ]
+}

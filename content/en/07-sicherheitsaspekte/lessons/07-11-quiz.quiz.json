@@ -1,0 +1,72 @@
+{
+  "lesson": "07-11-quiz",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "How is a protection domain defined in UNIX-based systems (including Linux)?",
+      "options": [
+        "By the combination of hostname and process number",
+        "By the combination of User ID (UID) and Group ID (GID)",
+        "By the combination of port number and IP address",
+        "By the combination of session token and timestamp"
+      ],
+      "correct": 1,
+      "explanation": "In UNIX-based systems, a domain is defined by the combination of User ID (UID) and Group ID (GID)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Which principle states that every process should be equipped only with the minimal rights necessary to fulfil its tasks?",
+      "options": [
+        "The principle of maximum transparency",
+        "The principle of least complexity",
+        "The principle of least privilege",
+        "The four-eyes principle"
+      ],
+      "correct": 2,
+      "explanation": "The principle of least privilege states that every process should be equipped only with the minimal rights necessary."
+    },
+    {
+      "type": "single-choice",
+      "question": "Which unsafe function in C is named in the lesson as a typical cause of a buffer overflow?",
+      "options": [
+        "sprintf",
+        "strlen",
+        "malloc",
+        "strcpy"
+      ],
+      "correct": 3,
+      "explanation": "The lesson names unsafe functions like strcpy in C, which perform no check of the buffer size."
+    },
+    {
+      "type": "single-choice",
+      "question": "Why are \"Data-Only Attacks\" particularly hard to detect and prevent?",
+      "options": [
+        "Because they are aimed exclusively at hardware libraries",
+        "Because they can only be executed at night",
+        "Because they cause no obvious anomalies in the program's execution",
+        "Because they always come with encryption"
+      ],
+      "correct": 2,
+      "explanation": "Such attacks manipulate data values instead of the control flow and cause no obvious anomalies in the program's execution."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which of the following attack techniques are described in the chapter as techniques for exploiting security vulnerabilities?",
+      "options": [
+        "Buffer overflow attacks",
+        "Format string attacks",
+        "Command injection",
+        "Traffic shape analysis"
+      ],
+      "correct": [0, 1, 2],
+      "explanation": "The chapter covers buffer overflow attacks, format string attacks, and command injection attacks as techniques for exploiting security vulnerabilities."
+    },
+    {
+      "type": "text-input",
+      "question": "In the Lamport example of the authentication lesson, f(x) = (3x² + 5) mod 11 is computed with the values P1 = 6 and P2 = 3. What value does P3 = f(P2) yield? (Enter only the number.)",
+      "answer": "10",
+      "explanation": "In the lesson's example, P3 = f(P2) = f(3) = 10."
+    }
+  ]
+}

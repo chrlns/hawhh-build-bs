@@ -1,0 +1,42 @@
+{
+  "lesson": "07-08-sicherheitsluecken",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Which feature of modern CPUs prevents data in non-code segments from being executed?",
+      "options": [
+        "Protected Mode",
+        "The NX bit (No-eXecute)",
+        "The stack protector",
+        "Memory protection switching (paging)"
+      ],
+      "correct": 1,
+      "explanation": "Modern CPUs support data execution prevention through the NX bit (No-eXecute), which prevents data in non-code segments from being executed."
+    },
+    {
+      "type": "single-choice",
+      "question": "What is the goal of the return-to-libc technique?",
+      "options": [
+        "Own malicious code is smuggled directly into the data area",
+        "All libraries of the operating system are deleted",
+        "The return address is manipulated so that it points to a library function already present in memory",
+        "The memory addresses of all programs are randomised"
+      ],
+      "correct": 2,
+      "explanation": "Instead of smuggling in one's own code, the return address is manipulated so that it points to a library function already present in memory, often the system() function."
+    },
+    {
+      "type": "single-choice",
+      "question": "How does Address Space Layout Randomization (ASLR) work?",
+      "options": [
+        "It encrypts the program code at every compilation",
+        "It deletes all data segments after every program start",
+        "It checks every memory write operation for overruns",
+        "It randomises the memory addresses of program segments and libraries at every program start"
+      ],
+      "correct": 3,
+      "explanation": "ASLR randomises the memory addresses of program segments and libraries at every program start, which makes it harder for attackers to predict exact addresses."
+    }
+  ]
+}

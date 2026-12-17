@@ -1,0 +1,42 @@
+{
+  "lesson": "05-04-implementierung",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "What information does the superblock store according to the lesson?",
+      "options": [
+        "Critical metadata about the file system such as block size and number of blocks",
+        "The bootloader code for starting the system",
+        "The actual file contents of all files",
+        "The partition table of the entire storage device"
+      ],
+      "correct": 0,
+      "explanation": "The superblock stores critical metadata about the file system, such as block size, number of blocks, and references to I-nodes."
+    },
+    {
+      "type": "single-choice",
+      "question": "What is a disadvantage of contiguous allocation?",
+      "options": [
+        "It requires traversing the entire block chain with every access",
+        "For growing files it may not make a sufficiently large contiguous area available",
+        "It stores the chaining information in every data block",
+        "It prevents fast sequential access on mechanical storage devices"
+      ],
+      "correct": 1,
+      "explanation": "With contiguous allocation, problems arise with fragmentation and with the growth of files, since a sufficiently large contiguous area may not be available."
+    },
+    {
+      "type": "single-choice",
+      "question": "What distinguishes the File Allocation Table (FAT) from the simple linked list?",
+      "options": [
+        "With the FAT, the blocks of a file must be physically adjacent",
+        "With the FAT, every data block contains the pointer to the next block",
+        "With the FAT, the chaining information is omitted entirely",
+        "With the FAT, the chaining information is stored in a separate table"
+      ],
+      "correct": 3,
+      "explanation": "The FAT is a further development of the linked list, in which the chaining information is stored in a separate table and can be kept in main memory."
+    }
+  ]
+}

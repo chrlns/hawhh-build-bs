@@ -1,0 +1,90 @@
+{
+  "lesson": "06-10-quiz",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Why is access to data random on Block Devices?",
+      "options": [
+        "Because the data blocks are processed in a queue",
+        "Because each block is directly addressable",
+        "Because the devices send a continuous stream of characters",
+        "Because the DMA controller buffers all data blocks in advance"
+      ],
+      "correct": 1,
+      "explanation": "The lesson on Block Devices names random access to these data blocks as an essential feature, since each block is directly addressable."
+    },
+    {
+      "type": "single-choice",
+      "question": "How does the DMA controller inform the operating system about the end of a transfer?",
+      "options": [
+        "By means of an interrupt",
+        "By the CPU querying the controller (polling)",
+        "By a timeout of the system timer interrupt",
+        "By a port-based write instruction of the CPU"
+      ],
+      "correct": 0,
+      "explanation": "The lesson on DMA states: After completion of the operation, the DMA controller informs the operating system about the end of the transfer by means of an interrupt."
+    },
+    {
+      "type": "single-choice",
+      "question": "Via which component does a device signal an interrupt according to the lesson?",
+      "options": [
+        "Via the DMA controller",
+        "Via the device driver",
+        "Via the Programmable Interrupt Controller (PIC)",
+        "Via the device-independent I/O software"
+      ],
+      "correct": 2,
+      "explanation": "The described sequence of interrupt handling begins, according to the lesson, with a device signaling an interrupt via the Programmable Interrupt Controller (PIC)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Which values are named in the lesson as typical for the tick rate (HZ) in the Linux kernel?",
+      "options": [
+        "Between 10 and 100 Hz",
+        "Between 100 and 1000 Hz",
+        "Between 1000 and 10000 Hz",
+        "Fixed 50 Hz, regardless of the configuration"
+      ],
+      "correct": 1,
+      "explanation": "The lesson on clocks and timers names typical values for HZ between 100 and 1000 Hz, depending on system architecture and configuration."
+    },
+    {
+      "type": "single-choice",
+      "question": "From which address does the text-mode screen memory usually begin on x86 systems?",
+      "options": [
+        "0x00000",
+        "0x70000",
+        "0xB8000",
+        "0xC0000"
+      ],
+      "correct": 2,
+      "explanation": "The lesson on output devices states that the text-mode screen memory is a linear buffer that usually begins at address 0xB8000 on x86 systems."
+    },
+    {
+      "type": "single-choice",
+      "question": "Which Linux I/O scheduler guarantees a maximum latency for read and write requests according to the lesson?",
+      "options": [
+        "Deadline",
+        "CFQ (Completely Fair Queuing)",
+        "NOOP",
+        "SSTF"
+      ],
+      "correct": 0,
+      "explanation": "Among the Linux I/O schedulers, the Deadline scheduler guarantees a maximum latency for read and write requests, CFQ divides the I/O bandwidth fairly, and NOOP is a simple FIFO scheduler."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which of the following algorithms are introduced in the lesson as I/O scheduling algorithms for hard disk accesses?",
+      "options": [
+        "SCAN (Elevator Algorithm)",
+        "Round Robin",
+        "C-SCAN (Circular SCAN)",
+        "First-Come, First-Served (FCFS)"
+      ],
+      "correct": [0, 2, 3],
+      "explanation": "The lesson introduces FCFS, SSTF, SCAN, and C-SCAN as I/O scheduling algorithms. Round Robin is not treated as an I/O scheduling algorithm in this chapter."
+    }
+  ]
+}

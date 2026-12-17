@@ -1,0 +1,66 @@
+{
+  "lesson": "03-19-uebungen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "According to the lesson, what is a decisive difference between a semaphore and a mutex?",
+      "options": [
+        "A mutex can only be created by the operating system kernel",
+        "A mutex may usually only be unlocked by the process that also locked it",
+        "A semaphore can never take the value 0",
+        "A mutex has no queue for blocked processes"
+      ],
+      "correct": 1,
+      "explanation": "Semaphores can usually be used by any process without restrictions, whereas a mutex may usually only be unlocked by the process that also locked it."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which operations belong to the basic access functions of a semaphore?",
+      "options": [
+        "P(S) (\"pass\")",
+        "V(S) (\"leave\")",
+        "L(S) (\"lock\")",
+        "X(S) (\"xor\")"
+      ],
+      "correct": [0, 1],
+      "explanation": "Besides the counter variable and the queue, the basic structure of a semaphore consists of the two atomic access functions P(S) and V(S)."
+    },
+    {
+      "type": "single-choice",
+      "question": "What does the lesson say about the test-and-set instruction?",
+      "options": [
+        "It sets a variable only if the variable has the value 1",
+        "It requires a queue in the operating system kernel for this",
+        "It checks and sets a variable in a single, uninterruptible step",
+        "It prevents blocking operations when reading and writing"
+      ],
+      "correct": 2,
+      "explanation": "The test-and-set instruction makes it possible to check and set a variable in a single, uninterruptible step, and is thus the hardware basis for locking mechanisms."
+    },
+    {
+      "type": "single-choice",
+      "question": "What characterizes indirect addressing in message passing?",
+      "options": [
+        "The sender explicitly specifies the receiver of the message",
+        "The communication takes place exclusively via broadcast",
+        "The sender and receiver must be related processes",
+        "Messages are sent to an intermediate station such as a mailbox or a port"
+      ],
+      "correct": 3,
+      "explanation": "With indirect addressing, messages are sent to an intermediate station (e.g. a mailbox or a port) from which they can be picked up by the receiver; this decouples sender and receiver."
+    },
+    {
+      "type": "single-choice",
+      "question": "What is the difference between blocking and non-blocking send in message passing?",
+      "options": [
+        "With blocking send, the sender waits for an acknowledgment from the receiver; with non-blocking send, it continues its execution as soon as the message has been sent",
+        "With blocking send, the receiver never receives; with non-blocking send, it always does",
+        "With blocking send, two processes send simultaneously; with non-blocking send, one after the other",
+        "With blocking send, the message is discarded; with non-blocking send, it is delivered"
+      ],
+      "correct": 0,
+      "explanation": "With blocking send, the sender is blocked until the message has been acknowledged by the receiver; with non-blocking send, the sender continues its execution as soon as the message has been sent."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "lesson": "06-03-zugriffstechniken",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Which CPU instructions are used for reading and writing data in port-based access according to the lesson?",
+      "options": [
+        "load and store",
+        "in and out",
+        "read and write",
+        "mov and jmp"
+      ],
+      "correct": 1,
+      "explanation": "The lesson names as typical instructions of port-based access `in` for reading and `out` for writing data."
+    },
+    {
+      "type": "single-choice",
+      "question": "What does the operating system pass to the DMA controller in a DMA transfer?",
+      "options": [
+        "The port and the clock of the device",
+        "A list of all open files of the process",
+        "The starting address and the size of the main memory area in question",
+        "The complete interrupt vector of the device controller"
+      ],
+      "correct": 2,
+      "explanation": "According to the lesson, the operating system passes the DMA controller the starting address and the size of the main memory area in question, whereupon the DMA controller controls the transfer independently."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which statements about memory-mapped I/O are true according to the lesson?",
+      "options": [
+        "The access uses a separate I/O address space as in port-based access",
+        "The registers of the controller are mapped into the address space of the virtual memory",
+        "The same instructions as for normal memory accesses are used for the access",
+        "Devices with their own memory areas, e.g. graphics cards, are addressed this way"
+      ],
+      "correct": [1, 2, 3],
+      "explanation": "With memory-mapped I/O, the registers and the memory of the controller are mapped into the address space of the virtual memory, so that the same instructions as for normal memory accesses can be used; graphics cards with their video memory are also addressed this way. The separate I/O address space, in contrast, belongs to port-based access."
+    }
+  ]
+}

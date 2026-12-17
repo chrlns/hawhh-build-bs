@@ -1,0 +1,42 @@
+{
+  "lesson": "03-18-strategien-gegen-deadlocks",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Which algorithm is well known for deadlock avoidance according to the lesson?",
+      "options": [
+        "Peterson's algorithm",
+        "The test-and-set algorithm",
+        "Dijkstra's banker's algorithm",
+        "The FIFO algorithm"
+      ],
+      "correct": 2,
+      "explanation": "A well-known algorithm for deadlock avoidance is Dijkstra's banker's algorithm."
+    },
+    {
+      "type": "single-choice",
+      "question": "What does the banker's algorithm require according to the lesson, which is often not available in practice?",
+      "options": [
+        "The blocking execution of all processes",
+        "A resource allocation graph without cycles",
+        "Periodic analysis of the entire system",
+        "Advance knowledge of the maximum resource requests of all processes"
+      ],
+      "correct": 3,
+      "explanation": "The banker's algorithm requires advance knowledge of the maximum resource requests of all processes, which is often not available in practice."
+    },
+    {
+      "type": "single-choice",
+      "question": "How is circular wait prevented in the context of deadlock prevention according to the lesson?",
+      "options": [
+        "Resources are assigned to processes by priority",
+        "Resources are allocated to all processes at the same time",
+        "Resources are requested in a fixed order",
+        "Resources are forcibly taken away after a short time"
+      ],
+      "correct": 2,
+      "explanation": "To avoid circular wait, resources are requested in a fixed order."
+    }
+  ]
+}

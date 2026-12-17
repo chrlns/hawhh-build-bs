@@ -1,0 +1,42 @@
+{
+  "lesson": "03-12-message-passing",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "What does blocking send mean in message passing?",
+      "options": [
+        "The sender continues its execution as soon as the message has been sent",
+        "The receiver is blocked until a message arrives",
+        "The sender is blocked until the message has been acknowledged by the receiver",
+        "The sender checks for incoming messages and continues its execution"
+      ],
+      "correct": 2,
+      "explanation": "With blocking send, the sender is blocked until the message has been acknowledged by the receiver."
+    },
+    {
+      "type": "single-choice",
+      "question": "What characterizes indirect addressing in message passing?",
+      "options": [
+        "The sender explicitly specifies the receiver of the message",
+        "Messages are sent to an intermediate station (e.g. a mailbox or a port) from which they can be picked up by the receiver",
+        "Each message receives a new, unique sender number",
+        "The receiver must communicate its address before sending"
+      ],
+      "correct": 1,
+      "explanation": "With indirect addressing, messages are sent to an intermediate station (e.g. a mailbox or a port), which enables a decoupling of sender and receiver."
+    },
+    {
+      "type": "single-choice",
+      "question": "Which relationship describes broadcast communication according to the lesson?",
+      "options": [
+        "n:m relationship",
+        "n:1 relationship",
+        "1:1 relationship",
+        "1:m relationship"
+      ],
+      "correct": 3,
+      "explanation": "According to the lesson, the 1:m relationship stands for broadcast communication; the n:1 relationship corresponds to a port, and the 1:1 relationship to a pipe."
+    }
+  ]
+}

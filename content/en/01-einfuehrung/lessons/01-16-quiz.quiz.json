@@ -1,0 +1,87 @@
+{
+  "lesson": "01-16-quiz",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "How were programs entered into the computer on the Zuse Z3, according to the lesson?",
+      "options": [
+        "By physically plugging in cables and switches",
+        "By typing directly at the operator console",
+        "By reading in punched tape",
+        "By loading from the network"
+      ],
+      "correct": 2,
+      "explanation": "On the Zuse Z3, programs were entered by reading in punched tape (on the ENIAC, often by physically plugging in cables and switches)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Which higher-level programming language was developed in the second generation and simplified programming?",
+      "options": [
+        "Java",
+        "Fortran",
+        "C",
+        "Rust"
+      ],
+      "correct": 1,
+      "explanation": "Fortran and other higher-level programming languages were developed, which simplified programming and opened access to computers for a broader group of users."
+    },
+    {
+      "type": "text-input",
+      "question": "What is the name of the first comprehensive operating system that was developed for the IBM System/360 series?",
+      "answer": "OS/360",
+      "explanation": "The first comprehensive operating system OS/360 was developed for the IBM System/360 series."
+    },
+    {
+      "type": "single-choice",
+      "question": "Which model extends the microkernel concept and is particularly suitable for distributed systems and large cluster computers?",
+      "options": [
+        "The monolithic system",
+        "Batch processing",
+        "Time-sharing",
+        "The client-server model"
+      ],
+      "correct": 3,
+      "explanation": "The client-server model extends the microkernel concept and is particularly suitable for distributed systems and large cluster computers."
+    },
+    {
+      "type": "single-choice",
+      "question": "What is journaling used for, according to the lesson?",
+      "options": [
+        "So that write accesses are stored compressed",
+        "So that, in the event of a power failure, the integrity of the file system can be restored more quickly",
+        "So that all users are notified about file changes",
+        "So that the main memory is cleared faster"
+      ],
+      "correct": 1,
+      "explanation": "With journaling, write accesses are first written to a kind of log so that, in the event of a power failure, the integrity of the file system can be restored more quickly."
+    },
+    {
+      "type": "single-choice",
+      "question": "According to the lesson, was the success of Linux over MINIX rather due to something else than technology?",
+      "options": [
+        "To Linux's technically more elegant microkernel architecture",
+        "To the larger number of developers in the 1990s",
+        "To the licensing: Linux was freely available thanks to the GPL, MINIX was not at that time",
+        "To the better suitability for the servers of the University of Helsinki"
+      ],
+      "correct": 2,
+      "explanation": "The lesson states that the success had rather its reasons in the licensing than in the technology, since Linux was freely available thanks to the GPL – in contrast to MINIX at that time."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "On which systems does Linux run, according to the lesson (also on rather \"exotic\" computer systems)?",
+      "options": [
+        "On coffee machines",
+        "On smart cards",
+        "On toasters",
+        "On fax machines with a proprietary operating system"
+      ],
+      "correct": [
+        0,
+        1
+      ],
+      "explanation": "Linux runs on virtually every computer platform, \"even on rather exotic computer systems such as coffee machines and smart cards\"."
+    }
+  ]
+}

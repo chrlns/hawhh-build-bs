@@ -1,0 +1,30 @@
+{
+  "lesson": "03-06-hardwareunterstuetzung-test-and-set-befehl",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "What does the test-and-set instruction enable according to the lesson?",
+      "options": [
+        "Reading multiple variables atomically",
+        "Checking and setting a variable in a single, uninterruptible step",
+        "Protecting a variable via hardware interrupts",
+        "Sharing a variable across all processor cores"
+      ],
+      "correct": 1,
+      "explanation": "The test-and-set instruction makes it possible to check and set a variable in a single, uninterruptible step."
+    },
+    {
+      "type": "single-choice",
+      "question": "According to the pseudocode, what does the TestAndSet instruction return if the passed variable has the value 0?",
+      "options": [
+        "false, the variable remains unchanged",
+        "false, the variable is set to 1",
+        "true, the variable is set to 1",
+        "true, the variable is left at 0"
+      ],
+      "correct": 2,
+      "explanation": "In the pseudocode: if *i == 0, then *i is set to 1 and true is returned; otherwise false is returned."
+    }
+  ]
+}

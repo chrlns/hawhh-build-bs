@@ -1,0 +1,42 @@
+{
+  "lesson": "05-01-grundlagen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Which task does a directory fulfill according to the lesson?",
+      "options": [
+        "It stores the file contents in consecutive data blocks",
+        "It contains the bootloader code for starting the system",
+        "It establishes a mapping between file names and the corresponding files",
+        "It manages the checksums of all blocks stored on the storage device"
+      ],
+      "correct": 2,
+      "explanation": "A directory establishes a mapping between file names and the corresponding files and contains a list of all file names along with associated management information."
+    },
+    {
+      "type": "single-choice",
+      "question": "How is the most fundamental form of a file described according to the lesson?",
+      "options": [
+        "A table of block numbers",
+        "A pointer to a partition table",
+        "A list of all directory entries",
+        "A stream of bytes"
+      ],
+      "correct": 3,
+      "explanation": "Files can have different types, whereby the most fundamental form is a stream of bytes."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which of the following items belong to the typical management information that a directory contains for files?",
+      "options": [
+        "Size",
+        "Encryption key",
+        "Ownership and access rights",
+        "Bootloader code"
+      ],
+      "correct": [0, 2],
+      "explanation": "The management information typically includes the attributes size, storage date, status, possibly file type, as well as ownership and access rights."
+    }
+  ]
+}

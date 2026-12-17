@@ -1,0 +1,42 @@
+{
+  "lesson": "06-06-ausgabegeraete",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "What resolution does the VGA Mode 3, typically used on x86 PCs, offer?",
+      "options": [
+        "40x25 characters",
+        "80x25 characters",
+        "80x50 characters",
+        "160x50 characters"
+      ],
+      "correct": 1,
+      "explanation": "The lesson states that on x86 PCs the VGA Mode 3 is typically used, which offers a resolution of 80x25 characters."
+    },
+    {
+      "type": "single-choice",
+      "question": "Which statement is true of the Vulkan API according to the lesson?",
+      "options": [
+        "Vulkan is a very thin abstraction layer and enables a very fine-grained access to the hardware",
+        "Vulkan offers the highest level of abstraction of all the APIs mentioned",
+        "Vulkan is used exclusively for output in text mode",
+        "Vulkan completely replaces the framebuffer"
+      ],
+      "correct": 0,
+      "explanation": "The lesson makes clear that Vulkan is only a very thin abstraction layer and enables and enforces a very fine-grained access to the hardware."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "For which tasks are modern graphics cards responsible according to the lesson?",
+      "options": [
+        "Managing the file system on the hard disk",
+        "Rendering of 2D and 3D graphics",
+        "Executing SIMD computations",
+        "Hardware-accelerated video encoding and decoding"
+      ],
+      "correct": [1, 2, 3],
+      "explanation": "The lesson names for graphics cards the rendering of 2D and 3D graphics, the execution of SIMD computations (e.g. for shaders or AI models), as well as the hardware-accelerated video encoding and decoding. File system management does not count among them."
+    }
+  ]
+}

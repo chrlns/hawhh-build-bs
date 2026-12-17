@@ -1,0 +1,46 @@
+{
+  "lesson": "01-08-prozesse-und-prozessmanagement",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "In Unix-like systems, what does the concept \"everything is a file\" mean, according to the lesson?",
+      "options": [
+        "Every program is stored as a file in main memory",
+        "Every process runs with the permissions of a file",
+        "Hardware components are also represented as a file (device file)",
+        "Every system call is written to a log file"
+      ],
+      "correct": 2,
+      "explanation": "In Unix-like systems, the concept \"everything is a file\" is used, i.e. hardware components are also represented as a file (device file)."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which of the following statements about file systems are correct, according to the lesson?",
+      "options": [
+        "Windows uses NTFS, for example.",
+        "Linux often uses ext4.",
+        "FreeBSD relies on the modern ZFS file system.",
+        "With journaling, write accesses are avoided."
+      ],
+      "correct": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "The lesson names NTFS for Windows, often ext4 for Linux, and ZFS for FreeBSD. With journaling, write accesses are not avoided, but first written to a kind of log."
+    },
+    {
+      "type": "single-choice",
+      "question": "By what are system calls often triggered on x86/amd64 CPUs, according to the lesson?",
+      "options": [
+        "By the instructions mov or push",
+        "By the instructions int 0x80 or syscall",
+        "By the instructions jmp or call",
+        "By the instructions in or out"
+      ],
+      "correct": 1,
+      "explanation": "On x86/amd64 CPUs, system calls are often triggered by special instructions such as int 0x80 or syscall."
+    }
+  ]
+}

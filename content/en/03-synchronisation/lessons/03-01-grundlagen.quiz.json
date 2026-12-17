@@ -1,0 +1,42 @@
+{
+  "lesson": "03-01-grundlagen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "According to the lesson, what is a critical section?",
+      "options": [
+        "An area in the file system that belongs exclusively to one process",
+        "A code region in which a process or thread accesses shared resources",
+        "A section in the scheduler in which processes are sorted by priority",
+        "A time window in which only one process may receive CPU time"
+      ],
+      "correct": 1,
+      "explanation": "A critical section is a code region in which a process or thread accesses shared resources. To maintain data integrity, at most one process may be inside it at any point in time."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which of the following problems are addressed by synchronization mechanisms according to the lesson?",
+      "options": [
+        "Mutual Exclusion",
+        "Sequencing control in the presence of dependencies",
+        "Process communication",
+        "Distribution of CPU time among processes"
+      ],
+      "correct": [0, 1, 2],
+      "explanation": "The lesson names mutual exclusion, sequencing control in the presence of dependencies, and process communication as the main problems."
+    },
+    {
+      "type": "single-choice",
+      "question": "Which statement about critical sections is true according to the lesson?",
+      "options": [
+        "Multiple accesses are allowed as long as data integrity is maintained",
+        "Only processes with high priority may enter the critical section",
+        "At any point in time, at most one process is inside a critical section",
+        "Every process must leave the critical section with a barrier"
+      ],
+      "correct": 2,
+      "explanation": "To maintain data integrity and avoid inconsistencies, it must be ensured that at any point in time at most one process is inside a critical section."
+    }
+  ]
+}

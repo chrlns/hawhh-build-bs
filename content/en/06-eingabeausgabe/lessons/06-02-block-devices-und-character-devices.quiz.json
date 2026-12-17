@@ -1,0 +1,42 @@
+{
+  "lesson": "06-02-block-devices-und-character-devices",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "In what sizes do Block Devices typically transfer data block by block?",
+      "options": [
+        "From 64 to 512 bytes",
+        "From 512 to 32768 bytes",
+        "From 4 KB to 1 MB",
+        "From 1 MB to 16 MB"
+      ],
+      "correct": 1,
+      "explanation": "The lesson states that Block Devices always transfer data block by block, typically in sizes of 512 to 32768 bytes."
+    },
+    {
+      "type": "single-choice",
+      "question": "Which of the following devices is named in the lesson as a typical representative of the Character Devices?",
+      "options": [
+        "Hard disks",
+        "Solid-state drives",
+        "Network devices",
+        "DVD drives"
+      ],
+      "correct": 2,
+      "explanation": "As typical representatives of the Character Devices, the lesson names mice, keyboards, and network devices. Hard disks and SSDs are classic examples of Block Devices."
+    },
+    {
+      "type": "single-choice",
+      "question": "Where can controllers be implemented according to the lesson?",
+      "options": [
+        "Only integrated on the motherboard",
+        "Only as a separate expansion card",
+        "Only directly in the device itself",
+        "Integrated on the motherboard, as a separate expansion card, or directly in the device itself"
+      ],
+      "correct": 3,
+      "explanation": "The lesson names all three possibilities: controllers can be integrated on the motherboard, implemented as a separate expansion card, or built directly into the device itself."
+    }
+  ]
+}

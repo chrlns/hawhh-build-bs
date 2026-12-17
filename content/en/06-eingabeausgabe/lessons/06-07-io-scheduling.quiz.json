@@ -1,0 +1,42 @@
+{
+  "lesson": "06-07-io-scheduling",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Which I/O scheduling algorithm selects the request with the shortest seek time and thereby carries the risk of starvation of requests for distant sectors?",
+      "options": [
+        "First-Come, First-Served (FCFS)",
+        "Shortest Seek Time First (SSTF)",
+        "SCAN (Elevator Algorithm)",
+        "C-SCAN (Circular SCAN)"
+      ],
+      "correct": 1,
+      "explanation": "The lesson describes that SSTF selects the request with the shortest seek time from the current position of the read head, but that this carries the risk of starvation of requests for distant sectors."
+    },
+    {
+      "type": "single-choice",
+      "question": "Which of the mentioned Linux I/O schedulers is mainly used for solid-state drives according to the lesson?",
+      "options": [
+        "CFQ (Completely Fair Queuing)",
+        "Deadline",
+        "NOOP",
+        "SSTF"
+      ],
+      "correct": 2,
+      "explanation": "The lesson presents NOOP as a simple FIFO scheduler that is mainly used for solid-state drives (SSDs)."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which statements about the optimization techniques of the lesson are correct?",
+      "options": [
+        "Read-ahead techniques anticipate future read accesses and load data into the cache proactively",
+        "Write-back delays writing to the hard disk in order to bundle multiple write operations",
+        "I/O merging separates adjacent I/O requests in order to increase the number of physical accesses",
+        "Sorting arranges the requests according to their physical position on the storage medium"
+      ],
+      "correct": [0, 1, 3],
+      "explanation": "Read-ahead loads data into the cache proactively, write-back bundles multiple write operations, and sorting arranges requests according to their physical position. I/O merging combines adjacent or overlapping requests in order to reduce the number of physical accesses, not to increase it."
+    }
+  ]
+}

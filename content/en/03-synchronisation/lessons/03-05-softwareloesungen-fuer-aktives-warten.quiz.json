@@ -1,0 +1,36 @@
+{
+  "lesson": "03-05-softwareloesungen-fuer-aktives-warten",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "By whom and in which year was Peterson's algorithm presented?",
+      "options": [
+        "1965 by Edsger W. Dijkstra",
+        "1974 by C.A.R. Hoare and Per Brinch Hansen",
+        "1981 by Gary L. Peterson",
+        "1971 by Coffman, Elphick, and Shoshani"
+      ],
+      "correct": 2,
+      "explanation": "Peterson's algorithm was presented by Gary L. Peterson in 1981; it guarantees mutual exclusion for two processes without hardware support."
+    },
+    {
+      "type": "single-choice",
+      "question": "What does the variable \"turn\" in Peterson's algorithm indicate?",
+      "options": [
+        "How many processors are available for the critical section",
+        "How long a process stays in the critical section at most",
+        "Whether a process is interested in entering the critical section",
+        "Which process may enter the critical section next"
+      ],
+      "correct": 3,
+      "explanation": "The variable \"turn\" indicates which process may enter the critical section next."
+    },
+    {
+      "type": "text-input",
+      "question": "According to the lesson, what is the variable \"interested\" in Peterson's algorithm sometimes additionally called?",
+      "answer": "flag",
+      "explanation": "The variable \"interested\", an array of booleans that indicates whether a process is interested in entering the critical section, is sometimes also referred to as \"flag\"."
+    }
+  ]
+}

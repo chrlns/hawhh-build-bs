@@ -1,0 +1,42 @@
+{
+  "lesson": "05-06-geteilte-dateien",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Which statement about hard links is correct according to the lesson?",
+      "options": [
+        "They can also refer to directories",
+        "They can be created across file system boundaries",
+        "They are standalone files that only contain the path to the target file",
+        "The original file remains in existence as long as at least one hard link refers to it"
+      ],
+      "correct": 3,
+      "explanation": "Among the properties of hard links is that the original file remains in existence as long as at least one hard link refers to it."
+    },
+    {
+      "type": "single-choice",
+      "question": "What happens when the target file of a soft link is deleted?",
+      "options": [
+        "The soft link becomes a hard link",
+        "The soft link becomes invalid (dangling link)",
+        "The target file is automatically restored",
+        "The soft link refers to the root directory"
+      ],
+      "correct": 1,
+      "explanation": "If the target file is deleted, the soft link becomes invalid (so-called dangling link)."
+    },
+    {
+      "type": "single-choice",
+      "question": "How is a soft link created in Unix systems?",
+      "options": [
+        "link datei1 linkdateiname1",
+        "ln datei1 linkdateiname1",
+        "ln -s datei1 linkdateiname1",
+        "mksoft datei1 linkdateiname1"
+      ],
+      "correct": 2,
+      "explanation": "A soft link is created with `ln -s datei1 linkdateiname1`, a hard link with `ln datei1 linkdateiname1`."
+    }
+  ]
+}

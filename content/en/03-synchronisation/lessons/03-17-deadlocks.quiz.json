@@ -1,0 +1,42 @@
+{
+  "lesson": "03-17-deadlocks",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "What is a deadlock according to the lesson?",
+      "options": [
+        "A state in which all processes run faster than the scheduler can manage them",
+        "A state in which a set of processes (at least two) is blocked and each one is waiting for an event that can only be triggered by another process from this set",
+        "A state in which a process requests an endless number of resources",
+        "A state in which a process waits for the end of all child processes"
+      ],
+      "correct": 1,
+      "explanation": "A deadlock is a state in which a set of processes (at least two) is blocked and each process is waiting for an event that can only be triggered by another process from this set."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which of the following belong to the four necessary conditions (Coffman conditions) for deadlocks?",
+      "options": [
+        "Hold and Wait",
+        "Advance knowledge of the maximum resource requests",
+        "No Preemption",
+        "Circular Wait"
+      ],
+      "correct": [0, 2, 3],
+      "explanation": "The four Coffman conditions are mutual exclusion, hold and wait, no preemption, and circular wait; advance knowledge of requests belongs to the banker's algorithm."
+    },
+    {
+      "type": "single-choice",
+      "question": "According to the lesson, what does it mean that the Coffman conditions are necessary but not sufficient?",
+      "options": [
+        "A deadlock occurs as soon as only one of the conditions is fulfilled",
+        "A deadlock can only occur if all four conditions are fulfilled, but it does not necessarily have to occur even then",
+        "The conditions only apply to Unix systems",
+        "The conditions can be abolished by the programmer at any time"
+      ],
+      "correct": 1,
+      "explanation": "A deadlock can only occur if all four conditions are fulfilled, but it does not necessarily have to occur even if all conditions are fulfilled."
+    }
+  ]
+}

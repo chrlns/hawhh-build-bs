@@ -1,0 +1,42 @@
+{
+  "lesson": "07-01-bedrohungen-grundlagen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "According to the lesson, with which three protection goals of IT security do the three main categories of threats correspond?",
+      "options": [
+        "Confidentiality, authenticity, and non-repudiation",
+        "Integrity, availability, and encryption",
+        "Confidentiality, integrity, and availability",
+        "Availability, anonymity, and integrity"
+      ],
+      "correct": 2,
+      "explanation": "The lesson names the fundamental protection goals of IT security: confidentiality, integrity, and availability."
+    },
+    {
+      "type": "single-choice",
+      "question": "According to the lesson, what threatens the availability of systems and services?",
+      "options": [
+        "The danger of the disclosure of confidential data",
+        "The possibility of data manipulation",
+        "The reuse of passwords across multiple systems",
+        "Attacks that aim at denial of service"
+      ],
+      "correct": 3,
+      "explanation": "According to the lesson, attacks that aim at denial of service threaten the availability of systems and services."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which countermeasures are mentioned in the overview as being implemented by modern operating systems to make attacks more difficult?",
+      "options": [
+        "Data execution prevention",
+        "Address Space Layout Randomization",
+        "Firewall rule sets",
+        "Password policies"
+      ],
+      "correct": [0, 1],
+      "explanation": "The overview names data execution prevention and address space layout randomization as countermeasures implemented by modern operating systems."
+    }
+  ]
+}

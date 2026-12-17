@@ -1,0 +1,8 @@
+{
+  "id": "03-synchronisation",
+  "title": "Synchronization and Deadlocks",
+  "number": 3,
+  "description": "Mutual exclusion, semaphores, monitors, message passing and deadlocks.",
+  "source": "materials/Skript/Betriebssysteme/03_synchronisation.tex",
+  "machine_translated": true
+}

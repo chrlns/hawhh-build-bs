@@ -1,0 +1,42 @@
+{
+  "lesson": "03-15-shared-memory",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Which system call creates a shared memory region or looks up an existing one?",
+      "options": [
+        "shmat",
+        "msgget",
+        "shmget",
+        "msgsnd"
+      ],
+      "correct": 2,
+      "explanation": "The first step of using shared memory is creating or looking up a shared memory region via shmget(key, size, flag)."
+    },
+    {
+      "type": "single-choice",
+      "question": "According to the lesson, who is responsible for synchronizing access to a shared memory region?",
+      "options": [
+        "The operating system kernel automatically",
+        "The operating system's scheduler",
+        "The shared memory region itself",
+        "The programmer, e.g. through semaphores or mutexes"
+      ],
+      "correct": 3,
+      "explanation": "Synchronizing access is the responsibility of the programmer; additional mechanisms such as semaphores or mutexes must be used for this purpose."
+    },
+    {
+      "type": "single-choice",
+      "question": "Which call is used to send a message to a message queue?",
+      "options": [
+        "msgrcv",
+        "msgctl",
+        "msgsnd",
+        "msgget"
+      ],
+      "correct": 2,
+      "explanation": "Sending a message in UNIX is done via msgsnd(msgqid, &msg, length, flag)."
+    }
+  ]
+}

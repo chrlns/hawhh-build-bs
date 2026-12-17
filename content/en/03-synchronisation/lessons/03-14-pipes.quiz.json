@@ -1,0 +1,42 @@
+{
+  "lesson": "03-14-pipes",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "According to the POSIX standard, how large is the capacity (internal buffer) of a pipe at least?",
+      "options": [
+        "At least 16 bytes",
+        "At least 256 bytes",
+        "At least 512 bytes",
+        "At least 4 KiB"
+      ],
+      "correct": 2,
+      "explanation": "Pipes have a fixed capacity (internal buffer), at least 512 bytes according to the POSIX standard."
+    },
+    {
+      "type": "single-choice",
+      "question": "What distinguishes named pipes (FIFOs) from unnamed pipes?",
+      "options": [
+        "Named pipes are managed exclusively by the operating system kernel",
+        "Named pipes work according to the LIFO principle",
+        "Named pipes can only be used between related processes",
+        "Named pipes allow communication between unrelated processes and are visible in the file system"
+      ],
+      "correct": 3,
+      "explanation": "Unnamed pipes can only be used between related processes; named pipes (FIFOs) allow communication between unrelated processes and are visible in the file system."
+    },
+    {
+      "type": "single-choice",
+      "question": "When is a reading process blocked according to the lesson?",
+      "options": [
+        "When the pipe is completely emptied and closed",
+        "When it wants to read more bytes than are currently available in the pipe",
+        "When a writing process has opened the pipe",
+        "When the pipe exceeds the size of 16 pages"
+      ],
+      "correct": 1,
+      "explanation": "A reading process is blocked when it wants to read more bytes than are currently available in the pipe."
+    }
+  ]
+}

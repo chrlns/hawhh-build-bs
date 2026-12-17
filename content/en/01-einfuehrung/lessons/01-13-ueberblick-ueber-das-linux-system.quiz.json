@@ -1,0 +1,42 @@
+{
+  "lesson": "01-13-ueberblick-ueber-das-linux-system",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "What does a complete Linux system (a distribution) comprise, according to the lesson?",
+      "options": [
+        "Only the Linux kernel in source code",
+        "The Linux kernel together with a large number of applications, utility programs, and libraries",
+        "Only the applications and libraries without a kernel",
+        "The Linux kernel together with the Windows shell"
+      ],
+      "correct": 1,
+      "explanation": "A complete Linux system comprises the Linux kernel together with a large number of applications, utility programs, and libraries."
+    },
+    {
+      "type": "single-choice",
+      "question": "Which statement about Linux and Unix is correct, according to the lesson?",
+      "options": [
+        "Linux is a \"real\" Unix in the legal sense.",
+        "Linux deviates completely from Unix in functionality and behavior.",
+        "Linux is a Unix clone that imitates the functionality and the behavior of Unix.",
+        "Linux is a Unix variant developed by Prof. Tanenbaum."
+      ],
+      "correct": 2,
+      "explanation": "Linux is not a \"real\" Unix in the legal sense, but a Unix clone that imitates the functionality and the behavior of Unix."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which of the following are Linux distributions named in the lesson?",
+      "options": [
+        "Debian",
+        "Windows NT",
+        "Red Hat/Fedora",
+        "Arch"
+      ],
+      "correct": [0, 2, 3],
+      "explanation": "The best known distributions include Debian, Red Hat/Fedora, SuSE, and Arch; Windows NT is not a Linux distribution."
+    }
+  ]
+}

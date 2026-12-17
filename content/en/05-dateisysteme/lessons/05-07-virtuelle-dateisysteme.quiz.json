@@ -1,0 +1,42 @@
+{
+  "lesson": "05-07-virtuelle-dateisysteme",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "What task does a virtual file system (VFS) fulfill according to the lesson?",
+      "options": [
+        "It doubles the block size to increase performance",
+        "It provides an abstraction layer with a uniform interface for different file systems",
+        "It logs all changes before they are written to the storage device",
+        "It automatically compresses the data blocks of a file system"
+      ],
+      "correct": 1,
+      "explanation": "Virtual file systems represent an abstraction layer between the application software and the various file system implementations and provide a uniform interface for access."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which of the following operation groups are part of the data structures and functions defined by the VFS in Linux according to the lesson?",
+      "options": [
+        "Superblock operations",
+        "Dentry operations",
+        "Swap operations",
+        "Fragmentation operations"
+      ],
+      "correct": [0, 1],
+      "explanation": "The VFS in Linux defines, among others, superblock operations, I-node operations, file operations, and dentry operations."
+    },
+    {
+      "type": "single-choice",
+      "question": "For which purpose does the file system procfs mentioned in the lesson serve?",
+      "options": [
+        "For the management of partition tables",
+        "For the journaling of changes",
+        "For process information",
+        "For the checksum verification of data blocks"
+      ],
+      "correct": 2,
+      "explanation": "The VFS enables the implementation of special file systems for specific purposes, for example procfs for process information."
+    }
+  ]
+}
