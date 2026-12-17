@@ -595,7 +595,10 @@ def resolve_media(src, ctx):
         origin = "generiert: " + os.path.relpath(found, REPO)
     ctx["media_map"][os.path.basename(found)] = origin
     MEDIA_MAP[os.path.basename(found)] = origin
-    return f"assets/media/{os.path.basename(found)}"
+    # ctx["media_prefix"] ist der relative Weg von der aktuellen Seite zur
+    # Sprach-Wurzel ("../../" auf Lektionsseiten, "" auf Sprach-Übersichten).
+    return (ctx.get("media_prefix", "")
+            + f"assets/media/{os.path.basename(found)}")
 
 
 def render_image(attrs, ctx):
@@ -988,7 +991,8 @@ def render_page(cfg, lang, built_langs, lessons_by_lang,
     media_dir = os.path.join(SITE, lang, "assets", "media")
     ctx = {"footnotes": {}, "footnote_defs": {}, "media_map": {},
            "quiz_refs": [], "lesson_dir": les["dir"], "lang": lang,
-           "default_lang": cfg["default_language"], "media_dir": media_dir}
+           "default_lang": cfg["default_language"], "media_dir": media_dir,
+           "media_prefix": "../../"}
     body = render_blocks(les["body_md"].splitlines(), ctx)
 
     for src in ctx["quiz_refs"]:
@@ -1069,7 +1073,7 @@ def render_index(cfg, lang, built_langs, chapters):
         ctx = {"footnotes": {}, "footnote_defs": {}, "media_map": {},
                "quiz_refs": [], "lesson_dir": os.path.dirname(vorwort_path),
                "lang": lang, "default_lang": cfg["default_language"],
-               "media_dir": media_dir}
+               "media_dir": media_dir, "media_prefix": ""}
         intro = render_blocks(vorwort_md.splitlines(), ctx)
         if ctx["footnote_defs"]:
             items = []
@@ -1122,9 +1126,10 @@ def render_index(cfg, lang, built_langs, chapters):
 
 
 def render_landing(cfg, built_langs):
-    """Sprachauswahl unter site/index.html."""
-    m_title = module_title(cfg, cfg["default_language"])
+    """Sprachauswahl unter site/index.html (Neutralfassung in Defaultsprache)."""
     default_lang = cfg["default_language"]
+    set_strings(default_lang, default_lang)
+    m_title = module_title(cfg, default_lang)
     cards = []
     for lang in built_langs:
         name = html.escape(LANG_NAMES.get(lang, lang.upper()), quote=False)
@@ -1147,6 +1152,7 @@ def render_landing(cfg, built_langs):
             .replace("@@LANG_LABEL@@", esc(t("lang_label")))
             .replace("@@NOTICE_TITLE@@", esc(t("creation_notice_title")))
             .replace("@@NOTICE_BODY@@", esc(t("creation_notice_body")))
+            .replace("@@LANG@@", default_lang)
             .replace("@@THEME_SNIPPET@@", THEME_SNIPPET)
             .replace("@@THEME_SWITCH@@", theme_switch_html())
             .replace("@@MODULE_ID@@", esc(cfg["module"]["id"])))
@@ -1380,8 +1386,12 @@ def main():
             write(os.path.join(SITE, lang, "assets", sub, sname),
                   read(os.path.join(HANDWRITTEN, sname)))
 
-    # Sprach-Landing-Seite unter site/index.html
+    # Sprach-Landing-Seite unter site/index.html; sie liegt in der site-Wurzel
+    # und braucht daher eigene (sprachneutrale) Assets-Kopien.
     write(os.path.join(SITE, "index.html"), render_landing(cfg, built_langs))
+    for sname, sub in (("site.css", "css"), ("app.js", "js")):
+        write(os.path.join(SITE, "assets", sub, sname),
+              read(os.path.join(HANDWRITTEN, sname)))
 
     # Media-Zuordnungen aus diesem Build-Lauf mergen (resolve_media hat sie in
     # MEDIA_MAP gesammelt) und dauerhaft unter site/data/media-map.json fuehren.

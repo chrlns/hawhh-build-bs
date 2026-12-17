@@ -4,6 +4,29 @@ Agent-geführtes Änderungsprotokoll (AGENTS.md §10). Neuste Einträge oben.
 Alle Einträge sind getaggt mit `added`, `generated`, `changed`, `translated`,
 `fixed` oder `orphaned-source`.
 
+## 2026-12-17 — Mehrsprachige Struktur: Sprach-Landing, englische Übersetzung, i18n-Build
+
+Umsetzung des Dozenten-Auftrags vom 2026-12-17 (Sprachauswahl wie im Nachbarrepo
+`hawhh-build-evoalg`, Englisch als erste Übersetzung, jederzeit wechselbar).
+
+- **added**: **Sprach-Landing `site/index.html`** (neu): Kachel-Raster aller verfügbaren Sprachen mit Flaggen-Badge, Modulbeschreibung, Theme-Switch oben rechts; Deutsch als Originalfassung markiert, Englisch als „maschinell übersetzt“ ausgewiesen. Verlinkt aus allen Sprachversionen über den Sprach-Umschalter („Alle Sprachen“).
+- **added**: **Sprach-Umschalter** in Kopfzeile aller Seiten (DE/EN + „Alle Sprachen“); wechselt jederzeit zur jeweils gleichen Seite/Lektion in der anderen Sprache. CSS-Komponenten `.lang-switch`, `.landing*` in `site.css` (inkl. RTL-Grundlagen).
+- **added**: **Pro Sprachversion vollständiger Site-Output** unter `site/<lang>/` (pages, index, data/manifest.json, assets/css, assets/js, assets/media). `site/data/manifest.json` enthält jetzt zusätzlich den Schlüssel `language`.
+- **added**: **UI-Strings lokalisiert** (`tools/site/app.js`): Fortschrittsanzeige, Abhake-Button und alle Quiz-Feedback-Texte werden pro Sprache aus einem `<script id="ui-strings">`-JSON im jeweiligen HTML ausgeliefert (deutsche Fallbacks im JS). Fortschritts-Keys bleiben sprachneutral (`betriebssysteme.*`), geteilte localStorage-Keys.
+- **added**: **Build-Support für Mehrsprachigkeit** (`tools/build.py`): `load_lang`, `set_strings`/`t()`-Übersetzungsschicht, Per-Sprache-Loop (Index, Seiten, Manifest, Assets), Stale-Cleanup pro Sprachversion, automatisch erkannte Sprachen = `site-config.json` ∩ vorhandene `content/<lang>/`-Ordner. Neue Sprachen werden ohne Code-Änderung übernommen, sobald `content/<lang>/` existiert.
+- **translated**: **Gesamtes Modul → Englisch (10 Kapitel, 102 Lektionsseiten, 89 Quiz-Dateien mit 308 Elementen, 10 `chapter.json`)** — **alles als `machine_translated: true` markiert, Review dringend empfohlen.** Übersetzung parallel durch Agenten mit gegenseitiger Qualitätsprüfung; Terminologie konsistent (z. B. „page fault“, „semaphore“, „thrashing“).
+- **translated**: Vorwort (`content/en/vorwort.md`) und alle englischen `chapter.json`-Metadaten (Titel, Beschreibungen, Lektions-Titel).
+- **changed**: **Strukturänderung im Output**: `site/pages/`, `site/data/manifest.json` und `site/assets/` (altes Layout) entfernt; Inhalte liegen jetzt unter `site/<lang>/`. `site/assets/css|js/` existiert nur noch neutral (Theme-Grundgerüst für die Landing); die Sprachseiten nutzen `site/<lang>/assets/`. **Hinweis für den Dozenten:** Da GitHub Pages `publish_dir` als Wurzel ausrollt, muss `site-config.json` ggf. auf ein pro Sprachversion statisches Setup umgestellt werden, wenn nur eine Sprache veröffentlicht werden soll — aktuell werden beide Sprachen unter einem Domain-Pfad ausgeliefert, was so gewünscht ist.
+- **fixed**: **Media-URLs korrigiert** (vorbestehender Bug): `<img>`-Pfade waren absolut von der Site-Wurzel, die Lektionsseiten liegen aber zwei Ebenen tiefer (`site/<lang>/pages/…`) — Bilder wären im Live-Betrieb durchgewiesen. Jetzt relativer Präfix pro Seitentyp; Build verifiziert mit 23 298 geprüften relativen Links, 0 defekte.
+- **fixed**: Landing `site/index.html` wurde mit unbearbeitetem `@@LANG@@`-Platzhalter und deutschen Strings der falschen Zielsprache gerendert — jetzt korrekte Default-Sprache.
+- **fixed**: `build.py`-Fehler: ungültiger `esc(…, quote=False)`-Aufruf (Parameter existiert nicht), fehlender `media_prefix` im Seiten-Kontext.
+- **orphaned-source**: keine
+- **open questions / Unsicherheiten der Übersetzung:**
+  - **Nicht übersetzt (bewusst belassen):** deutschsprachiger Text innerhalb von Formeln (`\text{…}` in 02-13), deutschsprachige Inline-Code-Beispiele in 01-01, Kommentare in Code-Blöcken (Java in 03-14, Pseudocode in 03-17) — Regel: Code bleibt unangetastet. Bei Bedarf nachübersetzbar.
+  - **`*[in Arbeit]*`-Platzhalter** (10 Lektionen, siehe früherer Eintrag) wurden als Fließtext übersetzt („*[in progress]*“), enthalten aber weiterhin keinen Inhalt.
+  - **Abbildungen sind sprachneutral** (SVGs ohne Text bzw. mit generischen Labels); die englische Version nutzt die deutschen Media-Dateien (nach `site/en/assets/media/` kopiert, identischer Hash).
+  - Übersetzungen wurden von Übersetzungs-Agenten gegengeprüft, aber **nicht** von einem Muttersprachler validiert — Review durch den Dozenten ausstehend.
+
 ## 2026-12-17 — Korrekturlauf: Tippfehler (Paket A), sachliche Korrekturen (Paket B), Stale-Cleanup im Build (Paket D)
 
 Auf Grundlage der Freigabe des Dozenten vom 2026-12-17 („A + B + D") nach PR #3;

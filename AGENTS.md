@@ -170,6 +170,14 @@ Every item must be tagged `added`, `generated`, `changed`, `translated`, `fixed`
 
 Feedback der Dozentin/des Dozenten aus Review-Runden. Diese Punkte sind verbindlich für alle weiteren Läufe und haben Vorrang vor übersehbaren Default-Interpretationen. Neuste Einträge oben.
 
+### 2026-12-17 (Review-Runde 3, nach Merge von PR #4)
+
+- **PR #4 gemergt** auf Anweisung des Dozenten („Bitte merge den PR, sieht erstmal gut aus“).
+- **Sprach-Landing + Sprachauswahl**: Startseite nach Muster `~/repos/hawhh-build-evoalg` mit Sprachauswahl; jederzeitiger Wechsel zwischen Sprachversionen (gleiche Seite in anderer Sprache) ist Pflicht.
+- **Erste Übersetzung: Englisch** (vollständig, als `machine_translated: true` markiert — Review durch Dozenten ausstehend).
+- **Struktur**: Output liegt jetzt pro Sprachversion unter `site/<lang>/`; neue Sprachen werden automatisch übernommen, sobald `content/<lang>/` existiert.
+- Merge-Regel bleibt: Merge nur auf explizite Anweisung.
+
 ### 2026-12-17 (Review-Runde 2, nach Merge von PR #3)
 
 - **PR #3 gemergt** auf Anweisung des Dozenten („Sieht gut aus, bitte merge den PR zu main").
