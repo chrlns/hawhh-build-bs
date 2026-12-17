@@ -1,0 +1,36 @@
+{
+  "lesson": "07-05-authentifizierung",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Auf welcher Grundlage basiert die Lamport-Methode zur Generierung von Einmalpasswörtern?",
+      "options": [
+        "Auf einer Einweg-Hashkette",
+        "Auf einer symmetrischen Verschlüsselung mit shared secret",
+        "Auf der Kombination aus Benutzername und Zeitstempel",
+        "Auf einer zweispaltigen Zugriffstabelle im Kernel"
+      ],
+      "correct": 0,
+      "explanation": "Die Lamport-Methode basiert auf einer Einweg-Hashkette; die Einmalpasswörter werden durch wiederholtes Anwenden einer kryptografischen Hashfunktion generiert."
+    },
+    {
+      "type": "text-input",
+      "question": "Im Beispiel der Lektion wird die Funktion f(x) = (3x² + 5) mod 11 mit dem Ausgangspasswort 13 verwendet. Welchen Wert ergibt das erste Einmalpasswort P1 = f(13)?",
+      "answer": "6",
+      "explanation": "Im Beispiel der Lektion gilt: P1 = f(13) = (3·13² + 5) mod 11 = 6."
+    },
+    {
+      "type": "single-choice",
+      "question": "Warum bietet die Lamport-Methode eine höhere Sicherheit als statische Passwörter?",
+      "options": [
+        "Weil die Passwörter länger als klassische Passwörter sind",
+        "Weil das geheime Passwort nie über das Netzwerk übertragen wird",
+        "Weil selbst bei Abfangen eines Passworts keine Rückschlüsse auf zukünftige Passwörter möglich sind",
+        "Weil für jede Authentifizierung eine neue Hardware erforderlich ist"
+      ],
+      "correct": 2,
+      "explanation": "Dieses Verfahren bietet eine höhere Sicherheit, da selbst bei Abfangen eines Passworts keine Rückschlüsse auf zukünftige Passwörter möglich sind."
+    }
+  ]
+}

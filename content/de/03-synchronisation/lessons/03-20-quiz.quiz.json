@@ -1,0 +1,84 @@
+{
+  "lesson": "03-20-quiz",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Von wem wurde das Philosophenproblem erstmals formuliert?",
+      "options": [
+        "Gary L. Peterson",
+        "Edsger Dijkstra",
+        "C.A.R. Hoare",
+        "Per Brinch Hansen"
+      ],
+      "correct": 1,
+      "explanation": "Das Philosophenproblem wurde erstmals von Edsger Dijkstra formuliert; es veranschaulicht die Herausforderungen bei der Ressourcenzuweisung und dem Vermeiden von Deadlocks."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welche der folgenden gehören zu den Anforderungen an Lösungen für wechselseitigen Ausschluss?",
+      "options": [
+        "Verdrängung von Ressourcen (Preemption)",
+        "Fortschritt",
+        "Fairness",
+        "Beschränkte Wartezeit"
+      ],
+      "correct": [1, 2, 3],
+      "explanation": "Die Lektion nennt u.a. wechselseitigen Ausschluss, Fortschritt, beschränkte Wartezeit, Leistung, Fairness und Skalierbarkeit als Anforderungen; die Verdrängung von Ressourcen ist dagegen eine Deadlock-Strategie."
+    },
+    {
+      "type": "single-choice",
+      "question": "Was erwirbt ein Thread laut der Lektion, wenn er eine synchronisierte Methode oder einen synchronisierten Block betritt?",
+      "options": [
+        "Eine neue Thread-Warteschlange",
+        "Einen zusätzlichen Semaphor-Zähler",
+        "Den Monitor-Lock des entsprechenden Objekts",
+        "Exklusiven Zugriff auf den gesamten Adressraum"
+      ],
+      "correct": 2,
+      "explanation": "Wenn ein Thread eine synchronisierte Methode oder einen synchronisierten Block betritt, erwirbt er den Monitor-Lock des entsprechenden Objekts; andere Threads werden blockiert, bis er den Monitor verlässt."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wie viele Pages verwendet Linux laut der Lektion standardmäßig als Puffer für Pipes?",
+      "options": [
+        "4 Pages",
+        "16 Pages",
+        "32 Pages",
+        "64 Pages"
+      ],
+      "correct": 1,
+      "explanation": "Linux verwendet standardmäßig 16 Pages als Puffer für Pipes (siehe PIPE_DEF_BUFFERS in include/linux/pipe_fs_i.h)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welche Funktion gibt in Windows einen Mutex frei?",
+      "options": [
+        "SetEvent",
+        "ReleaseSemaphore",
+        "WaitForSingleObject",
+        "ReleaseMutex"
+      ],
+      "correct": 3,
+      "explanation": "Die Freigabe des Mutex erfolgt in Windows durch die ReleaseMutex-Funktion."
+    },
+    {
+      "type": "text-input",
+      "question": "Wie nennt man im Message Passing die 1:1-Beziehung, bei der die Nachricht als Bytestrom übertragen wird?",
+      "answer": "Pipe",
+      "explanation": "Unter den Formen der indirekten Adressierung nennt die Lektion die 1:1-Beziehung als Pipe (Nachricht als Bytestrom)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welche Werte kann S bei einem binären Semaphor (Mutex) annehmen?",
+      "options": [
+        "Jede negative Ganzzahl",
+        "Nur die Werte 0 und 1",
+        "Jede positive Ganzzahl",
+        "Die Werte -1, 0 und 1"
+      ],
+      "correct": 1,
+      "explanation": "Ein binäres Semaphor ist ein Spezialfall des allgemeinen Semaphors, bei dem S nur die Werte 0 und 1 annehmen kann."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "lesson": "05-01-grundlagen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welche Aufgabe erfüllt ein Verzeichnis laut der Lektion?",
+      "options": [
+        "Es speichert die Dateiinhalte in aufeinanderfolgenden Datenblöcken",
+        "Es enthält den Bootloader-Code zum Starten des Systems",
+        "Es stellt eine Abbildung zwischen Dateinamen und den entsprechenden Dateien her",
+        "Es verwaltet die Checksummen aller auf dem Datenträger gespeicherten Blöcke"
+      ],
+      "correct": 2,
+      "explanation": "Ein Verzeichnis stellt eine Abbildung zwischen Dateinamen und den entsprechenden Dateien her und enthält eine Liste aller Dateinamen sowie zugehörige Verwaltungsinformationen."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wie wird die grundlegendste Form einer Datei laut der Lektion beschrieben?",
+      "options": [
+        "Eine Tabelle von Blocknummern",
+        "Ein Zeiger auf eine Partitionstabelle",
+        "Eine Liste aller Verzeichniseinträge",
+        "Ein Strom von Bytes"
+      ],
+      "correct": 3,
+      "explanation": "Dateien können verschiedene Typen aufweisen, wobei die grundlegendste Form ein Strom von Bytes ist."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welche der folgenden Angaben gehören zu den typischen Verwaltungsinformationen, die ein Verzeichnis für Dateien enthält?",
+      "options": [
+        "Größe",
+        "Verschlüsselungsschlüssel",
+        "Besitz- und Zugriffsrechte",
+        "Bootloader-Code"
+      ],
+      "correct": [0, 2],
+      "explanation": "Zu den Verwaltungsinformationen gehören typischerweise Attribute Größe, Speicherdatum, Status, eventuell Dateityp sowie Besitz- und Zugriffsrechte."
+    }
+  ]
+}

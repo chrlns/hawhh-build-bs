@@ -1,0 +1,42 @@
+{
+  "lesson": "07-08-sicherheitsluecken",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welches Merkmal moderner CPUs verhindert, dass Daten in Nicht-Code-Segmenten ausgeführt werden können?",
+      "options": [
+        "Der Protected Mode",
+        "Das NX-Bit (No-eXecute)",
+        "Der Stack-Protector",
+        "Die Speicherschutzumschaltung (Paging)"
+      ],
+      "correct": 1,
+      "explanation": "Moderne CPUs unterstützen den Datenausführungsschutz durch das NX-Bit (No-eXecute), welches verhindert, dass Daten in Nicht-Code-Segmenten ausgeführt werden können."
+    },
+    {
+      "type": "single-choice",
+      "question": "Was ist das Ziel der Return-to-libc-Technik?",
+      "options": [
+        "Es wird eigener Schadcode direkt in den Datenbereich eingeschleust",
+        "Es werden alle Bibliotheken des Betriebssystems gelöscht",
+        "Der Rücksprung wird so manipuliert, dass er auf eine bereits im Speicher vorhandene Bibliotheksfunktion zeigt",
+        "Die Speicheradressen aller Programme werden randomisiert"
+      ],
+      "correct": 2,
+      "explanation": "Anstatt eigenen Code einzuschleusen, wird der Rücksprung so manipuliert, dass er auf eine bereits im Speicher vorhandene Bibliotheksfunktion zeigt, häufig die system()-Funktion."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wie funktioniert die Address Space Layout Randomization (ASLR)?",
+      "options": [
+        "Sie verschlüsselt den Programmcode bei jedem Kompilieren",
+        "Sie löscht nach jedem Programmstart alle Datensegmente",
+        "Sie prüft jede Speicherschreiboperation auf Überschreitungen",
+        "Sie randomisiert die Speicheradressen von Programmsegmenten und Bibliotheken bei jedem Programmstart"
+      ],
+      "correct": 3,
+      "explanation": "ASLR randomisiert die Speicheradressen von Programmsegmenten und Bibliotheken bei jedem Programmstart, was die Vorhersage genauer Adressen für Angreifer erschwert."
+    }
+  ]
+}

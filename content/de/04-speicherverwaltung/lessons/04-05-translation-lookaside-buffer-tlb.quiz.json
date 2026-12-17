@@ -1,0 +1,42 @@
+{
+  "lesson": "04-05-translation-lookaside-buffer-tlb",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Was passiert bei einem TLB-Fehlschlag (miss)?",
+      "options": [
+        "Die physische Adresse wird direkt zurückgegeben",
+        "Eine neue Seite wird von der Festplatte in den Hauptspeicher geladen",
+        "Die Seitentabelle wird konsultiert und der TLB aktualisiert",
+        "Der Clock-Algorithmus ersetzt eine Seite im Hauptspeicher"
+      ],
+      "correct": 2,
+      "explanation": "Laut Lektion wird bei einem TLB-Fehlschlag (miss) die Seitentabelle konsultiert und der TLB aktualisiert. Nur bei einem Treffer (hit) wird die physische Adresse direkt zurückgegeben."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welche Ersetzungsstrategie verwendet ein „Referenzbit“ für jede Seite und simuliert einen Uhrzeiger, der über die Seiten läuft?",
+      "options": [
+        "LRU (Least Recently Used)",
+        "Random",
+        "FIFO (First-In-First-Out)",
+        "Clock-Algorithmus"
+      ],
+      "correct": 3,
+      "explanation": "Der Clock-Algorithmus ist eine Approximation von LRU, verwendet ein „Referenzbit“ für jede Seite und simuliert einen Uhrzeiger, der über die Seiten läuft."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welche Aussagen zu Speicherzuteilungsstrategien sind korrekt?",
+      "options": [
+        "Bei der proportionalen Zuteilung basiert die Zuteilung auf der Größe des Prozesses",
+        "Die feste Zuteilung passt sich dynamisch an den Bedarf des Prozesses an",
+        "Page Fault Frequency (PFF) weist mehr Seitenrahmen zu, wenn die Seitenfehlerrate zu hoch ist",
+        "Das Working Set Modell entzieht dem Prozess alle Seiten bis auf die größte Seite"
+      ],
+      "correct": [0, 2],
+      "explanation": "Die proportionale Zuteilung basiert auf der Größe des Prozesses, und PFF passt die Zuteilung basierend auf der Seitenfehlerrate an: Bei zu hoher Rate werden mehr Seitenrahmen zugewiesen. Die feste Zuteilung ist dagegen einfach, aber unflexibel."
+    }
+  ]
+}

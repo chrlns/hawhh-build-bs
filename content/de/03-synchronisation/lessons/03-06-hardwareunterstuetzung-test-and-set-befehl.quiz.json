@@ -1,0 +1,30 @@
+{
+  "lesson": "03-06-hardwareunterstuetzung-test-and-set-befehl",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Was ermöglicht der Test-and-Set-Befehl laut der Lektion?",
+      "options": [
+        "Mehrere Variablen atomar auszulesen",
+        "Eine Variable in einem einzigen, nicht unterbrechbaren Schritt zu überprüfen und zu setzen",
+        "Eine Variable durch Hardware-Interrupts zu schützen",
+        "Eine Variable über alle Prozessorkerne hinweg zu teilen"
+      ],
+      "correct": 1,
+      "explanation": "Der Test-and-Set-Befehl ermöglicht es, eine Variable in einem einzigen, nicht unterbrechbaren Schritt zu überprüfen und zu setzen."
+    },
+    {
+      "type": "single-choice",
+      "question": "Was gibt der TestAndSet-Befehl gemäß Pseudocode zurück, wenn die übergebene Variable den Wert 0 hat?",
+      "options": [
+        "false, die Variable bleibt unverändert",
+        "false, die Variable wird auf 1 gesetzt",
+        "true, die Variable wird auf 1 gesetzt",
+        "true, die Variable wird bei 0 belassen"
+      ],
+      "correct": 2,
+      "explanation": "Im Pseudocode gilt: Ist *i == 0, so wird *i auf 1 gesetzt und true zurückgegeben; andernfalls wird false zurückgegeben."
+    }
+  ]
+}

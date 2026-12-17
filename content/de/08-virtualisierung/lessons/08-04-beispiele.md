@@ -43,3 +43,5 @@ Wenn wir wissen möchte, welche LXC auf dem Host verfügbar sind und welchen Sta
 FreeBSD Jails sind eine Erweiterung von chroot, einem Systemaufruf zum Ändern des Root-Verzeichnisses eines Prozesses und aller Kindprozesse. Dies ermöglicht es, einem Prozess ein eigenes System vorzugaukeln. BSD-Unixe verhindern, dass ein Prozess die chroot-Umgebung verlassen kann, was ein Gefängnis für Prozesse schafft.
 
 [^fn1]: [https://linuxcontainers.org](https://linuxcontainers.org)
+
+:::quiz{src="08-04-beispiele.quiz.json"}:::

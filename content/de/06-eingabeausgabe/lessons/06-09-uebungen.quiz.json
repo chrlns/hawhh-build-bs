@@ -1,0 +1,66 @@
+{
+  "lesson": "06-09-uebungen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Was ist ein wesentliches Merkmal von Block Devices?",
+      "options": [
+        "Wahlfreier Zugriff, da jeder Block direkt adressierbar ist",
+        "Zeichenweiser Zugriff ohne Adressierbarkeit der Daten",
+        "Kontinuierlicher Strom von Zeichen ohne Pufferung",
+        "Zugriff ausschließlich über den port-basierten Adressraum"
+      ],
+      "correct": 0,
+      "explanation": "Zur Übung 2 (Unterschied blockorientierte/zeichenorientierte Geräte): Die Lektion nennt als wesentliches Merkmal der Block Devices den wahlfreien Zugriff, da jeder Block direkt adressierbar ist."
+    },
+    {
+      "type": "single-choice",
+      "question": "Was ist die Hauptaufgabe eines Controllers in der I/O-Architektur?",
+      "options": [
+        "Er ersetzt den Gerätetreiber im Betriebssystem",
+        "Er verwaltet die Partitionseinteilung der Festplatten",
+        "Er fungiert als Vermittler zwischen dem Hauptprozessor und den Ein-/Ausgabegeräten",
+        "Er übernimmt die Video-Codierung für die Grafikausgabe"
+      ],
+      "correct": 2,
+      "explanation": "Zur Übung 3 (Was ist ein Controller): Die Lektion beschreibt Controller als Vermittler zwischen dem Hauptprozessor und den Ein-/Ausgabegeräten, deren Hauptaufgaben in der Steuerung und Überwachung der angeschlossenen Geräte liegen."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welche der folgenden Geräte sind laut der Lektion klassische Beispiele für Block Devices?",
+      "options": [
+        "Festplatten",
+        "Solid-State-Drives (SSDs)",
+        "Tastaturen",
+        "Mäuse"
+      ],
+      "correct": [0, 1],
+      "explanation": "Zur Übung 4 (Beispiele für blockorientierte Geräte): Die Lektion nennt Festplatten und SSDs als klassische Beispiele für Block Devices, während Tastaturen und Mäuse zu den Character Devices zählen."
+    },
+    {
+      "type": "single-choice",
+      "question": "Was unterscheidet Memory-Mapped I/O vom port-basierten Zugriff?",
+      "options": [
+        "Beim Memory-Mapped I/O wird ein separater I/O-Adressraum verwendet",
+        "Beim Memory-Mapped I/O werden dieselben Befehle verwendet wie für normale Speicherzugriffe",
+        "Beim Memory-Mapped I/O entfällt die Notwendigkeit eines Controllers",
+        "Beim Memory-Mapped I/O werden Daten ausschließlich per DMA übertragen"
+      ],
+      "correct": 1,
+      "explanation": "Zur Übung 5 (Port-basierter Zugriff vs. Memory-Mapped I/O): Beim port-basierten Zugriff wird ein separater I/O-Adressraum genutzt, beim Memory-Mapped I/O dagegen werden die Controller-Register in den virtuellen Speicher eingeblendet und mit denselben Befehlen wie für normale Speicherzugriffe angesprochen."
+    },
+    {
+      "type": "single-choice",
+      "question": "Was ist ein Vorteil von Direct Memory Access (DMA)?",
+      "options": [
+        "Große Datenmengen können dann nur noch ohne Puffer übertragen werden",
+        "Interrupts werden bei DMA-Übertragungen nicht mehr benötigt",
+        "Die CPU wird für jeden Datentransfer nicht beansprucht",
+        "Der Gerätetreiber wird bei DMA nicht mehr benötigt"
+      ],
+      "correct": 2,
+      "explanation": "Zur Übung 6 (Was ist DMA): Die Lektion erklärt, dass DMA große Datenmengen direkt zwischen I/O-Geräten und dem Hauptspeicher überträgt, ohne die CPU für jeden Datentransfer zu beanspruchen."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "lesson": "01-09-strukturen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Wie läuft das Betriebssystem in monolithischen Systemen laut der Lektion ab?",
+      "options": [
+        "Als separate Prozesse im Benutzermodus",
+        "Als „ein Programm“ im Kernelmodus, das alle Funktionen teilen sich einen gemeinsamen Adressraum",
+        "Als Dienstesammlung, die über ein Netzwerk verteilt wird",
+        "Als virtuelle Maschine auf einem Hypervisor"
+      ],
+      "correct": 1,
+      "explanation": "In monolithischen Systemen läuft das gesamte Betriebssystem als „ein Programm“ im Kernelmodus; alle Funktionen teilen sich einen gemeinsamen Adressraum."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welche der folgenden sind laut der Lektion Beispiele für monolithische Systeme?",
+      "options": [
+        "MINIX und GNU Hurd",
+        "Windows NT und macOS (Darwin)",
+        "Frühe Versionen von Unix und der Linux-Kernel",
+        "CTSS und MULTICS"
+      ],
+      "correct": 2,
+      "explanation": "Frühe Versionen von Unix und der Linux-Kernel werden in der Lektion als Beispiele für monolithische Systeme genannt."
+    },
+    {
+      "type": "single-choice",
+      "question": "Was ist ein Nachteil monolithischer Systeme laut der Lektion?",
+      "options": [
+        "Funktionsaufrufe können nur mit großem Overhead erfolgen",
+        "Die Komponenten können keinen gemeinsamen Adressraum nutzen",
+        "Ein direkter Zugriff auf Hardwareressourcen ist nicht möglich",
+        "Ein Fehler in einem Teil des Systems kann potenziell das gesamte System zum Absturz bringen"
+      ],
+      "correct": 3,
+      "explanation": "Ein Fehler in einem Teil des Systems kann bei monolithischen Systemen potenziell das gesamte System zum Absturz bringen, was die Stabilität und Zuverlässigkeit beeinträchtigt."
+    }
+  ]
+}

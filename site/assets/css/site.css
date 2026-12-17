@@ -234,10 +234,19 @@ a.module-title:hover { text-decoration: underline; }
   font-weight: 600;
 }
 
-.nav-chapter li.visited > a:not(.current) {
+.nav-chapter li.done > a:not(.current) {
   border-left: 3px solid var(--ok);
   padding-left: calc(0.45rem - 3px);
 }
+
+.lesson-num {
+  color: var(--text-soft);
+  font-weight: 600;
+  font-size: 0.85em;
+  margin-right: 0.15rem;
+}
+
+.nav-chapter a.current .lesson-num { color: inherit; }
 
 /* Inhalt --------------------------------------------------------------- */
 
@@ -536,6 +545,51 @@ th { background: var(--haw-blue-soft); }
 
 .quiz-item.solved .quiz-option { opacity: 0.75; }
 
+/* Erledigt-Markierung pro Seite (expliziter Umschalter am Seitenende;
+   ohne JS ausgeblendet, da die Markierung sonst nicht gespeichert wuerde) */
+
+.done-box { margin: 2.25rem 0 0; text-align: end; }
+
+.done-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  background: var(--card-bg);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 0.35rem 0.9rem;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.done-toggle:hover { border-color: var(--haw-blue); }
+
+.done-check {
+  width: 1.1em;
+  height: 1.1em;
+  border: 2px solid var(--border);
+  border-radius: 4px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8em;
+  color: transparent;
+}
+
+.done-toggle[aria-pressed="true"] .done-check {
+  background: var(--ok);
+  border-color: var(--ok);
+  color: #fff;
+}
+
+/* Abgehakte Lektionen in der Kapiteluebersicht markieren */
+.chapter-overview li.done > a::before {
+  content: "✓ ";
+  color: var(--ok);
+  font-weight: 700;
+}
+
 /* Footer --------------------------------------------------------------- */
 
 .site-footer {
@@ -551,7 +605,7 @@ th { background: var(--haw-blue-soft); }
 
 @media print {
   .sidebar-nav, .prev-next, .quiz-check, .progress-label,
-  [data-theme-switch] { display: none; }
+  [data-theme-switch], .done-box { display: none; }
   .layout { grid-template-columns: 1fr; }
   body { font-size: 11pt; }
 }

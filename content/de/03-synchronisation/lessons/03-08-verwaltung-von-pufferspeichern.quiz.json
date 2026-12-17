@@ -1,0 +1,42 @@
+{
+  "lesson": "03-08-verwaltung-von-pufferspeichern",
+  "generated": true,
+  "items": [
+    {
+      "type": "multiple-choice",
+      "question": "Welche Semaphore werden beim Erzeuger-Verbraucher-Problem mit Pufferspeichern laut der Lektion typischerweise verwendet?",
+      "options": [
+        "Ein Mutex zur Synchronisation des Pufferzugriffs",
+        "Ein allgemeines Semaphor zur Zählung der belegten Pufferplätze",
+        "Ein allgemeines Semaphor zur Zählung der freien Pufferplätze",
+        "Ein binäres Semaphor zur Zählung der aktiven Erzeugerprozesse"
+      ],
+      "correct": [0, 1, 2],
+      "explanation": "Typischerweise werden drei Semaphore verwendet: ein Mutex für den Pufferzugriff, ein allgemeines Semaphor für die belegten und ein allgemeines Semaphor für die freien Pufferplätze."
+    },
+    {
+      "type": "single-choice",
+      "question": "Womit wird bei der Lösung mit Semaphoren der Zähler für freie Plätze initialisiert?",
+      "options": [
+        "Mit 0",
+        "Mit 1",
+        "Mit n, der Puffergröße",
+        "Mit der Anzahl der Erzeugerprozesse"
+      ],
+      "correct": 2,
+      "explanation": "In der Initialisierung gilt: „empty = n; // Zähler für freie Plätze, n = Puffergröße“."
+    },
+    {
+      "type": "single-choice",
+      "question": "Was soll beim Erzeuger-Verbraucher-Problem laut der Lektion vermieden werden?",
+      "options": [
+        "Sowohl Überlauf (zu viele Elemente für den Puffer) als auch Unterlauf",
+        "Eine zu hohe Priorität der Verbraucherprozesse",
+        "Das gleichzeitige Schreiben aller Erzeuger in den Puffer",
+        "Das blockierende Lesen auf einem leeren Puffer"
+      ],
+      "correct": 0,
+      "explanation": "Die Herausforderung besteht darin, den Zugriff zu synchronisieren und sicherzustellen, dass weder Überlauf noch Unterlauf auftreten."
+    }
+  ]
+}

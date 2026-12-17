@@ -1,0 +1,42 @@
+{
+  "lesson": "07-09-formatstring-angriffe",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welchen Formatspezifikator kann ein Angreifer bei einem Formatstring-Angriff verwenden, um beliebige Speicherstellen zu überschreiben?",
+      "options": [
+        "%d",
+        "%x",
+        "%n",
+        "%s"
+      ],
+      "correct": 2,
+      "explanation": "Ein Angreifer kann spezielle Formatspezifikatoren wie %n verwenden, um beliebige Speicherstellen zu überschreiben."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welche Funktion wird in der Lektion als sichere Alternative genannt, um mit Formatstrings sorgfältiger umzugehen?",
+      "options": [
+        "puts",
+        "snprintf",
+        "scanf",
+        "strcat"
+      ],
+      "correct": 1,
+      "explanation": "Ein sorgfältiger Umgang mit Formatstrings und die Verwendung von sicheren Alternativen wie snprintf sind wichtige Gegenmaßnahmen."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welche Technik hilft laut Lektion, Probleme durch hängende Zeiger (Dangling Pointers) zu vermeiden?",
+      "options": [
+        "Das Randomisieren der Speicheradressen bei jedem Programmstart",
+        "Das Verschieben aller Zeiger in den Heap-Bereich",
+        "Das „Null-Setzen\" von Zeigern nach der Freigabe",
+        "Das Überprüfen der Puffergröße vor jedem Schreiben"
+      ],
+      "correct": 2,
+      "explanation": "Sorgfältiges Speichermanagement und Techniken wie das „Null-Setzen\" von Zeigern nach der Freigabe können helfen, solche Probleme zu vermeiden."
+    }
+  ]
+}

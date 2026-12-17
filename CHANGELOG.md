@@ -4,6 +4,39 @@ Agent-geführtes Änderungsprotokoll (AGENTS.md §10). Neuste Einträge oben.
 Alle Einträge sind getaggt mit `added`, `generated`, `changed`, `translated`,
 `fixed` oder `orphaned-source`.
 
+## 2026-12-15 — Umstrukturierung: kleinere durchnummerierte Unterseiten, explizites Abhaken, Quizze, generierte Abbildungen
+
+Umsetzung der Dozenten-Aufträge aus Review-Runde 1 (siehe auch AGENTS.md §13, Eintrag 2026-12-15).
+
+- **added**: **Explizite Abhake-Checkbox** pro Seite („Als erledigt markieren“, rechtsbündig unterhalb des Inhalts; umkehrbar). Ein Seitenbesuch haakt **nichts** mehr automatisch ab — das alte `visited`-Schema (`betriebssysteme.progress.v1`) wird beim ersten Aufruf entfernt, erledigte Seiten liegen in `betriebssysteme.progress.done.v1` (Array von Slugs). Ohne JS bleibt der Button verborgen (Progressive Enhancement). Fortschrittsanzeige zählt jetzt „X von N Lektionen erledigt“, Sidebar/Übersicht markieren erledigte Lektionen.
+- **added**: **Durchnummerierung** der Unterseiten unterhalb der Kapitelebene (1.1, 1.2, …) in Sidebar, Brotkrumen und Kapitelübersicht (`build.py`: `lesson_label`, `render_nav`).
+- **changed**: **Seitenaufteilung**: Die 52 Lektionen des Erstbuilds wurden in **102 kleinere Unterseiten** geteilt (max. ~450 Wörter, Aufteilung an Abschnittsüberschriften; Fließtext wortgleich). Migrationsskript: `tools/split_lessons.py` (einmalig, Fußnoten wurden pro Teil-Seite neu verteilt). Wort-Integrität geprüft: 28 390 Wörter vor und nach der Teilung identisch. Veraltete Lektionsseiten wurden aus `site/pages/` entfernt (der Build löscht Stale-Dateien weiterhin nicht — siehe open questions).
+- **added**: **Interaktive Quizzes**: 89 `.quiz.json`-Dateien mit **308 automatisch bewertbaren Elementen** — Mini-Quizzes (2–3 Fragen) auf den Inhalts-Unterseiten, Übungsseiten erhielten 3–5 Elemente aus den automatisierbarsten Aufgaben (offene Aufgaben bleiben als Text), plus je Kapitel eine neue Abschluss-Lektion „Wissens-Quiz“ (Kapitel 1–8; Kapitel 9 Schluss und Anhang ohne Quiz). Alle Fragen mit Erklärungen, korrekte Antworten positionsmäßig variiert.
+- **added**: **12 generierte SVG-Abbildungen** (eigenhändig gezeichnet, HAW-Farben; da `<img>` keine CSS-Variablen erbt, themeschwaches helles Design): Schichtenmodell (1.2), Prozess-Zustandsdiagramm (2.3), Prozesslayout (2.2), FCFS/SJF-Gantt (2.8), kritischer Abschnitt (3.1), Coffman-Bedingungen (3.17), Paging-Adressübersetzung (4.3), TLB-Ablauf (4.5), MBR/Plattenlayout (5.5), E/A-Schichten (6.4), Authentifizierungsfaktoren (7.5), Hypervisortypen (8.2). Herkunft in `site/data/media-map.json` als „generiert: …“ dokumentiert.
+- **generated**: **308 Quiz-Elemente** (alle Dateien mit `"generated": true`) — **Review dringend empfohlen**, insbesondere die Kapitelquizze. Erzeugt aus den Lektionstexten von acht parallel arbeitenden Agenten; Schema und Antwortvariierung maschinell validiert, Stichproben inhaltlich gegengeprüft.
+- **changed**: **Text sinnerhaltend gekürzt** (Erlaubnis des Dozenten 2026-12-15): Lektion 3.5 „Softwarelösungen für aktives Warten“ — Erklär-Absatz und Beispielablauf zusammengefasst (568 → ~440 Wörter), inhaltlich deckungsgleich; dabei auch die kaputte Formulierung „durch die häufige weil aktive Prüfung“ geglättet („durch das häufige aktive Prüfen der Bedingungen“).
+- **changed**: **Abbildung ergänzt statt fehlendem Original**: 2.2 behält den Platzhalter für das fehlende externe Bild `Memory-Layout-of-C-Program.png` bei; die neue SVG ist ein ergänzendes Überblicksbild.
+- **fixed**: 1.8 „Das Arbeitsverzeichnis kann durch Systemaufrufe geändert werden **kann**“ — Dopplung bereinigt (eindeutiger Tippfehler aus dem LaTeX-Original).
+- **fixed**: Quiz-JSON 7.9: Markdown-Escape-Reste `\\%n` etc. in den Antwortoptionen auf C-korrektes `%n` normalisiert (nur generierte Inhalte; im Lektionstext unverändert, siehe open questions).
+- **orphaned-source**: keine
+- **open questions — inhaltliche Fehler im Originalmaterial (gemeldet, NICHT korrigiert):**
+  - **6.5 Hardware-Komponenten**: Tick-Rate-Aussage wirkt spiegelbildlich vertauscht („Ist die Tick-Rate niedrig, laufen die Timer mit hoher Genauigkeit, das System reagiert interaktiver…“ — üblich ist: hohe Rate → genauere/reaktiver, aber geringerer Durchsatz).
+  - **7.6 Challenge-Response**: Beispiel rechnet sich nicht auf — Server „vergleicht y₁=7 und y₂=49“; prüfen müsste er y₂ gegen sein eigenes vorbereitetes f(7)=49.
+  - **3.7 Semaphore**: „Jeder Prozess darf **P oder S** aufrufen“ — vermutlich „P oder **V**“ gemeint.
+  - **8.2 Typen**: „Sowohl das Host- als auch das Gast-Betriebssystem wissen nicht, dass Virtualisierung stattfindet“ (Typ-2) — sachlich fragwürdig.
+  - **3.19 Übung 2 vs. 3.2**: Übung fragt nach „vier Anforderungen“, die Lektion 3.2 listet sechs Kriterien.
+  - **5.5 MBR**: „Bootvorgang … beginnt mit dem UEFI (früher BIOS), das den MBR einliest“ — MBR-Boot ist Legacy-BIOS-Verfahren, UEFI bootet über GPT/EFI-Systempartition.
+  - **Kapitel 4 Speicherverwaltung**: Thrashing im Überblick (4.1) angekündigt, im Kapitel aber nirgends erklärt (Übung 14 fragt danach); 4.3 „typische Seitengrößen 4/8/16 KiB“ — 8/16 KiB unüblich; Begriffe SSD/Festplatte inkonsistent.
+  - **3.14 Pipes**: „16 Pages Puffer (`PIPE_DEF_BUFFERS`)“ entspricht älteren Kernel-Versionen.
+  - **3.10 Monitore**: Zuschreibung „1974 von C.A.R. Hoare und Per Brinch Hansen“ historisch zu prüfen.
+  - **2.8 Scheduling**: SJF „nur auf Batch-Processing-Systemen wie Großrechnern **oder Echtzeitsystemen**“ — widersprüchliche Aufzählung; **2.4**: init „PID 1 oder 0“ irreführend.
+  - **3.9/3.13**: Barriere-Text kündigt Mutex+Bedingungsvariablen an, der Code nutzt Semaphoren; „POSIX-Synchronisationsmechanismen“ (3.13) behandelt nur Signale.
+- **open questions — Unvollständiges Originalmaterial:**
+  - `*[in Arbeit]*`-Stellen (aus dem LaTeX-Skript): 2.6, 2.10, **2.14 Echtzeit-Scheduling (ganze Seite, 12 Wörter)**, 3.2, 4.2 (×2), 4.3, 5.8 (×3, ZFS-Abschnitt leer), 7.3, 8.1, 99.1 (×6). Diese Lektionen erhielten bewusst **kein** Mini-Quiz.
+  - Aus dem Erstbuild weiterhin offen: fehlende `images/`-Dateien im Submodule (5 Stück), nicht konvertierte PPTX-Folien, Platzhalter-Zitate `\\cite{?}`.
+- **open questions — Grammatik/Tippfehler im Original (gemeldet, nicht korrigiert):** u. a. 1.1 „die zentrale Aufgaben“, 1.2 „bietet das Betriebssysteme … erste Block des Dateisystem“, 1.4 „Die Leistung … sehr gering“ (Verb fehlt), 1.5 „BM System/360“ (IBM) und „BDSUnix“ (BSD), 1.10 unvollständiger Satz zu Berechtigungsstufen, 2.3 „Größer“/„Gesamteffizient“, 2.7 „mit dem Elternprozess zu **zeilen**“ (gemeint: teilen), 2.8 „Betriebssystemem“, 3.3 fehlendes Komma, 4.1 „eine wichtige Aufgaben“, 4.2 „Compilierens“, 5.5 „leistungsfähigerer“, 5.9 fehlendes Hilfsverb, 6.1 „zwischen insbesondere zwischen“, 6.2 „Block-weise“, 6.7 „von Betriebssysteme“, 7.3 „ausführen darf“, 7.5 „generien“, 7.9 „evolvierten“. **Bitte um Entscheidung**: soll ich eindeutige Fälle in einem Folge-Lauf korrigieren (dann als `fixed` protokolliert)?
+- **Hinweis Build-Hygiene**: `tools/build.py` löscht weiterhin nicht veraltete Seiten unter `site/pages/` (dieser Lauf wurde manuell bereinigt). Vorschlag: Stale-Cleanup im Folge-Lauf ergänzen.
+
 ## 2026-12-15 — Farbschema-Umschalter Hell/Dunkel/Auto (oben rechts im Kopfbereich)
 
 Umsetzung nach Vorgabe des Dozenten, Muster: Nachbarrepo `hawhh-build-evoalg`.

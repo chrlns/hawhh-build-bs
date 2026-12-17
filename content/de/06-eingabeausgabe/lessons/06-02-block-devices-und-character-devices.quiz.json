@@ -1,0 +1,42 @@
+{
+  "lesson": "06-02-block-devices-und-character-devices",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "In welchen Größen übertragen Block Devices Daten typischerweise blockweise?",
+      "options": [
+        "Von 64 bis 512 Bytes",
+        "Von 512 bis 32768 Bytes",
+        "Von 4 KB bis 1 MB",
+        "Von 1 MB bis 16 MB"
+      ],
+      "correct": 1,
+      "explanation": "Die Lektion gibt an, dass Block Devices Daten immer blockweise übertragen, typischerweise in Größen von 512 bis 32768 Bytes."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welches der folgenden Geräte wird in der Lektion als typischer Vertreter der Character Devices genannt?",
+      "options": [
+        "Festplatten",
+        "Solid-State-Drives",
+        "Netzwerkgeräte",
+        "DVD-Laufwerke"
+      ],
+      "correct": 2,
+      "explanation": "Als typische Vertreter der Character Devices werden in der Lektion Mäuse, Tastaturen und Netzwerkgeräte genannt. Festplatten und SSDs sind klassische Beispiele für Block Devices."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wo können Controller laut der Lektion implementiert sein?",
+      "options": [
+        "Nur auf dem Mainboard integriert",
+        "Nur als separate Steckkarte",
+        "Nur direkt im Gerät selbst",
+        "Auf dem Mainboard integriert, als separate Steckkarte oder direkt im Gerät selbst"
+      ],
+      "correct": 3,
+      "explanation": "Die Lektion nennt alle drei Möglichkeiten: Controller können auf dem Mainboard integriert, als separate Steckkarte oder direkt im Gerät selbst implementiert sein."
+    }
+  ]
+}

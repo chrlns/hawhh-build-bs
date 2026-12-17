@@ -1,0 +1,42 @@
+{
+  "lesson": "05-07-virtuelle-dateisysteme",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welche Aufgabe erfüllt ein virtuelles Dateisystem (VFS) laut der Lektion?",
+      "options": [
+        "Es verdoppelt die Blockgröße zur Leistungssteigerung",
+        "Es stellt eine Abstraktionsschicht mit einer einheitlichen Schnittstelle für verschiedene Dateisysteme bereit",
+        "Es protokolliert alle Änderungen, bevor sie auf den Datenträger geschrieben werden",
+        "Es komprimiert die Datenblöcke eines Dateisystems automatisch"
+      ],
+      "correct": 1,
+      "explanation": "Virtuelle Dateisysteme stellen eine Abstraktionsschicht zwischen der Anwendungssoftware und den verschiedenen Dateisystem-Implementierungen dar und bieten eine einheitliche Schnittstelle für den Zugriff."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welche der folgenden Operationengruppen sind laut der Lektion Bestandteil der vom VFS in Linux definierten Datenstrukturen und Funktionen?",
+      "options": [
+        "Superblock-Operationen",
+        "Dentry-Operationen",
+        "Swap-Operationen",
+        "Fragmentierungs-Operationen"
+      ],
+      "correct": [0, 1],
+      "explanation": "Das VFS in Linux definiert unter anderem Superblock-Operationen, I-Node-Operationen, Datei-Operationen und Dentry-Operationen."
+    },
+    {
+      "type": "single-choice",
+      "question": "Für welchen Zweck dient das in der Lektion genannte Dateisystem procfs?",
+      "options": [
+        "Für die Verwaltung von Partitionstabellen",
+        "Für die Journalisierung von Änderungen",
+        "Für Prozessinformationen",
+        "Für die Checksummenprüfung von Datenblöcken"
+      ],
+      "correct": 2,
+      "explanation": "Das VFS ermöglicht die Implementierung spezieller Dateisysteme für bestimmte Zwecke, zum Beispiel procfs für Prozessinformationen."
+    }
+  ]
+}

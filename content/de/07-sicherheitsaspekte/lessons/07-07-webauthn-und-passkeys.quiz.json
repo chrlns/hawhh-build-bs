@@ -1,0 +1,42 @@
+{
+  "lesson": "07-07-webauthn-und-passkeys",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Von wem wurde der Standard WebAuthn entwickelt?",
+      "options": [
+        "Von der ISO und der IEEE",
+        "Von Microsoft und Apple",
+        "Von der FIDO Alliance und dem World Wide Web Consortium (W3C)",
+        "Von der IETF und dem Internet Society"
+      ],
+      "correct": 2,
+      "explanation": "WebAuthn ist ein moderner Standard für die Authentifizierung im Web, der von der FIDO Alliance und dem World Wide Web Consortium (W3C) entwickelt wurde."
+    },
+    {
+      "type": "single-choice",
+      "question": "Was passiert bei der Registrierung eines Passkeys mit dem privaten Schlüssel?",
+      "options": [
+        "Er wird zusammen mit dem Benutzernamen auf dem Server gespeichert",
+        "Er wird öffentlich im Benutzerprofil veröffentlicht",
+        "Er wird nach der ersten Anmeldung automatisch gelöscht",
+        "Er bleibt sicher auf dem Gerät des Benutzers gespeichert"
+      ],
+      "correct": 3,
+      "explanation": "Bei der Registrierung bleibt der private Schlüssel sicher auf dem Gerät des Benutzers gespeichert; nur der öffentliche Schlüssel wird an den Dienst gesendet."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welche Vorteile von WebAuthn und Passkeys werden in der Lektion genannt?",
+      "options": [
+        "Schutz vor Phishing",
+        "Schutz vor Passwort-Diebstahl",
+        "Minimierung des Risikos von Datenlecks",
+        "Eliminierung aller Hardwareanforderungen"
+      ],
+      "correct": [0, 1, 2],
+      "explanation": "Genannt werden Erhöhte Sicherheit (Schutz vor Phishing, Passwort-Diebstahl und Wiederverwendung von Passwörtern), verbesserte Benutzerfreundlichkeit und Datenschutz durch Minimierung des Risikos von Datenlecks."
+    }
+  ]
+}

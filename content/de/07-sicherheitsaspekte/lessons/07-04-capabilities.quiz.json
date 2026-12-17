@@ -1,0 +1,42 @@
+{
+  "lesson": "07-04-capabilities",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Wo werden bei Capabilities die Zugriffsrechte gespeichert?",
+      "options": [
+        "Pro Objekt in einer zentralen Liste des Betriebssystems",
+        "Nicht pro Objekt, sondern pro Subjekt (Prozess oder Benutzer)",
+        "Ausschließlich in der Hardware des Prozessors",
+        "Nur einmalig beim Systemstart im Kernel-Speicher"
+      ],
+      "correct": 1,
+      "explanation": "Bei Capabilities werden die Zugriffsrechte nicht pro Objekt, sondern pro Subjekt (Prozess oder Benutzer) gespeichert."
+    },
+    {
+      "type": "single-choice",
+      "question": "Was ist ein wesentlicher Nachteil des Capability-Ansatzes?",
+      "options": [
+        "Die Notwendigkeit, für jedes Objekt eine eigene ACL zu pflegen",
+        "Performanznachteile durch das Durchsuchen langer Zugriffskontrolllisten",
+        "Der Verlust aller Zugriffsrechte bei jedem Programmstart",
+        "Die Schwierigkeit, Zugriffsrechte auf ein bestimmtes Objekt zu entziehen oder zu modifizieren"
+      ],
+      "correct": 3,
+      "explanation": "Ein wesentlicher Nachteil ist die Schwierigkeit, Zugriffsrechte auf ein bestimmtes Objekt zu entziehen oder zu modifizieren, da die Rechte dezentral bei den Prozessen gespeichert sind."
+    },
+    {
+      "type": "single-choice",
+      "question": "In welchen Systemarchitekturen bieten Capabilities laut Lektion insbesondere interessante Möglichkeiten zur Implementierung feingranularer Zugriffskontrolle?",
+      "options": [
+        "In Einzelnutzersystemen mit fester Partitionierung",
+        "In Systemen ohne Speicherverwaltung",
+        "In verteilten Systemen und Mikrokernel-Architekturen",
+        "In reinen Grafiksystemen ohne Netzwerkanbindung"
+      ],
+      "correct": 2,
+      "explanation": "Capabilities bieten insbesondere in verteilten Systemen und Mikrokernel-Architekturen interessante Möglichkeiten zur Implementierung feingranularer Zugriffskontrolle."
+    }
+  ]
+}

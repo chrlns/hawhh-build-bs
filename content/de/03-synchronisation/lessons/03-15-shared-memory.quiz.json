@@ -1,0 +1,42 @@
+{
+  "lesson": "03-15-shared-memory",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welcher Systemaufruf legt eine Shared-Memory-Region an oder sucht eine vorhandene?",
+      "options": [
+        "shmat",
+        "msgget",
+        "shmget",
+        "msgsnd"
+      ],
+      "correct": 2,
+      "explanation": "Der erste Schritt der Verwendung von Shared Memory ist das Anlegen oder Suchen einer Shared-Memory-Region via shmget(key, size, flag)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wer ist laut der Lektion verantwortlich für die Synchronisation des Zugriffs auf einen Shared-Memory-Bereich?",
+      "options": [
+        "Der Betriebssystemkern automatisch",
+        "Der Scheduler des Betriebssystems",
+        "Die Shared-Memory-Region selbst",
+        "Der Programmierer, z.B. durch Semaphore oder Mutexe"
+      ],
+      "correct": 3,
+      "explanation": "Die Synchronisation des Zugriffs liegt in der Verantwortung des Programmierers; hierfür müssen zusätzliche Mechanismen wie Semaphore oder Mutexe verwendet werden."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welcher Aufruf wird zum Senden einer Nachricht an eine Message Queue verwendet?",
+      "options": [
+        "msgrcv",
+        "msgctl",
+        "msgsnd",
+        "msgget"
+      ],
+      "correct": 2,
+      "explanation": "Das Senden einer Nachricht erfolgt in UNIX über msgsnd(msgqid, &msg, length, flag)."
+    }
+  ]
+}

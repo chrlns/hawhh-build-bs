@@ -1,0 +1,42 @@
+{
+  "lesson": "05-09-zuverlaessigkeit",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welches Werkzeug zur Konsistenzprüfung wird laut der Lektion für NTFS-Dateisysteme eingesetzt?",
+      "options": [
+        "fsck",
+        "scandisk",
+        "chkdsk",
+        "e2fsck"
+      ],
+      "correct": 2,
+      "explanation": "Die Lektion nennt `scandisk` für FAT-Dateisysteme, `chkdsk` für NTFS und `fsck` für Unix-basierte Systeme."
+    },
+    {
+      "type": "single-choice",
+      "question": "Warum speichern aktuelle Dateisysteme wie ZFS oder btrfs grundsätzlich Checksummen für alle Datenblöcke?",
+      "options": [
+        "Um die Lesegeschwindigkeit der Datenblöcke zu erhöhen",
+        "Um Fehler bei der Lesbarkeit der Datenblöcke zumindest erkennen zu können",
+        "Um doppelte Blöcke automatisch zu bereinigen",
+        "Um den Superblock bei einem Systemabsturz zu schützen"
+      ],
+      "correct": 1,
+      "explanation": "Weil auch SSDs mit der Zeit altern und Datenblöcke immer schwieriger lesbar werden, speichern solche Dateisysteme Checksummen, sodass die Fehler zumindest erkannt werden (wenn auch noch nicht behoben)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Was bewirken Oberflächendefekte auf einer mechanischen Festplatte laut der Lektion?",
+      "options": [
+        "Die Partitionstabelle wird unlesbar",
+        "Der Superblock des Dateisystems wird beschädigt",
+        "Einzelne Blöcke der Festplatte können nicht mehr gelesen werden",
+        "Alle Metadaten gehen unwiederbringlich verloren"
+      ],
+      "correct": 2,
+      "explanation": "Die im Laufe der Zeit entstehenden Oberflächendefekte sorgen dafür, dass einzelne Blöcke der Festplatte nicht mehr gelesen werden können."
+    }
+  ]
+}

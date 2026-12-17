@@ -1,0 +1,60 @@
+{
+  "lesson": "05-11-uebungen",
+  "generated": true,
+  "items": [
+    {
+      "type": "multiple-choice",
+      "question": "Welche der folgenden Angaben gehören zu den typischen Dateiattributen (Vergleich zu Aufgabe 3)?",
+      "options": [
+        "Größe",
+        "Zugriffsrechte",
+        "Verschlüsselungsschlüssel",
+        "Boot-Sektor"
+      ],
+      "correct": [0, 1],
+      "explanation": "Zu den Verwaltungsinformationen einer Datei gehören laut der Lektion unter anderem Größe, Speicherdatum, Status, eventuell Dateityp sowie Besitz- und Zugriffsrechte."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wofür steht die Abkürzung FAT (Vergleich zu Aufgabe 5)?",
+      "options": [
+        "File Attribute Table",
+        "File Allocation Table",
+        "File Access Table",
+        "Fragment Allocation Table"
+      ],
+      "correct": 1,
+      "explanation": "FAT steht für File Allocation Table; die Verkettungsinformationen werden dort in einer separaten Tabelle gespeichert, die für jeden Block des Datenträgers einen Eintrag enthält."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welche Aussage über Soft Links in Unix-Systemen ist korrekt (Vergleich zu Aufgabe 7)?",
+      "options": [
+        "Sie können nur innerhalb desselben Dateisystems erstellt werden",
+        "Sie können nicht auf Verzeichnisse verweisen",
+        "Sie können über Dateisystemgrenzen hinweg erstellt werden",
+        "Sie zeigen direkt auf denselben I-Node wie die Originaldatei"
+      ],
+      "correct": 2,
+      "explanation": "Soft Links können über Dateisystemgrenzen hinweg erstellt werden und auf Verzeichnisse verweisen; Hard Links hingegen nur innerhalb desselben Dateisystems."
+    },
+    {
+      "type": "single-choice",
+      "question": "Was versteht man unter einem virtuellen Dateisystem (VFS) (Vergleich zu Aufgabe 8)?",
+      "options": [
+        "Eine Abstraktionsschicht, die eine einheitliche Schnittstelle für verschiedene Dateisysteme bereitstellt",
+        "Ein Dateisystem, das ausschließlich im Arbeitsspeicher betrieben wird",
+        "Eine Partitionstabelle für virtuelle Maschinen",
+        "Ein Verfahren zur Komprimierung von Datenblöcken"
+      ],
+      "correct": 0,
+      "explanation": "VFS steht für virtuelle Dateisysteme: eine Abstraktionsschicht zwischen der Anwendungssoftware und den verschiedenen Implementierungen von Dateisystemen mit einheitlicher Schnittstelle."
+    },
+    {
+      "type": "text-input",
+      "question": "Wie lautet der Name des Unix-Werkzeugs zur Konsistenzprüfung eines Dateisystems (Vergleich zu Aufgabe 12)?",
+      "answer": "fsck",
+      "explanation": "fsck (File System Consistency Check) ist das in der Lektion beschriebene Unix-Tool zur Konsistenzprüfung und -wiederherstellung für Unix-basierte Systeme."
+    }
+  ]
+}

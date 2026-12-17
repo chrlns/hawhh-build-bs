@@ -1,0 +1,90 @@
+{
+  "lesson": "06-10-quiz",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Warum ist der Zugriff auf Daten bei Block Devices wahlfrei?",
+      "options": [
+        "Weil die Datenblöcke in einer Warteschlange abgearbeitet werden",
+        "Weil jeder Block direkt adressierbar ist",
+        "Weil die Geräte einen kontinuierlichen Strom von Zeichen senden",
+        "Weil der DMA-Controller alle Datenblöcke vorab puffert"
+      ],
+      "correct": 1,
+      "explanation": "Die Lektion zu Block Devices nennt als wesentliches Merkmal den wahlfreien Zugriff auf diese Datenblöcke, da jeder Block direkt adressierbar ist."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wie informiert der DMA-Controller das Betriebssystem über das Ende einer Übertragung?",
+      "options": [
+        "Mittels eines Interrupts",
+        "Durch Abfrage des Controllers durch die CPU (Polling)",
+        "Durch ein Timeout des System-Timer-Interrupts",
+        "Durch einen port-basierten Schreibbefehl der CPU"
+      ],
+      "correct": 0,
+      "explanation": "Die Lektion zu DMA besagt: Nach Abschluss der Operation informiert der DMA-Controller das Betriebssystem mittels eines Interrupts über das Ende des Transfers."
+    },
+    {
+      "type": "single-choice",
+      "question": "Über welche Komponente signalisiert ein Gerät laut der Lektion einen Interrupt?",
+      "options": [
+        "Über den DMA-Controller",
+        "Über den Gerätetreiber",
+        "Über den Programmable Interrupt Controller (PIC)",
+        "Über die Geräteunabhängige I/O-Software"
+      ],
+      "correct": 2,
+      "explanation": "Der beschriebene Ablauf der Interruptbehandlung beginnt laut Lektion damit, dass ein Gerät einen Interrupt über den Programmable Interrupt Controller (PIC) signalisiert."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welche Werte werden in der Lektion als typisch für die Tick-Rate (HZ) im Linux-Kernel genannt?",
+      "options": [
+        "Zwischen 10 und 100 Hz",
+        "Zwischen 100 und 1000 Hz",
+        "Zwischen 1000 und 10000 Hz",
+        "Fest 50 Hz, unabhängig von der Konfiguration"
+      ],
+      "correct": 1,
+      "explanation": "Die Lektion zu Uhren und Timern nennt typische Werte für HZ zwischen 100 und 1000 Hz, abhängig von Systemarchitektur und Konfiguration."
+    },
+    {
+      "type": "single-choice",
+      "question": "Ab welcher Adresse beginnt der Textmodus-Bildschirmspeicher bei x86-Systemen in der Regel?",
+      "options": [
+        "0x00000",
+        "0x70000",
+        "0xB8000",
+        "0xC0000"
+      ],
+      "correct": 2,
+      "explanation": "Die Lektion zu Ausgabegeräten gibt an, dass der Textmodus-Bildschirmspeicher ein linearer Puffer ist, der bei x86-Systemen in der Regel ab der Adresse 0xB8000 beginnt."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welcher Linux-I/O-Scheduler garantiert laut der Lektion eine maximale Latenz für Lese- und Schreibanfragen?",
+      "options": [
+        "Deadline",
+        "CFQ (Completely Fair Queuing)",
+        "NOOP",
+        "SSTF"
+      ],
+      "correct": 0,
+      "explanation": "Unter den Linux-I/O-Schedulern garantiert der Deadline-Scheduler eine maximale Latenz für Lese- und Schreibanfragen, CFQ teilt die I/O-Bandbreite fair auf und NOOP ist ein einfacher FIFO-Scheduler."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welche der folgenden Algorithmen werden in der Lektion als I/O-Scheduling-Algorithmen für Festplattenzugriffe vorgestellt?",
+      "options": [
+        "SCAN (Elevator Algorithm)",
+        "Round Robin",
+        "C-SCAN (Circular SCAN)",
+        "First-Come, First-Served (FCFS)"
+      ],
+      "correct": [0, 2, 3],
+      "explanation": "Die Lektion stellt FCFS, SSTF, SCAN und C-SCAN als I/O-Scheduling-Algorithmen vor. Round Robin wird in diesem Kapitel nicht als I/O-Scheduling-Algorithmus behandelt."
+    }
+  ]
+}

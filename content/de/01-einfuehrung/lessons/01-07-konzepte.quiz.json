@@ -1,0 +1,42 @@
+{
+  "lesson": "01-07-konzepte",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welche Komponente bildet laut der Lektion das Herzstück des Betriebssystems und operiert im privilegierten Kernelmodus?",
+      "options": [
+        "Die Shell",
+        "Der Kernel",
+        "Der Treiber",
+        "Der Scheduler"
+      ],
+      "correct": 1,
+      "explanation": "Der Kernel bildet das Herzstück des Betriebssystems und operiert im privilegierten Kernelmodus mit direktem Zugriff auf die Hardware."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welche Schutzstufen nutzen moderne Betriebssysteme auf x86-CPUs praktisch?",
+      "options": [
+        "Alle vier Ringe von Ring 0 bis Ring 3",
+        "Nur Ring 0 und Ring 1",
+        "Nur Ring 0 (für den Kernel) und Ring 3 (für Anwendungsprogramme)",
+        "Nur Ring 3 (für den Kernel) und Ring 0 (für Anwendungsprogramme)"
+      ],
+      "correct": 2,
+      "explanation": "Praktisch nutzen alle modernen Betriebssysteme nur Ring 0 (für den Kernel) und Ring 3 (für Anwendungsprogramme)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Was ist laut der Lektion die Aufgabe der Shell?",
+      "options": [
+        "Die direkte Verwaltung des Arbeitsspeichers",
+        "Die Ausführung von Anwendungsprogrammen im Kernelmodus",
+        "Die Verschlüsselung der Benutzerdaten",
+        "Sie nimmt Befehle des Benutzers entgegen, interpretiert diese und startet oder stoppt Prozesse"
+      ],
+      "correct": 3,
+      "explanation": "Die Shell nimmt Befehle des Benutzers entgegen, interpretiert diese und startet oder stoppt Prozesse entsprechend."
+    }
+  ]
+}

@@ -7,7 +7,11 @@
   "use strict";
 
   var MODULE_ID = document.body.getAttribute("data-module") || "site";
-  var PROGRESS_KEY = MODULE_ID + ".progress.v1";
+  /* Explizite Erledigt-Markierung (Dozenten-Auftrag 2026-12-15): ein
+     versehentlicher Seitenbesuch haakt nichts ab; markiert wird nur per
+     Button am Seitenende. Array von Lektions-Slugs. */
+  var DONE_KEY = MODULE_ID + ".progress.done.v1";
+  var OLD_PROGRESS_KEY = MODULE_ID + ".progress.v1";
   var QUIZ_KEY_PREFIX = MODULE_ID + ".quiz.v1.";
   var THEME_KEY = MODULE_ID + ".theme.v1";
   var CURRENT_LESSON = document.body.getAttribute("data-lesson");
@@ -30,13 +34,11 @@
     }
   }
 
-  /* Fortschritt -------------------------------------------------------- */
+  /* Fortschritt: explizit abgehakte Lektionen --------------------------- */
 
-  function markVisited() {
-    if (!CURRENT_LESSON) return;
-    var progress = loadJson(PROGRESS_KEY, { visited: {} });
-    progress.visited[CURRENT_LESSON] = Date.now();
-    saveJson(PROGRESS_KEY, progress);
+  function loadDone() {
+    var d = loadJson(DONE_KEY, []);
+    return Array.isArray(d) ? d : [];
   }
 
   function totalLessons() {
@@ -45,24 +47,58 @@
   }
 
   function updateProgress() {
-    var progress = loadJson(PROGRESS_KEY, { visited: {} });
+    var done = loadDone();
     var total = totalLessons();
-    var visited = 0;
+    var known = {};
+    var doneCount = 0;
 
     document.querySelectorAll(".sidebar-nav li[data-lesson], " +
       ".chapter-overview li[data-lesson]").forEach(function (li) {
       var id = li.getAttribute("data-lesson");
-      if (progress.visited[id]) {
-        li.classList.add("visited");
-        if (li.closest(".sidebar-nav")) visited++;
+      if (done.indexOf(id) !== -1) {
+        li.classList.add("done");
+        if (li.closest(".sidebar-nav")) {
+          known[id] = true;
+          doneCount++;
+        }
       }
     });
 
     var label = document.querySelector("[data-progress]");
     if (label && total > 0) {
-      label.textContent = visited + " von " + total + " Lektionen besucht";
+      label.textContent = doneCount + " von " + total + " Lektionen erledigt";
       label.hidden = false;
     }
+  }
+
+  function initDoneToggle() {
+    var box = document.querySelector("[data-done-toggle]");
+    if (!box || !CURRENT_LESSON) return;
+    var btn = box.querySelector("[data-done]");
+    var label = box.querySelector("[data-done-label]");
+
+    function renderBtn() {
+      var isDone = loadDone().indexOf(CURRENT_LESSON) !== -1;
+      btn.setAttribute("aria-pressed", isDone ? "true" : "false");
+      if (label) {
+        label.textContent = isDone
+          ? "Erledigt — anklicken zum Zurücksetzen"
+          : "Als erledigt markieren";
+      }
+    }
+
+    btn.addEventListener("click", function () {
+      var done = loadDone();
+      var idx = done.indexOf(CURRENT_LESSON);
+      if (idx === -1) done.push(CURRENT_LESSON);
+      else done.splice(idx, 1);
+      saveJson(DONE_KEY, done);
+      renderBtn();
+      updateProgress();
+    });
+
+    box.hidden = false; /* erst mit JS bedienbar -> dann einblenden */
+    renderBtn();
   }
 
   /* Quiz ---------------------------------------------------------------- */
@@ -232,8 +268,11 @@
   /* Start --------------------------------------------------------------- */
 
   function init() {
-    markVisited();
+    /* Altes automatisches Besuchs-Schema aus dem Erstbuild entfernen
+       (andersartige Semantik; Dozenten-Auftrag 2026-12-15). */
+    try { window.localStorage.removeItem(OLD_PROGRESS_KEY); } catch (e) {}
     updateProgress();
+    initDoneToggle();
     document.querySelectorAll(".quiz").forEach(initQuiz);
     initTheme();
   }

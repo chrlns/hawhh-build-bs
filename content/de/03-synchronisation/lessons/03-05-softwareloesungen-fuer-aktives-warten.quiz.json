@@ -1,0 +1,36 @@
+{
+  "lesson": "03-05-softwareloesungen-fuer-aktives-warten",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Von wem und in welchem Jahr wurde der Peterson-Algorithmus vorgestellt?",
+      "options": [
+        "1965 von Edsger W. Dijkstra",
+        "1974 von C.A.R. Hoare und Per Brinch Hansen",
+        "1981 von Gary L. Peterson",
+        "1971 von Coffman, Elphick und Shoshani"
+      ],
+      "correct": 2,
+      "explanation": "Der Peterson-Algorithmus wurde 1981 von Gary L. Peterson vorgestellt; er gewährleistet den wechselseitigen Ausschluss für zwei Prozesse ohne Hardware-Unterstützung."
+    },
+    {
+      "type": "single-choice",
+      "question": "Was gibt die Variable „turn“ im Peterson-Algorithmus an?",
+      "options": [
+        "Wie viele Prozessoren für den kritischen Abschnitt verfügbar sind",
+        "Wie lange ein Prozess maximal im kritischen Abschnitt bleibt",
+        "Ob ein Prozess daran interessiert ist, den kritischen Abschnitt zu betreten",
+        "Welcher Prozess als nächstes den kritischen Abschnitt betreten darf"
+      ],
+      "correct": 3,
+      "explanation": "Die Variable „turn“ gibt an, welcher Prozess als nächstes den kritischen Abschnitt betreten darf."
+    },
+    {
+      "type": "text-input",
+      "question": "Wie wird die Variable „interested“ im Peterson-Algorithmus laut der Lektion manchmal zusätzlich bezeichnet?",
+      "answer": "flag",
+      "explanation": "Die Variable „interested“, ein Array von Booleans, das anzeigt, ob ein Prozess daran interessiert ist, den kritischen Abschnitt zu betreten, wird manchmal auch als „flag“ bezeichnet."
+    }
+  ]
+}

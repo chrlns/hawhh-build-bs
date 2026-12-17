@@ -1,0 +1,42 @@
+{
+  "lesson": "01-01-was-ist-ein-betriebssystem",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Was ist laut der Definition in der Lektion ein Betriebssystem?",
+      "options": [
+        "Ein Hardware-Modul, das die CPU direkt steuert",
+        "Eine komplexe Software, die als Schnittstelle zwischen der Hardware eines Computers und den Anwendungsprogrammen fungiert",
+        "Eine Programmiersprache für die Entwicklung von Gerätetreibern",
+        "Ein Netzwerkprotokoll zur Verbindung von Anwendungsprogrammen"
+      ],
+      "correct": 1,
+      "explanation": "Die Lektion definiert: Ein Betriebssystem ist eine komplexe Software, die als Schnittstelle zwischen der Hardware eines Computers und den Anwendungsprogrammen fungiert."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welche der folgenden Aufgaben wird in der Lektion als Kernaufgabe eines Betriebssystems genannt?",
+      "options": [
+        "Die Gestaltung der grafischen Benutzeroberfläche",
+        "Der Ersatz defekter Hardware-Komponenten",
+        "Die Koordination von gleichzeitig ablaufenden Prozessen (Anwendungen)",
+        "Das Erstellen von Textdokumenten für den Benutzer"
+      ],
+      "correct": 2,
+      "explanation": "Zu den zentralen Aufgaben gehören unter anderem die Koordination von gleichzeitig ablaufenden Prozessen (Anwendungen)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Was bedeutet laut den Hinweisen zur Anwendung das Zeichen „#“ vor einem Shell-Kommando?",
+      "options": [
+        "Das Kommando erfordert nur normale Benutzerrechte",
+        "Das Kommando ist ein Kommentar und wird ignoriert",
+        "Das Kommando startet die grafische Oberfläche",
+        "Das Kommando erfordert root-Rechte"
+      ],
+      "correct": 3,
+      "explanation": "Die Lektion weist darauf hin: „# Dies ist ein Befehl, der root-Rechte erfordert“, während „$“ normale Benutzerrechte erfordert."
+    }
+  ]
+}

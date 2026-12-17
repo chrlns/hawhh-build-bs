@@ -1,0 +1,42 @@
+{
+  "lesson": "03-09-barrieren",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Was beschreibt das grundlegende Konzept einer Barriere?",
+      "options": [
+        "Jeder Thread darf sofort fortfahren, sobald er seine Phase abgeschlossen hat",
+        "Eine festgelegte Anzahl von Threads hält an, bis alle beteiligten Threads diesen Punkt erreicht haben; erst dann dürfen alle gleichzeitig fortfahren",
+        "Nur ein Thread darf die Barriere passieren, alle anderen warten einzeln",
+        "Threads werden beendet, sobald sie eine Barriere erreicht haben"
+      ],
+      "correct": 1,
+      "explanation": "Bei einer Barriere halten eine festgelegte Anzahl von Threads an einem Punkt an und warten, bis alle beteiligten Threads diesen Punkt erreicht haben; erst dann dürfen alle gleichzeitig fortfahren."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welche Klasse aus der Java-Standardbibliothek wird in der Praxis laut der Lektion anstelle einer eigenen Barriere-Implementierung verwendet?",
+      "options": [
+        "Semaphore",
+        "ReentrantLock",
+        "CyclicBarrier",
+        "Thread"
+      ],
+      "correct": 2,
+      "explanation": "In der Praxis würde man die gezeigte Java-Implementierung nicht verwenden, sondern die Klasse CyclicBarrier aus der Java-Standardbibliothek."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wofür wird in der gezeigten Implementierung der binäre Semaphore „mutex“ verwendet?",
+      "options": [
+        "Um den kritischen Abschnitt zu schützen, in dem die Zählvariable count aktualisiert wird",
+        "Um die Threads an der Gate-Warteschlange zu hindern",
+        "Um die Anzahl der Threads in der Barriere zu verdoppeln",
+        "Um die Java-Standardbibliothek gegen Zugriffe zu schützen"
+      ],
+      "correct": 0,
+      "explanation": "Ein binärer Semaphore „mutex“ wird verwendet, um den kritischen Abschnitt zu schützen, in dem die Zählvariable count aktualisiert wird."
+    }
+  ]
+}

@@ -170,3 +170,12 @@ Every item must be tagged `added`, `generated`, `changed`, `translated`, `fixed`
 
 Feedback der Dozentin/des Dozenten aus Review-Runden. Diese Punkte sind verbindlich für alle weiteren Läufe und haben Vorrang vor übersehbaren Default-Interpretationen. Neuste Einträge oben.
 
+### 2026-12-15 (Review-Runde 1, nach Merge von PR #2)
+
+- **Farbschema-Umschalter** Hell/Dunkel/Auto oben rechts: umgesetzt und abgenommen (PR #2). Muster bleibt das Nachbarrepo `hawhh-build-evoalg`.
+- **Seitenaufteilung**: Zu viel Text pro Seite — Lektionen sind in Unterseiten mit maximal ~450 Wörtern aufzuteilen (Aufteilung an Abschnittsüberschriften, Fließtext zusammenhängend halten).
+- **Durchnummerierung**: Die Unterseiten unterhalb der Kapitelebene werden fortlaufend nummeriert (1.1, 1.2, …) — Sidebar, Brotkrumen und Kapitelübersicht.
+- **Explizites Abhaken**: Jede Seite bekommt eine Checkbox zum Abhaken („Als erledigt markieren"). Ein versehentlicher Seitenbesuch darf NIEMALS automatisch abhaken. (Entfällt das automatische `visited`-Tracking.)
+- **Interaktive Quizzes und Übungen**: Je Kapitel ein Abschluss-Wissensquiz plus Mini-Quizzes auf den Unterseiten (2–3 Fragen); offene Übungsaufgaben bleiben erhalten, wo automatisierbar, zusätzlich interaktiv. Generierte Fragen sind als `generated` zu kennzeichnen (Review durch Dozenten).
+- **Inhaltliche Fehler** sind dem Dozenten zu melden (CHANGELOG „open questions"), nicht still zu korrigieren — außer eindeutige Tippfehler.
+

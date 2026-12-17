@@ -1,0 +1,42 @@
+{
+  "lesson": "03-04-aktives-warten",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Was bedeutet aktives Warten (Busy Waiting) laut der Lektion?",
+      "options": [
+        "Ein Prozess wird vom Betriebssystemkern in den Ruhezustand versetzt",
+        "Ein Prozess gibt seine Ressourcen an einen anderen Prozess frei",
+        "Ein Prozess überprüft kontinuierlich den Zustand einer Bedingung, bis diese erfüllt ist",
+        "Ein Prozess wartet auf eine Benachrichtigung per Signal"
+      ],
+      "correct": 2,
+      "explanation": "Aktives Warten, auch als „Busy Waiting“ bezeichnet, bedeutet, dass ein Prozess kontinuierlich den Zustand einer Bedingung überprüft, bis diese erfüllt ist."
+    },
+    {
+      "type": "single-choice",
+      "question": "Was gilt während des aktiven Wartens für den wartenden Prozess?",
+      "options": [
+        "Er gibt seine Ressourcen vollständig an den Kernel zurück.",
+        "Er verbraucht CPU-Zeit, ohne produktive Arbeit zu verrichten.",
+        "Er wird in die Warteschlange eines Semaphors eingereiht.",
+        "Er erhält eine höhere Priorität im Scheduler."
+      ],
+      "correct": 1,
+      "explanation": "Während des aktiven Wartens verbraucht der Prozess CPU-Zeit, ohne produktive Arbeit zu verrichten; deshalb ist die Methode oft ineffizient."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wann wird aktives Warten in Linux im Kern laut der Lektion eingesetzt?",
+      "options": [
+        "Wenn eine fortgeschrittenere Synchronisationstechnik zu viel Overhead verursachen würde",
+        "Wenn viele Threads gleichzeitig auf dieselbe Ressource zugreifen wollen",
+        "Wenn der Kernel ein Signal von einem Benutzerprozess empfängt",
+        "Wenn ein Prozess länger als eine Sekunde auf eine Bedingung wartet"
+      ],
+      "correct": 0,
+      "explanation": "In Linux wird aktives Warten im Kern an wenigen Stellen eingesetzt, wenn eine fortgeschrittenere Synchronisationstechnik zu viel Overhead verursachen würde, bspw. wenn der Kernel nur wenige CPU-Takte warten muss."
+    }
+  ]
+}

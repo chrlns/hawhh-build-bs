@@ -1,0 +1,60 @@
+{
+  "lesson": "07-10-uebungen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Übung 1: Nennen Sie die drei Hauptschutzziele der IT-Sicherheit. Welche Option nennt sie korrekt?",
+      "options": [
+        "Vertraulichkeit, Integrität, Verfügbarkeit",
+        "Verschleierung, Verschlüsselung, Authentizität",
+        "Integrität, Nachvollziehbarkeit, Anonymität",
+        "Verfügbarkeit, Vertraulichkeit, Haftbarkeit"
+      ],
+      "correct": 0,
+      "explanation": "Die Lektion 07-01 nennt als Schutzziele der IT-Sicherheit Vertraulichkeit, Integrität und Verfügbarkeit."
+    },
+    {
+      "type": "single-choice",
+      "question": "Übung 2: Was versteht man unter einer Schutzdomäne in einem Betriebssystem?",
+      "options": [
+        "Eine Menge von (Objekt, Rechte)-Paaren",
+        "Eine Liste aller Benutzer eines Netzwerks",
+        "Ein physikalisch abgegrenzter Speicherbereich",
+        "Ein Protokoll zur verschlüsselten Übertragung"
+      ],
+      "correct": 0,
+      "explanation": "Lektion 07-03 definiert eine Schutzdomäne als eine Menge von (Objekt, Rechte)-Paaren."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Übung 5: Nennen Sie drei Möglichkeiten zur Benutzerauthentifizierung. Welche der folgenden Optionen werden in den Lektionen als Authentifizierungsmethoden genannt?",
+      "options": [
+        "Passwortschutz",
+        "Einmalpasswörter",
+        "Biometrische Authentifizierung",
+        "Firewall-Konfiguration"
+      ],
+      "correct": [0, 1, 2],
+      "explanation": "Die Lektionen beschreiben Passwort-verfahren, Einmalpasswörter (Lamport-Methode) und biometrische Ansätze als Authentifizierungsmethoden."
+    },
+    {
+      "type": "text-input",
+      "question": "Übung 8: Was ist ASLR? Geben Sie die vollständige Bezeichnung der Abkürzung an.",
+      "answer": "Address Space Layout Randomization",
+      "explanation": "ASLR steht für Address Space Layout Randomization, wie in Lektion 07-08 beschrieben."
+    },
+    {
+      "type": "single-choice",
+      "question": "Übung 9: Erläutern Sie die Funktionsweise von Lamports Einmalpasswort-Methode. Auf welchem Prinzip basiert sie?",
+      "options": [
+        "Zufallsgenerierte Zahlenfolgen",
+        "Wiederholtes Anwenden einer kryptografischen Hashfunktion (Einweg-Hashkette)",
+        "Symmetrische Verschlüsselung mit geteiltem Schlüssel",
+        "Zeitbasierte Synchronisation mit dem Server"
+      ],
+      "correct": 1,
+      "explanation": "Die Einmalpasswörter werden bei der Lamport-Methode durch wiederholtes Anwenden einer kryptografischen Hashfunktion generiert (Einweg-Hashkette)."
+    }
+  ]
+}

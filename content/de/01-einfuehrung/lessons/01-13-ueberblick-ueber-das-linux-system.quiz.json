@@ -1,0 +1,42 @@
+{
+  "lesson": "01-13-ueberblick-ueber-das-linux-system",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Was umfasst laut der Lektion ein vollständiges Linux-System (eine Distribution)?",
+      "options": [
+        "Nur den Linux-Kernel im Quelltext",
+        "Den Linux-Kernel zusammen mit einer Vielzahl von Anwendungen, Dienstprogrammen und Bibliotheken",
+        "Nur die Anwendungen und Bibliotheken ohne Kernel",
+        "Den Linux-Kernel zusammen mit der Windows-Shell"
+      ],
+      "correct": 1,
+      "explanation": "Ein vollständiges Linux-System umfasst den Linux-Kernel zusammen mit einer Vielzahl von Anwendungen, Dienstprogrammen und Bibliotheken."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welche Aussage über Linux und Unix ist laut der Lektion korrekt?",
+      "options": [
+        "Linux ist ein „echtes“ Unix im rechtlichen Sinne.",
+        "Linux weicht in Funktionalität und Verhalten vollständig von Unix ab.",
+        "Linux ist ein Unix-Klon, der die Funktionalität und das Verhalten von Unix nachahmt.",
+        "Linux ist eine Unix-Variante, die Prof. Tanenbaum entwickelt hat."
+      ],
+      "correct": 2,
+      "explanation": "Linux ist kein „echtes“ Unix im rechtlichen Sinne, sondern ein Unix-Klon, der die Funktionalität und das Verhalten von Unix nachahmt."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welche der folgenden sind in der Lektion genannte Linux-Distributionen?",
+      "options": [
+        "Debian",
+        "Windows NT",
+        "Red Hat/Fedora",
+        "Arch"
+      ],
+      "correct": [0, 2, 3],
+      "explanation": "Zu den bekanntesten Distributionen zählen Debian, Red Hat/Fedora, SuSE und Arch; Windows NT ist kein Linux-Distribution."
+    }
+  ]
+}

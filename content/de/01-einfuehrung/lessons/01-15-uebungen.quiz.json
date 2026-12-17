@@ -1,0 +1,57 @@
+{
+  "lesson": "01-15-uebungen",
+  "generated": true,
+  "items": [
+    {
+      "type": "text-input",
+      "question": "Wer entwickelte Linux?",
+      "answer": "Linus Torvalds",
+      "explanation": "Linux wurde von dem finnischen Studenten Linus Torvalds entwickelt (Aufgabe 3 der Übungsseite, belegt in der Lektion „Linux-Grundlagen“)."
+    },
+    {
+      "type": "text-input",
+      "question": "In welchem Jahr entstand Linux?",
+      "pattern": "^1991$",
+      "explanation": "Die Geschichte von Linux beginnt im Jahr 1991 (Aufgabe 2/3 der Übungsseite, belegt in der Lektion „Linux-Grundlagen“)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Was ist laut der Lektion ein Prozess im Wesentlichen?",
+      "options": [
+        "Ein dauerhafter Speicherort für Programme auf der Festplatte",
+        "Eine Hardware-Komponente der CPU, die Befehle ausführt",
+        "Ein in den Speicher geladenes, ausführbares Programm",
+        "Eine Netzwerkverbindung zwischen zwei Anwendungen"
+      ],
+      "correct": 2,
+      "explanation": "Ein Prozess ist im Wesentlichen ein in den Speicher geladenes, ausführbares Programm (zu Aufgabe 5: Unterschied Programm/Prozess)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Was bilden Systemaufrufe (Syscalls) laut der Lektion?",
+      "options": [
+        "Ein standardisiertes Dateisystem für alle Betriebssysteme",
+        "Eine kritische Sicherheitsgrenze zwischen Benutzer- und Kernelmodus",
+        "Ein Kommunikationsprotokoll zwischen verschiedenen Computern",
+        "Eine Scheduler-Komponente des Kernels"
+      ],
+      "correct": 1,
+      "explanation": "Systemaufrufe ermöglichen den kontrollierten Zugriff auf Systemressourcen und bilden eine kritische Sicherheitsgrenze zwischen Benutzer- und Kernelmodus (zu Aufgabe 6)."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welche der folgenden sind laut der Lektion Hauptkomponenten eines modernen Betriebssystems (zu Aufgabe 7)?",
+      "options": [
+        "Kernel",
+        "Shell",
+        "Hypervisor",
+        "BIOS"
+      ],
+      "correct": [
+        0,
+        1
+      ],
+      "explanation": "Die Hauptkomponenten umfassen den Kernel, die Shell, Treiber und verschiedene Scheduler bzw. Manager; Hypervisor und BIOS sind keine Betriebssystem-Komponenten."
+    }
+  ]
+}
