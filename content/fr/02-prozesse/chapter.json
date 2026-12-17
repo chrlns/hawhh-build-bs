@@ -1,0 +1,8 @@
+{
+  "id": "02-prozesse",
+  "title": "Processus",
+  "number": 2,
+  "description": "Modèle de processus, états d'un processus, threads et ordonnancement.",
+  "source": "materials/Skript/Betriebssysteme/02_prozesse.tex",
+  "machine_translated": true
+}

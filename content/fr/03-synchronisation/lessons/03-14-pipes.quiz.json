@@ -1,0 +1,42 @@
+{
+  "lesson": "03-14-pipes",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quelle est la capacité minimale (tampon interne) d'un pipe, selon la norme POSIX ?",
+      "options": [
+        "Au moins 16 octets",
+        "Au moins 256 octets",
+        "Au moins 512 octets",
+        "Au moins 4 KiB"
+      ],
+      "correct": 2,
+      "explanation": "Les pipes ont une capacité fixe (tampon interne), d'au moins 512 octets selon la norme POSIX."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qu'est-ce qui distingue les pipes nommées (FIFOs) des pipes anonymes ?",
+      "options": [
+        "Les pipes nommées sont gérées exclusivement par le noyau du système d'exploitation",
+        "Les pipes nommées fonctionnent selon le principe LIFO",
+        "Les pipes nommées ne peuvent être utilisées qu'entre processus apparentés",
+        "Les pipes nommées permettent la communication entre processus non apparentés et sont visibles dans le système de fichiers"
+      ],
+      "correct": 3,
+      "explanation": "Les pipes anonymes ne peuvent être utilisés qu'entre processus apparentés ; les pipes nommées (FIFOs) permettent la communication entre processus non apparentés et sont visibles dans le système de fichiers."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quand un processus lisant est-il bloqué, selon la leçon ?",
+      "options": [
+        "Lorsque le pipe est entièrement vidé et fermé",
+        "Lorsqu'il veut lire plus d'octets que ceux actuellement présents dans le pipe",
+        "Lorsqu'un processus écrivant a ouvert le pipe",
+        "Lorsque le pipe dépasse la taille de 16 pages"
+      ],
+      "correct": 1,
+      "explanation": "Un processus lisant est bloqué s'il veut lire plus d'octets que ceux actuellement présents dans le pipe."
+    }
+  ]
+}

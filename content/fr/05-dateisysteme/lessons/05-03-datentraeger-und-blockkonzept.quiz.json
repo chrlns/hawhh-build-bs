@@ -1,0 +1,42 @@
+{
+  "lesson": "05-03-datentraeger-und-blockkonzept",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quelle est la taille typique d'un bloc, telle que mentionnée dans la leçon ?",
+      "options": [
+        "32 octets ou 1 kilo-octet",
+        "512 octets ou 4 kilo-octets",
+        "8 kilo-octets ou 16 kilo-octets",
+        "1 MiB ou 4 MiB"
+      ],
+      "correct": 1,
+      "explanation": "Un bloc est la plus petite unité adressable et a typiquement une taille de 512 octets ou 4 kilo-octets."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quel est l'effet d'une taille logique de bloc trop grande, selon la leçon ?",
+      "options": [
+        "Elle entraîne un gaspillage d'espace pour les petits fichiers",
+        "Elle empêche l'adressage par numéros de blocs",
+        "Elle augmente l'effort de gestion, en particulier pour les fichiers volumineux",
+        "Elle rend les copies du Superblock superflues"
+      ],
+      "correct": 0,
+      "explanation": "Une taille de bloc trop grande peut entraîner un gaspillage d'espace pour les petits fichiers, tandis qu'une taille de bloc trop petite engendre un effort de gestion élevé, en particulier pour les fichiers volumineux."
+    },
+    {
+      "type": "single-choice",
+      "question": "Pourquoi les systèmes de fichiers stockent-ils souvent des copies du Superblock à différents endroits ?",
+      "options": [
+        "Pour pouvoir doubler la taille de bloc en cas de besoin",
+        "Pour pouvoir chercher les entrées de répertoire plus rapidement",
+        "Pour protéger les entrées FAT contre la manipulation",
+        "Pour pouvoir reconstituer le système de fichiers en cas de défauts matériels tels que des défauts de surface"
+      ],
+      "correct": 3,
+      "explanation": "Les systèmes de fichiers stockent fréquemment des copies du Superblock afin de pouvoir reconstituer le système de fichiers en cas de défauts matériels tels que des défauts de surface de disques durs."
+    }
+  ]
+}

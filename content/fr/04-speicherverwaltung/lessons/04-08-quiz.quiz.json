@@ -1,0 +1,90 @@
+{
+  "lesson": "04-08-quiz",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quel phénomène doit, selon l'aperçu du chapitre, être évité grâce à des stratégies appropriées de gestion de la mémoire ?",
+      "options": [
+        "Pagination",
+        "Thrashing",
+        "Swapping",
+        "Relocalisation"
+      ],
+      "correct": 1,
+      "explanation": "L'aperçu du chapitre discute de la manière dont les stratégies de remplacement et d'allocation influent sur les performances du système et comment des phénomènes tels que le thrashing peut être évité."
+    },
+    {
+      "type": "single-choice",
+      "question": "Comment l'adresse réelle est-elle calculée dans la méthode historique avec registres base et limite ?",
+      "options": [
+        "Par soustraction du registre de limite à l'adresse logique",
+        "Par reprise directe de l'adresse logique comme adresse réelle",
+        "Par addition de l'adresse logique à la valeur du registre de base",
+        "Par multiplication de l'adresse logique avec l'adresse de départ de la zone"
+      ],
+      "correct": 2,
+      "explanation": "Le registre de base contient l'adresse de départ de la zone mémoire du processus ; l'adresse réelle est calculée en additionnant l'adresse logique à la valeur du registre de base."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quelle stratégie de placement, dans le partitionnement dynamique, recherche la partition avec le moins de gaspillage ?",
+      "options": [
+        "First-Fit (première partition correspondante)",
+        "Best-Fit (partition avec le moins de gaspillage)",
+        "Next-Fit (partition correspondante suivante à partir de la dernière allocation)",
+        "Worst-Fit (partition avec le plus de gaspillage)"
+      ],
+      "correct": 1,
+      "explanation": "Les stratégies de placement du partitionnement dynamique comprennent First-Fit, Next-Fit et Best-Fit, Best-Fit choisissant la partition avec le moins de gaspillage."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quelles tailles de pages sont citées comme typiques dans la leçon sur la mémoire virtuelle ?",
+      "options": [
+        "4 KiB, 8 KiB ou 16 KiB",
+        "1 KiB, 2 KiB ou 4 KiB",
+        "64 KiB, 128 KiB ou 256 KiB",
+        "1 MiB, 4 MiB ou 16 MiB"
+      ],
+      "correct": 0,
+      "explanation": "En pagination, la mémoire est divisée en blocs de taille égale ; les tailles de pages typiques sont, selon la leçon, 4 KiB, 8 KiB ou 16 KiB."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quels avantages de la mémoire virtuelle sont cités dans la leçon ?",
+      "options": [
+        "Des espaces d'adresses plus grands que la mémoire physiquement disponible",
+        "Les programmes n'ont plus besoin de mémoire secondaire",
+        "Un multitâche amélioré, car davantage de processus peuvent être maintenus en mémoire simultanément",
+        "Les processus accèdent directement à la mémoire d'autres processus sans isolation"
+      ],
+      "correct": [0, 2],
+      "explanation": "Parmi les principaux avantages, on cite des espaces d'adresses plus grands et un multitâche amélioré. La mémoire secondaire reste nécessaire pour stocker les parties de programme non nécessaires, et chaque processus reçoit son propre espace d'adresses virtuel pour la protection."
+    },
+    {
+      "type": "single-choice",
+      "question": "Sur quel principe l'efficacité du Translation Lookaside Buffer (TLB) repose-t-elle, selon la leçon ?",
+      "options": [
+        "Sur la fragmentation de la mémoire physique",
+        "Sur la multiprogrammation",
+        "Sur la relocalisation du code de programme",
+        "Sur le principe de localité"
+      ],
+      "correct": 3,
+      "explanation": "L'efficacité du TLB repose sur le principe de localité, car les programmes ont tendance, sur de courtes périodes, à accéder à un nombre relativement restreint de pages."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quelle est, selon la leçon, une conséquence fréquente du partitionnement fixe de la mémoire principale ?",
+      "options": [
+        "Une représentation compacte grâce aux bitmap",
+        "Des algorithmes de gestion plus complexes",
+        "Une utilisation inefficace de la mémoire due au gaspillage interne",
+        "Un échange automatique vers la mémoire secondaire"
+      ],
+      "correct": 2,
+      "explanation": "Dans le partitionnement fixe, la gestion est simple, mais il en résulte souvent une utilisation inefficace de la mémoire due au gaspillage interne."
+    }
+  ]
+}

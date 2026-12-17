@@ -1,0 +1,42 @@
+{
+  "lesson": "03-04-aktives-warten",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Que signifie l'attente active (Busy Waiting), selon la leçon ?",
+      "options": [
+        "Un processus est mis au repos par le noyau du système d'exploitation",
+        "Un processus libère ses ressources au profit d'un autre processus",
+        "Un processus vérifie continuellement l'état d'une condition jusqu'à ce qu'elle soit remplie",
+        "Un processus attend une notification par signal"
+      ],
+      "correct": 2,
+      "explanation": "L'attente active, également appelée « Busy Waiting », signifie qu'un processus vérifie continuellement l'état d'une condition jusqu'à ce qu'elle soit remplie."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qu'est-ce qui vaut pour le processus en attente pendant l'attente active ?",
+      "options": [
+        "Il restitue complètement ses ressources au noyau.",
+        "Il consomme du temps CPU sans effectuer de travail productif.",
+        "Il est placé dans la file d'attente d'un sémaphore.",
+        "Il obtient une priorité plus élevée dans l'ordonnanceur."
+      ],
+      "correct": 1,
+      "explanation": "Pendant l'attente active, le processus consomme du temps CPU sans effectuer de travail productif ; c'est pourquoi la méthode est souvent inefficiente."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quand l'attente active est-elle utilisée au cœur du noyau dans Linux, selon la leçon ?",
+      "options": [
+        "Lorsqu'une technique de synchronisation plus avancée provoquerait trop d'overhead",
+        "Lorsque de nombreux threads veulent accéder simultanément à la même ressource",
+        "Lorsque le noyau reçoit un signal d'un processus utilisateur",
+        "Lorsqu'un processus attend une condition depuis plus d'une seconde"
+      ],
+      "correct": 0,
+      "explanation": "Dans Linux, l'attente active est utilisée au cœur du noyau en quelques endroits seulement, lorsqu'une technique de synchronisation plus avancée provoquerait trop d'overhead, par exemple lorsque le noyau n'a à attendre le changement de condition que quelques cycles CPU."
+    }
+  ]
+}

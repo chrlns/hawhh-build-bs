@@ -1,0 +1,66 @@
+{
+  "lesson": "06-09-uebungen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quelle est une caractéristique essentielle des Block Devices ?",
+      "options": [
+        "Accès aléatoire, car chaque bloc est adressable directement",
+        "Accès caractère par caractère sans adressabilité des données",
+        "Flux continu de caractères sans tamponnement",
+        "Accès exclusivement via l'espace d'adresses basé sur les ports"
+      ],
+      "correct": 0,
+      "explanation": "Pour l'exercice 2 (différence entre périphériques orientés bloc/orientés caractère) : la leçon cite comme caractéristique essentielle des Block Devices l'accès aléatoire, car chaque bloc est adressable directement."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quelle est la tâche principale d'un contrôleur dans l'architecture E/S ?",
+      "options": [
+        "Il remplace le pilote de périphérique dans le système d'exploitation",
+        "Il gère la répartition des partitions des disques durs",
+        "Il sert d'intermédiaire entre le processeur principal et les périphériques d'entrée/sortie",
+        "Il prend en charge l'encodage vidéo pour la sortie graphique"
+      ],
+      "correct": 2,
+      "explanation": "Pour l'exercice 3 (qu'est-ce qu'un contrôleur) : la leçon décrit les contrôleurs comme des intermédiaires entre le processeur principal et les périphériques d'entrée/sortie, dont les tâches principales sont le pilotage et la surveillance des appareils connectés."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Lesquels des périphériques suivants sont, selon la leçon, des exemples classiques de Block Devices ?",
+      "options": [
+        "Disques durs",
+        "Solid-State-Drives (SSD)",
+        "Claviers",
+        "Souris"
+      ],
+      "correct": [0, 1],
+      "explanation": "Pour l'exercice 4 (exemples de périphériques orientés bloc) : la leçon cite les disques durs et les SSD comme exemples classiques de Block Devices, tandis que les claviers et les souris comptent parmi les Character Devices."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qu'est-ce qui distingue le Memory-Mapped I/O de l'accès basé sur les ports ?",
+      "options": [
+        "Avec le Memory-Mapped I/O, un espace d'adresses E/S séparé est utilisé",
+        "Avec le Memory-Mapped I/O, les mêmes instructions sont utilisées que pour les accès mémoire normaux",
+        "Avec le Memory-Mapped I/O, la nécessité d'un contrôleur disparaît",
+        "Avec le Memory-Mapped I/O, les données sont transférées exclusivement par DMA"
+      ],
+      "correct": 1,
+      "explanation": "Pour l'exercice 5 (accès basé sur les ports vs Memory-Mapped I/O) : avec l'accès basé sur les ports, un espace d'adresses E/S séparé est utilisé, tandis qu'avec le Memory-Mapped I/O les registres du contrôleur sont mappés dans la mémoire virtuelle et adressés avec les mêmes instructions que pour les accès mémoire normaux."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quel est un avantage du Direct Memory Access (DMA) ?",
+      "options": [
+        "De grandes quantités de données ne peuvent alors être transférées que sans tampon",
+        "Les interruptions ne sont plus nécessaires lors des transferts DMA",
+        "Le CPU n'est pas sollicité pour chaque transfert de données",
+        "Le pilote de périphérique n'est plus nécessaire avec le DMA"
+      ],
+      "correct": 2,
+      "explanation": "Pour l'exercice 6 (qu'est-ce que DMA) : la leçon explique que DMA transfère de grandes quantités de données directement entre les périphériques E/S et la mémoire principale, sans solliciter le CPU pour chaque transfert de données."
+    }
+  ]
+}

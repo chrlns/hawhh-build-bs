@@ -1,0 +1,42 @@
+{
+  "lesson": "06-04-io-software",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quelle couche suit directement le pilote de périphérique dans l'architecture en couches décrite du logiciel d'entrée/sortie ?",
+      "options": [
+        "Niveau matériel (périphériques physiques et contrôleurs)",
+        "Gestionnaire d'interruption (Interrupt-Handler)",
+        "Logiciel d'E/S indépendant des périphériques",
+        "Processus utilisateur et applications"
+      ],
+      "correct": 2,
+      "explanation": "La leçon énumère les couches de bas en haut : niveau matériel, gestionnaire d'interruption, pilote de périphérique, logiciel d'E/S indépendant des périphériques, processus utilisateur et applications. Le pilote de périphérique est donc suivi directement par le logiciel d'E/S indépendant des périphériques."
+    },
+    {
+      "type": "single-choice",
+      "question": "Avec quelles commandes un module de pilote de périphérique peut-il être chargé dans le noyau en cours d'exécution sous Linux ?",
+      "options": [
+        "loadmod ou kerneladd",
+        "insmod ou modprobe",
+        "mkmod ou devload",
+        "drvinit ou sysmod"
+      ],
+      "correct": 1,
+      "explanation": "Pour Linux, la leçon indique que les pilotes de périphériques sont fréquemment implémentés comme des modules du noyau, qui peuvent être chargés dans le noyau en cours d'exécution avec les commandes `insmod` ou `modprobe`."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quelle fonction supplémentaire le concept d'E/S UNIX propose-t-il pour les opérations spécifiques aux périphériques ?",
+      "options": [
+        "mmap()",
+        "fstat()",
+        "select()",
+        "ioctl()"
+      ],
+      "correct": 3,
+      "explanation": "En plus des fonctions standard `open()`, `close()`, `read()` et `write()`, la leçon mentionne la fonction supplémentaire `ioctl()` pour les opérations spécifiques aux périphériques."
+    }
+  ]
+}

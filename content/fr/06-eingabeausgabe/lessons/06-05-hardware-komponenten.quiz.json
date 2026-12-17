@@ -1,0 +1,42 @@
+{
+  "lesson": "06-05-hardware-komponenten",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quel problème des SSD doit être traité par le wear leveling ?",
+      "options": [
+        "L'accès aléatoire aux données n'est pas possible sur les SSD",
+        "Les cellules de mémoire présentent un nombre limité de cycles d'écriture",
+        "Les SSD nécessitent des disques rotatifs pour l'accès aux données",
+        "Le contrôleur d'un SSD ne peut pas répartir les accès"
+      ],
+      "correct": 1,
+      "explanation": "La leçon explique que les cellules de mémoire des SSD présentent un nombre limité de cycles d'écriture, c'est pourquoi les algorithmes des contrôleurs doivent assurer, dans le cadre du wear leveling, une répartition homogène des écritures."
+    },
+    {
+      "type": "single-choice",
+      "question": "Par quoi la fréquence de l'interruption du timer système est-elle définie dans le noyau Linux ?",
+      "options": [
+        "Par le nombre de cœurs de processeur",
+        "Par la taille de la mémoire principale",
+        "Par la constante HZ",
+        "Par le nombre de run queues"
+      ],
+      "correct": 2,
+      "explanation": "Selon la leçon, l'interruption du timer système est déclenchée à une fréquence fixe, appelée tick rate et définie par la constante HZ ; les valeurs typiques se situent entre 100 et 1000 Hz."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quelles tâches l'interruption du timer remplit-elle, selon la leçon ?",
+      "options": [
+        "Mise à jour de l'uptime du système et de l'horloge système",
+        "Initialisation du système de fichiers au démarrage du système",
+        "Vérification des tranches de temps des processus et initiation des changements de tâche",
+        "Équilibrage des run queues sur les systèmes multiprocessus"
+      ],
+      "correct": [0, 2, 3],
+      "explanation": "La leçon mentionne notamment la mise à jour de l'uptime du système et de l'horloge système, l'équilibrage des run queues sur les systèmes multiprocessus ainsi que la vérification des tranches de temps des processus avec initiation des changements de tâche. L'initialisation du système de fichiers n'est pas citée comme tâche de l'interruption du timer."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "03-synchronisation",
+  "title": "Synchronisation et interblocages",
+  "number": 3,
+  "description": "Exclusion mutuelle, sémaphores, moniteurs, passage de messages et interblocages.",
+  "source": "materials/Skript/Betriebssysteme/03_synchronisation.tex",
+  "machine_translated": true
+}

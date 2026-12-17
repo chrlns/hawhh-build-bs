@@ -1,0 +1,90 @@
+{
+  "lesson": "06-10-quiz",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Pourquoi l'accès aux données est-il aléatoire sur les Block Devices ?",
+      "options": [
+        "Parce que les blocs de données sont traités dans une file d'attente",
+        "Parce que chaque bloc est adressable directement",
+        "Parce que les appareils envoient un flux continu de caractères",
+        "Parce que le contrôleur DMA met tous les blocs de données en tampon à l'avance"
+      ],
+      "correct": 1,
+      "explanation": "La leçon sur les Block Devices cite comme caractéristique essentielle l'accès aléatoire à ces blocs de données, car chaque bloc est adressable directement."
+    },
+    {
+      "type": "single-choice",
+      "question": "Comment le contrôleur DMA informe-t-il le système d'exploitation de la fin d'un transfert ?",
+      "options": [
+        "Au moyen d'une interruption",
+        "Par interrogation du contrôleur par le CPU (polling)",
+        "Par un timeout de l'interruption du timer système",
+        "Par une instruction d'écriture basée sur les ports du CPU"
+      ],
+      "correct": 0,
+      "explanation": "La leçon sur DMA indique : une fois l'opération terminée, le contrôleur DMA informe le système d'exploitation de la fin du transfert au moyen d'une interruption."
+    },
+    {
+      "type": "single-choice",
+      "question": "Via quel composant un périphérique signale-t-il une interruption, selon la leçon ?",
+      "options": [
+        "Via le contrôleur DMA",
+        "Via le pilote de périphérique",
+        "Via le Programmable Interrupt Controller (PIC)",
+        "Via le logiciel d'E/S indépendant des périphériques"
+      ],
+      "correct": 2,
+      "explanation": "Le déroulement décrit du traitement d'interruption commence, selon la leçon, par le signal d'une interruption par un périphérique via le Programmable Interrupt Controller (PIC)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quelles valeurs sont citées dans la leçon comme typiques pour la tick rate (HZ) dans le noyau Linux ?",
+      "options": [
+        "Entre 10 et 100 Hz",
+        "Entre 100 et 1000 Hz",
+        "Entre 1000 et 10000 Hz",
+        "Fixement 50 Hz, indépendamment de la configuration"
+      ],
+      "correct": 1,
+      "explanation": "La leçon sur les horloges et les timers cite des valeurs typiques de HZ entre 100 et 1000 Hz, selon l'architecture et la configuration du système."
+    },
+    {
+      "type": "single-choice",
+      "question": "À partir de quelle adresse la mémoire d'écran du mode texte commence-t-elle généralement sur les systèmes x86 ?",
+      "options": [
+        "0x00000",
+        "0x70000",
+        "0xB8000",
+        "0xC0000"
+      ],
+      "correct": 2,
+      "explanation": "La leçon sur les périphériques de sortie indique que la mémoire d'écran du mode texte est un tampon linéaire qui commence, sur les systèmes x86, généralement à l'adresse 0xB8000."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quel ordonnanceur E/S Linux garantit, selon la leçon, une latence maximale pour les requêtes de lecture et d'écriture ?",
+      "options": [
+        "Deadline",
+        "CFQ (Completely Fair Queuing)",
+        "NOOP",
+        "SSTF"
+      ],
+      "correct": 0,
+      "explanation": "Parmi les ordonnanceurs E/S Linux, l'ordonnanceur Deadline garantit une latence maximale pour les requêtes de lecture et d'écriture, CFQ répartit équitablement la bande passante E/S et NOOP est un ordonnanceur FIFO simple."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Lesquels des algorithmes suivants sont présentés dans la leçon comme des algorithmes d'ordonnancement E/S pour les accès aux disques durs ?",
+      "options": [
+        "SCAN (Elevator Algorithm)",
+        "Round Robin",
+        "C-SCAN (Circular SCAN)",
+        "First-Come, First-Served (FCFS)"
+      ],
+      "correct": [0, 2, 3],
+      "explanation": "La leçon présente FCFS, SSTF, SCAN et C-SCAN comme algorithmes d'ordonnancement E/S. Round Robin n'est pas traité comme algorithme d'ordonnancement E/S dans ce chapitre."
+    }
+  ]
+}

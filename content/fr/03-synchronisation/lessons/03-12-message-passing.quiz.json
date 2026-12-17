@@ -1,0 +1,42 @@
+{
+  "lesson": "03-12-message-passing",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Que signifie l'envoi bloquant dans le passage de messages ?",
+      "options": [
+        "L'expéditeur reprend son exécution dès que le message a été envoyé",
+        "Le destinataire est bloqué jusqu'à l'arrivée d'un message",
+        "L'expéditeur est bloqué jusqu'à ce que le message ait été confirmé par le destinataire",
+        "L'expéditeur vérifie l'arrivée de messages et reprend son exécution"
+      ],
+      "correct": 2,
+      "explanation": "Lors de l'envoi bloquant, l'expéditeur est bloqué jusqu'à ce que le message ait été confirmé par le destinataire."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qu'est-ce qui caractérise l'adressage indirect dans le passage de messages ?",
+      "options": [
+        "L'expéditeur spécifie explicitement le destinataire du message",
+        "Les messages sont envoyés à une station intermédiaire (p. ex. une boîte aux lettres ou un port), depuis laquelle ils peuvent être récupérés par le destinataire",
+        "Chaque message reçoit un nouveau numéro d'expéditeur unique",
+        "Le destinataire doit communiquer son adresse avant l'envoi"
+      ],
+      "correct": 1,
+      "explanation": "Lors de l'adressage indirect, les messages sont envoyés à une station intermédiaire (p. ex. une boîte aux lettres ou un port), ce qui permet un découplage de l'expéditeur et du destinataire."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quelle relation décrit la communication par diffusion, selon la leçon ?",
+      "options": [
+        "Relation n:m",
+        "Relation n:1",
+        "Relation 1:1",
+        "Relation 1:m"
+      ],
+      "correct": 3,
+      "explanation": "La relation 1:m représente, selon la leçon, la communication par diffusion ; la relation n:1 correspond à un port et la relation 1:1 à un pipe."
+    }
+  ]
+}

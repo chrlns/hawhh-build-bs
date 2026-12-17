@@ -1,0 +1,42 @@
+{
+  "lesson": "05-02-dateioperationen-und-verzeichnisoperationen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quelle est la fonction de l'opération fichier `seek` ?",
+      "options": [
+        "Elle supprime un fichier existant du support de données",
+        "Elle positionne la position de lecture/écriture",
+        "Elle modifie les droits d'accès d'un fichier",
+        "Elle renomme un fichier"
+      ],
+      "correct": 1,
+      "explanation": "Parmi les opérations fondamentales sur les fichiers figure notamment le positionnement de la position de lecture/écriture (`seek`)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quelle est une propriété des Memory Mapped Files ?",
+      "options": [
+        "Ils ne peuvent être ouverts qu'en écriture",
+        "Ils ne fonctionnent qu'avec un seul processus à la fois",
+        "Ils exigent que le fichier entier se trouve déjà en mémoire vive",
+        "Ils permettent l'ouverture de fichiers très volumineux qui, autrement, ne tiendraient pas en mémoire vive"
+      ],
+      "correct": 3,
+      "explanation": "Avec les Memory Mapped Files, les fichiers sont mappés directement dans la mémoire virtuelle ; de plus, de cette manière, on peut ouvrir et traiter des fichiers très volumineux qui, autrement, ne tiendraient pas en mémoire vive."
+    },
+    {
+      "type": "single-choice",
+      "question": "Avec quelle opération, selon la leçon, un répertoire est-il ouvert ?",
+      "options": [
+        "readdir",
+        "mkdir",
+        "opendir",
+        "closedir"
+      ],
+      "correct": 2,
+      "explanation": "Les opérations sur les répertoires comprennent la création (`mkdir`), la suppression (`rmdir`), l'ouverture (`opendir`), la fermeture (`closedir`) et la lecture (`readdir`) de répertoires."
+    }
+  ]
+}

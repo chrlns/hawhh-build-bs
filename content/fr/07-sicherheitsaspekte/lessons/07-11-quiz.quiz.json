@@ -1,0 +1,72 @@
+{
+  "lesson": "07-11-quiz",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Comment un domaine de protection est-il défini dans les systèmes basés sur UNIX (y compris Linux) ?",
+      "options": [
+        "Par la combinaison du nom d'hôte et du numéro de processus",
+        "Par la combinaison de l'User ID (UID) et de la Group ID (GID)",
+        "Par la combinaison du numéro de port et de l'adresse IP",
+        "Par la combinaison du jeton de session et de l'horodatage"
+      ],
+      "correct": 1,
+      "explanation": "Dans les systèmes basés sur UNIX, un domaine est défini par la combinaison de l'User ID (UID) et de la Group ID (GID)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quel principe stipule que chaque processus ne devrait être doté que des droits minimaux nécessaires pour accomplir ses tâches ?",
+      "options": [
+        "Principe de transparence maximale",
+        "Principe de complexité minimale",
+        "Principe des moindres privilèges (Principle of Least Privilege)",
+        "Principe des quatre yeux"
+      ],
+      "correct": 2,
+      "explanation": "Le principe des moindres privilèges (Principle of Least Privilege) stipule que chaque processus ne devrait être doté que des droits minimaux nécessaires."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quelle fonction non sûre en C est mentionnée dans la leçon comme raison typique d'un débordement de tampon ?",
+      "options": [
+        "sprintf",
+        "strlen",
+        "malloc",
+        "strcpy"
+      ],
+      "correct": 3,
+      "explanation": "La leçon mentionne des fonctions non sûres comme strcpy en C, qui n'effectuent aucune vérification de la taille du tampon."
+    },
+    {
+      "type": "single-choice",
+      "question": "Pourquoi les « Data-Only Attacks » sont-elles particulièrement difficiles à détecter et à empêcher ?",
+      "options": [
+        "Parce qu'elles sont exclusivement dirigées contre des bibliothèques matérielles",
+        "Parce qu'elles ne sont exécutables que la nuit",
+        "Parce qu'elles ne provoquent aucune anomalie apparente dans le déroulement du programme",
+        "Parce qu'elles s'accompagnent toujours d'un chiffrement"
+      ],
+      "correct": 2,
+      "explanation": "De telles attaques manipulent des valeurs de données au lieu du flux de contrôle et ne provoquent aucune anomalie apparente dans le déroulement du programme."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Lesquelles des techniques d'attaque suivantes sont décrites dans le chapitre comme des techniques d'exploitation de vulnérabilités ?",
+      "options": [
+        "Attaques par débordement de tampon",
+        "Attaques par chaîne de formatage",
+        "Injection de commandes",
+        "Analyse de la forme du trafic"
+      ],
+      "correct": [0, 1, 2],
+      "explanation": "Le chapitre traite des attaques par débordement de tampon, des attaques par chaîne de formatage et des attaques par injection de commandes comme techniques d'exploitation de vulnérabilités."
+    },
+    {
+      "type": "text-input",
+      "question": "Dans l'exemple de Lamport de la leçon sur l'authentification, f(x) = (3x² + 5) mod 11 est calculé avec les valeurs P1 = 6 et P2 = 3. Quelle valeur donne P3 = f(P2) ? (Saisir uniquement le nombre.)",
+      "answer": "10",
+      "explanation": "Dans l'exemple de la leçon, P3 = f(P2) = f(3) = 10."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "lesson": "03-09-barrieren",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Que décrit le concept de base d'une barrière ?",
+      "options": [
+        "Chaque thread peut continuer immédiatement dès qu'il a achevé sa phase",
+        "Un nombre déterminé de threads s'arrête jusqu'à ce que tous les threads concernés aient atteint ce point ; ce n'est qu'alors que tous peuvent continuer simultanément",
+        "Un seul thread a le droit de passer la barrière, tous les autres attendent individuellement",
+        "Les threads sont terminés dès qu'ils ont atteint une barrière"
+      ],
+      "correct": 1,
+      "explanation": "Avec une barrière, un nombre déterminé de threads s'arrêtent à un point et attendent que tous les threads concernés aient atteint ce point ; ce n'est qu'alors que tous peuvent continuer simultanément."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quelle classe de la bibliothèque standard Java est utilisée dans la pratique, selon la leçon, à la place d'une implémentation de barrière propre ?",
+      "options": [
+        "Semaphore",
+        "ReentrantLock",
+        "CyclicBarrier",
+        "Thread"
+      ],
+      "correct": 2,
+      "explanation": "Dans la pratique, on n'utiliserait pas l'implémentation Java montrée, mais la classe CyclicBarrier de la bibliothèque standard Java."
+    },
+    {
+      "type": "single-choice",
+      "question": "À quoi sert le sémaphore binaire « mutex » dans l'implémentation montrée ?",
+      "options": [
+        "À protéger la section critique dans laquelle la variable compteur count est mise à jour",
+        "À empêcher les threads d'entraver la file d'attente du gate",
+        "À doubler le nombre de threads dans la barrière",
+        "À protéger la bibliothèque standard Java contre les accès"
+      ],
+      "correct": 0,
+      "explanation": "Un sémaphore binaire « mutex » est utilisé pour protéger la section critique dans laquelle la variable compteur count est mise à jour."
+    }
+  ]
+}

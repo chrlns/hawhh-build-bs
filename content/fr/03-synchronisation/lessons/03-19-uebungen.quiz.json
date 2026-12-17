@@ -1,0 +1,66 @@
+{
+  "lesson": "03-19-uebungen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quelle est la différence décisive entre un sémaphore et un mutex, selon la leçon ?",
+      "options": [
+        "Un mutex ne peut être créé que par le noyau du système d'exploitation",
+        "Un mutex ne peut généralement être déverrouillé que par le processus qui l'a également verrouillé",
+        "Un sémaphore ne peut jamais prendre la valeur 0",
+        "Un mutex ne possède pas de file d'attente pour les processus bloqués"
+      ],
+      "correct": 1,
+      "explanation": "Les sémaphores peuvent généralement être utilisés par tout processus sans restriction ; un mutex ne peut généralement être déverrouillé que par le processus qui l'a également verrouillé."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Lesquelles des opérations suivantes font partie des fonctions d'accès de base d'un sémaphore ?",
+      "options": [
+        "P(S) (« Passer »)",
+        "V(S) (« Quitter »)",
+        "L(S) (« Locken »)",
+        "X(S) (« Xorren »)"
+      ],
+      "correct": [0, 1],
+      "explanation": "Outre la variable compteur et la file d'attente, la structure de base d'un sémaphore se compose des deux fonctions d'accès atomiques P(S) et V(S)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Que dit la leçon sur la commande Test-and-Set ?",
+      "options": [
+        "Elle ne définit une variable que si celle-ci a la valeur 1",
+        "Elle nécessite pour cela une file d'attente dans le noyau du système d'exploitation",
+        "Elle vérifie et définit une variable en une seule étape non interruptible",
+        "Elle empêche les opérations bloquantes lors de la lecture et de l'écriture"
+      ],
+      "correct": 2,
+      "explanation": "La commande Test-and-Set permet de vérifier et de définir une variable en une seule étape non interruptible et constitue donc la base matérielle des mécanismes de verrouillage."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qu'est-ce qui caractérise l'adressage indirect dans le passage de messages ?",
+      "options": [
+        "L'expéditeur spécifie explicitement le destinataire du message",
+        "La communication s'effectue exclusivement par diffusion",
+        "L'expéditeur et le destinataire doivent être des processus apparentés",
+        "Les messages sont envoyés à une station intermédiaire telle qu'une boîte aux lettres ou un port"
+      ],
+      "correct": 3,
+      "explanation": "Lors de l'adressage indirect, les messages sont envoyés à une station intermédiaire (p. ex. une boîte aux lettres ou un port), depuis laquelle ils sont récupérés par le destinataire ; cela découple l'expéditeur et le destinataire."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quelle est la différence entre l'envoi bloquant et l'envoi non bloquant dans le passage de messages ?",
+      "options": [
+        "Lors de l'envoi bloquant, l'expéditeur attend une confirmation du destinataire ; lors de l'envoi non bloquant, il reprend son exécution dès que le message a été envoyé",
+        "Lors de l'envoi bloquant, le destinataire ne reçoit jamais ; lors de l'envoi non bloquant, il reçoit toujours",
+        "Lors de l'envoi bloquant, deux processus envoient simultanément ; lors de l'envoi non bloquant, ils envoient l'un après l'autre",
+        "Lors de l'envoi bloquant, le message est rejeté ; lors de l'envoi non bloquant, il est livré"
+      ],
+      "correct": 0,
+      "explanation": "Lors de l'envoi bloquant, l'expéditeur est bloqué jusqu'à ce que le message ait été confirmé par le destinataire ; lors de l'envoi non bloquant, l'expéditeur reprend son exécution dès que le message a été envoyé."
+    }
+  ]
+}

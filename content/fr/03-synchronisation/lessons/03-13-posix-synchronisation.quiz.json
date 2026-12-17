@@ -1,0 +1,42 @@
+{
+  "lesson": "03-13-posix-synchronisation",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Que sont les signaux dans les systèmes UNIX, selon la leçon ?",
+      "options": [
+        "Des minuteurs matériels pour la planification des processus",
+        "Des zones de mémoire partagées entre processus",
+        "Des interruptions logicielles qui peuvent être envoyées de manière asynchrone aux processus",
+        "Des files d'attente pour les processus bloqués dans le noyau"
+      ],
+      "correct": 2,
+      "explanation": "Les signaux sont des interruptions logicielles qui peuvent être envoyées de manière asynchrone aux processus et qui servent à la communication inter-processus et au contrôle des processus."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quel signal est utilisé, selon la leçon, pour terminer un processus ?",
+      "options": [
+        "SIGSEGV",
+        "SIGKILL",
+        "SIGALRM",
+        "SIGSTOP"
+      ],
+      "correct": 1,
+      "explanation": "SIGKILL sert, selon la leçon, au contrôle des processus, p. ex. pour terminer un processus."
+    },
+    {
+      "type": "single-choice",
+      "question": "À quoi sert le signal SIGSEGV, selon la leçon ?",
+      "options": [
+        "Aux événements temporisés comme les minuteurs",
+        "À terminer un processus",
+        "Au traitement des erreurs en cas d'erreurs d'accès à la mémoire",
+        "À la communication entre processus"
+      ],
+      "correct": 2,
+      "explanation": "SIGSEGV est utilisé, selon la leçon, pour le traitement des erreurs en cas d'erreurs d'accès à la mémoire."
+    }
+  ]
+}

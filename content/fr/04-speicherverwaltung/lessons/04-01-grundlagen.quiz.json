@@ -1,0 +1,42 @@
+{
+  "lesson": "04-01-grundlagen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quelle exigence de la gestion de la mémoire principale nécessite un calcul dynamique des adresses à l'exécution ?",
+      "options": [
+        "L'attribution et la libération automatiques de la mémoire principale pour les processus",
+        "L'encapsulation de chaque processus par des espaces d'adresses séparés",
+        "La relocalisation (relocation) du code de programme dans la mémoire principale",
+        "L'échange automatique de processus (swapping)"
+      ],
+      "correct": 2,
+      "explanation": "La relocalisation (relocation) du code de programme dans la mémoire principale permet une utilisation flexible de la mémoire disponible, mais exige toutefois un calcul dynamique des adresses à l'exécution."
+    },
+    {
+      "type": "single-choice",
+      "question": "Selon la leçon, à quoi conduit l'encapsulation de chaque processus par des espaces d'adresses séparés ?",
+      "options": [
+        "Elle décharge la Memory Management Unit (MMU) lors de la conversion d'adresses",
+        "Elle adapte dynamiquement la taille de page à la taille du processus",
+        "Elle réduit le taux de fautes de page tout en assurant du multitâche",
+        "Elle garantit la protection et le contrôle d'accès"
+      ],
+      "correct": 3,
+      "explanation": "L'encapsulation de chaque processus par des espaces d'adresses séparés est essentielle pour garantir la protection et le contrôle d'accès ; elle empêche les processus d'accéder de manière non autorisée à la zone de mémoire d'autres processus."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quelles exigences sont énoncées dans la leçon concernant la gestion de la mémoire principale ?",
+      "options": [
+        "Attribution et libération automatiques de la mémoire principale pour les processus",
+        "Gestion manuelle de la mémoire par le programmeur",
+        "Échange automatique de processus (swapping)",
+        "Une taille de partition fixe pour tous les processus"
+      ],
+      "correct": [0, 2],
+      "explanation": "Sont énoncées, entre autres, l'attribution et la libération automatiques de la mémoire principale, la relocalisation, les espaces d'adresses séparés et l'échange automatique de processus. La gestion manuelle est justement supprimée afin de décharger le programmeur."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "lesson": "06-07-io-scheduling",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quel algorithme d'ordonnancement E/S choisit la requête avec le temps de recherche le plus court, tout en comportant le risque de famine des requêtes concernant des secteurs éloignés ?",
+      "options": [
+        "First-Come, First-Served (FCFS)",
+        "Shortest Seek Time First (SSTF)",
+        "SCAN (Elevator Algorithm)",
+        "C-SCAN (Circular SCAN)"
+      ],
+      "correct": 1,
+      "explanation": "La leçon décrit que SSTF choisit la requête nécessitant le temps de recherche le plus court depuis la position actuelle de la tête de lecture, mais que cela comporte le risque de famine des requêtes concernant des secteurs éloignés."
+    },
+    {
+      "type": "single-choice",
+      "question": "Lequel des ordonnanceurs E/S Linux mentionnés est utilisé, selon la leçon, principalement pour les Solid-State-Drives ?",
+      "options": [
+        "CFQ (Completely Fair Queuing)",
+        "Deadline",
+        "NOOP",
+        "SSTF"
+      ],
+      "correct": 2,
+      "explanation": "La leçon présente NOOP comme un ordonnanceur FIFO simple, utilisé principalement pour les Solid-State-Drives (SSD)."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quelles affirmations sur les techniques d'optimisation de la leçon sont correctes ?",
+      "options": [
+        "Les techniques de lecture anticipée (read-ahead) anticipent les accès en lecture futurs et chargent proactivement des données dans le cache",
+        "Le write-back retarde l'écriture sur le disque dur afin de regrouper plusieurs opérations d'écriture",
+        "Le regroupement E/S (I/O-Merging) sépare les requêtes E/S voisines afin d'augmenter le nombre d'accès physiques",
+        "Le tri (sorting) range les requêtes selon leur position physique sur le support de stockage"
+      ],
+      "correct": [0, 1, 3],
+      "explanation": "Le read-ahead charge proactivement des données dans le cache, le write-back regroupe plusieurs opérations d'écriture et le tri range les requêtes selon leur position physique. Le regroupement E/S réunit les requêtes voisines ou chevauchantes afin de réduire, et non d'augmenter, le nombre d'accès physiques."
+    }
+  ]
+}

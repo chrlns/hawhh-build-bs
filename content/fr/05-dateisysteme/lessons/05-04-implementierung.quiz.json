@@ -1,0 +1,42 @@
+{
+  "lesson": "05-04-implementierung",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quelle information le Superblock stocke-t-il, selon la leçon ?",
+      "options": [
+        "Des métadonnées critiques sur le système de fichiers, telles que la taille de bloc et le nombre de blocs",
+        "Le code du bootloader permettant de démarrer le système",
+        "Les contenus effectifs de tous les fichiers",
+        "La table de partitions de l'ensemble du support de données"
+      ],
+      "correct": 0,
+      "explanation": "Le Superblock stocke des métadonnées critiques sur le système de fichiers, telles que la taille de bloc, le nombre de blocs et les références vers les I-Nodes."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quel est un inconvénient de l'allocation contiguë ?",
+      "options": [
+        "Elle exige de parcourir toute la chaîne de blocs à chaque accès",
+        "Pour des fichiers qui grossissent, elle rend peut-être indisponible un domaine contigu suffisamment grand",
+        "Elle stocke les informations de chaînage dans chaque bloc de données",
+        "Elle empêche des accès séquentiels rapides sur les supports mécaniques"
+      ],
+      "correct": 1,
+      "explanation": "Avec l'allocation contiguë, des problèmes surviennent au niveau de la fragmentation et de la croissance des fichiers, car il se peut qu'aucun domaine contigu suffisamment grand ne soit disponible."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qu'est-ce qui distingue la File Allocation Table (FAT) de la simple liste chaînée ?",
+      "options": [
+        "Avec la FAT, les blocs d'un fichier doivent être physiquement voisins",
+        "Avec la FAT, chaque bloc de données contient le pointeur vers le bloc suivant",
+        "Avec la FAT, les informations de chaînage sont entièrement supprimées",
+        "Avec la FAT, les informations de chaînage sont stockées dans une table séparée"
+      ],
+      "correct": 3,
+      "explanation": "La FAT est une évolution de la liste chaînée, dans laquelle les informations de chaînage sont stockées dans une table séparée et peuvent être conservées en mémoire principale."
+    }
+  ]
+}

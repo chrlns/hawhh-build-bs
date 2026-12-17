@@ -1,0 +1,42 @@
+{
+  "lesson": "05-01-grundlagen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quelle tâche remplit un répertoire selon la leçon ?",
+      "options": [
+        "Il stocke les contenus des fichiers dans des blocs de données consécutifs",
+        "Il contient le code du bootloader permettant de démarrer le système",
+        "Il établit une correspondance entre les noms de fichiers et les fichiers correspondants",
+        "Il gère les sommes de contrôle de tous les blocs stockés sur le support de données"
+      ],
+      "correct": 2,
+      "explanation": "Un répertoire établit une correspondance entre les noms de fichiers et les fichiers correspondants et contient une liste de tous les noms de fichiers ainsi que des informations de gestion associées."
+    },
+    {
+      "type": "single-choice",
+      "question": "Comment la forme la plus fondamentale d'un fichier est-elle décrite selon la leçon ?",
+      "options": [
+        "Une table de numéros de blocs",
+        "Un pointeur vers une table de partitions",
+        "Une liste de toutes les entrées de répertoire",
+        "Un flux d'octets"
+      ],
+      "correct": 3,
+      "explanation": "Les fichiers peuvent être de différents types, la forme la plus fondamentale étant un flux d'octets."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Lesquelles des informations suivantes font partie des informations de gestion typiques qu'un répertoire contient pour les fichiers ?",
+      "options": [
+        "Taille",
+        "Clés de chiffrement",
+        "Droits de possession et d'accès",
+        "Code du bootloader"
+      ],
+      "correct": [0, 2],
+      "explanation": "Les informations de gestion comprennent typiquement les attributs taille, date de stockage, état, éventuellement type de fichier, ainsi que les droits de possession et d'accès."
+    }
+  ]
+}

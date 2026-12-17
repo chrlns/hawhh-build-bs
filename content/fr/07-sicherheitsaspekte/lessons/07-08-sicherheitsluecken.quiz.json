@@ -1,0 +1,42 @@
+{
+  "lesson": "07-08-sicherheitsluecken",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quelle caractéristique des CPU modernes empêche l'exécution de données dans des segments non-code ?",
+      "options": [
+        "Le Protected Mode",
+        "Le bit NX (No-eXecute)",
+        "Le Stack Protector",
+        "La commutation de protection mémoire (pagination)"
+      ],
+      "correct": 1,
+      "explanation": "Les CPU modernes soutiennent la protection contre l'exécution de données grâce au bit NX (No-eXecute), qui empêche l'exécution de données dans des segments non-code."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quel est l'objectif de la technique Return-to-libc ?",
+      "options": [
+        "Du code malveillant propre est introduit directement dans la zone de données",
+        "Toutes les bibliothèques du système d'exploitation sont supprimées",
+        "Le retour est manipulé de manière à pointer vers une fonction de bibliothèque déjà présente dans la mémoire",
+        "Les adresses mémoire de tous les programmes sont randomisées"
+      ],
+      "correct": 2,
+      "explanation": "Au lieu d'introduire son propre code, le retour est manipulé de manière à pointer vers une fonction de bibliothèque déjà présente dans la mémoire, fréquemment la fonction system()."
+    },
+    {
+      "type": "single-choice",
+      "question": "Comment fonctionne l'Address Space Layout Randomization (ASLR) ?",
+      "options": [
+        "Elle chiffre le code programme à chaque compilation",
+        "Elle supprime tous les segments de données après chaque démarrage de programme",
+        "Elle vérifie chaque opération d'écriture mémoire concernant des dépassements",
+        "Elle randomise les adresses mémoire des segments de programme et des bibliothèques à chaque démarrage de programme"
+      ],
+      "correct": 3,
+      "explanation": "L'ASLR randomise les adresses mémoire des segments de programme et des bibliothèques à chaque démarrage de programme, ce qui rend la prédiction d'adresses exactes plus difficile pour les assaillants."
+    }
+  ]
+}

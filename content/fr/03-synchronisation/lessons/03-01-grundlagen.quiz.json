@@ -1,0 +1,42 @@
+{
+  "lesson": "03-01-grundlagen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Selon la leçon, qu'est-ce qu'une section critique (critical section) ?",
+      "options": [
+        "Un domaine du système de fichiers qui appartient de manière exclusive à un processus",
+        "Une zone de code dans laquelle un processus ou un thread accède à des ressources partagées",
+        "Une section dans l'ordonnanceur, dans laquelle les processus sont triés par priorité",
+        "Une fenêtre de temps dans laquelle un seul processus a le droit d'obtenir du temps CPU"
+      ],
+      "correct": 1,
+      "explanation": "Une section critique est une zone de code dans laquelle un processus ou un thread accède à des ressources partagées. Pour préserver l'intégrité des données, au plus un processus ne doit s'y trouver à aucun instant."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quels des problèmes suivants sont traités par les mécanismes de synchronisation, selon la leçon ?",
+      "options": [
+        "L'exclusion mutuelle (Mutual Exclusion)",
+        "Le contrôle du déroulement en cas de dépendances",
+        "La communication entre processus",
+        "La répartition du temps CPU entre les processus"
+      ],
+      "correct": [0, 1, 2],
+      "explanation": "La leçon cite comme principaux problèmes l'exclusion mutuelle, le contrôle du déroulement en cas de dépendances et la communication entre processus."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quelle affirmation est vraie pour les sections critiques, selon la leçon ?",
+      "options": [
+        "Les accès multiples sont autorisés, tant que l'intégrité des données est préservée",
+        "Seuls les processus à haute priorité ont le droit d'entrer dans la section critique",
+        "À tout instant, au plus un processus se trouve dans une section critique",
+        "Chaque processus doit quitter la section critique avec une barrière"
+      ],
+      "correct": 2,
+      "explanation": "Pour préserver l'intégrité des données et éviter les incohérences, il faut s'assurer qu'à tout instant, au plus un processus se trouve dans une section critique."
+    }
+  ]
+}

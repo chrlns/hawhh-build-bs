@@ -1,0 +1,42 @@
+{
+  "lesson": "05-09-zuverlaessigkeit",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quel outil de vérification de la cohérence, selon la leçon, est utilisé pour les systèmes de fichiers NTFS ?",
+      "options": [
+        "fsck",
+        "scandisk",
+        "chkdsk",
+        "e2fsck"
+      ],
+      "correct": 2,
+      "explanation": "La leçon mentionne `scandisk` pour les systèmes de fichiers FAT, `chkdsk` pour NTFS et `fsck` pour les systèmes basés sur Unix."
+    },
+    {
+      "type": "single-choice",
+      "question": "Pourquoi les systèmes de fichiers actuels tels que ZFS ou btrfs stockent-ils en principe des sommes de contrôle pour tous les blocs de données ?",
+      "options": [
+        "Pour augmenter la vitesse de lecture des blocs de données",
+        "Pour pouvoir au moins détecter les erreurs de lisibilité des blocs de données",
+        "Pour nettoyer automatiquement les blocs en double",
+        "Pour protéger le Superblock en cas de plantage système"
+      ],
+      "correct": 1,
+      "explanation": "Parce que les SSD vieillissent eux aussi avec le temps et que les blocs de données deviennent de plus en plus difficiles à lire, de tels systèmes de fichiers stockent des sommes de contrôle, afin que les erreurs soient au moins détectées (même si elles ne sont pas encore corrigées)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quels effets les défauts de surface sur un disque dur mécanique ont-ils, selon la leçon ?",
+      "options": [
+        "La table de partitions devient illisible",
+        "Le Superblock du système de fichiers est endommagé",
+        "Des blocs individuels du disque dur ne peuvent plus être lus",
+        "Toutes les métadonnées sont perdues de manière irrémédiable"
+      ],
+      "correct": 2,
+      "explanation": "Les défauts de surface qui apparaissent avec le temps empêchent la lecture de blocs individuels du disque dur."
+    }
+  ]
+}

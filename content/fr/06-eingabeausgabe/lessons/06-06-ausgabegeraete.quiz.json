@@ -1,0 +1,42 @@
+{
+  "lesson": "06-06-ausgabegeraete",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quelle résolution offre le VGA Mode 3 typiquement utilisé sur les PC x86 ?",
+      "options": [
+        "40x25 caractères",
+        "80x25 caractères",
+        "80x50 caractères",
+        "160x50 caractères"
+      ],
+      "correct": 1,
+      "explanation": "La leçon indique que sur les PC x86 on utilise typiquement le VGA Mode 3, qui offre une résolution de 80x25 caractères."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quelle affirmation vaut, selon la leçon, pour l'API Vulkan ?",
+      "options": [
+        "Vulkan est une couche d'abstraction très mince qui permet un accès très fingranulaire au matériel",
+        "Vulkan offre le plus haut niveau d'abstraction de toutes les API mentionnées",
+        "Vulkan est utilisé exclusivement pour la sortie en mode texte",
+        "Vulkan remplace entièrement le framebuffer"
+      ],
+      "correct": 0,
+      "explanation": "La leçon précise que Vulkan n'est qu'une couche d'abstraction très mince et qu'elle permet (et impose) un accès très fingranulaire au matériel."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "De quelles tâches les cartes graphiques modernes sont-elles responsables, selon la leçon ?",
+      "options": [
+        "Gestion du système de fichiers sur le disque dur",
+        "Rendus de graphiques 2D et 3D",
+        "Exécution de calculs SIMD",
+        "Encodage et décodage vidéo accélérés par le matériel"
+      ],
+      "correct": [1, 2, 3],
+      "explanation": "Pour les cartes graphiques, la leçon mentionne les rendus de graphiques 2D et 3D, l'exécution de calculs SIMD (par ex. pour les shaders ou les modèles d'IA) ainsi que l'encodage et le décodage vidéo accélérés par le matériel. La gestion du système de fichiers n'en fait pas partie."
+    }
+  ]
+}

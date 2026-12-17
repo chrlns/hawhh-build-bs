@@ -1,0 +1,42 @@
+{
+  "lesson": "03-18-strategien-gegen-deadlocks",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quel algorithme est connu, selon la leçon, pour l'évitement des interblocages ?",
+      "options": [
+        "L'algorithme de Peterson",
+        "L'algorithme Test-and-Set",
+        "L'algorithme du banquier de Dijkstra",
+        "L'algorithme FIFO"
+      ],
+      "correct": 2,
+      "explanation": "Un algorithme connu pour l'évitement des interblocages est l'algorithme du banquier de Dijkstra."
+    },
+    {
+      "type": "single-choice",
+      "question": "Que exige l'algorithme du banquier, selon la leçon, ce qui n'est souvent pas disponible dans la pratique ?",
+      "options": [
+        "L'exécution bloquante de tous les processus",
+        "Un graphe d'allocation de ressources sans cycles",
+        "L'analyse périodique de l'ensemble du système",
+        "Une connaissance préalable des demandes maximales de ressources de tous les processus"
+      ],
+      "correct": 3,
+      "explanation": "L'algorithme du banquier exige une connaissance préalable des demandes maximales de ressources de tous les processus, ce qui n'est souvent pas disponible dans la pratique."
+    },
+    {
+      "type": "single-choice",
+      "question": "Comment l'attente circulaire est-elle empêchée, selon la leçon, dans le cadre de l'empêchement des interblocages ?",
+      "options": [
+        "Les ressources sont attribuées aux processus par priorité",
+        "Les ressources sont attribuées à tous les processus simultanément",
+        "Les ressources sont demandées dans un ordre fixe",
+        "Les ressources sont retirées de force au bout d'un court délai"
+      ],
+      "correct": 2,
+      "explanation": "Pour éviter l'attente circulaire, les ressources sont demandées dans un ordre fixe."
+    }
+  ]
+}

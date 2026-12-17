@@ -1,0 +1,42 @@
+{
+  "lesson": "06-02-block-devices-und-character-devices",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Dans quelles tailles les Block Devices transmettent-ils typiquement les données par blocs ?",
+      "options": [
+        "De 64 à 512 octets",
+        "De 512 à 32768 octets",
+        "De 4 KB à 1 MB",
+        "De 1 MB à 16 MB"
+      ],
+      "correct": 1,
+      "explanation": "La leçon indique que les Block Devices transmettent toujours les données par blocs, typiquement en tailles de 512 à 32768 octets."
+    },
+    {
+      "type": "single-choice",
+      "question": "Lequel des périphériques suivants est cité dans la leçon comme représentant typique des Character Devices ?",
+      "options": [
+        "Disques durs",
+        "Solid-State-Drives",
+        "Appareils réseau",
+        "Lecteurs DVD"
+      ],
+      "correct": 2,
+      "explanation": "Comme représentants typiques des Character Devices, la leçon cite les souris, les claviers et les appareils réseau. Les disques durs et les SSD sont des exemples classiques de Block Devices."
+    },
+    {
+      "type": "single-choice",
+      "question": "Où les contrôleurs peuvent-ils être implémentés, selon la leçon ?",
+      "options": [
+        "Uniquement intégrés à la carte mère",
+        "Uniquement sous forme de carte d'extension séparée",
+        "Uniquement directement dans l'appareil lui-même",
+        "Intégrés à la carte mère, sous forme de carte d'extension séparée ou directement dans l'appareil lui-même"
+      ],
+      "correct": 3,
+      "explanation": "La leçon mentionne les trois possibilités : les contrôleurs peuvent être intégrés à la carte mère, réalisés sous forme de carte d'extension séparée ou implémentés directement dans l'appareil lui-même."
+    }
+  ]
+}

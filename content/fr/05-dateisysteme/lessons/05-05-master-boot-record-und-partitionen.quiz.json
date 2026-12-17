@@ -1,0 +1,42 @@
+{
+  "lesson": "05-05-master-boot-record-und-partitionen",
+  "generated": true,
+  "items": [
+    {
+      "type": "multiple-choice",
+      "question": "De quels éléments le Master Boot Record (MBR) se compose-t-il typiquement, selon la leçon ?",
+      "options": [
+        "Code du bootloader",
+        "Une table de partitions",
+        "Une copie du Superblock",
+        "Une signature permettant l'identification du MBR"
+      ],
+      "correct": [0, 1, 3],
+      "explanation": "Le MBR se compose typiquement d'un code de bootloader, d'une table de partitions et d'une signature permettant l'identification du MBR."
+    },
+    {
+      "type": "single-choice",
+      "question": "Que se passe-t-il, selon la leçon, après que le code du MBR a identifié la partition active ?",
+      "options": [
+        "Il crée une nouvelle table de partitions",
+        "Il copie le Superblock en mémoire vive",
+        "Il charge son bloc de démarrage et transfère le contrôle au système d'exploitation qui y est stocké",
+        "Il vérifie l'occupation de tous les blocs de données"
+      ],
+      "correct": 2,
+      "explanation": "Le code du MBR identifie la partition active, charge son bloc de démarrage et transfère le contrôle au système d'exploitation qui y est stocké."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qu'est-ce qui, selon la leçon, est lancé avec le code de bootloader du MBR ?",
+      "options": [
+        "Directement seulement le noyau",
+        "Soit le noyau, soit un chargeur de système tel que GRUB",
+        "La liste de libres du système de fichiers",
+        "La table de partitions du support de données"
+      ],
+      "correct": 1,
+      "explanation": "Le code de bootloader est un code exécutable avec lequel est lancé soit le noyau, soit (plus fréquemment) des chargeurs de système plus performants tels que GRUB."
+    }
+  ]
+}

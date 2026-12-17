@@ -1,0 +1,42 @@
+{
+  "lesson": "03-15-shared-memory",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quel appel système crée une région de mémoire partagée ou recherche une région existante ?",
+      "options": [
+        "shmat",
+        "msgget",
+        "shmget",
+        "msgsnd"
+      ],
+      "correct": 2,
+      "explanation": "La première étape de l'utilisation de la mémoire partagée est la création ou la recherche d'une région de mémoire partagée via shmget(key, size, flag)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qui est responsable, selon la leçon, de la synchronisation de l'accès à une zone de mémoire partagée ?",
+      "options": [
+        "Le noyau du système d'exploitation, automatiquement",
+        "L'ordonnanceur du système d'exploitation",
+        "La région de mémoire partagée elle-même",
+        "Le programmeur, p. ex. au moyen de sémaphores ou de mutex"
+      ],
+      "correct": 3,
+      "explanation": "La synchronisation de l'accès relève de la responsabilité du programmeur ; pour ce faire, des mécanismes supplémentaires tels que des sémaphores ou des mutex doivent être utilisés."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quel appel est utilisé pour envoyer un message à une file de messages ?",
+      "options": [
+        "msgrcv",
+        "msgctl",
+        "msgsnd",
+        "msgget"
+      ],
+      "correct": 2,
+      "explanation": "L'envoi d'un message s'effectue dans UNIX via msgsnd(msgqid, &msg, length, flag)."
+    }
+  ]
+}

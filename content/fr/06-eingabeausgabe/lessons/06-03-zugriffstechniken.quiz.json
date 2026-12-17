@@ -1,0 +1,42 @@
+{
+  "lesson": "06-03-zugriffstechniken",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quelles instructions CPU sont utilisées, selon la leçon, pour lire et écrire des données lors de l'accès basé sur les ports ?",
+      "options": [
+        "load et store",
+        "in et out",
+        "read et write",
+        "mov et jmp"
+      ],
+      "correct": 1,
+      "explanation": "La leçon cite comme instructions typiques de l'accès basé sur les ports `in` pour lire et `out` pour écrire des données."
+    },
+    {
+      "type": "single-choice",
+      "question": "Que le système d'exploitation transmet-il au contrôleur DMA lors d'un transfert DMA ?",
+      "options": [
+        "Le port et l'horloge de l'appareil",
+        "Une liste de tous les fichiers ouverts du processus",
+        "L'adresse de départ et la taille de la zone de mémoire principale concernée",
+        "Le vecteur d'interruption complet du contrôleur de périphérique"
+      ],
+      "correct": 2,
+      "explanation": "Selon la leçon, le système d'exploitation transmet au contrôleur DMA l'adresse de départ et la taille de la zone de mémoire principale concernée, puis le contrôleur DMA pilote ensuite de manière autonome le transfert."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quelles affirmations sur le Memory-Mapped I/O sont correctes selon la leçon ?",
+      "options": [
+        "L'accès utilise un espace d'adresses E/S séparé comme lors de l'accès basé sur les ports",
+        "Les registres du contrôleur sont mappés dans l'espace d'adresses de la mémoire virtuelle",
+        "Pour l'accès, les mêmes instructions sont utilisées que pour les accès mémoire normaux",
+        "Les appareils avec leurs propres zones de mémoire, par ex. les cartes graphiques, sont adressés ainsi"
+      ],
+      "correct": [1, 2, 3],
+      "explanation": "Avec le Memory-Mapped I/O, les registres et la mémoire du contrôleur sont mappés dans l'espace d'adresses de la mémoire virtuelle, de sorte que les mêmes instructions que pour les accès mémoire normaux peuvent être utilisées ; les cartes graphiques avec leur mémoire vidéo sont également adressées ainsi. L'espace d'adresses E/S séparé, en revanche, relève de l'accès basé sur les ports."
+    }
+  ]
+}

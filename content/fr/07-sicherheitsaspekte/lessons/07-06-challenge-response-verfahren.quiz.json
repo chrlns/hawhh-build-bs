@@ -1,0 +1,42 @@
+{
+  "lesson": "07-06-challenge-response-verfahren",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Que se passe-t-il avec la clé privée d'une smartcard lors de l'authentification par possession ?",
+      "options": [
+        "Elle est transmise au serveur à chaque connexion",
+        "Elle est supprimée par la puce de la smartcard après chaque utilisation",
+        "Elle est stockée sur un serveur de sauvegarde pour la restauration",
+        "Elle ne quitte jamais la smartcard"
+      ],
+      "correct": 3,
+      "explanation": "L'avantage réside dans le fait que la clé privée ne quitte jamais la smartcard, ce qui augmente la sécurité."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Lesquelles des éléments suivants sont mentionnés dans la leçon comme caractéristiques biométriques ?",
+      "options": [
+        "Empreintes digitales",
+        "Reconnaissance faciale",
+        "Écriture",
+        "Analyse de la marche"
+      ],
+      "correct": [0, 1, 3],
+      "explanation": "Parmi les caractéristiques biométriques mentionnées figurent les empreintes digitales, la reconnaissance faciale, les motifs de l'iris, les profils vocaux, la géométrie de la main et l'analyse de la marche ; l'écriture n'est pas mentionnée."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quel avantage le procédé Challenge-Response décrit offre-t-il ?",
+      "options": [
+        "Les vérifications de certificats coûteuses sont entièrement supprimées",
+        "Le véritable secret (l'algorithme) n'est jamais transmis via le réseau",
+        "Il se passe de tout algorithme secret",
+        "Le challenge peut être réutilisé un nombre illimité de fois"
+      ],
+      "correct": 1,
+      "explanation": "Ce procédé offre l'avantage que le véritable secret (l'algorithme) n'est jamais transmis via le réseau."
+    }
+  ]
+}

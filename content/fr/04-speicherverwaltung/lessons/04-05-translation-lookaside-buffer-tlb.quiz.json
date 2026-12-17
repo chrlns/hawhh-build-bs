@@ -1,0 +1,42 @@
+{
+  "lesson": "04-05-translation-lookaside-buffer-tlb",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Que se passe-t-il en cas d'échec du TLB (miss) ?",
+      "options": [
+        "L'adresse physique est renvoyée directement",
+        "Une nouvelle page est chargée depuis le disque dur en mémoire principale",
+        "La table de pages est consultée et le TLB est mis à jour",
+        "L'algorithme de l'horloge remplace une page en mémoire principale"
+      ],
+      "correct": 2,
+      "explanation": "Selon la leçon, en cas d'échec du TLB (miss), la table de pages est consultée et le TLB est mis à jour. Ce n'est qu'en cas de correspondance (hit) que l'adresse physique est renvoyée directement."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quelle stratégie de remplacement utilise un « bit de référence » pour chaque page et simule une aiguille d'horloge parcourant les pages ?",
+      "options": [
+        "LRU (Least Recently Used)",
+        "Random",
+        "FIFO (First-In-First-Out)",
+        "Algorithme de l'horloge"
+      ],
+      "correct": 3,
+      "explanation": "L'algorithme de l'horloge est une approximation du LRU ; il utilise un « bit de référence » pour chaque page et simule une aiguille d'horloge parcourant les pages."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quelles affirmations sur les stratégies d'allocation de mémoire sont correctes ?",
+      "options": [
+        "Dans l'allocation proportionnelle, l'allocation est basée sur la taille du processus",
+        "L'allocation fixe s'adapte dynamiquement aux besoins du processus",
+        "La Page Fault Frequency (PFF) attribue davantage de trames de pages lorsque le taux de fautes de page est trop élevé",
+        "Le modèle du Working Set retire au processus toutes les pages sauf la plus grande"
+      ],
+      "correct": [0, 2],
+      "explanation": "L'allocation proportionnelle est basée sur la taille du processus, et la PFF ajuste l'allocation en fonction du taux de fautes de page : si le taux est trop élevé, davantage de trames de pages sont attribuées. L'allocation fixe, en revanche, est simple mais rigide."
+    }
+  ]
+}

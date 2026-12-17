@@ -1,0 +1,42 @@
+{
+  "lesson": "03-03-zeitkritische-ablaeufe-race-conditions",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quand une race condition se produit-elle, selon la leçon ?",
+      "options": [
+        "Lorsqu'un processus obtient plus de temps CPU que d'autres processus",
+        "Lorsque le résultat d'une opération dépend de l'ordre temporel ou du timing d'autres événements non maîtrisables",
+        "Lorsque deux processus attendent simultanément des ressources différentes",
+        "Lorsque le noyau du système d'exploitation exécute plusieurs threads sur un cœur"
+      ],
+      "correct": 1,
+      "explanation": "Une race condition se produit lorsque le résultat d'une opération dépend de l'ordre temporel ou du timing d'autres événements non maîtrisables."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quel est le résultat dans l'exemple du compte bancaire, où Alice et Bob retirent chacun 50 euros ?",
+      "options": [
+        "Le solde s'élève à 0 euro, car le compte est à découvert.",
+        "Le solde s'élève à 100 euros, car les deux retraits sont refusés.",
+        "Le solde s'élève à 50 euros, alors qu'au total 100 euros ont été retirés.",
+        "Le solde s'élève à 150 euros, car les deux mises à jour sont additionnées."
+      ],
+      "correct": 2,
+      "explanation": "En raison de la race condition, le solde s'élève à 50 euros à la fin, alors qu'au total 100 euros ont été retirés – les résultats sont incohérents."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quelles mesures la leçon mentionne-t-elle pour éviter les race conditions ?",
+      "options": [
+        "Des mécanismes de synchronisation tels que des verrous mutex, des sémaphores ou des opérations atomiques",
+        "La désactivation du multithreading pendant les sections critiques",
+        "Le doublement de la taille des variables partagées",
+        "La sauvegarde périodique de toutes les variables sur le disque dur"
+      ],
+      "correct": 0,
+      "explanation": "Pour éviter les race conditions, il faut utiliser des mécanismes de synchronisation tels que des verrous mutex, des sémaphores ou des opérations atomiques, afin que les sections critiques s'exécutent de manière contrôlée."
+    }
+  ]
+}
