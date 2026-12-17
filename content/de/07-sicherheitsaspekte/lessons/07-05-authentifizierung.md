@@ -29,7 +29,7 @@ Bei der Lamport-Methode wird zunächst ein geheimes Passwort „s" gewählt und 
 
 Bei jeder Authentifizierung wird das nächste Passwort in der Kette verwendet und anschließend verworfen. Dieses Verfahren bietet eine höhere Sicherheit als statische Passwörter, da selbst bei Abfangen eines Passworts keine Rückschlüsse auf zukünftige Passwörter möglich sind.
 
-Schauen wir uns das Verfahren an einem einfachen Beispiel an: Statt eines textuellen Passworts verwenden wir einfach nur Zahlen und unsere Hashfunktion ist sehr einfach (und definitiv nicht kryptografisch sicher). Wir wählen $f(x) = (3 x^2 + 5) \mod 11$ und wollen drei Passwörter generien ($n=3$). Als geheimes Ausgangspasswort nehmen wir die Zahl $13$.
+Schauen wir uns das Verfahren an einem einfachen Beispiel an: Statt eines textuellen Passworts verwenden wir einfach nur Zahlen und unsere Hashfunktion ist sehr einfach (und definitiv nicht kryptografisch sicher). Wir wählen $f(x) = (3 x^2 + 5) \mod 11$ und wollen drei Passwörter generieren ($n=3$). Als geheimes Ausgangspasswort nehmen wir die Zahl $13$.
 
 Wir berechnen also drei Einmalpasswörter:
 

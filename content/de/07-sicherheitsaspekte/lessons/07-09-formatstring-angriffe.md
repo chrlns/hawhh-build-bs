@@ -36,6 +36,6 @@ Dies würde nicht nur die beabsichtigte Kopierfunktion ausführen, sondern auch 
 
 Um solche Angriffe zu verhindern, sollten Entwickler niemals ungeprüfte Benutzereingaben direkt in Systemkommandos einbetten. Stattdessen sollten sichere APIs verwendet werden, die eine klare Trennung zwischen Kommandos und Daten ermöglichen.
 
-Zusammenfassend lässt sich sagen, dass das Ausnutzen von Sicherheitslücken ein komplexes und sich ständig weiterentwickelndes Feld ist. Moderne Betriebssysteme implementieren eine Vielzahl von Schutzmechanismen, um diese Angriffe zu erschweren. Dennoch bleibt die Wachsamkeit von Entwicklern und Systemadministratoren entscheidend, um Systeme vor neuen und evolvierten Angriffstechniken zu schützen.
+Zusammenfassend lässt sich sagen, dass das Ausnutzen von Sicherheitslücken ein komplexes und sich ständig weiterentwickelndes Feld ist. Moderne Betriebssysteme implementieren eine Vielzahl von Schutzmechanismen, um diese Angriffe zu erschweren. Dennoch bleibt die Wachsamkeit von Entwicklern und Systemadministratoren entscheidend, um Systeme vor neuen und weiterentwickelten Angriffstechniken zu schützen.
 
 :::quiz{src="07-09-formatstring-angriffe.quiz.json"}:::

@@ -10,9 +10,9 @@ Die dritte Generation brachte signifikante Fortschritte in der Computertechnolog
 
 Die IBM System/360 Serie (siehe Abbildung IBM System/360) war auf dem Markt mit einer Familie kompatibler Computer unterschiedlicher Leistungsklassen äußerst erfolgreich. Für diese Serie wurde das erste umfassende Betriebssystem, OS/360, entwickelt. Dieses System war ein wichtiger Meilenstein in der Betriebssystementwicklung in Sachen Funktionalität und Komplexität.
 
-:::image{src="images/360-91-panel.jpg" alt="IBM System/360 Modell 91 Bedienerkonsole bei der NASA" caption="BM System/360 Modell 91 Bedienerkonsole bei der NASA, irgendwann in den späten 1960er Jahren."}:::
+:::image{src="images/360-91-panel.jpg" alt="IBM System/360 Modell 91 Bedienerkonsole bei der NASA" caption="IBM System/360 Modell 91 Bedienerkonsole bei der NASA, irgendwann in den späten 1960er Jahren."}:::
 
-Parallel dazu entstanden Time-Sharing-Systeme wie CTSS (Compatible Time-Sharing System) am MIT und MULTICS, die interaktives Arbeiten am Computer ermöglichten. Diese Systeme erlaubten mehreren Benutzern, gleichzeitig an einem Computer zu arbeiten, was die Grundlage für moderne Multitasking-Betriebssysteme legte. Auch das Ur-UNIX-System entstand zu dieser Zeit, das noch heute in Form von diversen BDSUnix-Varianten (FreeBSD, OpenBSD, NetBSD, etc.) verbreitet ist.
+Parallel dazu entstanden Time-Sharing-Systeme wie CTSS (Compatible Time-Sharing System) am MIT und MULTICS, die interaktives Arbeiten am Computer ermöglichten. Diese Systeme erlaubten mehreren Benutzern, gleichzeitig an einem Computer zu arbeiten, was die Grundlage für moderne Multitasking-Betriebssysteme legte. Auch das Ur-UNIX-System entstand zu dieser Zeit, das noch heute in Form von diversen BSD-Varianten (FreeBSD, OpenBSD, NetBSD, etc.) verbreitet ist.
 
 ### Vierte Generation (seit 1980): Personal Computer
 

@@ -32,7 +32,7 @@ Vermutlich hat jede Person, die ein nicht triviales technisches Gerät verwendet
 
 ### Definition und Aufgaben
 
-Ein Betriebssystem ist eine komplexe Software, die als Schnittstelle zwischen der Hardware eines Computers und den Anwendungsprogrammen fungiert (Tanenbaum/Woodhull 2006, S. 4 ff.; Tanenbaum 1995, S. 5 ff.). Die Komplexität ist keine notwendige Bedingung für ein Betriebssystem, sondern ergibt sich aus den zentrale Aufgaben, die es erfüllen muss:
+Ein Betriebssystem ist eine komplexe Software, die als Schnittstelle zwischen der Hardware eines Computers und den Anwendungsprogrammen fungiert (Tanenbaum/Woodhull 2006, S. 4 ff.; Tanenbaum 1995, S. 5 ff.). Die Komplexität ist keine notwendige Bedingung für ein Betriebssystem, sondern ergibt sich aus den zentralen Aufgaben, die es erfüllen muss:
 
 - Initialisierung und Verwaltung bzw. Organisation der Hardwareressourcen
 - Bereitstellung einer einheitlichen Schnittstelle für Anwendungsprogramme

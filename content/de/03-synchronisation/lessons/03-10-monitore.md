@@ -4,7 +4,7 @@ chapter: 03-synchronisation
 lesson: 03-10-monitore
 order: 10
 ---
-Monitore sind ein Synchronisationskonzept, das 1974 von C.A.R. Hoare und Per Brinch Hansen eingeführt wurde. Ein Monitor kapselt gemeinsam genutzte Daten und die Operationen, die auf diese Daten zugreifen, in einem Modul. Das grundlegende Konzept eines Monitors besteht darin, dass zu jedem Zeitpunkt nur ein Thread innerhalb des Monitors aktiv sein kann, wodurch der wechselseitige Ausschluss automatisch gewährleistet wird.
+Monitore sind ein Synchronisationskonzept, das unabhängig voneinander von Per Brinch Hansen (1973) und C.A.R. Hoare (1974) eingeführt wurde. Ein Monitor kapselt gemeinsam genutzte Daten und die Operationen, die auf diese Daten zugreifen, in einem Modul. Das grundlegende Konzept eines Monitors besteht darin, dass zu jedem Zeitpunkt nur ein Thread innerhalb des Monitors aktiv sein kann, wodurch der wechselseitige Ausschluss automatisch gewährleistet wird.
 
 Die Hauptvorteile von Monitoren sind:
 

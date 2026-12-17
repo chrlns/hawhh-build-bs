@@ -47,6 +47,6 @@ V(S): S = 1;
 
 Mutexe sind häufig in Programmiersprachen oder in Threading-Bibliotheken wie pthreads implementiert.
 
-Zwar wird ein Mutex als ein Spezialfall eines Semaphores betrachtet, in Bibliotheken wie pthreads findet sich jedoch ein in der Praxis entscheidender Unterschied: Semaphore lassen sich üblicherweise von jedem Prozess ohne Einschränkungen benutzen. Jeder Prozess darf P oder S aufrufen. Ein Mutex darf üblicherweise nur von dem Prozess entsperrt werden, der es auch gesperrt hat.
+Zwar wird ein Mutex als ein Spezialfall eines Semaphores betrachtet, in Bibliotheken wie pthreads findet sich jedoch ein in der Praxis entscheidender Unterschied: Semaphore lassen sich üblicherweise von jedem Prozess ohne Einschränkungen benutzen. Jeder Prozess darf P oder V aufrufen. Ein Mutex darf üblicherweise nur von dem Prozess entsperrt werden, der es auch gesperrt hat.
 
 :::quiz{src="03-07-semaphore.quiz.json"}:::

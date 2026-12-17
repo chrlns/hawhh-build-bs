@@ -8,7 +8,7 @@ order: 1
 
 Ein- und Ausgabeoperationen stellen die Schnittstelle zwischen der abstrakten Welt der Softwareanwendungen und der physischen Realität der Hardwarekomponenten. Dieses Kapitel widmet sich der komplexen Interaktion zwischen Betriebssystem, Anwendungssoftware und den vielfältigen Ein- und Ausgabegeräten eines Computersystems.
 
-Wir beginnen mit einer Betrachtung der grundlegenden I/O-Hardware. Hierbei unterscheiden wir zwischen insbesondere zwischen blockorientierten und zeichenorientierten Geräten, und untersuchen die Rolle von Controllern als Vermittler zwischen Betriebssystem und Peripheriegeräten. Besondere Aufmerksamkeit wird den verschiedenen Zugriffstechniken gewidmet, einschließlich des port-basierten Zugriffs, des Memory-Mapped I/O und des Direct Memory Access (DMA).
+Wir beginnen mit einer Betrachtung der grundlegenden I/O-Hardware. Hierbei unterscheiden wir zwischen blockorientierten und zeichenorientierten Geräten, und untersuchen die Rolle von Controllern als Vermittler zwischen Betriebssystem und Peripheriegeräten. Besondere Aufmerksamkeit wird den verschiedenen Zugriffstechniken gewidmet, einschließlich des port-basierten Zugriffs, des Memory-Mapped I/O und des Direct Memory Access (DMA).
 
 Im Anschluss wenden wir uns den softwareseitigen Aspekten der Ein- und Ausgabeverwaltung zu. Wir analysieren die Ziele und die Schichtenarchitektur der I/O-Software und betrachten verschiedene Implementierungsstrategien wie die programmierte Ein-/Ausgabe und die Interrupt-gesteuerte Ein-/Ausgabe. Die zentrale Rolle von Gerätetreibern und das UNIX E/A-Konzept werden ebenfalls eingehend erörtert.
 

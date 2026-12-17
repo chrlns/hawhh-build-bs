@@ -11,7 +11,7 @@ Eine *Race Condition* tritt auf, wenn das Ergebnis einer Operation von der zeitl
 Ein typisches Beispiel für eine Race Condition ist die gleichzeitige Inkrementierung einer gemeinsam genutzten Variable durch mehrere Threads. Wenn die Operation nicht atomar ist, kann es zu fehlerhaften Ergebnissen kommen.
 
 Ein Beispiel:
-Nehmen wir einmal an wir haben ein Bankkonto mit einem Guthaben von 100 Euro. Zwei Personen (Prozesse), Alice und Bob, die beide Zugriff auf das Konto haben, versuchen gleichzeitig, 50 Euro abzuheben.
+Nehmen wir einmal an, wir haben ein Bankkonto mit einem Guthaben von 100 Euro. Zwei Personen (Prozesse), Alice und Bob, die beide Zugriff auf das Konto haben, versuchen gleichzeitig, 50 Euro abzuheben.
 
 Die Abhebung erfolgt in zwei Schritten:
 
