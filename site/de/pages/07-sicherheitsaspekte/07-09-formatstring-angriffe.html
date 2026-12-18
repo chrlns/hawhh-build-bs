@@ -13,7 +13,7 @@
 <span class="semester">WiSe 2026/27</span>
 <span class="progress-label" data-progress hidden></span>
 <span class="theme-switch" data-theme-switch role="group" aria-label="Erscheinungsbild"><button type="button" data-theme-set="auto" aria-pressed="true">Auto</button><button type="button" data-theme-set="dark" aria-pressed="false">Dunkel</button><button type="button" data-theme-set="light" aria-pressed="false">Hell</button></span></p>
-<nav class="lang-switch" aria-label="Sprache"><span class="lang-switch-label">Sprache</span> <span class="lang-current" aria-current="page" title="Deutsch">DE</span> <a href="../../../en/pages/07-sicherheitsaspekte/07-09-formatstring-angriffe.html" hreflang="en" title="English">EN</a> <a href="../../../fr/pages/07-sicherheitsaspekte/07-09-formatstring-angriffe.html" hreflang="fr" title="Français">FR</a> <a class="lang-all" href="../../../index.html">Alle Sprachen</a></nav>
+<nav class="lang-switch" aria-label="Sprache"><span class="lang-switch-label">Sprache</span> <span class="lang-current" aria-current="page" title="Deutsch">DE</span> <a href="../../../en/pages/07-sicherheitsaspekte/07-09-formatstring-angriffe.html" hreflang="en" title="English">EN</a> <a href="../../../fr/pages/07-sicherheitsaspekte/07-09-formatstring-angriffe.html" hreflang="fr" title="Français">FR</a> <a href="../../../es/pages/07-sicherheitsaspekte/07-09-formatstring-angriffe.html" hreflang="es" title="Español">ES</a> <a class="lang-all" href="../../../index.html">Alle Sprachen</a></nav>
 <nav class="breadcrumb" aria-label="Brotkrumen"><a href="../../index.html">Betriebssysteme</a> / <a href="../../index.html#07-sicherheitsaspekte">Sicherheitsaspekte</a> / <span aria-current="page">7.9 Formatstring-Angriffe</span></nav>
 </header>
 <div class="layout">
@@ -156,7 +156,7 @@
 <article>
 <h1>Formatstring-Angriffe</h1>
 <h3 id="formatstring-angriffe">Formatstring-Angriffe</h3>
-<p>Formatstring-Angriffe nutzen Schwachstellen in der Implementierung von Funktionen wie <code>printf</code> aus. Wenn ein vom Benutzer kontrollierter Formatstring direkt an eine solche Funktion übergeben wird, kann ein Angreifer spezielle Formatspezifikatoren wie <code>\%n</code> verwenden, um beliebige Speicherstellen zu überschreiben.</p>
+<p>Formatstring-Angriffe nutzen Schwachstellen in der Implementierung von Funktionen wie <code>printf</code> aus. Wenn ein vom Benutzer kontrollierter Formatstring direkt an eine solche Funktion übergeben wird, kann ein Angreifer spezielle Formatspezifikatoren wie <code>%n</code> verwenden, um beliebige Speicherstellen zu überschreiben.</p>
 <p>Diese Art von Angriff ist besonders tückisch, da sie ohne Pufferüberlauf auskommt und oft schwieriger zu erkennen ist. Ein sorgfältiger Umgang mit Formatstrings und die Verwendung von sicheren Alternativen wie <code>snprintf</code> sind wichtige Gegenmaßnahmen.</p>
 <h3 id="haengende-zeiger-dangling-pointers">Hängende Zeiger (Dangling Pointers)</h3>
 <p>Hängende Zeiger entstehen, wenn ein Pointer auf einen Speicherbereich verweist, der bereits freigegeben wurde. Wenn dieser Speicherbereich später neu allokiert und mit Daten gefüllt wird, kann der hängende Zeiger verwendet werden, um auf diese neuen Daten zuzugreifen oder sie zu manipulieren.</p>
