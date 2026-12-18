@@ -24,7 +24,7 @@ Von unten nach oben:
 4. Geräteunabhängige I/O-Software
 5. Benutzerprozesse und Anwendungen
 
-:::image{src="../media/io-schichten.svg" alt="Schichtenmodell der E/A-Software: Anwendung,geräteunabhängige Schicht, Gerätetreiber, Controller, physisches Gerät" caption="Die Schichten der Ein-/Ausgabesoftware von oben nach unten"}:::
+:::image{src="../media/io-schichten.svg" alt="Schichtenmodell der E/A-Software: Anwendung, geräteunabhängige Schicht, Gerätetreiber, Controller, physisches Gerät" caption="Die Schichten der Ein-/Ausgabesoftware von oben nach unten"}:::
 
 ### Interrupts und ihre Behandlung
 

@@ -6,7 +6,7 @@ order: 9
 ---
 ### Formatstring-Angriffe
 
-Formatstring-Angriffe nutzen Schwachstellen in der Implementierung von Funktionen wie `printf` aus. Wenn ein vom Benutzer kontrollierter Formatstring direkt an eine solche Funktion übergeben wird, kann ein Angreifer spezielle Formatspezifikatoren wie `\%n` verwenden, um beliebige Speicherstellen zu überschreiben.
+Formatstring-Angriffe nutzen Schwachstellen in der Implementierung von Funktionen wie `printf` aus. Wenn ein vom Benutzer kontrollierter Formatstring direkt an eine solche Funktion übergeben wird, kann ein Angreifer spezielle Formatspezifikatoren wie `%n` verwenden, um beliebige Speicherstellen zu überschreiben.
 
 Diese Art von Angriff ist besonders tückisch, da sie ohne Pufferüberlauf auskommt und oft schwieriger zu erkennen ist. Ein sorgfältiger Umgang mit Formatstrings und die Verwendung von sicheren Alternativen wie `snprintf` sind wichtige Gegenmaßnahmen.
 
