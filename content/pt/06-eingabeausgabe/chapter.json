@@ -1,0 +1,8 @@
+{
+  "id": "06-eingabeausgabe",
+  "title": "Entrada/Saída",
+  "number": 6,
+  "description": "Hardware de I/O, software de I/O, escalonamento e otimização.",
+  "source": "materials/Skript/Betriebssysteme/06_eingabeausgabe.tex",
+  "machine_translated": true
+}

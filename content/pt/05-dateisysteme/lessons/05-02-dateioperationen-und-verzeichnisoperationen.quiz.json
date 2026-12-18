@@ -1,0 +1,42 @@
+{
+  "lesson": "05-02-dateioperationen-und-verzeichnisoperationen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Qual é a função da operação de arquivo `seek`?",
+      "options": [
+        "Ela exclui um arquivo existente da unidade de armazenamento",
+        "Ela define a posição de leitura/gravação",
+        "Ela altera os direitos de acesso de um arquivo",
+        "Ela renomeia um arquivo"
+      ],
+      "correct": 1,
+      "explanation": "Entre as operações básicas de arquivo está, entre outras, a definição da posição de leitura/gravação (`seek`)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qual é uma característica dos arquivos mapeados em memória (memory mapped files)?",
+      "options": [
+        "Eles só podem ser abertos para escrita",
+        "Eles funcionam apenas com cada um um único processo",
+        "Eles exigem que o arquivo inteiro já esteja na memória principal",
+        "Eles permitem abrir arquivos muito grandes que, de outro modo, não caberiam na memória principal"
+      ],
+      "correct": 3,
+      "explanation": "Nos arquivos mapeados em memória, os arquivos são mapeados diretamente na memória virtual; além disso, dessa forma é possível abrir e editar arquivos muito grandes que, de outro modo, não caberiam na memória principal."
+    },
+    {
+      "type": "single-choice",
+      "question": "Com qual operação um diretório é aberto, segundo a lição?",
+      "options": [
+        "readdir",
+        "mkdir",
+        "opendir",
+        "closedir"
+      ],
+      "correct": 2,
+      "explanation": "Entre as operações de diretório estão criar (`mkdir`), excluir (`rmdir`), abrir (`opendir`), fechar (`closedir`) e ler (`readdir`) diretórios."
+    }
+  ]
+}

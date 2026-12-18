@@ -1,0 +1,8 @@
+{
+  "id": "08-virtualisierung",
+  "title": "Virtualização",
+  "number": 8,
+  "description": "Hypervisores, containers e componentes técnicos da virtualização.",
+  "source": "materials/Skript/Betriebssysteme/08_virtualisierung.tex",
+  "machine_translated": true
+}

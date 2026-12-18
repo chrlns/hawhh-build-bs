@@ -1,0 +1,42 @@
+{
+  "lesson": "06-03-zugriffstechniken",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quais instruções da CPU são usadas no acesso baseado em portas, segundo a lição, para ler e escrever dados?",
+      "options": [
+        "load e store",
+        "in e out",
+        "read e write",
+        "mov e jmp"
+      ],
+      "correct": 1,
+      "explanation": "A lição cita como instruções típicas do acesso baseado em portas `in` para ler e `out` para escrever dados."
+    },
+    {
+      "type": "single-choice",
+      "question": "O que o sistema operacional entrega ao controlador DMA em uma transferência DMA?",
+      "options": [
+        "A porta e o clock do dispositivo",
+        "Uma lista de todos os arquivos abertos do processo",
+        "O endereço inicial e o tamanho da área de memória principal em questão",
+        "O vetor de interrupção completo do controlador do dispositivo"
+      ],
+      "correct": 2,
+      "explanation": "Segundo a lição, o sistema operacional entrega ao controlador DMA o endereço inicial e o tamanho da área de memória principal em questão, após o que o controlador DMA controla de forma autônoma a transferência."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quais afirmações sobre o Memory-Mapped I/O são verdadeiras segundo a lição?",
+      "options": [
+        "O acesso utiliza um espaço de endereçamento de I/O separado, como no acesso baseado em portas",
+        "Os registros do controlador são mapeados no espaço de endereçamento da memória virtual",
+        "Para o acesso são usadas as mesmas instruções dos acessos normais de memória",
+        "Dispositivos com áreas de memória próprias, por exemplo placas de vídeo, são acessados assim"
+      ],
+      "correct": [1, 2, 3],
+      "explanation": "No Memory-Mapped I/O, os registros e a memória do controlador são mapeados no espaço de endereçamento da memória virtual, de modo que as mesmas instruções usadas para acessos normais de memória podem ser utilizadas; placas de vídeo com sua memória de vídeo também são acessadas assim. O espaço de endereçamento de I/O separado, por outro lado, pertence ao acesso baseado em portas."
+    }
+  ]
+}

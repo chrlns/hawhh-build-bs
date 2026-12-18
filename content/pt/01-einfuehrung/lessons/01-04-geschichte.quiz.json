@@ -1,0 +1,42 @@
+{
+  "lesson": "01-04-geschichte",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Pela qual tecnologia foi marcada a primeira geração dos sistemas de computadores (1945-1955)?",
+      "options": [
+        "Transistores e processamento em lote",
+        "Tubos de vácuo e relés",
+        "Circuitos integrados e multiprogramação",
+        "Microprocessadores e interfaces gráficas"
+      ],
+      "correct": 1,
+      "explanation": "A primeira geração foi, segundo a lição, marcada por tubos de vácuo e relés; sistemas operacionais no sentido atual ainda não existiam."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qual método foi introduzido na segunda geração para aumentar a eficiência?",
+      "options": [
+        "A multiprogramação",
+        "O time-sharing",
+        "A máquina virtual",
+        "O processamento em lote (batch processing)"
+      ],
+      "correct": 3,
+      "explanation": "Com os transistores, na segunda geração, foi introduzido o processamento em lote (batch processing) para aumentar a eficiência."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quais computadores dominaram, segundo a lição, a época da primeira geração?",
+      "options": [
+        "IBM System/360 e CTSS",
+        "ENIAC e MULTICS",
+        "Zuse Z3 e ENIAC",
+        "Intel 8086 e IBM PC"
+      ],
+      "correct": 2,
+      "explanation": "Computadores como o Zuse Z3 e o ENIAC dominaram a época da primeira geração."
+    }
+  ]
+}

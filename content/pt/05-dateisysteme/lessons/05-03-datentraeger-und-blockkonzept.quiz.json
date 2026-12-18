@@ -1,0 +1,42 @@
+{
+  "lesson": "05-03-datentraeger-und-blockkonzept",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Qual é o tamanho típico de um bloco, conforme mencionado na lição?",
+      "options": [
+        "32 bytes ou 1 kilobyte",
+        "512 bytes ou 4 kilobytes",
+        "8 kilobytes ou 16 kilobytes",
+        "1 MiB ou 4 MiB"
+      ],
+      "correct": 1,
+      "explanation": "Um bloco é a menor unidade endereçável e tem tipicamente um tamanho de 512 bytes ou 4 kilobytes."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qual é o efeito de um tamanho de bloco lógico muito grande, segundo a lição?",
+      "options": [
+        "Ele leva a desperdício de espaço em arquivos pequenos",
+        "Ele impede o endereçamento por números de bloco",
+        "Ele aumenta o esforço de gerenciamento, especialmente em arquivos grandes",
+        "Ele torna desnecessárias as cópias do superblock"
+      ],
+      "correct": 0,
+      "explanation": "Um tamanho de bloco muito grande pode levar a desperdício de espaço em arquivos pequenos, enquanto um tamanho de bloco muito pequeno causa alto esforço de gerenciamento, especialmente em arquivos grandes."
+    },
+    {
+      "type": "single-choice",
+      "question": "Por que os sistemas de arquivos frequentemente armazenam cópias do superblock em diferentes locais?",
+      "options": [
+        "Para poder dobrar o tamanho do bloco quando necessário",
+        "Para poder buscar entradas de diretório mais rapidamente",
+        "Para proteger as entradas FAT contra manipulação",
+        "Para poder reconstruir o sistema de arquivos em caso de defeitos de hardware, como erros de superfície"
+      ],
+      "correct": 3,
+      "explanation": "Os sistemas de arquivos frequentemente armazenam cópias do superblock para poder reconstruir o sistema de arquivos em caso de defeitos de hardware, como erros de superfície em discos rígidos."
+    }
+  ]
+}

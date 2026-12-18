@@ -1,0 +1,42 @@
+{
+  "lesson": "06-04-io-software",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Qual camada segue diretamente o driver na arquitetura em camadas do software de entrada/saída descrita?",
+      "options": [
+        "Camada de hardware (dispositivos físicos e controladores)",
+        "Interrupt handler",
+        "Software de I/O independente de dispositivo",
+        "Processos de usuário e aplicações"
+      ],
+      "correct": 2,
+      "explanation": "A lição lista as camadas de baixo para cima: camada de hardware, interrupt handler, driver, software de I/O independente de dispositivo, processos de usuário e aplicações. Logo após o driver segue, portanto, o software de I/O independente de dispositivo."
+    },
+    {
+      "type": "single-choice",
+      "question": "Com quais comandos um módulo de driver pode ser carregado no kernel em execução no Linux?",
+      "options": [
+        "loadmod ou kerneladd",
+        "insmod ou modprobe",
+        "mkmod ou devload",
+        "drvinit ou sysmod"
+      ],
+      "correct": 1,
+      "explanation": "A lição menciona, para o Linux, que drivers são frequentemente implementados como módulos do kernel, que podem ser carregados no kernel em execução com os comandos `insmod` ou `modprobe`."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qual função adicional o conceito de E/A do UNIX oferece para operações específicas de dispositivos?",
+      "options": [
+        "mmap()",
+        "fstat()",
+        "select()",
+        "ioctl()"
+      ],
+      "correct": 3,
+      "explanation": "Além das funções padrão `open()`, `close()`, `read()` e `write()`, a lição menciona a função adicional `ioctl()` para operações específicas de dispositivos."
+    }
+  ]
+}

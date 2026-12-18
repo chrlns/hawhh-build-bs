@@ -1,0 +1,42 @@
+{
+  "lesson": "04-06-implementierung-in-unix-und-windows",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Qual sistema operacional usa, segundo a lição, uma estratégia global de substituição e um «page daemon»?",
+      "options": [
+        "Windows",
+        "Unix",
+        "Tanto Unix quanto Windows",
+        "Nem Unix nem Windows"
+      ],
+      "correct": 1,
+      "explanation": "Em sistemas baseados em Unix, usa-se uma estratégia global de substituição e emprega-se um «page daemon», que verifica periodicamente o estado da memória e, quando necessário, descarrega páginas."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qual é a tarefa de um processo «swapper» em sistemas baseados em Unix?",
+      "options": [
+        "Ele ajusta o tamanho dos working sets dos processos",
+        "Ele verifica periodicamente o estado do sistema",
+        "Ele carrega e descarrega processos inteiros para regular a pressão de memória",
+        "Ele simula um ponteiro de relógio sobre as páginas para a estratégia de substituição"
+      ],
+      "correct": 2,
+      "explanation": "O processo «swapper» em sistemas baseados em Unix carrega e descarrega processos inteiros para regular a pressão de memória."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quais afirmações valem para o Windows, segundo a lição?",
+      "options": [
+        "Cada processo tem um working set mínimo e um máximo",
+        "Um «balance set manager» verifica periodicamente o estado do sistema",
+        "Um «page daemon» descarrega páginas quando necessário",
+        "Usa-se uma estratégia global de substituição"
+      ],
+      "correct": [0, 1],
+      "explanation": "No Windows, usa-se uma estratégia local de substituição baseada no modelo de working set; cada processo tem um working set mínimo e um máximo, e um «balance set manager» verifica periodicamente o estado do sistema. O page daemon e a estratégia global pertencem ao Unix."
+    }
+  ]
+}

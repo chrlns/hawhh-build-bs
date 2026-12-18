@@ -1,0 +1,42 @@
+{
+  "lesson": "03-12-message-passing",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "O que significa envio bloqueante no message passing?",
+      "options": [
+        "O remetente continua sua execução assim que a mensagem foi enviada",
+        "O destinatário é bloqueado até que uma mensagem chegue",
+        "O remetente é bloqueado até que a mensagem tenha sido confirmada pelo destinatário",
+        "O remetente verifica se há mensagens recebidas e continua sua execução"
+      ],
+      "correct": 2,
+      "explanation": "No envio bloqueante, o remetente é bloqueado até que a mensagem tenha sido confirmada pelo destinatário."
+    },
+    {
+      "type": "single-choice",
+      "question": "O que caracteriza o endereçamento indireto no message passing?",
+      "options": [
+        "O remetente especifica explicitamente o destinatário da mensagem",
+        "As mensagens são enviadas a uma estação intermediária (por exemplo, uma caixa de correio ou uma porta), da qual podem ser retiradas pelo destinatário",
+        "Cada mensagem recebe um novo número de remetente exclusivo",
+        "O destinatário deve comunicar seu endereço antes do envio"
+      ],
+      "correct": 1,
+      "explanation": "No endereçamento indireto, as mensagens são enviadas a uma estação intermediária (por exemplo, uma caixa de correio ou uma porta), o que permite o desacoplamento entre remetente e destinatário."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qual relação descreve, segundo a lição, a comunicação por broadcast?",
+      "options": [
+        "Relação n:m",
+        "Relação n:1",
+        "Relação 1:1",
+        "Relação 1:m"
+      ],
+      "correct": 3,
+      "explanation": "A relação 1:m corresponde, segundo a lição, à comunicação por broadcast; a relação n:1 corresponde a uma porta e a relação 1:1 a um pipe."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "lesson": "04-04-seitentabellen-und-ihre-implementierung",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Qual componente de uma entrada na tabela de páginas indica se a página está na memória principal?",
+      "options": [
+        "O bit de referência",
+        "O bit de validade (valid bit)",
+        "O bit de modificação (dirty bit)",
+        "Os direitos de acesso (read, write, execute)"
+      ],
+      "correct": 1,
+      "explanation": "O bit de validade (valid bit) indica se a página está na memória principal. O bit de referência, por outro lado, é definido quando a página é acessada."
+    },
+    {
+      "type": "single-choice",
+      "question": "Para o que uma tabela de páginas invertida contém uma entrada?",
+      "options": [
+        "Para cada página virtual do espaço de endereços",
+        "Para cada processo em execução no sistema",
+        "Para cada número de página virtual com ID de processo",
+        "Para cada quadro de página físico"
+      ],
+      "correct": 3,
+      "explanation": "Ao contrário das tabelas de páginas convencionais, uma tabela de páginas invertida contém uma entrada para cada quadro de página físico, com o que o tamanho da tabela é proporcional à memória física."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quais afirmações sobre tabelas de páginas multiníveis (de dois níveis) são verdadeiras?",
+      "options": [
+        "O endereço virtual é dividido em índice externo, índice interno e offset",
+        "Nem todas as tabelas do segundo nível precisam ser mantidas permanentemente na memória",
+        "Elas reduzem o tempo para a tradução de endereços ao mínimo",
+        "Cada página virtual tem uma entrada em uma única tabela grande"
+      ],
+      "correct": [0, 1],
+      "explanation": "Em um sistema de dois níveis, o endereço é dividido em três partes e economiza-se espaço de memória, pois nem todas as tabelas do segundo nível precisam estar permanentemente na memória. O tempo para a tradução de endereços pode, porém, potencialmente aumentar com essa abordagem."
+    }
+  ]
+}

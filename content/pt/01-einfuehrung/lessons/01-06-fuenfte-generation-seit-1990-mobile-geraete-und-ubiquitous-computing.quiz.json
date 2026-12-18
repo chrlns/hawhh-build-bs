@@ -1,0 +1,42 @@
+{
+  "lesson": "01-06-fuenfte-generation-seit-1990-mobile-geraete-und-ubiquitous-computing",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Qual sistema operacional móvel, segundo a lição, tem base em Linux?",
+      "options": [
+        "iOS",
+        "Windows",
+        "Android",
+        "macOS"
+      ],
+      "correct": 2,
+      "explanation": "A lição menciona sistemas operacionais móveis como Android (com base em Linux) e iOS (provavelmente com base em uma variante de Unix)."
+    },
+    {
+      "type": "single-choice",
+      "question": "O conceito de computação ubíqua significa aproximadamente:",
+      "options": [
+        "Processamento de dados seguro em clusters",
+        "Processamento de dados onipresente",
+        "Processamento de dados distribuído em grandes computadores",
+        "Processamento de dados em tempo real em veículos"
+      ],
+      "correct": 1,
+      "explanation": "A lição traduz Ubiquitous Computing aproximadamente como «processamento de dados onipresente» e o relaciona a sistemas embarcados e dispositivos de IoT."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quais requisitos sistemas embarcados e dispositivos de IoT, segundo a lição, frequentemente precisam cumprir?",
+      "options": [
+        "Muita memória principal e interfaces gráficas",
+        "Alta largura de banda de rede e serviços em nuvem",
+        "Operação multiusuário e unidades de rede compartilhadas",
+        "Capacidades de tempo real e consumo mínimo de recursos"
+      ],
+      "correct": 3,
+      "explanation": "Sistemas embarcados e dispositivos de IoT, segundo a lição, frequentemente exigem capacidades de tempo real e consumo mínimo de recursos."
+    }
+  ]
+}

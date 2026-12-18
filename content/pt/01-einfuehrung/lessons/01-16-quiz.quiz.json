@@ -1,0 +1,87 @@
+{
+  "lesson": "01-16-quiz",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Como os programas foram inseridos no computador no Zuse Z3, segundo a lição?",
+      "options": [
+        "Por meio de conexão e desconexão física de cabos e chaves",
+        "Por digitação direta no console de operação",
+        "Por meio da leitura de fitas perfuradas",
+        "Por meio do carregamento pela rede"
+      ],
+      "correct": 2,
+      "explanation": "No Zuse Z3, os programas foram inseridos por meio da leitura de fitas perfuradas (na ENIAC, frequentemente por conexão e desconexão física de cabos e chaves)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qual linguagem de programação de nível superior foi desenvolvida na segunda geração e simplificou a programação?",
+      "options": [
+        "Java",
+        "Fortran",
+        "C",
+        "Rust"
+      ],
+      "correct": 1,
+      "explanation": "Fortran e outras linguagens de programação de nível superior foram desenvolvidas, o que simplificou a programação e abriu o acesso aos computadores para um grupo mais amplo de usuários."
+    },
+    {
+      "type": "text-input",
+      "question": "Qual é a designação do primeiro sistema operacional abrangente desenvolvido para a série IBM System/360?",
+      "answer": "OS/360",
+      "explanation": "Para a série IBM System/360 foi desenvolvido o primeiro sistema operacional abrangente, o OS/360."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qual modelo amplia o conceito de microkernel e é especialmente adequado para sistemas distribuídos e grandes computadores em cluster?",
+      "options": [
+        "O sistema monolítico",
+        "O processamento em lote (batch processing)",
+        "O time-sharing",
+        "O modelo cliente-servidor"
+      ],
+      "correct": 3,
+      "explanation": "O modelo cliente-servidor amplia o conceito de microkernel e é especialmente adequado para sistemas distribuídos e grandes computadores em cluster."
+    },
+    {
+      "type": "single-choice",
+      "question": "Para que serve o journaling, segundo a lição?",
+      "options": [
+        "Para que as operações de escrita sejam salvas de forma comprimida",
+        "Para que em quedas de energia a integridade do sistema de arquivos possa ser restaurada mais rapidamente",
+        "Para que todos os usuários sejam notificados sobre alterações de arquivos",
+        "Para que a memória principal seja esvaziada mais rapidamente"
+      ],
+      "correct": 1,
+      "explanation": "Com journaling, as operações de escrita são primeiro gravadas em uma espécie de registro (protocolo), para que em quedas de energia a integridade do sistema de arquivos possa ser restaurada mais rapidamente."
+    },
+    {
+      "type": "single-choice",
+      "question": "Em que, segundo a lição, residia o sucesso do Linux em relação ao MINIX, mais do que na técnica?",
+      "options": [
+        "Na arquitetura de microkernel tecnicamente mais elegante do Linux",
+        "No maior número de desenvolvedores nos anos 1990",
+        "Na licença: o Linux estava livremente disponível graças à GPL, o MINIX não, nesta época",
+        "Na melhor adequação para os servidores da Universidade de Helsinki"
+      ],
+      "correct": 2,
+      "explanation": "A lição registra que o sucesso tinha mais razões na licença do que na técnica, já que o Linux estava livremente disponível graças à GPL — ao contrário do MINIX nesta época."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Em quais sistemas o Linux roda, segundo a lição (também em sistemas de computador mais «exóticos»)?",
+      "options": [
+        "Em cafeteiras",
+        "Em smartcards",
+        "Em torradeiras",
+        "Em máquinas de fax com sistema operacional proprietário"
+      ],
+      "correct": [
+        0,
+        1
+      ],
+      "explanation": "O Linux roda em praticamente qualquer plataforma de computador, «até mesmo em sistemas de computador mais exóticos como cafeteiras e smartcards»."
+    }
+  ]
+}

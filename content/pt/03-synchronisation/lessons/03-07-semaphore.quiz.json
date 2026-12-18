@@ -1,0 +1,42 @@
+{
+  "lesson": "03-07-semaphore",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quem introduziu o conceito de semáforos em 1965?",
+      "options": [
+        "Gary L. Peterson",
+        "C.A.R. Hoare",
+        "Edsger W. Dijkstra",
+        "Per Brinch Hansen"
+      ],
+      "correct": 2,
+      "explanation": "Os semáforos são um conceito de sincronização de processos introduzido em 1965 por Edsger W. Dijkstra."
+    },
+    {
+      "type": "single-choice",
+      "question": "O que acontece na operação P(S), quando S == 0?",
+      "options": [
+        "S é ajustado para 1 e o processo pode entrar",
+        "O processo é enfileirado na fila de espera",
+        "S é decrementado e o processo pode entrar",
+        "O processo é encerrado e seus recursos são liberados"
+      ],
+      "correct": 1,
+      "explanation": "P(S) («passar») tenta obter a permissão para passar: com S == 0, o processo é enfileirado na fila de espera; caso contrário, S é decrementado."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qual é, segundo a lição, uma diferença prática decisiva entre semáforos e mutexes (por exemplo, em pthreads)?",
+      "options": [
+        "Semáforos só podem ser usados pelo kernel do sistema operacional",
+        "Mutexes só podem ser usados por threads, nunca por processos",
+        "Semáforos não podem gerenciar filas de espera",
+        "Um mutex usualmente só pode ser desbloqueado pelo processo que também o bloqueou"
+      ],
+      "correct": 3,
+      "explanation": "Semáforos podem usualmente ser usados por qualquer processo sem restrições, enquanto um mutex usualmente só pode ser desbloqueado pelo processo que também o bloqueou."
+    }
+  ]
+}

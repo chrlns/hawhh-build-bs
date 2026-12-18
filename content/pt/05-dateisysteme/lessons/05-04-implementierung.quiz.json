@@ -1,0 +1,42 @@
+{
+  "lesson": "05-04-implementierung",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Qual informação o superblock armazena, segundo a lição?",
+      "options": [
+        "Metadados críticos sobre o sistema de arquivos, como tamanho do bloco e número de blocos",
+        "O código do bootloader para iniciar o sistema",
+        "Os conteúdos reais de todos os arquivos",
+        "A tabela de partições da unidade de armazenamento inteira"
+      ],
+      "correct": 0,
+      "explanation": "O superblock armazena metadados críticos sobre o sistema de arquivos, como tamanho do bloco, número de blocos e referências para i-nodes."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qual é uma desvantagem da alocação contígua?",
+      "options": [
+        "Ela exige percorrer toda a cadeia de blocos em cada acesso",
+        "Em arquivos que crescem, pode não haver uma área contínua suficientemente grande disponível",
+        "Ela armazena as informações de encadeamento em cada bloco de dados",
+        "Ela impede acessos sequenciais rápidos em unidades de armazenamento mecânicas"
+      ],
+      "correct": 1,
+      "explanation": "Na alocação contígua, surgem problemas com a fragmentação e com o crescimento de arquivos, pois pode não haver uma área contínua suficientemente grande disponível."
+    },
+    {
+      "type": "single-choice",
+      "question": "O que diferencia a File Allocation Table (FAT) da lista encadeada simples?",
+      "options": [
+        "Na FAT, os blocos de um arquivo precisam ser fisicamente vizinhos",
+        "Na FAT, cada bloco de dados contém o ponteiro para o próximo bloco",
+        "Na FAT, as informações de encadeamento são completamente descartadas",
+        "Na FAT, as informações de encadeamento são armazenadas em uma tabela separada"
+      ],
+      "correct": 3,
+      "explanation": "A FAT é um desenvolvimento da lista encadeada, no qual as informações de encadeamento são armazenadas em uma tabela separada e podem ser mantidas na memória principal."
+    }
+  ]
+}

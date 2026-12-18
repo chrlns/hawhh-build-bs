@@ -1,0 +1,84 @@
+{
+  "lesson": "03-20-quiz",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Por quem o problema do jantar dos filósofos foi formulado pela primeira vez?",
+      "options": [
+        "Gary L. Peterson",
+        "Edsger Dijkstra",
+        "C.A.R. Hoare",
+        "Per Brinch Hansen"
+      ],
+      "correct": 1,
+      "explanation": "O problema do jantar dos filósofos foi formulado pela primeira vez por Edsger Dijkstra; ele ilustra os desafios da atribuição de recursos e da evitação de deadlocks."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quais dos seguintes pertencem aos requisitos para soluções de exclusão mútua?",
+      "options": [
+        "Preempção de recursos (preemption)",
+        "Progresso",
+        "Justiça (fairness)",
+        "Espera limitada"
+      ],
+      "correct": [1, 2, 3],
+      "explanation": "A lição cita, entre outros, exclusão mútua, progresso, espera limitada, desempenho, justiça e escalabilidade como requisitos; a preempção de recursos, por outro lado, é uma estratégia contra deadlocks."
+    },
+    {
+      "type": "single-choice",
+      "question": "O que um thread adquire, segundo a lição, ao entrar em um método sincronizado ou em um bloco sincronizado?",
+      "options": [
+        "Uma nova fila de espera de threads",
+        "Um contador de semáforo adicional",
+        "O lock do monitor do objeto correspondente",
+        "Acesso exclusivo a todo o espaço de endereçamento"
+      ],
+      "correct": 2,
+      "explanation": "Quando um thread entra em um método sincronizado ou em um bloco sincronizado, ele adquire o lock do monitor do objeto correspondente; outros threads são bloqueados até que ele saia do monitor."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quantas páginas o Linux usa por padrão como buffer para pipes, segundo a lição?",
+      "options": [
+        "4 páginas",
+        "16 páginas",
+        "32 páginas",
+        "64 páginas"
+      ],
+      "correct": 1,
+      "explanation": "O Linux usa por padrão 16 páginas como buffer para pipes (veja PIPE_DEF_BUFFERS em include/linux/pipe_fs_i.h)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qual função libera um mutex no Windows?",
+      "options": [
+        "SetEvent",
+        "ReleaseSemaphore",
+        "WaitForSingleObject",
+        "ReleaseMutex"
+      ],
+      "correct": 3,
+      "explanation": "A liberação do mutex é feita no Windows pela função ReleaseMutex."
+    },
+    {
+      "type": "text-input",
+      "question": "Como se chama no message passing a relação 1:1, na qual a mensagem é transmitida como fluxo de bytes?",
+      "answer": "Pipe",
+      "explanation": "Entre as formas de endereçamento indireto, a lição cita a relação 1:1 como pipe (mensagem como fluxo de bytes)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quais valores S pode assumir em um semáforo binário (mutex)?",
+      "options": [
+        "Qualquer inteiro negativo",
+        "Apenas os valores 0 e 1",
+        "Qualquer inteiro positivo",
+        "Os valores -1, 0 e 1"
+      ],
+      "correct": 1,
+      "explanation": "Um semáforo binário é um caso especial do semáforo genérico, em que S só pode assumir os valores 0 e 1."
+    }
+  ]
+}

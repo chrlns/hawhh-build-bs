@@ -1,0 +1,46 @@
+{
+  "lesson": "01-08-prozesse-und-prozessmanagement",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "O que significa, segundo a lição, o conceito «tudo é um arquivo» em sistemas semelhantes a Unix?",
+      "options": [
+        "Cada programa é armazenado como arquivo na memória principal",
+        "Cada processo roda com as permissões de um arquivo",
+        "Componentes de hardware também são representados como arquivo (arquivo de dispositivo)",
+        "Cada chamada de sistema é gravada em um arquivo de log"
+      ],
+      "correct": 2,
+      "explanation": "Em sistemas semelhantes a Unix usa-se o conceito «tudo é um arquivo», ou seja, componentes de hardware também são representados como arquivo (arquivo de dispositivo)."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quais das seguintes afirmações sobre sistemas de arquivos são, segundo a lição, corretas?",
+      "options": [
+        "O Windows usa, por exemplo, NTFS.",
+        "O Linux usa frequentemente ext4.",
+        "O FreeBSD aposta no moderno sistema de arquivos ZFS.",
+        "Com journaling, as operações de escrita são evitadas."
+      ],
+      "correct": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "A lição menciona NTFS para Windows, frequentemente ext4 para Linux e ZFS para FreeBSD. Com journaling, as operações de escrita não são evitadas, mas primeiro gravadas em uma espécie de registro (protocolo)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Por meio do que as chamadas de sistema em CPUs x86/amd64, segundo a lição, são frequentemente acionadas?",
+      "options": [
+        "Pelas instruções mov ou push",
+        "Pelas instruções int 0x80 ou syscall",
+        "Pelas instruções jmp ou call",
+        "Pelas instruções in ou out"
+      ],
+      "correct": 1,
+      "explanation": "Em CPUs x86/amd64, as chamadas de sistema são frequentemente acionadas por instruções especiais como int 0x80 ou syscall."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "lesson": "03-01-grundlagen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "O que é uma seção crítica (critical section) segundo a lição?",
+      "options": [
+        "Uma área no sistema de arquivos que pertence exclusivamente a um processo",
+        "Uma área de código em que um processo ou thread acessa recursos compartilhados",
+        "Um trecho do escalonador (scheduling) em que os processos são ordenados por prioridade",
+        "Uma janela de tempo na qual apenas um processo pode receber tempo de CPU"
+      ],
+      "correct": 1,
+      "explanation": "Uma seção crítica é uma área de código em que um processo ou thread acessa recursos compartilhados. Para preservar a integridade dos dados, no máximo um processo pode nela se encontrar em cada instante de tempo."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quais dos seguintes problemas são abordados por mecanismos de sincronização segundo a lição?",
+      "options": [
+        "Exclusão mútua (mutual exclusion)",
+        "Controle de sequência em dependências",
+        "Comunicação entre processos",
+        "Distribuição do tempo de CPU entre os processos"
+      ],
+      "correct": [0, 1, 2],
+      "explanation": "A lição cita como principais problemas a exclusão mútua, o controle de sequência em dependências e a comunicação entre processos."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qual afirmação sobre seções críticas é correta segundo a lição?",
+      "options": [
+        "Acessos múltiplos são permitidos, desde que a integridade dos dados seja preservada",
+        "Somente processos com alta prioridade podem entrar na seção crítica",
+        "Em cada instante de tempo, no máximo um processo se encontra em uma seção crítica",
+        "Todo processo deve sair da seção crítica com uma barreira"
+      ],
+      "correct": 2,
+      "explanation": "Para preservar a integridade dos dados e evitar inconsistências, é necessário garantir que, em cada instante de tempo, no máximo um processo se encontre em uma seção crítica."
+    }
+  ]
+}

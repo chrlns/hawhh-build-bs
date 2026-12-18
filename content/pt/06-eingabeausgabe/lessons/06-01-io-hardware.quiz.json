@@ -1,0 +1,42 @@
+{
+  "lesson": "06-01-io-hardware",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quais dispositivos são citados na lição como dispositivos de saída típicos?",
+      "options": [
+        "Teclados, mouses e sensores",
+        "Discos rígidos e DVDs",
+        "Monitores, impressoras e braços robóticos",
+        "Dispositivos de rede e sockets"
+      ],
+      "correct": 2,
+      "explanation": "A lição cita monitores, impressoras e braços robóticos como dispositivos de saída típicos (com a observação de que braços robóticos talvez ainda não sejam tão típicos). Teclados, mouses e sensores são, em contrapartida, listados como dispositivos de entrada."
+    },
+    {
+      "type": "single-choice",
+      "question": "Segundo qual divisão grosseira os dispositivos de entrada e saída são distinguidos do ponto de vista da programação?",
+      "options": [
+        "Em dispositivos internos e externos",
+        "Em dispositivos orientados a blocos (Block Devices) e dispositivos orientados a caracteres (Character Devices)",
+        "Em dispositivos analógicos e digitais",
+        "Em dispositivos controlados por processador e autônomos"
+      ],
+      "correct": 1,
+      "explanation": "De acordo com a lição, a divisão grosseira distingue entre dispositivos orientados a blocos (Block Devices) e dispositivos orientados a caracteres (Character Devices), havendo também dispositivos que não podem ser atribuídos de forma inequívoca a uma dessas categorias."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quais tarefas o sistema operacional assume, segundo a lição, na área de entrada e saída?",
+      "options": [
+        "Ele inicializa o hardware",
+        "Ele controla os acessos aos dispositivos",
+        "Ele desenvolve os periféricos do lado do hardware",
+        "Ele garante uma distribuição justa dos recursos"
+      ],
+      "correct": [0, 1, 3],
+      "explanation": "A lição descreve o sistema operacional como gerenciador do hardware, inicializando-o, controlando os acessos e garantindo uma distribuição segura e justa dos recursos. O desenvolvimento de periféricos do lado do hardware não é uma de suas tarefas mencionadas."
+    }
+  ]
+}

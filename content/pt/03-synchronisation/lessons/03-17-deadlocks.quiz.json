@@ -1,0 +1,42 @@
+{
+  "lesson": "03-17-deadlocks",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "O que é um deadlock (impasse) segundo a lição?",
+      "options": [
+        "Um estado em que todos os processos são executados mais rápido do que o escalonador consegue gerenciá-los",
+        "Um estado em que um conjunto de processos (pelo menos dois) está bloqueado e cada um espera por um evento que só pode ser provocado por outro processo desse conjunto",
+        "Um estado em que um processo solicita recursos indefinidamente",
+        "Um estado em que um processo espera pelo encerramento de todos os processos filhos"
+      ],
+      "correct": 1,
+      "explanation": "Um deadlock é um estado no qual um conjunto de processos (pelo menos dois) está bloqueado e cada processo espera por um evento que só pode ser provocado por outro processo desse conjunto."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quais das seguintes pertencem às quatro condições necessárias (condições de Coffman) para deadlocks?",
+      "options": [
+        "Manter e esperar (hold and wait)",
+        "Conhecimento prévio das solicitações máximas de recursos",
+        "Sem preempção (no preemption)",
+        "Espera circular (circular wait)"
+      ],
+      "correct": [0, 2, 3],
+      "explanation": "As quatro condições de Coffman são exclusão mútua, manter e esperar, sem preempção e espera circular; o conhecimento prévio das solicitações pertence ao algoritmo do banqueiro."
+    },
+    {
+      "type": "single-choice",
+      "question": "O que significa, segundo a lição, que as condições de Coffman são necessárias, mas não suficientes?",
+      "options": [
+        "Um deadlock já ocorre se apenas uma das condições estiver satisfeita",
+        "Um deadlock só pode ocorrer se as quatro condições estiverem satisfeitas, mas mesmo assim não precisa necessariamente ocorrer",
+        "As condições valem apenas para sistemas Unix",
+        "As condições podem ser removidas pelo programador a qualquer momento"
+      ],
+      "correct": 1,
+      "explanation": "Um deadlock só pode ocorrer se as quatro condições estiverem satisfeitas, mas ele não precisa necessariamente ocorrer mesmo quando todas as condições estiverem satisfeitas."
+    }
+  ]
+}

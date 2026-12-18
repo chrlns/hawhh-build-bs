@@ -1,0 +1,42 @@
+{
+  "lesson": "01-02-betriebssystem-als-schnittstelle-zur-hardware",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Para que o sistema operacional funciona, segundo Tanenbaum de acordo com a lição?",
+      "options": [
+        "Para uma abstração pura de hardware sem componentes próprios de software",
+        "Para um compilador para tradução de programas de aplicação",
+        "Para uma espécie de «máquina estendida»",
+        "Para um protocolo de rede de sistemas distribuídos"
+      ],
+      "correct": 2,
+      "explanation": "A lição designa o sistema operacional como uma espécie de «máquina estendida», que faz com que o computador apareça para as aplicações e usuários como uma unidade abstrata e mais fácil de manejar."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quais funções de sistema, segundo o exemplo da lição, um editor de texto chama para carregar um arquivo?",
+      "options": [
+        "As funções de sistema create e write",
+        "As funções de sistema open e read",
+        "As funções de sistema load e run",
+        "As funções de sistema start e stop"
+      ],
+      "correct": 1,
+      "explanation": "No exemplo, um editor de texto para carregar um arquivo chama a função de sistema open seguida de read."
+    },
+    {
+      "type": "single-choice",
+      "question": "O que a API POSIX define, segundo a lição?",
+      "options": [
+        "O design gráfico da interface Unix",
+        "O layout do sistema de arquivos do Intel 80386",
+        "Os protocolos de rede da internet",
+        "Em particular, chamadas de sistema e funções de shell"
+      ],
+      "correct": 3,
+      "explanation": "A API POSIX é uma interface padronizada de sistema operacional, usada principalmente em sistemas semelhantes a Unix e que define em particular chamadas de sistema e funções de shell."
+    }
+  ]
+}

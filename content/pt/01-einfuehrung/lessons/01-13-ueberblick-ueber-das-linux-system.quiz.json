@@ -1,0 +1,42 @@
+{
+  "lesson": "01-13-ueberblick-ueber-das-linux-system",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "O que, segundo a lição, inclui um sistema Linux completo (uma distribuição)?",
+      "options": [
+        "Apenas o kernel Linux no código-fonte",
+        "O kernel Linux junto com uma grande variedade de aplicações, utilitários e bibliotecas",
+        "Apenas as aplicações e bibliotecas sem kernel",
+        "O kernel Linux junto com a shell do Windows"
+      ],
+      "correct": 1,
+      "explanation": "Um sistema Linux completo inclui o kernel Linux junto com uma grande variedade de aplicações, utilitários e bibliotecas."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qual afirmação sobre Linux e Unix é, segundo a lição, correta?",
+      "options": [
+        "O Linux é um Unix «verdadeiro» no sentido jurídico.",
+        "O Linux diverge totalmente em funcionalidade e comportamento do Unix.",
+        "O Linux é um clone de Unix, que imita a funcionalidade e o comportamento do Unix.",
+        "O Linux é uma variante de Unix desenvolvida pelo Prof. Tanenbaum."
+      ],
+      "correct": 2,
+      "explanation": "O Linux não é um Unix «verdadeiro» no sentido jurídico, mas um clone de Unix, que imita a funcionalidade e o comportamento do Unix."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quais das seguintes são distribuições Linux citadas na lição?",
+      "options": [
+        "Debian",
+        "Windows NT",
+        "Red Hat/Fedora",
+        "Arch"
+      ],
+      "correct": [0, 2, 3],
+      "explanation": "Entre as distribuições mais conhecidas estão Debian, Red Hat/Fedora, SuSE e Arch; o Windows NT não é uma distribuição Linux."
+    }
+  ]
+}

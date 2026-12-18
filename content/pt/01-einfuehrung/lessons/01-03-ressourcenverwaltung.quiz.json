@@ -1,0 +1,46 @@
+{
+  "lesson": "01-03-ressourcenverwaltung",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Qual das seguintes tarefas pertence, segundo a lição, ao gerenciamento de recursos de um sistema operacional?",
+      "options": [
+        "A elaboração do gabinete do computador",
+        "O planejamento do tempo de CPU (escalonamento / scheduling)",
+        "A cópia de segurança automática de documentos do usuário",
+        "A compressão de pacotes de rede"
+      ],
+      "correct": 1,
+      "explanation": "Ao gerenciamento de recursos contam-se, segundo a lição, entre outras coisas o planejamento do tempo de CPU (escalonamento), o gerenciamento de memória e o gerenciamento de dispositivos de entrada e saída."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quais dos seguintes aspectos a lição menciona como parte do gerenciamento de recursos?",
+      "options": [
+        "Gerenciamento de memória (memória principal e memória de armazenamento)",
+        "Gerenciamento de dispositivos de entrada e saída",
+        "Coordenação de processos e threads concorrentes",
+        "Projeto da interface gráfica do usuário"
+      ],
+      "correct": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "A lição lista o planejamento do tempo de CPU, o gerenciamento de memória, o gerenciamento de dispositivos de entrada e saída, bem como a coordenação de processos e threads concorrentes."
+    },
+    {
+      "type": "single-choice",
+      "question": "O que o sistema operacional, segundo a lição, garante no uso dos recursos de hardware?",
+      "options": [
+        "A atribuição exclusiva da CPU ao primeiro programa",
+        "O uso ilimitado da memória principal por todos os programas",
+        "Uma distribuição justa dos recursos entre os programas em execução",
+        "O encerramento automático de programas concorrentes"
+      ],
+      "correct": 2,
+      "explanation": "O sistema operacional decide qual programa pode acessar quais recursos quando e assegura uma distribuição justa dos recursos entre os programas em execução."
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "lesson": "01-15-uebungen",
+  "generated": true,
+  "items": [
+    {
+      "type": "text-input",
+      "question": "Quem desenvolveu o Linux?",
+      "answer": "Linus Torvalds",
+      "explanation": "O Linux foi desenvolvido pelo estudante finlandês Linus Torvalds (Tarefa 3 da página de exercícios, comprovado na lição «Fundamentos do Linux»)."
+    },
+    {
+      "type": "text-input",
+      "question": "Em que ano surgiu o Linux?",
+      "pattern": "^1991$",
+      "explanation": "A história do Linux começa em 1991 (Tarefas 2/3 da página de exercícios, comprovado na lição «Fundamentos do Linux»)."
+    },
+    {
+      "type": "single-choice",
+      "question": "O que é, essencialmente, um processo, segundo a lição?",
+      "options": [
+        "Um local de armazenamento permanente para programas no disco rígido",
+        "Um componente de hardware da CPU que executa comandos",
+        "Um programa carregável, carregado na memória",
+        "Uma conexão de rede entre duas aplicações"
+      ],
+      "correct": 2,
+      "explanation": "Um processo é essencialmente um programa carregável, carregado na memória (sobre a Tarefa 5: diferença programa/processo)."
+    },
+    {
+      "type": "single-choice",
+      "question": "O que as chamadas de sistema (syscalls) formam, segundo a lição?",
+      "options": [
+        "Um sistema de arquivos padronizado para todos os sistemas operacionais",
+        "Uma fronteira crítica de segurança entre o modo usuário e o modo kernel",
+        "Um protocolo de comunicação entre computadores diferentes",
+        "Um componente de escalonamento do kernel"
+      ],
+      "correct": 1,
+      "explanation": "As chamadas de sistema permitem o acesso controlado aos recursos do sistema e formam uma fronteira crítica de segurança entre o modo usuário e o modo kernel (sobre a Tarefa 6)."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quais dos seguintes são, segundo a lição, componentes principais de um sistema operacional moderno (sobre a Tarefa 7)?",
+      "options": [
+        "Kernel",
+        "Shell",
+        "Hypervisor",
+        "BIOS"
+      ],
+      "correct": [
+        0,
+        1
+      ],
+      "explanation": "Os componentes principais incluem o kernel, a shell, os drivers e vários escalonadores ou gerenciadores; hypervisor e BIOS não são componentes de sistemas operacionais."
+    }
+  ]
+}

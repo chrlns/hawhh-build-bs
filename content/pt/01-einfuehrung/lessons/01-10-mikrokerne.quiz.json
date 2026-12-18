@@ -1,0 +1,42 @@
+{
+  "lesson": "01-10-mikrokerne",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "O que o kernel contém na abordagem de microkernel, segundo a lição?",
+      "options": [
+        "Todos os serviços do sistema operacional como um grande programa",
+        "Apenas as funções minimamente necessárias",
+        "Apenas os drivers de dispositivo e protocolos de rede",
+        "A interface gráfica e a shell"
+      ],
+      "correct": 1,
+      "explanation": "Na estrutura de microkernel, o kernel contém apenas as funções minimamente necessárias, enquanto a maior parte dos serviços do sistema operacional é transferida para o modo usuário."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quais serviços, em sistemas de microkernel, rodam como processos separados no modo usuário?",
+      "options": [
+        "Gestão de processos e gerenciamento de memória básico",
+        "Escalonadores e gerenciamento de módulos do kernel",
+        "Sistemas de arquivos, drivers de dispositivo e protocolos de rede",
+        "Chamadas de sistema e interrupções de hardware"
+      ],
+      "correct": 2,
+      "explanation": "Outros serviços, como sistemas de arquivos, drivers de dispositivo e protocolos de rede, rodam como processos separados no modo usuário."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quais dos seguintes são exemplos conhecidos de sistemas de microkernel?",
+      "options": [
+        "CTSS e MULTICS",
+        "OS/360 e CP/M",
+        "Windows NT e macOS (Darwin)",
+        "MINIX e GNU Hurd"
+      ],
+      "correct": 3,
+      "explanation": "Exemplos conhecidos de sistemas de microkernel são MINIX e GNU Hurd."
+    }
+  ]
+}

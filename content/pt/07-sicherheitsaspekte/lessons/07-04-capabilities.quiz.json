@@ -1,0 +1,42 @@
+{
+  "lesson": "07-04-capabilities",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Onde os direitos de acesso são armazenados no caso das capabilities?",
+      "options": [
+        "Por objeto, em uma lista central do sistema operacional",
+        "Não por objeto, mas por sujeito (processo ou usuário)",
+        "Exclusivamente no hardware do processador",
+        "Apenas uma vez na inicialização do sistema, na memória do kernel"
+      ],
+      "correct": 1,
+      "explanation": "No caso das capabilities, os direitos de acesso não são armazenados por objeto, mas por sujeito (processo ou usuário)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qual é uma desvantagem essencial da abordagem de capabilities?",
+      "options": [
+        "A necessidade de manter uma própria ACL para cada objeto",
+        "Desvantagens de desempenho pelo percurso de longas listas de controle de acesso",
+        "A perda de todos os direitos de acesso a cada iniciação de programa",
+        "A dificuldade de revogar ou modificar direitos de acesso sobre um objeto específico"
+      ],
+      "correct": 3,
+      "explanation": "Uma desvantagem essencial é a dificuldade de revogar ou modificar direitos de acesso sobre um objeto específico, pois os direitos são armazenados de forma descentralizada nos processos."
+    },
+    {
+      "type": "single-choice",
+      "question": "Em quais arquiteturas de sistema as capabilities oferecem, segundo a lição, possibilidades especialmente interessantes para a implementação de controle de acesso granular?",
+      "options": [
+        "Em sistemas de usuário único com particionamento fixo",
+        "Em sistemas sem gerenciamento de memória",
+        "Em sistemas distribuídos e arquiteturas de microkernel",
+        "Em sistemas puramente gráficos sem conexão de rede"
+      ],
+      "correct": 2,
+      "explanation": "As capabilities oferecem, em especial em sistemas distribuídos e arquiteturas de microkernel, possibilidades interessantes para a implementação de controle de acesso granular."
+    }
+  ]
+}

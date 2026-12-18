@@ -1,0 +1,42 @@
+{
+  "lesson": "07-02-angreifertypen-und-ihre-motive",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quais motivações são atribuídas aos hackers no sentido tradicional da ética hacker?",
+      "options": [
+        "Interesses estratégicos de organizações governamentais",
+        "Desafios intelectuais ou o desejo de revelar vulnerabilidades",
+        "Interesses financeiros de empresas concorrentes",
+        "Chantagem pelo roubo de dados confidenciais"
+      ],
+      "correct": 1,
+      "explanation": "Hackers no sentido tradicional da ética hacker podem ser motivados, segundo a lição, por desafios intelectuais ou pelo desejo de revelar vulnerabilidades."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qual é o objetivo na implementação de uma Trusted Computing Base (TCB)?",
+      "options": [
+        "Manter o escopo do software total o maior possível",
+        "Substituir todos os componentes de hardware por virtualização",
+        "Manter o escopo dos componentes críticos para a segurança o menor possível",
+        "Aplicar decisões de segurança exclusivamente no navegador"
+      ],
+      "correct": 2,
+      "explanation": "O objetivo é manter o escopo dos componentes críticos para a segurança o menor possível, para facilitar sua verificação minuciosa e proteção."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quais componentes a Trusted Computing Base (TCB) abrange tipicamente, segundo a lição?",
+      "options": [
+        "O kernel do sistema operacional",
+        "Partes relevantes para a segurança do hardware, como, por exemplo, mecanismos de gerenciamento de memória",
+        "As superfícies gráficas de todas as aplicações instaladas",
+        "Serviços básicos de segurança"
+      ],
+      "correct": [0, 1, 3],
+      "explanation": "A TCB abrange tipicamente o kernel do sistema operacional, partes relevantes para a segurança do hardware e serviços básicos de segurança."
+    }
+  ]
+}

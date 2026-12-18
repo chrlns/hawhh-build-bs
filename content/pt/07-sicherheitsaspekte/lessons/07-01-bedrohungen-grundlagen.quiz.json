@@ -1,0 +1,42 @@
+{
+  "lesson": "07-01-bedrohungen-grundlagen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Com quais três objetivos de proteção da segurança de TI correspondem as três categorias principais de ameaças, segundo a lição?",
+      "options": [
+        "Confidencialidade, autenticidade e não repúdio",
+        "Integridade, disponibilidade e criptografia",
+        "Confidencialidade, integridade e disponibilidade",
+        "Disponibilidade, anonimato e integridade"
+      ],
+      "correct": 2,
+      "explanation": "A lição menciona os objetivos fundamentais de proteção da segurança de TI: confidencialidade, integridade e disponibilidade."
+    },
+    {
+      "type": "single-choice",
+      "question": "Segundo a lição, o que ameaça a disponibilidade de sistemas e serviços?",
+      "options": [
+        "O risco de divulgação de dados confidenciais",
+        "A possibilidade de manipulação de dados",
+        "A reutilização de senhas em vários sistemas",
+        "Ataques que visam a negação de serviço (Denial of Service)"
+      ],
+      "correct": 3,
+      "explanation": "Ataques que visam a negação de serviço (Denial of Service) ameaçam, segundo a lição, a disponibilidade de sistemas e serviços."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quais contramedidas são mencionadas na visão geral como implementadas pelos sistemas operacionais modernos para dificultar ataques?",
+      "options": [
+        "Proteção de execução de dados",
+        "Endereçamento Aleatório do Layout (Address Space Layout Randomization)",
+        "Conjuntos de regras de firewall",
+        "Políticas de senhas"
+      ],
+      "correct": [0, 1],
+      "explanation": "Na visão geral são mencionadas a proteção de execução de dados e o Endereçamento Aleatório do Layout (Address Space Layout Randomization) como contramedidas implementadas pelos sistemas operacionais modernos."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "lesson": "03-06-hardwareunterstuetzung-test-and-set-befehl",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "O que a instrução test-and-set permite, segundo a lição?",
+      "options": [
+        "Ler várias variáveis de forma atômica",
+        "Verificar e ajustar uma variável em um único passo ininterruptível",
+        "Proteger uma variável contra interrupções de hardware",
+        "Compartilhar uma variável entre todos os núcleos do processador"
+      ],
+      "correct": 1,
+      "explanation": "A instrução test-and-set permite verificar e ajustar uma variável em um único passo ininterruptível."
+    },
+    {
+      "type": "single-choice",
+      "question": "Conforme o pseudocódigo, o que a instrução TestAndSet retorna se a variável passada tem o valor 0?",
+      "options": [
+        "false, a variável permanece inalterada",
+        "false, a variável é ajustada para 1",
+        "true, a variável é ajustada para 1",
+        "true, a variável permanece em 0"
+      ],
+      "correct": 2,
+      "explanation": "No pseudocódigo: se *i == 0, então *i é ajustado para 1 e true é retornado; caso contrário, false é retornado."
+    }
+  ]
+}

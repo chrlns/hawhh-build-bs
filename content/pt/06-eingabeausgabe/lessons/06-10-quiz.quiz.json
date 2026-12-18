@@ -1,0 +1,90 @@
+{
+  "lesson": "06-10-quiz",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Por que o acesso a dados nos Block Devices é aleatório?",
+      "options": [
+        "Porque os blocos de dados são processados em uma fila de espera",
+        "Porque cada bloco é endereçável diretamente",
+        "Porque os dispositivos enviam um fluxo contínuo de caracteres",
+        "Porque o controlador DMA faz buffer de todos os blocos de dados antecipadamente"
+      ],
+      "correct": 1,
+      "explanation": "A lição sobre Block Devices cita como característica essencial o acesso aleatório a esses blocos de dados, já que cada bloco é endereçável diretamente."
+    },
+    {
+      "type": "single-choice",
+      "question": "Como o controlador DMA informa o sistema operacional sobre o fim de uma transferência?",
+      "options": [
+        "Por meio de uma interrupção",
+        "Pela consulta do controlador pela CPU (polling)",
+        "Por um timeout da interrupção do timer do sistema",
+        "Por uma instrução de escrita baseada em portas da CPU"
+      ],
+      "correct": 0,
+      "explanation": "A lição sobre DMA afirma: ao final da operação, o controlador DMA informa o sistema operacional, por meio de uma interrupção, sobre o término da transferência."
+    },
+    {
+      "type": "single-choice",
+      "question": "Por meio de qual componente um dispositivo sinaliza uma interrupção, segundo a lição?",
+      "options": [
+        "Por meio do controlador DMA",
+        "Por meio do driver",
+        "Por meio do Programmable Interrupt Controller (PIC)",
+        "Por meio do software de I/O independente de dispositivo"
+      ],
+      "correct": 2,
+      "explanation": "O fluxo de tratamento de interrupção descrito começa, segundo a lição, com um dispositivo sinalizando uma interrupção por meio do Programmable Interrupt Controller (PIC)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quais valores são citados na lição como típicos para a tick rate (HZ) no kernel Linux?",
+      "options": [
+        "Entre 10 e 100 Hz",
+        "Entre 100 e 1000 Hz",
+        "Entre 1000 e 10000 Hz",
+        "Fixos em 50 Hz, independentemente da configuração"
+      ],
+      "correct": 1,
+      "explanation": "A lição sobre relógios e timers cita valores típicos para HZ entre 100 e 1000 Hz, dependendo da arquitetura e da configuração do sistema."
+    },
+    {
+      "type": "single-choice",
+      "question": "A partir de qual endereço começa normalmente a memória de tela em modo de texto em sistemas x86?",
+      "options": [
+        "0x00000",
+        "0x70000",
+        "0xB8000",
+        "0xC0000"
+      ],
+      "correct": 2,
+      "explanation": "A lição sobre dispositivos de saída indica que a memória de tela em modo de texto é um buffer linear que começa normalmente no endereço 0xB8000 em sistemas x86."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qual escalonador de I/O do Linux garante, segundo a lição, uma latência máxima para requisições de leitura e escrita?",
+      "options": [
+        "Deadline",
+        "CFQ (Completely Fair Queuing)",
+        "NOOP",
+        "SSTF"
+      ],
+      "correct": 0,
+      "explanation": "Entre os escalonadores de I/O do Linux, o escalonador Deadline garante uma latência máxima para requisições de leitura e escrita, o CFQ divide a largura de banda de I/O de forma justa e o NOOP é um escalonador FIFO simples."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quais dos algoritmos a seguir são apresentados na lição como algoritmos de escalonamento de I/O para acessos a disco rígido?",
+      "options": [
+        "SCAN (Elevator Algorithm)",
+        "Round Robin",
+        "C-SCAN (Circular SCAN)",
+        "First-Come, First-Served (FCFS)"
+      ],
+      "correct": [0, 2, 3],
+      "explanation": "A lição apresenta FCFS, SSTF, SCAN e C-SCAN como algoritmos de escalonamento de I/O. O Round Robin não é tratado neste capítulo como algoritmo de escalonamento de I/O."
+    }
+  ]
+}

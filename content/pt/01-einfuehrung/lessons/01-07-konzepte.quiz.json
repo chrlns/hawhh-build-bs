@@ -1,0 +1,42 @@
+{
+  "lesson": "01-07-konzepte",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Qual componente, segundo a lição, forma a peça central do sistema operacional e opera no modo privilegiado de kernel?",
+      "options": [
+        "A shell",
+        "O kernel",
+        "O driver",
+        "O escalonador (scheduler)"
+      ],
+      "correct": 1,
+      "explanation": "O kernel forma a peça central do sistema operacional e opera no modo privilegiado de kernel com acesso direto ao hardware."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quais níveis de proteção os sistemas operacionais modernos em CPUs x86 usam na prática?",
+      "options": [
+        "Todos os quatro anéis, do Ring 0 ao Ring 3",
+        "Apenas Ring 0 e Ring 1",
+        "Apenas Ring 0 (para o kernel) e Ring 3 (para programas de aplicação)",
+        "Apenas Ring 3 (para o kernel) e Ring 0 (para programas de aplicação)"
+      ],
+      "correct": 2,
+      "explanation": "Na prática, todos os sistemas operacionais modernos usam apenas o Ring 0 (para o kernel) e o Ring 3 (para programas de aplicação)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qual é, segundo a lição, a tarefa da shell?",
+      "options": [
+        "O gerenciamento direto da memória principal",
+        "A execução de programas de aplicação no modo kernel",
+        "A criptografia dos dados do usuário",
+        "Ela recebe comandos do usuário, os interpreta e inicia ou interrompe processos"
+      ],
+      "correct": 3,
+      "explanation": "A shell recebe comandos do usuário, os interpreta e inicia ou interrompe processos de acordo."
+    }
+  ]
+}
