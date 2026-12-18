@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(function(){var d=document.documentElement;d.className+=" js";try{var t=localStorage.getItem("betriebssysteme.theme.v1");if(t==="light"||t==="dark")d.setAttribute("data-theme",t);}catch(e){}})();</script>
+<title>fsck - Funcionamento e algoritmos – Sistemas operacionais</title>
+<link rel="stylesheet" href="../../assets/css/site.css">
+</head>
+<body data-module="betriebssysteme" data-lesson="05-10-fsck-funktionsweise-und-algorithmen">
+<header class="site-header">
+<p class="module-line"><a href="../../index.html" class="module-title">Sistemas operacionais</a>
+<span class="semester">WiSe 2026/27</span>
+<span class="progress-label" data-progress hidden></span>
+<span class="theme-switch" data-theme-switch role="group" aria-label="Aparência"><button type="button" data-theme-set="auto" aria-pressed="true">Auto</button><button type="button" data-theme-set="dark" aria-pressed="false">Escuro</button><button type="button" data-theme-set="light" aria-pressed="false">Claro</button></span></p>
+<nav class="lang-switch" aria-label="Idioma"><span class="lang-switch-label">Idioma</span> <a href="../../../de/pages/05-dateisysteme/05-10-fsck-funktionsweise-und-algorithmen.html" hreflang="de" title="Deutsch">DE</a> <a href="../../../en/pages/05-dateisysteme/05-10-fsck-funktionsweise-und-algorithmen.html" hreflang="en" title="English">EN</a> <a href="../../../fr/pages/05-dateisysteme/05-10-fsck-funktionsweise-und-algorithmen.html" hreflang="fr" title="Français">FR</a> <a href="../../../es/pages/05-dateisysteme/05-10-fsck-funktionsweise-und-algorithmen.html" hreflang="es" title="Español">ES</a> <a href="../../../it/pages/05-dateisysteme/05-10-fsck-funktionsweise-und-algorithmen.html" hreflang="it" title="Italiano">IT</a> <span class="lang-current" aria-current="page" title="Português">PT</span> <a class="lang-all" href="../../../index.html">Todos os idiomas</a></nav>
+<nav class="breadcrumb" aria-label="Trilha de navegação"><a href="../../index.html">Sistemas operacionais</a> / <a href="../../index.html#05-dateisysteme">Sistemas de arquivos</a> / <span aria-current="page">5.10 fsck - Funcionamento e algoritmos</span></nav>
+</header>
+<div class="layout">
+<nav class="sidebar-nav" aria-label="Navegação do módulo">
+<p class="sidebar-home"><a href="../../index.html">Página inicial</a></p>
+<details class="nav-chapter">
+<summary>1. Introdução</summary><ul>
+<li data-lesson="01-01-was-ist-ein-betriebssystem"><a href="../../pages/01-einfuehrung/01-01-was-ist-ein-betriebssystem.html"><span class="lesson-num">1.1</span> O que é um sistema operacional?</a></li>
+<li data-lesson="01-02-betriebssystem-als-schnittstelle-zur-hardware"><a href="../../pages/01-einfuehrung/01-02-betriebssystem-als-schnittstelle-zur-hardware.html"><span class="lesson-num">1.2</span> Sistema operacional como interface para o hardware</a></li>
+<li data-lesson="01-03-ressourcenverwaltung"><a href="../../pages/01-einfuehrung/01-03-ressourcenverwaltung.html"><span class="lesson-num">1.3</span> Gerenciamento de recursos</a></li>
+<li data-lesson="01-04-geschichte"><a href="../../pages/01-einfuehrung/01-04-geschichte.html"><span class="lesson-num">1.4</span> História dos sistemas operacionais</a></li>
+<li data-lesson="01-05-dritte-generation-1965-1980-ics-und-mehrprogrammbetrieb"><a href="../../pages/01-einfuehrung/01-05-dritte-generation-1965-1980-ics-und-mehrprogrammbetrieb.html"><span class="lesson-num">1.5</span> Terceira geração (1965-1980): Circuitos integrados e multiprogramação</a></li>
+<li data-lesson="01-06-fuenfte-generation-seit-1990-mobile-geraete-und-ubiquitous-computing"><a href="../../pages/01-einfuehrung/01-06-fuenfte-generation-seit-1990-mobile-geraete-und-ubiquitous-computing.html"><span class="lesson-num">1.6</span> Quinta geração (a partir de 1990): Dispositivos móveis e computação ubíqua</a></li>
+<li data-lesson="01-07-konzepte"><a href="../../pages/01-einfuehrung/01-07-konzepte.html"><span class="lesson-num">1.7</span> Conceitos de sistemas operacionais</a></li>
+<li data-lesson="01-08-prozesse-und-prozessmanagement"><a href="../../pages/01-einfuehrung/01-08-prozesse-und-prozessmanagement.html"><span class="lesson-num">1.8</span> Processos e gestão de processos</a></li>
+<li data-lesson="01-09-strukturen"><a href="../../pages/01-einfuehrung/01-09-strukturen.html"><span class="lesson-num">1.9</span> Estruturas de sistemas operacionais</a></li>
+<li data-lesson="01-10-mikrokerne"><a href="../../pages/01-einfuehrung/01-10-mikrokerne.html"><span class="lesson-num">1.10</span> Microkernels</a></li>
+<li data-lesson="01-11-virtuelle-maschinen"><a href="../../pages/01-einfuehrung/01-11-virtuelle-maschinen.html"><span class="lesson-num">1.11</span> Máquinas virtuais</a></li>
+<li data-lesson="01-12-linux-grundlagen"><a href="../../pages/01-einfuehrung/01-12-linux-grundlagen.html"><span class="lesson-num">1.12</span> Fundamentos do Linux</a></li>
+<li data-lesson="01-13-ueberblick-ueber-das-linux-system"><a href="../../pages/01-einfuehrung/01-13-ueberblick-ueber-das-linux-system.html"><span class="lesson-num">1.13</span> Visão geral do sistema Linux</a></li>
+<li data-lesson="01-14-linux-kernel-development-community"><a href="../../pages/01-einfuehrung/01-14-linux-kernel-development-community.html"><span class="lesson-num">1.14</span> Comunidade de desenvolvimento do kernel Linux</a></li>
+<li data-lesson="01-15-uebungen"><a href="../../pages/01-einfuehrung/01-15-uebungen.html"><span class="lesson-num">1.15</span> Exercícios e tarefas</a></li>
+<li data-lesson="01-16-quiz"><a href="../../pages/01-einfuehrung/01-16-quiz.html"><span class="lesson-num">1.16</span> Quiz de conhecimento</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>2. Processos</summary><ul>
+<li data-lesson="02-01-prozessmodell"><a href="../../pages/02-prozesse/02-01-prozessmodell.html"><span class="lesson-num">2.1</span> Modelo de processo</a></li>
+<li data-lesson="02-02-typisches-prozesslayout-im-hauptspeicher"><a href="../../pages/02-prozesse/02-02-typisches-prozesslayout-im-hauptspeicher.html"><span class="lesson-num">2.2</span> Layout típico de processo na memória principal</a></li>
+<li data-lesson="02-03-prozessverwaltung"><a href="../../pages/02-prozesse/02-03-prozessverwaltung.html"><span class="lesson-num">2.3</span> Estados e gerenciamento de processos</a></li>
+<li data-lesson="02-04-prozesshierarchien"><a href="../../pages/02-prozesse/02-04-prozesshierarchien.html"><span class="lesson-num">2.4</span> Hierarquias de processos</a></li>
+<li data-lesson="02-05-threads"><a href="../../pages/02-prozesse/02-05-threads.html"><span class="lesson-num">2.5</span> Threads</a></li>
+<li data-lesson="02-06-threadverwaltung-und-scheduling"><a href="../../pages/02-prozesse/02-06-threadverwaltung-und-scheduling.html"><span class="lesson-num">2.6</span> Gerenciamento e escalonamento (scheduling) de threads</a></li>
+<li data-lesson="02-07-implementierung"><a href="../../pages/02-prozesse/02-07-implementierung.html"><span class="lesson-num">2.7</span> Implementação de processos e threads</a></li>
+<li data-lesson="02-08-prozess-scheduling"><a href="../../pages/02-prozesse/02-08-prozess-scheduling.html"><span class="lesson-num">2.8</span> Escalonamento de processos (scheduling)</a></li>
+<li data-lesson="02-09-shortest-remaining-time-next"><a href="../../pages/02-prozesse/02-09-shortest-remaining-time-next.html"><span class="lesson-num">2.9</span> Shortest Remaining Time Next</a></li>
+<li data-lesson="02-10-multiprozessor-scheduling"><a href="../../pages/02-prozesse/02-10-multiprozessor-scheduling.html"><span class="lesson-num">2.10</span> Escalonamento multiprocessador</a></li>
+<li data-lesson="02-11-gang-scheduling"><a href="../../pages/02-prozesse/02-11-gang-scheduling.html"><span class="lesson-num">2.11</span> Escalonamento Gang (Gang-Scheduling)</a></li>
+<li data-lesson="02-12-cfs"><a href="../../pages/02-prozesse/02-12-cfs.html"><span class="lesson-num">2.12</span> Completely Fair Scheduler (CFS)</a></li>
+<li data-lesson="02-13-prioritaeten-und-gruppen-im-cfs"><a href="../../pages/02-prozesse/02-13-prioritaeten-und-gruppen-im-cfs.html"><span class="lesson-num">2.13</span> Prioridades e grupos no CFS</a></li>
+<li data-lesson="02-14-echtzeit-scheduling"><a href="../../pages/02-prozesse/02-14-echtzeit-scheduling.html"><span class="lesson-num">2.14</span> Escalonamento de tempo real</a></li>
+<li data-lesson="02-15-uebungen"><a href="../../pages/02-prozesse/02-15-uebungen.html"><span class="lesson-num">2.15</span> Exercícios e tarefas</a></li>
+<li data-lesson="02-16-quiz"><a href="../../pages/02-prozesse/02-16-quiz.html"><span class="lesson-num">2.16</span> Quiz de conhecimentos</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>3. Sincronização e deadlocks</summary><ul>
+<li data-lesson="03-01-grundlagen"><a href="../../pages/03-synchronisation/03-01-grundlagen.html"><span class="lesson-num">3.1</span> Introdução e fundamentos</a></li>
+<li data-lesson="03-02-das-philosophenproblem"><a href="../../pages/03-synchronisation/03-02-das-philosophenproblem.html"><span class="lesson-num">3.2</span> O problema do jantar dos filósofos</a></li>
+<li data-lesson="03-03-zeitkritische-ablaeufe-race-conditions"><a href="../../pages/03-synchronisation/03-03-zeitkritische-ablaeufe-race-conditions.html"><span class="lesson-num">3.3</span> Fluxos sensíveis ao tempo (Race Conditions)</a></li>
+<li data-lesson="03-04-aktives-warten"><a href="../../pages/03-synchronisation/03-04-aktives-warten.html"><span class="lesson-num">3.4</span> Espera ativa</a></li>
+<li data-lesson="03-05-softwareloesungen-fuer-aktives-warten"><a href="../../pages/03-synchronisation/03-05-softwareloesungen-fuer-aktives-warten.html"><span class="lesson-num">3.5</span> Soluções de software para espera ativa</a></li>
+<li data-lesson="03-06-hardwareunterstuetzung-test-and-set-befehl"><a href="../../pages/03-synchronisation/03-06-hardwareunterstuetzung-test-and-set-befehl.html"><span class="lesson-num">3.6</span> Suporte de hardware: instrução test-and-set</a></li>
+<li data-lesson="03-07-semaphore"><a href="../../pages/03-synchronisation/03-07-semaphore.html"><span class="lesson-num">3.7</span> Semáforos</a></li>
+<li data-lesson="03-08-verwaltung-von-pufferspeichern"><a href="../../pages/03-synchronisation/03-08-verwaltung-von-pufferspeichern.html"><span class="lesson-num">3.8</span> Gerenciamento de buffers</a></li>
+<li data-lesson="03-09-barrieren"><a href="../../pages/03-synchronisation/03-09-barrieren.html"><span class="lesson-num">3.9</span> Barreiras</a></li>
+<li data-lesson="03-10-monitore"><a href="../../pages/03-synchronisation/03-10-monitore.html"><span class="lesson-num">3.10</span> Monitores</a></li>
+<li data-lesson="03-11-beispiel-erzeuger-verbraucher-problem-mit-monitoren"><a href="../../pages/03-synchronisation/03-11-beispiel-erzeuger-verbraucher-problem-mit-monitoren.html"><span class="lesson-num">3.11</span> Exemplo: problema do produtor-consumidor com monitores</a></li>
+<li data-lesson="03-12-message-passing"><a href="../../pages/03-synchronisation/03-12-message-passing.html"><span class="lesson-num">3.12</span> Message Passing</a></li>
+<li data-lesson="03-13-posix-synchronisation"><a href="../../pages/03-synchronisation/03-13-posix-synchronisation.html"><span class="lesson-num">3.13</span> Mecanismos de sincronização POSIX</a></li>
+<li data-lesson="03-14-pipes"><a href="../../pages/03-synchronisation/03-14-pipes.html"><span class="lesson-num">3.14</span> Pipes</a></li>
+<li data-lesson="03-15-shared-memory"><a href="../../pages/03-synchronisation/03-15-shared-memory.html"><span class="lesson-num">3.15</span> Shared Memory</a></li>
+<li data-lesson="03-16-windows-synchronisation"><a href="../../pages/03-synchronisation/03-16-windows-synchronisation.html"><span class="lesson-num">3.16</span> Mecanismos de sincronização do Windows</a></li>
+<li data-lesson="03-17-deadlocks"><a href="../../pages/03-synchronisation/03-17-deadlocks.html"><span class="lesson-num">3.17</span> Deadlocks</a></li>
+<li data-lesson="03-18-strategien-gegen-deadlocks"><a href="../../pages/03-synchronisation/03-18-strategien-gegen-deadlocks.html"><span class="lesson-num">3.18</span> Estratégias contra deadlocks</a></li>
+<li data-lesson="03-19-uebungen"><a href="../../pages/03-synchronisation/03-19-uebungen.html"><span class="lesson-num">3.19</span> Exercícios e tarefas</a></li>
+<li data-lesson="03-20-quiz"><a href="../../pages/03-synchronisation/03-20-quiz.html"><span class="lesson-num">3.20</span> Quiz de conhecimento</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>4. Gerenciamento de memória</summary><ul>
+<li data-lesson="04-01-grundlagen"><a href="../../pages/04-speicherverwaltung/04-01-grundlagen.html"><span class="lesson-num">4.1</span> Fundamentos</a></li>
+<li data-lesson="04-02-adressberechnung"><a href="../../pages/04-speicherverwaltung/04-02-adressberechnung.html"><span class="lesson-num">4.2</span> Cálculo de endereços</a></li>
+<li data-lesson="04-03-virtueller-speicher"><a href="../../pages/04-speicherverwaltung/04-03-virtueller-speicher.html"><span class="lesson-num">4.3</span> Memória virtual</a></li>
+<li data-lesson="04-04-seitentabellen-und-ihre-implementierung"><a href="../../pages/04-speicherverwaltung/04-04-seitentabellen-und-ihre-implementierung.html"><span class="lesson-num">4.4</span> Tabelas de páginas e sua implementação</a></li>
+<li data-lesson="04-05-translation-lookaside-buffer-tlb"><a href="../../pages/04-speicherverwaltung/04-05-translation-lookaside-buffer-tlb.html"><span class="lesson-num">4.5</span> Translation Lookaside Buffer (TLB)</a></li>
+<li data-lesson="04-06-implementierung-in-unix-und-windows"><a href="../../pages/04-speicherverwaltung/04-06-implementierung-in-unix-und-windows.html"><span class="lesson-num">4.6</span> Implementação em Unix e Windows</a></li>
+<li data-lesson="04-07-uebungen"><a href="../../pages/04-speicherverwaltung/04-07-uebungen.html"><span class="lesson-num">4.7</span> Exercícios e tarefas</a></li>
+<li data-lesson="04-08-quiz"><a href="../../pages/04-speicherverwaltung/04-08-quiz.html"><span class="lesson-num">4.8</span> Quiz de conhecimento</a></li>
+</ul></details>
+<details class="nav-chapter" open>
+<summary>5. Sistemas de arquivos</summary><ul>
+<li data-lesson="05-01-grundlagen"><a href="../../pages/05-dateisysteme/05-01-grundlagen.html"><span class="lesson-num">5.1</span> Fundamentos</a></li>
+<li data-lesson="05-02-dateioperationen-und-verzeichnisoperationen"><a href="../../pages/05-dateisysteme/05-02-dateioperationen-und-verzeichnisoperationen.html"><span class="lesson-num">5.2</span> Operações de arquivo e operações de diretório</a></li>
+<li data-lesson="05-03-datentraeger-und-blockkonzept"><a href="../../pages/05-dateisysteme/05-03-datentraeger-und-blockkonzept.html"><span class="lesson-num">5.3</span> Unidades de armazenamento e conceito de bloco</a></li>
+<li data-lesson="05-04-implementierung"><a href="../../pages/05-dateisysteme/05-04-implementierung.html"><span class="lesson-num">5.4</span> Implementação de sistemas de arquivos</a></li>
+<li data-lesson="05-05-master-boot-record-und-partitionen"><a href="../../pages/05-dateisysteme/05-05-master-boot-record-und-partitionen.html"><span class="lesson-num">5.5</span> Master Boot Record e partições</a></li>
+<li data-lesson="05-06-geteilte-dateien"><a href="../../pages/05-dateisysteme/05-06-geteilte-dateien.html"><span class="lesson-num">5.6</span> Arquivos compartilhados</a></li>
+<li data-lesson="05-07-virtuelle-dateisysteme"><a href="../../pages/05-dateisysteme/05-07-virtuelle-dateisysteme.html"><span class="lesson-num">5.7</span> Sistemas de arquivos virtuais</a></li>
+<li data-lesson="05-08-dateisystem-beispiele"><a href="../../pages/05-dateisysteme/05-08-dateisystem-beispiele.html"><span class="lesson-num">5.8</span> Exemplos de sistemas de arquivos</a></li>
+<li data-lesson="05-09-zuverlaessigkeit"><a href="../../pages/05-dateisysteme/05-09-zuverlaessigkeit.html"><span class="lesson-num">5.9</span> Confiabilidade de sistemas de arquivos</a></li>
+<li data-lesson="05-10-fsck-funktionsweise-und-algorithmen"><a href="../../pages/05-dateisysteme/05-10-fsck-funktionsweise-und-algorithmen.html" class="current" aria-current="page"><span class="lesson-num">5.10</span> fsck - Funcionamento e algoritmos</a></li>
+<li data-lesson="05-11-uebungen"><a href="../../pages/05-dateisysteme/05-11-uebungen.html"><span class="lesson-num">5.11</span> Exercícios e tarefas</a></li>
+<li data-lesson="05-12-quiz"><a href="../../pages/05-dateisysteme/05-12-quiz.html"><span class="lesson-num">5.12</span> Quiz de conhecimento</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>6. Entrada/Saída</summary><ul>
+<li data-lesson="06-01-io-hardware"><a href="../../pages/06-eingabeausgabe/06-01-io-hardware.html"><span class="lesson-num">6.1</span> Fundamentos do hardware de I/O</a></li>
+<li data-lesson="06-02-block-devices-und-character-devices"><a href="../../pages/06-eingabeausgabe/06-02-block-devices-und-character-devices.html"><span class="lesson-num">6.2</span> Block Devices und Character Devices</a></li>
+<li data-lesson="06-03-zugriffstechniken"><a href="../../pages/06-eingabeausgabe/06-03-zugriffstechniken.html"><span class="lesson-num">6.3</span> Técnicas de acesso</a></li>
+<li data-lesson="06-04-io-software"><a href="../../pages/06-eingabeausgabe/06-04-io-software.html"><span class="lesson-num">6.4</span> Fundamentos do software de I/O</a></li>
+<li data-lesson="06-05-hardware-komponenten"><a href="../../pages/06-eingabeausgabe/06-05-hardware-komponenten.html"><span class="lesson-num">6.5</span> Observações sobre componentes individuais de hardware</a></li>
+<li data-lesson="06-06-ausgabegeraete"><a href="../../pages/06-eingabeausgabe/06-06-ausgabegeraete.html"><span class="lesson-num">6.6</span> Dispositivos de saída</a></li>
+<li data-lesson="06-07-io-scheduling"><a href="../../pages/06-eingabeausgabe/06-07-io-scheduling.html"><span class="lesson-num">6.7</span> Escalonamento (scheduling) e otimização de I/O</a></li>
+<li data-lesson="06-08-weitere-herausforderungen"><a href="../../pages/06-eingabeausgabe/06-08-weitere-herausforderungen.html"><span class="lesson-num">6.8</span> Outros desafios</a></li>
+<li data-lesson="06-09-uebungen"><a href="../../pages/06-eingabeausgabe/06-09-uebungen.html"><span class="lesson-num">6.9</span> Exercícios e tarefas</a></li>
+<li data-lesson="06-10-quiz"><a href="../../pages/06-eingabeausgabe/06-10-quiz.html"><span class="lesson-num">6.10</span> Quiz de conhecimento</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>7. Aspectos de segurança</summary><ul>
+<li data-lesson="07-01-bedrohungen-grundlagen"><a href="../../pages/07-sicherheitsaspekte/07-01-bedrohungen-grundlagen.html"><span class="lesson-num">7.1</span> Ameaças e fundamentos da segurança de sistemas operacionais</a></li>
+<li data-lesson="07-02-angreifertypen-und-ihre-motive"><a href="../../pages/07-sicherheitsaspekte/07-02-angreifertypen-und-ihre-motive.html"><span class="lesson-num">7.2</span> Tipos de atacantes e suas motivações</a></li>
+<li data-lesson="07-03-zugriffskontrolle"><a href="../../pages/07-sicherheitsaspekte/07-03-zugriffskontrolle.html"><span class="lesson-num">7.3</span> Controle de acesso e gerenciamento de recursos</a></li>
+<li data-lesson="07-04-capabilities"><a href="../../pages/07-sicherheitsaspekte/07-04-capabilities.html"><span class="lesson-num">7.4</span> Capabilities</a></li>
+<li data-lesson="07-05-authentifizierung"><a href="../../pages/07-sicherheitsaspekte/07-05-authentifizierung.html"><span class="lesson-num">7.5</span> Mecanismos de autenticação</a></li>
+<li data-lesson="07-06-challenge-response-verfahren"><a href="../../pages/07-sicherheitsaspekte/07-06-challenge-response-verfahren.html"><span class="lesson-num">7.6</span> Procedimento challenge-response</a></li>
+<li data-lesson="07-07-webauthn-und-passkeys"><a href="../../pages/07-sicherheitsaspekte/07-07-webauthn-und-passkeys.html"><span class="lesson-num">7.7</span> WebAuthn e Passkeys</a></li>
+<li data-lesson="07-08-sicherheitsluecken"><a href="../../pages/07-sicherheitsaspekte/07-08-sicherheitsluecken.html"><span class="lesson-num">7.8</span> Exploração de falhas de segurança</a></li>
+<li data-lesson="07-09-formatstring-angriffe"><a href="../../pages/07-sicherheitsaspekte/07-09-formatstring-angriffe.html"><span class="lesson-num">7.9</span> Ataques de format string</a></li>
+<li data-lesson="07-10-uebungen"><a href="../../pages/07-sicherheitsaspekte/07-10-uebungen.html"><span class="lesson-num">7.10</span> Exercícios e tarefas</a></li>
+<li data-lesson="07-11-quiz"><a href="../../pages/07-sicherheitsaspekte/07-11-quiz.html"><span class="lesson-num">7.11</span> Quiz de conhecimento</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>8. Virtualização</summary><ul>
+<li data-lesson="08-01-vorteile"><a href="../../pages/08-virtualisierung/08-01-vorteile.html"><span class="lesson-num">8.1</span> Vantagens da virtualização</a></li>
+<li data-lesson="08-02-typen"><a href="../../pages/08-virtualisierung/08-02-typen.html"><span class="lesson-num">8.2</span> Tipos de virtualização</a></li>
+<li data-lesson="08-03-bausteine"><a href="../../pages/08-virtualisierung/08-03-bausteine.html"><span class="lesson-num">8.3</span> Componentes técnicos da virtualização</a></li>
+<li data-lesson="08-04-beispiele"><a href="../../pages/08-virtualisierung/08-04-beispiele.html"><span class="lesson-num">8.4</span> Exemplos de soluções de virtualização</a></li>
+<li data-lesson="08-05-zusammenfassung"><a href="../../pages/08-virtualisierung/08-05-zusammenfassung.html"><span class="lesson-num">8.5</span> Resumo</a></li>
+<li data-lesson="08-06-uebungen"><a href="../../pages/08-virtualisierung/08-06-uebungen.html"><span class="lesson-num">8.6</span> Exercícios e tarefas</a></li>
+<li data-lesson="08-07-quiz"><a href="../../pages/08-virtualisierung/08-07-quiz.html"><span class="lesson-num">8.7</span> Quiz de conhecimento</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>9. Considerações finais</summary><ul>
+<li data-lesson="09-01-schlussbemerkungen"><a href="../../pages/09-schluss/09-01-schlussbemerkungen.html"><span class="lesson-num">9.1</span> Considerações finais</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>Apêndice</summary><ul>
+<li data-lesson="99-01-kurseinfuehrung-c"><a href="../../pages/99-anhang/99-01-kurseinfuehrung-c.html"><span class="lesson-num">1</span> Breve introdução ao C</a></li>
+</ul></details>
+</nav>
+<main class="content">
+<article>
+<h1>fsck - Funcionamento e algoritmos</h1>
+<h3 id="fsck-funcionamento-e-algoritmos">fsck - Funcionamento e algoritmos</h3>
+<p>A ferramenta Unix «fsck» (File System Consistency Check) é um exemplo especialmente refinado de ferramenta de verificação de consistência. Seu funcionamento pode ser dividido em várias fases:</p>
+<ol><li>Verificação do superblock: primeiramente, o superblock é verificado quanto à validade e à consistência. Em caso de erros graves, o fsck pode recorrer a uma cópia de backup do superblock.</li><li>Blocos livres e i-nodes: o fsck cria duas tabelas separadas - uma para blocos usados com base nas informações do i-node e uma para blocos livres com base na lista de blocos livres atual. Cada bloco deve aparecer exatamente uma vez em uma das duas tabelas.</li><li>Estrutura de diretórios: a hierarquia de diretórios é percorrida para garantir que todas as entradas de diretório sejam válidas e apontem para i-nodes existentes.</li><li>Contador de links: o número de hard links de cada arquivo é verificado e comparado com o valor armazenado no i-node.</li><li>Blocos de dados: garante-se que todos os blocos de dados atribuídos a arquivos estejam marcados como ocupados e não apareçam na lista de blocos livres.</li></ol>
+<p>Na execução dessas verificações, várias inconsistências podem ocorrer:</p>
+<ul><li>Blocos ausentes: se um bloco não estiver marcado nem como ocupado nem como livre, o fsck o adiciona à lista de blocos livres ou cria um novo arquivo no diretório «Lost+Found».</li><li>Blocos duplicados na lista de blocos livres: o fsck limpa a lista de blocos livres removendo os duplicados.</li><li>Blocos atribuídos a vários arquivos: nesse caso, o fsck copia o conteúdo para um novo bloco livre e ajusta um dos i-nodes afetados de acordo.</li></ul>
+<p>É importante observar que o fsck e ferramentas semelhantes, embora possam corrigir muitas inconsistências, não oferecem garantia de recuperação completa de todos os dados. Em alguns casos, os dados podem ser perdidos de forma irreparável, especialmente se estruturas críticas do sistema de arquivos foram danificadas.</p>
+<p>Sistemas de arquivos como ext4 ou ZFS implementam técnicas adicionais, como journaling ou copy-on-write, para reduzir a probabilidade de inconsistências e acelerar a recuperação. Sistemas de arquivos com journaling registram as alterações antes de elas serem de fato executadas, o que permite uma recuperação mais rápida após uma falha do sistema.</p>
+<section class="quiz" data-quiz="05-10-fsck-funktionsweise-und-algorithmen.quiz.json">
+<script type="application/json">{"lesson": "05-10-fsck-funktionsweise-und-algorithmen", "generated": true, "items": [{"type": "single-choice", "question": "Qual verificação o fsck realiza em primeiro lugar?", "options": ["Verificação da estrutura de diretórios", "Verificação do superblock", "Verificação dos contadores de links", "Limpeza da lista de blocos livres"], "correct": 1, "explanation": "Primeiramente, o superblock é verificado quanto à validade e à consistência; em caso de erros graves, o fsck pode recorrer a uma cópia de backup."}, {"type": "single-choice", "question": "O que o fsck faz quando um bloco não está marcado nem como ocupado nem como livre?", "options": ["Ele exclui todas as entradas de diretório do arquivo afetado", "Ele ignora o bloco e continua sem verificar", "Ele o adiciona à lista de blocos livres ou cria um novo arquivo no diretório «Lost+Found»", "Ele grava uma cópia do superblock no bloco"], "correct": 2, "explanation": "Se um bloco não estiver marcado nem como ocupado nem como livre, o fsck o adiciona à lista de blocos livres ou cria um novo arquivo no diretório «Lost+Found»."}, {"type": "multiple-choice", "question": "Quais técnicas sistemas de arquivos como ext4 ou ZFS implementam, segundo a lição, para reduzir a probabilidade de inconsistências?", "options": ["Journaling", "Copy-on-Write", "Fragmentação", "Duplicação do tamanho do bloco"], "correct": [0, 1], "explanation": "Sistemas de arquivos como ext4 ou ZFS implementam técnicas adicionais, como journaling ou copy-on-write, para reduzir a probabilidade de inconsistências e acelerar a recuperação."}]}</script>
+<h2>Questionário</h2>
+<fieldset class="quiz-item" data-item="0" data-type="single-choice">
+<legend>Pergunta 1: Qual verificação o fsck realiza em primeiro lugar?</legend>
+<label class="quiz-option"><input type="radio" name="q0" value="0"> <span>Verificação da estrutura de diretórios</span></label>
+<label class="quiz-option"><input type="radio" name="q0" value="1"> <span>Verificação do superblock</span></label>
+<label class="quiz-option"><input type="radio" name="q0" value="2"> <span>Verificação dos contadores de links</span></label>
+<label class="quiz-option"><input type="radio" name="q0" value="3"> <span>Limpeza da lista de blocos livres</span></label>
+<button type="button" class="quiz-check" disabled>Verificar</button>
+<p class="quiz-feedback" role="status"></p>
+<div class="quiz-explanation" hidden>Primeiramente, o superblock é verificado quanto à validade e à consistência; em caso de erros graves, o fsck pode recorrer a uma cópia de backup.</div>
+</fieldset>
+<fieldset class="quiz-item" data-item="1" data-type="single-choice">
+<legend>Pergunta 2: O que o fsck faz quando um bloco não está marcado nem como ocupado nem como livre?</legend>
+<label class="quiz-option"><input type="radio" name="q1" value="0"> <span>Ele exclui todas as entradas de diretório do arquivo afetado</span></label>
+<label class="quiz-option"><input type="radio" name="q1" value="1"> <span>Ele ignora o bloco e continua sem verificar</span></label>
+<label class="quiz-option"><input type="radio" name="q1" value="2"> <span>Ele o adiciona à lista de blocos livres ou cria um novo arquivo no diretório «Lost+Found»</span></label>
+<label class="quiz-option"><input type="radio" name="q1" value="3"> <span>Ele grava uma cópia do superblock no bloco</span></label>
+<button type="button" class="quiz-check" disabled>Verificar</button>
+<p class="quiz-feedback" role="status"></p>
+<div class="quiz-explanation" hidden>Se um bloco não estiver marcado nem como ocupado nem como livre, o fsck o adiciona à lista de blocos livres ou cria um novo arquivo no diretório «Lost+Found».</div>
+</fieldset>
+<fieldset class="quiz-item" data-item="2" data-type="multiple-choice">
+<legend>Pergunta 3: Quais técnicas sistemas de arquivos como ext4 ou ZFS implementam, segundo a lição, para reduzir a probabilidade de inconsistências?</legend>
+<label class="quiz-option"><input type="checkbox" name="q2" value="0"> <span>Journaling</span></label>
+<label class="quiz-option"><input type="checkbox" name="q2" value="1"> <span>Copy-on-Write</span></label>
+<label class="quiz-option"><input type="checkbox" name="q2" value="2"> <span>Fragmentação</span></label>
+<label class="quiz-option"><input type="checkbox" name="q2" value="3"> <span>Duplicação do tamanho do bloco</span></label>
+<button type="button" class="quiz-check" disabled>Verificar</button>
+<p class="quiz-feedback" role="status"></p>
+<div class="quiz-explanation" hidden>Sistemas de arquivos como ext4 ou ZFS implementam técnicas adicionais, como journaling ou copy-on-write, para reduzir a probabilidade de inconsistências e acelerar a recuperação.</div>
+</fieldset>
+</section>
+</article>
+<div class="done-box" data-done-toggle hidden><button type="button" class="done-toggle" data-done aria-pressed="false"><span class="done-check" aria-hidden="true">✓</span><span data-done-label>Marcar como concluída</span></button></div>
+<nav class="prev-next" aria-label="Anterior e próximo">
+<a class="prev" rel="prev" href="../../pages/05-dateisysteme/05-09-zuverlaessigkeit.html">&larr; Confiabilidade de sistemas de arquivos</a>
+<a class="next" rel="next" href="../../pages/05-dateisysteme/05-11-uebungen.html">Exercícios e tarefas &rarr;</a>
+</nav>
+<p class="source-note">Fonte: materials/Skript/Betriebssysteme/05_dateisysteme.tex</p>
+</main>
+</div>
+<footer class="site-footer">
+<p>Sistemas operacionais · WiSe 2026/27 · Prof. Dr.-Ing. Christian Lins</p>
+</footer>
+<script id="ui-strings" type="application/json">{"progress_done": "{done} de {total} lições concluídas", "done_mark": "Marcar como concluída", "done_unmark": "Concluída — clique para redefinir", "quiz_solved": "Já resolvido.", "quiz_noanswer": "Por favor, escolha uma resposta.", "quiz_correct": "Correto!", "quiz_wrong1": "Incorreto. Tente novamente.", "quiz_wrong2": "Incorreto — a explicação é mostrada abaixo."}</script>
+<script src="../../assets/js/app.js"></script>
+</body>
+</html>
