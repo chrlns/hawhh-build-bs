@@ -1,0 +1,42 @@
+{
+  "lesson": "01-10-mikrokerne",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "¿Qué contiene el núcleo en el enfoque de micro kernel, según la lección?",
+      "options": [
+        "Todos los servicios del sistema operativo como un programa grande",
+        "Solo las funciones mínimamente necesarias",
+        "Solo los controladores de dispositivos y los protocolos de red",
+        "La interfaz gráfica y la shell"
+      ],
+      "correct": 1,
+      "explanation": "En la estructura de micro kernel, el núcleo contiene solo las funciones mínimamente necesarias, mientras que la mayor parte de los servicios del sistema operativo se traslada al modo usuario."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué servicios se ejecutan en los sistemas de micro kernel como procesos separados en modo usuario?",
+      "options": [
+        "La gestión de procesos y la gestión básica de memoria",
+        "Los planificadores y la gestión de módulos del kernel",
+        "Los sistemas de archivos, los controladores de dispositivos y los protocolos de red",
+        "Las llamadas al sistema y las interrupciones de hardware"
+      ],
+      "correct": 2,
+      "explanation": "Otros servicios, como sistemas de archivos, controladores de dispositivos y protocolos de red, se ejecutan como procesos separados en modo usuario."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Cuáles de los siguientes son ejemplos conocidos de sistemas de micro kernel?",
+      "options": [
+        "CTSS y MULTICS",
+        "OS/360 y CP/M",
+        "Windows NT y macOS (Darwin)",
+        "MINIX y GNU Hurd"
+      ],
+      "correct": 3,
+      "explanation": "Ejemplos conocidos de sistemas de micro kernel son MINIX y GNU Hurd."
+    }
+  ]
+}

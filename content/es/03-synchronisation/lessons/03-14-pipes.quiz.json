@@ -1,0 +1,42 @@
+{
+  "lesson": "03-14-pipes",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "¿Cuál es al menos la capacidad (búfer interno) de un pipe según el estándar POSIX?",
+      "options": [
+        "Al menos 16 bytes",
+        "Al menos 256 bytes",
+        "Al menos 512 bytes",
+        "Al menos 4 KiB"
+      ],
+      "correct": 2,
+      "explanation": "Los pipes tienen una capacidad fija (búfer interno), de al menos 512 bytes según el estándar POSIX."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué distingue a los pipes con nombre (FIFO) de los pipes sin nombre?",
+      "options": [
+        "Los pipes con nombre son gestionados exclusivamente por el núcleo del sistema operativo",
+        "Los pipes con nombre funcionan según el principio LIFO",
+        "Los pipes con nombre solo pueden utilizarse entre procesos relacionados",
+        "Los pipes con nombre permiten la comunicación entre procesos no relacionados y son visibles en el sistema de archivos"
+      ],
+      "correct": 3,
+      "explanation": "Los pipes sin nombre solo pueden utilizarse entre procesos relacionados; los pipes con nombre (FIFO) permiten la comunicación entre procesos no relacionados y son visibles en el sistema de archivos."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Cuándo queda bloqueado un proceso que lee, según la lección?",
+      "options": [
+        "Cuando el pipe se vacía por completo y se cierra",
+        "Cuando quiere leer más bytes de los que hay actualmente en el pipe",
+        "Cuando un proceso que escribe ha abierto el pipe",
+        "Cuando el pipe supera el tamaño de 16 páginas"
+      ],
+      "correct": 1,
+      "explanation": "Un proceso que lee queda bloqueado si quiere leer más bytes de los que hay actualmente en el pipe."
+    }
+  ]
+}

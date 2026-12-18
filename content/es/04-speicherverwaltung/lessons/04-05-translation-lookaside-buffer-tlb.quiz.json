@@ -1,0 +1,42 @@
+{
+  "lesson": "04-05-translation-lookaside-buffer-tlb",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "¿Qué sucede en un fallo de TLB (miss)?",
+      "options": [
+        "La dirección física se devuelve directamente",
+        "Una nueva página se carga desde el disco a la memoria principal",
+        "Se consulta la tabla de páginas y se actualiza el TLB",
+        "El algoritmo del reloj reemplaza una página en la memoria principal"
+      ],
+      "correct": 2,
+      "explanation": "Según la lección, en un fallo de TLB (miss) se consulta la tabla de páginas y se actualiza el TLB. Solo en un acierto (hit) la dirección física se devuelve directamente."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué estrategia de reemplazo utiliza un «bit de referencia» para cada página y simula una aguja de reloj que recorre las páginas?",
+      "options": [
+        "LRU (Least Recently Used)",
+        "Random",
+        "FIFO (First-In-First-Out)",
+        "Algoritmo del reloj (Clock)"
+      ],
+      "correct": 3,
+      "explanation": "El algoritmo del reloj es una aproximación de LRU, utiliza un «bit de referencia» para cada página y simula una aguja de reloj que recorre las páginas."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "¿Qué afirmaciones sobre las estrategias de asignación de memoria son correctas?",
+      "options": [
+        "En la asignación proporcional, la asignación se basa en el tamaño del proceso",
+        "La asignación fija se adapta dinámicamente a las necesidades del proceso",
+        "Page Fault Frequency (PFF) asigna más marcos de página cuando la tasa de fallos de página es demasiado alta",
+        "El modelo de working set le retira al proceso todas las páginas salvo la más grande"
+      ],
+      "correct": [0, 2],
+      "explanation": "La asignación proporcional se basa en el tamaño del proceso, y PFF adapta la asignación basándose en la tasa de fallos de página: si la tasa es demasiado alta, se asignan más marcos de página. La asignación fija, por el contrario, es sencilla pero poco flexible."
+    }
+  ]
+}

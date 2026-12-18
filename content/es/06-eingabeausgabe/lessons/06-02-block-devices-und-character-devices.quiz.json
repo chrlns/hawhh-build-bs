@@ -1,0 +1,42 @@
+{
+  "lesson": "06-02-block-devices-und-character-devices",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "¿En qué tamaños transmiten los Block Devices datos típicamente por bloques?",
+      "options": [
+        "De 64 a 512 bytes",
+        "De 512 a 32768 bytes",
+        "De 4 KB a 1 MB",
+        "De 1 MB a 16 MB"
+      ],
+      "correct": 1,
+      "explanation": "La lección indica que los Block Devices transmiten datos siempre por bloques, típicamente en tamaños de 512 a 32768 bytes."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Cuál de los siguientes dispositivos se menciona en la lección como representante típico de los Character Devices?",
+      "options": [
+        "Discos duros",
+        "Unidades de estado sólido",
+        "Dispositivos de red",
+        "Unidades de DVD"
+      ],
+      "correct": 2,
+      "explanation": "Como representantes típicos de los Character Devices se mencionan en la lección ratones, teclados y dispositivos de red. Los discos duros y las SSD son ejemplos clásicos de Block Devices."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Dónde pueden estar implementados los controladores, según la lección?",
+      "options": [
+        "Solo integrados en la placa base",
+        "Solo como tarjeta de expansión separada",
+        "Solo directamente en el propio dispositivo",
+        "Integrados en la placa base, como tarjeta de expansión separada o directamente en el propio dispositivo"
+      ],
+      "correct": 3,
+      "explanation": "La lección menciona las tres posibilidades: los controladores pueden estar integrados en la placa base, implementados como tarjeta de expansión separada o directamente en el propio dispositivo."
+    }
+  ]
+}

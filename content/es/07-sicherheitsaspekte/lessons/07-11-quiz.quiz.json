@@ -1,0 +1,72 @@
+{
+  "lesson": "07-11-quiz",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "¿Cómo se define un dominio de protección en los sistemas basados en UNIX (incluido Linux)?",
+      "options": [
+        "Mediante la combinación de nombre de host y número de proceso",
+        "Mediante la combinación de User ID (UID) y Group ID (GID)",
+        "Mediante la combinación de número de puerto y dirección IP",
+        "Mediante la combinación de token de sesión y marca de tiempo"
+      ],
+      "correct": 1,
+      "explanation": "En los sistemas basados en UNIX, un dominio se define mediante la combinación de User ID (UID) y Group ID (GID)."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué principio establece que cada proceso debería estar provisto únicamente de los derechos mínimos necesarios para cumplir sus tareas?",
+      "options": [
+        "El principio de máxima transparencia",
+        "El principio de mínima complejidad",
+        "El principio del mínimo privilegio (Principle of Least Privilege)",
+        "El principio de los cuatro ojos"
+      ],
+      "correct": 2,
+      "explanation": "El principio del mínimo privilegio (Principle of Least Privilege) establece que cada proceso debería estar provisto únicamente de los derechos mínimos necesarios."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué función no segura de C se menciona en la lección como motivo típico de un desbordamiento de búfer?",
+      "options": [
+        "sprintf",
+        "strlen",
+        "malloc",
+        "strcpy"
+      ],
+      "correct": 3,
+      "explanation": "La lección menciona funciones no seguras como strcpy en C, que no realizan ninguna comprobación del tamaño del búfer."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Por qué los «Data-Only Attacks» son especialmente difíciles de detectar y prevenir?",
+      "options": [
+        "Porque se dirigen exclusivamente a bibliotecas de hardware",
+        "Porque solo se pueden ejecutar de noche",
+        "Porque no causan anomalías evidentes en el transcurso del programa",
+        "Porque siempre van acompañados de un cifrado"
+      ],
+      "correct": 2,
+      "explanation": "Estos ataques manipulan valores de datos en lugar del flujo de control y no causan anomalías evidentes en el transcurso del programa."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "¿Cuáles de las siguientes técnicas de ataque se describen en el capítulo como técnicas para explotar vulnerabilidades de seguridad?",
+      "options": [
+        "Ataques de desbordamiento de búfer",
+        "Ataques de cadena de formato",
+        "Inyección de comandos",
+        "Análisis de Traffic-Shape (forma del tráfico)"
+      ],
+      "correct": [0, 1, 2],
+      "explanation": "El capítulo trata los ataques de desbordamiento de búfer, los ataques de cadena de formato y los ataques de inyección de comandos como técnicas para explotar vulnerabilidades de seguridad."
+    },
+    {
+      "type": "text-input",
+      "question": "En el ejemplo de Lamport de la lección de autenticación se calcula f(x) = (3x² + 5) mod 11 con los valores P1 = 6 y P2 = 3. ¿Qué valor da P3 = f(P2)? (Introduzca solo el número.)",
+      "answer": "10",
+      "explanation": "En el ejemplo de la lección se cumple P3 = f(P2) = f(3) = 10."
+    }
+  ]
+}

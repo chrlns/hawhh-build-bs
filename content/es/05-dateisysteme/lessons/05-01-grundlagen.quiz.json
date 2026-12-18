@@ -1,0 +1,42 @@
+{
+  "lesson": "05-01-grundlagen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "¿Qué función cumple un directorio según la lección?",
+      "options": [
+        "Almacena los contenidos de los archivos en bloques de datos consecutivos",
+        "Contiene el código del cargador de arranque para iniciar el sistema",
+        "Establece una correspondencia entre los nombres de archivo y los archivos correspondientes",
+        "Gestiona las sumas de verificación de todos los bloques almacenados en el soporte"
+      ],
+      "correct": 2,
+      "explanation": "Un directorio establece una correspondencia entre los nombres de archivo y los archivos correspondientes y contiene una lista de todos los nombres de archivo junto con su información administrativa asociada."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Cómo se describe la forma más básica de un archivo según la lección?",
+      "options": [
+        "Una tabla de números de bloque",
+        "Un puntero a una tabla de particiones",
+        "Una lista de todas las entradas de directorio",
+        "Un flujo de bytes"
+      ],
+      "correct": 3,
+      "explanation": "Los archivos pueden ser de distintos tipos, siendo la forma más básica un flujo de bytes."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "¿Cuáles de las siguientes opciones pertenecen a la información administrativa típica que un directorio contiene para los archivos?",
+      "options": [
+        "Tamaño",
+        "Claves de cifrado",
+        "Derechos de propiedad y de acceso",
+        "Código del cargador de arranque"
+      ],
+      "correct": [0, 2],
+      "explanation": "La información administrativa incluye típicamente los atributos tamaño, fecha de almacenamiento, estado, en ocasiones el tipo de archivo, así como derechos de propiedad y de acceso."
+    }
+  ]
+}

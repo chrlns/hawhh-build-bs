@@ -1,0 +1,42 @@
+{
+  "lesson": "03-17-deadlocks",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "¿Qué es un interbloqueo (deadlock), según la lección?",
+      "options": [
+        "Un estado en el que todos los procesos se ejecutan más rápido de lo que el planificador puede gestionarlos",
+        "Un estado en el que un conjunto de procesos (como mínimo dos) está bloqueado y cada uno espera un suceso que solo puede desencadenar otro proceso de ese conjunto",
+        "Un estado en el que un proceso solicita recursos sin fin",
+        "Un estado en el que un proceso espera al final de todos sus procesos hijos"
+      ],
+      "correct": 1,
+      "explanation": "Un interbloqueo es un estado en el que un conjunto de procesos (como mínimo dos) está bloqueado y cada proceso espera un suceso que solo puede desencadenar otro proceso de ese conjunto."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "¿Cuáles de las siguientes pertenecen a las cuatro condiciones necesarias (condiciones de Coffman) para los interbloqueos?",
+      "options": [
+        "Retención y espera (hold and wait)",
+        "Conocimiento previo de las solicitudes máximas de recursos",
+        "Sin desalojo (no preemption)",
+        "Espera circular (circular wait)"
+      ],
+      "correct": [0, 2, 3],
+      "explanation": "Las cuatro condiciones de Coffman son la exclusión mutua, la retención y espera, la ausencia de desalojo y la espera circular; el conocimiento previo de las solicitudes pertenece al algoritmo del banquero."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué significa, según la lección, que las condiciones de Coffman sean necesarias pero no suficientes?",
+      "options": [
+        "Un interbloqueo ya se produce si se cumple solo una de las condiciones",
+        "Un interbloqueo solo puede producirse si se cumplen las cuatro condiciones, pero no necesariamente tiene que ocurrir ni siquiera entonces",
+        "Las condiciones solo valen para sistemas Unix",
+        "Las condiciones pueden ser anuladas por el programador en cualquier momento"
+      ],
+      "correct": 1,
+      "explanation": "Un interbloqueo solo puede producirse si se cumplen las cuatro condiciones, pero no tiene por qué ocurrir necesariamente, incluso si todas las condiciones se cumplen."
+    }
+  ]
+}

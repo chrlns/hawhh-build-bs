@@ -1,0 +1,42 @@
+{
+  "lesson": "01-06-fuenfte-generation-seit-1990-mobile-geraete-und-ubiquitous-computing",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "¿Qué sistema operativo móvil se basa, según la lección, en Linux?",
+      "options": [
+        "iOS",
+        "Windows",
+        "Android",
+        "macOS"
+      ],
+      "correct": 2,
+      "explanation": "La lección menciona sistemas operativos móviles como Android (sobre la base de Linux) e iOS (presumiblemente sobre la base de una variante de Unix)."
+    },
+    {
+      "type": "single-choice",
+      "question": "El concepto de computación ubicua significa aproximadamente:",
+      "options": [
+        "Procesamiento de datos seguro en clústeres",
+        "Procesamiento de datos omnipresente",
+        "Procesamiento de datos distribuido en grandes ordenadores",
+        "Procesamiento de datos en tiempo real en vehículos"
+      ],
+      "correct": 1,
+      "explanation": "La lección traduce Ubiquitous Computing aproximadamente como «procesamiento de datos omnipresente» y lo relaciona con sistemas empotrados y dispositivos IoT."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué requisitos deben cumplir a menudo, según la lección, los sistemas empotrados y los dispositivos IoT?",
+      "options": [
+        "Gran memoria de trabajo e interfaces gráficas",
+        "Alta anchura de banda de red y servicios en la nube",
+        "Multiusuario y unidades de red compartidas",
+        "Capacidades de tiempo real y consumo mínimo de recursos"
+      ],
+      "correct": 3,
+      "explanation": "Los sistemas empotrados y los dispositivos IoT exigen a menudo, según la lección, capacidades de tiempo real y un consumo mínimo de recursos."
+    }
+  ]
+}

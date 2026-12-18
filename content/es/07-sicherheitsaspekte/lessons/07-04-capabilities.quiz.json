@@ -1,0 +1,42 @@
+{
+  "lesson": "07-04-capabilities",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "¿Dónde se almacenan los derechos de acceso en las Capabilities?",
+      "options": [
+        "Por objeto, en una lista central del sistema operativo",
+        "No por objeto, sino por sujeto (proceso o usuario)",
+        "Exclusivamente en el hardware del procesador",
+        "Solo una vez, en el arranque del sistema, en la memoria del núcleo"
+      ],
+      "correct": 1,
+      "explanation": "En las Capabilities los derechos de acceso no se almacenan por objeto, sino por sujeto (proceso o usuario)."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Cuál es un inconveniente esencial del enfoque de Capabilities?",
+      "options": [
+        "La necesidad de mantener una ACL propia para cada objeto",
+        "Desventajas de rendimiento por recorrer listas de control de acceso largas",
+        "La pérdida de todos los derechos de acceso en cada inicio del programa",
+        "La dificultad de retirar o modificar los derechos de acceso sobre un objeto determinado"
+      ],
+      "correct": 3,
+      "explanation": "Un inconveniente esencial es la dificultad de retirar o modificar los derechos de acceso sobre un objeto determinado, ya que los derechos se almacenan de forma descentralizada en los procesos."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿En qué arquitecturas de sistema ofrecen, según la lección, las Capabilities posibilidades interesantes para implementar un control de acceso de grano fino?",
+      "options": [
+        "En sistemas de un solo usuario con partición fija",
+        "En sistemas sin gestión de memoria",
+        "En sistemas distribuidos y arquitecturas de microkernel",
+        "En sistemas gráficos puros sin conexión de red"
+      ],
+      "correct": 2,
+      "explanation": "Las Capabilities ofrecen, en particular en sistemas distribuidos y arquitecturas de microkernel, posibilidades interesantes para implementar un control de acceso de grano fino."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "lesson": "03-13-posix-synchronisation",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "¿Qué son las señales en los sistemas UNIX, según la lección?",
+      "options": [
+        "Temporizadores de hardware para la planificación de procesos",
+        "Áreas de memoria compartidas entre procesos",
+        "Interrupciones de software que pueden enviarse de forma asíncrona a los procesos",
+        "Colas de espera para procesos bloqueados en el núcleo"
+      ],
+      "correct": 2,
+      "explanation": "Las señales son interrupciones de software que pueden enviarse de forma asíncrona a los procesos y sirven para la comunicación entre procesos y el control de procesos."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué señal se emplea, según la lección, para terminar un proceso?",
+      "options": [
+        "SIGSEGV",
+        "SIGKILL",
+        "SIGALRM",
+        "SIGSTOP"
+      ],
+      "correct": 1,
+      "explanation": "SIGKILL sirve, según la lección, al control de procesos, p. ej., para terminar un proceso."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Para qué se emplea la señal SIGSEGV, según la lección?",
+      "options": [
+        "Para eventos temporizados como temporizadores",
+        "Para terminar un proceso",
+        "Para el tratamiento de errores en errores de acceso a memoria",
+        "Para la comunicación entre procesos"
+      ],
+      "correct": 2,
+      "explanation": "SIGSEGV se emplea, según la lección, para el tratamiento de errores en errores de acceso a memoria."
+    }
+  ]
+}

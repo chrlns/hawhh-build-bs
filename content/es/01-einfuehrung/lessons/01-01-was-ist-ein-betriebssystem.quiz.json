@@ -1,0 +1,42 @@
+{
+  "lesson": "01-01-was-ist-ein-betriebssystem",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "¿Qué es, según la definición de la lección, un sistema operativo?",
+      "options": [
+        "Un módulo de hardware que controla directamente la CPU",
+        "Un software complejo que funciona como interfaz entre el hardware de un ordenador y los programas de aplicación",
+        "Un lenguaje de programación para el desarrollo de controladores de dispositivos",
+        "Un protocolo de red para conectar programas de aplicación"
+      ],
+      "correct": 1,
+      "explanation": "La lección define: un sistema operativo es un software complejo que funciona como interfaz entre el hardware de un ordenador y los programas de aplicación."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Cuál de las siguientes tareas se menciona en la lección como tarea central de un sistema operativo?",
+      "options": [
+        "El diseño de la interfaz gráfica de usuario",
+        "La sustitución de componentes de hardware defectuosos",
+        "La coordinación de procesos (aplicaciones) en ejecución simultánea",
+        "La creación de documentos de texto para el usuario"
+      ],
+      "correct": 2,
+      "explanation": "Entre las tareas centrales se encuentra, entre otras, la coordinación de procesos (aplicaciones) en ejecución simultánea."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué significa, según las notas sobre la práctica, el carácter «#» delante de un comando de shell?",
+      "options": [
+        "El comando requiere solo permisos normales de usuario",
+        "El comando es un comentario y se ignora",
+        "El comando inicia la interfaz gráfica",
+        "El comando requiere permisos de root"
+      ],
+      "correct": 3,
+      "explanation": "La lección señala: «# Dies ist ein Befehl, der root-Rechte erfordert», mientras que «$» requiere permisos normales de usuario."
+    }
+  ]
+}

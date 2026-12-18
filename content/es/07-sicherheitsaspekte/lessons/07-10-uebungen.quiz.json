@@ -1,0 +1,60 @@
+{
+  "lesson": "07-10-uebungen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Ejercicio 1: Nombre los tres objetivos principales de protección de la seguridad informática. ¿Qué opción los menciona correctamente?",
+      "options": [
+        "Confidencialidad, integridad, disponibilidad",
+        "Ocultación, cifrado, autenticidad",
+        "Integridad, trazabilidad, anonimato",
+        "Disponibilidad, confidencialidad, responsabilidad"
+      ],
+      "correct": 0,
+      "explanation": "La lección 07-01 menciona como objetivos de protección de la seguridad informática la confidencialidad, la integridad y la disponibilidad."
+    },
+    {
+      "type": "single-choice",
+      "question": "Ejercicio 2: ¿Qué se entiende por dominio de protección en un sistema operativo?",
+      "options": [
+        "Un conjunto de pares (objeto, derechos)",
+        "Una lista de todos los usuarios de una red",
+        "Un área de memoria físicamente delimitada",
+        "Un protocolo para la transmisión cifrada"
+      ],
+      "correct": 0,
+      "explanation": "La lección 07-03 define un dominio de protección como un conjunto de pares (objeto, derechos)."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Ejercicio 5: Nombre tres posibilidades de autenticación de usuarios. ¿Cuáles de las siguientes opciones se mencionan en las lecciones como métodos de autenticación?",
+      "options": [
+        "Protección por contraseña",
+        "Contraseñas de un solo uso",
+        "Autenticación biométrica",
+        "Configuración de cortafuegos"
+      ],
+      "correct": [0, 1, 2],
+      "explanation": "Las lecciones describen los métodos de contraseña, las contraseñas de un solo uso (método de Lamport) y los enfoques biométricos como métodos de autenticación."
+    },
+    {
+      "type": "text-input",
+      "question": "Ejercicio 8: ¿Qué es ASLR? Indique la denominación completa de las siglas.",
+      "answer": "Address Space Layout Randomization",
+      "explanation": "ASLR corresponde a Address Space Layout Randomization, como se describe en la lección 07-08."
+    },
+    {
+      "type": "single-choice",
+      "question": "Ejercicio 9: Explique el funcionamiento del método de contraseñas de un solo uso de Lamport. ¿Sobre qué principio se basa?",
+      "options": [
+        "Secuencias de números generadas al azar",
+        "Aplicación repetida de una función hash criptográfica (cadena de hash unidireccional)",
+        "Cifrado simétrico con clave compartida",
+        "Sincronización basada en el tiempo con el servidor"
+      ],
+      "correct": 1,
+      "explanation": "En el método de Lamport las contraseñas de un solo uso se generan aplicando repetidamente una función hash criptográfica (cadena de hash unidireccional)."
+    }
+  ]
+}

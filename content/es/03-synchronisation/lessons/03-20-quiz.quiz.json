@@ -1,0 +1,84 @@
+{
+  "lesson": "03-20-quiz",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "¿Por quién fue formulado por primera vez el problema de los filósofos?",
+      "options": [
+        "Gary L. Peterson",
+        "Edsger Dijkstra",
+        "C.A.R. Hoare",
+        "Per Brinch Hansen"
+      ],
+      "correct": 1,
+      "explanation": "El problema de los filósofos fue formulado por primera vez por Edsger Dijkstra; ilustra los retos de la asignación de recursos y de la evitación de interbloqueos."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "¿Cuáles de los siguientes pertenecen a los requisitos de las soluciones para la exclusión mutua?",
+      "options": [
+        "Desalojo de recursos (preemption)",
+        "Progreso",
+        "Equidad",
+        "Espera acotada"
+      ],
+      "correct": [1, 2, 3],
+      "explanation": "La lección menciona, entre otros, la exclusión mutua, el progreso, la espera acotada, el rendimiento, la equidad y la escalabilidad como requisitos; el desalojo de recursos, en cambio, es una estrategia contra los interbloqueos."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué adquiere, según la lección, un hilo cuando entra en un método o un bloque sincronizado?",
+      "options": [
+        "Una nueva cola de hilos",
+        "Un contador de semáforo adicional",
+        "El bloqueo (lock) del monitor del objeto correspondiente",
+        "Acceso exclusivo a todo el espacio de direcciones"
+      ],
+      "correct": 2,
+      "explanation": "Cuando un hilo entra en un método o un bloque sincronizado, adquiere el bloqueo (lock) del monitor del objeto correspondiente; los demás hilos quedan bloqueados hasta que este abandona el monitor."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Cuántas páginas utiliza Linux, según la lección, por defecto como búfer para los pipes?",
+      "options": [
+        "4 páginas",
+        "16 páginas",
+        "32 páginas",
+        "64 páginas"
+      ],
+      "correct": 1,
+      "explanation": "Linux utiliza por defecto 16 páginas como búfer para los pipes (ver PIPE_DEF_BUFFERS en include/linux/pipe_fs_i.h)."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué función libera un mutex en Windows?",
+      "options": [
+        "SetEvent",
+        "ReleaseSemaphore",
+        "WaitForSingleObject",
+        "ReleaseMutex"
+      ],
+      "correct": 3,
+      "explanation": "La liberación del mutex se realiza en Windows mediante la función ReleaseMutex."
+    },
+    {
+      "type": "text-input",
+      "question": "¿Cómo se llama en el paso de mensajes la relación 1:1 en la que el mensaje se transmite como flujo de bytes?",
+      "answer": "Pipe",
+      "explanation": "Entre las formas de direccionamiento indirecto, la lección menciona la relación 1:1 como pipe (mensaje como flujo de bytes)."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué valores puede tomar S en un semáforo binario (mutex)?",
+      "options": [
+        "Cualquier entero negativo",
+        "Solo los valores 0 y 1",
+        "Cualquier entero positivo",
+        "Los valores -1, 0 y 1"
+      ],
+      "correct": 1,
+      "explanation": "Un semáforo binario es un caso particular del semáforo general en el que S solo puede tomar los valores 0 y 1."
+    }
+  ]
+}

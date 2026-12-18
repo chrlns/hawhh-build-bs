@@ -1,0 +1,42 @@
+{
+  "lesson": "03-12-message-passing",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "¿Qué significa el envío bloqueante en el paso de mensajes?",
+      "options": [
+        "El emisor continúa su ejecución en cuanto se ha enviado el mensaje",
+        "El receptor queda bloqueado hasta que llega un mensaje",
+        "El emisor queda bloqueado hasta que el receptor ha confirmado el mensaje",
+        "El emisor comprueba si hay mensajes entrantes y continúa su ejecución"
+      ],
+      "correct": 2,
+      "explanation": "Con el envío bloqueante, el emisor queda bloqueado hasta que el receptor ha confirmado el mensaje."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué caracteriza al direccionamiento indirecto en el paso de mensajes?",
+      "options": [
+        "El emisor especifica explícitamente el receptor del mensaje",
+        "Los mensajes se envían a una estación intermedia (p. ej., un buzón o un puerto), desde la cual el receptor puede recogerlos",
+        "Cada mensaje recibe un nuevo número de envío único",
+        "El receptor debe comunicar su dirección antes del envío"
+      ],
+      "correct": 1,
+      "explanation": "Con el direccionamiento indirecto, los mensajes se envían a una estación intermedia (p. ej., un buzón o un puerto), lo que permite el desacoplamiento entre emisor y receptor."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué relación describe, según la lección, la comunicación por difusión (broadcast)?",
+      "options": [
+        "Relación n:m",
+        "Relación n:1",
+        "Relación 1:1",
+        "Relación 1:m"
+      ],
+      "correct": 3,
+      "explanation": "La relación 1:m corresponde, según la lección, a la comunicación por difusión; la relación n:1 equivale a un puerto y la relación 1:1 a un pipe."
+    }
+  ]
+}

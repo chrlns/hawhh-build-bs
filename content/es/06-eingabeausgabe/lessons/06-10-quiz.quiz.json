@@ -1,0 +1,90 @@
+{
+  "lesson": "06-10-quiz",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "¿Por qué el acceso a los datos en los Block Devices es aleatorio?",
+      "options": [
+        "Porque los bloques de datos se procesan en una cola",
+        "Porque cada bloque es direccionable de forma directa",
+        "Porque los dispositivos envían un flujo continuo de caracteres",
+        "Porque el controlador DMA almacena en búfer todos los bloques de datos por adelantado"
+      ],
+      "correct": 1,
+      "explanation": "La lección sobre Block Devices menciona como característica esencial el acceso aleatorio a estos bloques de datos, ya que cada bloque es direccionable de forma directa."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Cómo informa el controlador DMA al sistema operativo del fin de una transferencia?",
+      "options": [
+        "Mediante una interrupción",
+        "Mediante consulta del controlador por parte de la CPU (polling)",
+        "Mediante un timeout de la interrupción del temporizador del sistema",
+        "Mediante una instrucción de escritura basada en puertos de la CPU"
+      ],
+      "correct": 0,
+      "explanation": "La lección sobre DMA dice: al finalizar la operación, el controlador DMA informa al sistema operativo, mediante una interrupción, del fin de la transferencia."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿A través de qué componente señala un dispositivo una interrupción, según la lección?",
+      "options": [
+        "A través del controlador DMA",
+        "A través del controlador de dispositivos",
+        "A través del Programmable Interrupt Controller (PIC)",
+        "A través del software de E/S independiente del dispositivo"
+      ],
+      "correct": 2,
+      "explanation": "El flujo descrito de tratamiento de interrupciones comienza, según la lección, con que un dispositivo señala una interrupción a través del Programmable Interrupt Controller (PIC)."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué valores se mencionan en la lección como típicos para la tick rate (HZ) en el núcleo de Linux?",
+      "options": [
+        "Entre 10 y 100 Hz",
+        "Entre 100 y 1000 Hz",
+        "Entre 1000 y 10000 Hz",
+        "Fijos 50 Hz, independientemente de la configuración"
+      ],
+      "correct": 1,
+      "explanation": "La lección sobre relojes y temporizadores menciona valores típicos para HZ entre 100 y 1000 Hz, según la arquitectura del sistema y la configuración."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿A partir de qué dirección comienza normalmente la memoria de pantalla en modo de texto en los sistemas x86?",
+      "options": [
+        "0x00000",
+        "0x70000",
+        "0xB8000",
+        "0xC0000"
+      ],
+      "correct": 2,
+      "explanation": "La lección sobre dispositivos de salida indica que la memoria de pantalla en modo de texto es un búfer lineal que, en los sistemas x86, comienza normalmente a partir de la dirección 0xB8000."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué planificador de E/S de Linux garantiza, según la lección, una latencia máxima para las solicitudes de lectura y escritura?",
+      "options": [
+        "Deadline",
+        "CFQ (Completely Fair Queuing)",
+        "NOOP",
+        "SSTF"
+      ],
+      "correct": 0,
+      "explanation": "Entre los planificadores de E/S de Linux, el planificador Deadline garantiza una latencia máxima para las solicitudes de lectura y escritura, CFQ reparte el ancho de banda de E/S de forma equitativa y NOOP es un planificador FIFO sencillo."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "¿Cuáles de los siguientes algoritmos se presentan en la lección como algoritmos de planificación de E/S para accesos al disco?",
+      "options": [
+        "SCAN (Elevator Algorithm)",
+        "Round Robin",
+        "C-SCAN (Circular SCAN)",
+        "First-Come, First-Served (FCFS)"
+      ],
+      "correct": [0, 2, 3],
+      "explanation": "La lección presenta FCFS, SSTF, SCAN y C-SCAN como algoritmos de planificación de E/S. Round Robin no se trata en este capítulo como algoritmo de planificación de E/S."
+    }
+  ]
+}

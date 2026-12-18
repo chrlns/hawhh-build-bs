@@ -1,0 +1,42 @@
+{
+  "lesson": "05-09-zuverlaessigkeit",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "¿Qué herramienta de comprobación de consistencia se utiliza para sistemas de archivos NTFS según la lección?",
+      "options": [
+        "fsck",
+        "scandisk",
+        "chkdsk",
+        "e2fsck"
+      ],
+      "correct": 2,
+      "explanation": "La lección menciona `scandisk` para sistemas de archivos FAT, `chkdsk` para NTFS y `fsck` para sistemas basados en Unix."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Por qué los sistemas de archivos actuales como ZFS o btrfs almacenan en principio sumas de verificación para todos los bloques de datos?",
+      "options": [
+        "Para aumentar la velocidad de lectura de los bloques de datos",
+        "Para poder detectar al menos errores en la legibilidad de los bloques de datos",
+        "Para limpiar automáticamente bloques duplicados",
+        "Para proteger el superblock en caso de un bloqueo del sistema"
+      ],
+      "correct": 1,
+      "explanation": "Como las SSD también envejecen con el tiempo y los bloques de datos se vuelven cada vez más difíciles de leer, estos sistemas de archivos almacenan sumas de verificación, de modo que los errores se detecten al menos (aunque todavía no se corrijan)."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué provocan los defectos de superficie en un disco duro mecánico según la lección?",
+      "options": [
+        "La tabla de particiones se vuelve ilegible",
+        "El superblock del sistema de archivos se daña",
+        "Determinados bloques del disco dejan de poder leerse",
+        "Todos los metadatos se pierden de forma irrecuperable"
+      ],
+      "correct": 2,
+      "explanation": "Los defectos de superficie que se producen con el tiempo provocan que determinados bloques del disco dejen de poder leerse."
+    }
+  ]
+}

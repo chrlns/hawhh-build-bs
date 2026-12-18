@@ -1,0 +1,66 @@
+{
+  "lesson": "03-19-uebungen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "¿Cuál es, según la lección, una diferencia decisiva entre un semáforo y un mutex?",
+      "options": [
+        "Un mutex solo puede ser creado por el núcleo del sistema operativo",
+        "Un mutex normalmente solo puede ser liberado por el proceso que lo bloqueó",
+        "Un semáforo nunca puede tomar el valor 0",
+        "Un mutex no posee una cola de espera para procesos bloqueados"
+      ],
+      "correct": 1,
+      "explanation": "Los semáforos normalmente pueden ser utilizados por cualquier proceso sin restricciones; un mutex normalmente solo puede ser liberado por el proceso que lo bloqueó."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "¿Qué operaciones pertenecen a las funciones de acceso básicas de un semáforo?",
+      "options": [
+        "P(S) («Passieren», pasar)",
+        "V(S) («Verlassen», salir)",
+        "L(S) («bloquear»)",
+        "X(S) («xor»)"
+      ],
+      "correct": [0, 1],
+      "explanation": "La estructura básica de un semáforo consta, además de la variable contador y la cola de espera, de las dos funciones de acceso atómicas P(S) y V(S)."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué dice la lección sobre la instrucción Test-and-Set?",
+      "options": [
+        "Ajusta una variable solo si esta tiene el valor 1",
+        "Necesita para ello una cola de espera en el núcleo del sistema operativo",
+        "Comprueba y ajusta una variable en un único paso no interrumpible",
+        "Impide las operaciones bloqueantes de lectura y escritura"
+      ],
+      "correct": 2,
+      "explanation": "La instrucción Test-and-Set permite comprobar y ajustar una variable en un único paso no interrumpible, y es por ello la base de hardware para los mecanismos de bloqueo."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué caracteriza al direccionamiento indirecto en el paso de mensajes?",
+      "options": [
+        "El emisor especifica explícitamente el receptor del mensaje",
+        "La comunicación se realiza exclusivamente por difusión (broadcast)",
+        "Emisor y receptor deben ser procesos relacionados",
+        "Los mensajes se envían a una estación intermedia como un buzón o un puerto"
+      ],
+      "correct": 3,
+      "explanation": "Con el direccionamiento indirecto, los mensajes se envían a una estación intermedia (p. ej., un buzón o un puerto), desde la cual el receptor los recoge; esto desacopla emisor y receptor."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Cuál es la diferencia entre envío bloqueante y envío no bloqueante en el paso de mensajes?",
+      "options": [
+        "Con el envío bloqueante, el emisor espera una confirmación del receptor; con el envío no bloqueante, continúa su ejecución en cuanto se ha enviado el mensaje",
+        "Con el envío bloqueante, el receptor nunca recibe; con el envío no bloqueante, siempre recibe",
+        "Con el envío bloqueante, dos procesos envían a la vez; con el no bloqueante, uno tras otro",
+        "Con el envío bloqueante, el mensaje se descarta; con el no bloqueante, se entrega"
+      ],
+      "correct": 0,
+      "explanation": "Con el envío bloqueante, el emisor queda bloqueado hasta que el receptor ha confirmado el mensaje; con el envío no bloqueante, el emisor continúa su ejecución en cuanto se ha enviado el mensaje."
+    }
+  ]
+}

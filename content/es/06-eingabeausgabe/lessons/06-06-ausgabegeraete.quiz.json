@@ -1,0 +1,42 @@
+{
+  "lesson": "06-06-ausgabegeraete",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "¿Qué resolución ofrece el VGA Mode 3, típicamente utilizado en los PCs x86?",
+      "options": [
+        "40x25 caracteres",
+        "80x25 caracteres",
+        "80x50 caracteres",
+        "160x50 caracteres"
+      ],
+      "correct": 1,
+      "explanation": "La lección indica que en los PCs x86 se utiliza típicamente el VGA Mode 3, que ofrece una resolución de 80x25 caracteres."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué afirmación es cierta sobre la API Vulkan, según la lección?",
+      "options": [
+        "Vulkan es una capa de abstracción muy fina y permite un acceso muy granular al hardware",
+        "Vulkan ofrece la mayor abstracción de todas las APIs mencionadas",
+        "Vulkan se utiliza exclusivamente para la salida en modo de texto",
+        "Vulkan sustituye completamente al framebuffer"
+      ],
+      "correct": 0,
+      "explanation": "La lección aclara que Vulkan no es más que una capa de abstracción muy fina y que permite (y exige) un acceso muy granular al hardware."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "¿De qué tareas son responsables las tarjetas gráficas modernas, según la lección?",
+      "options": [
+        "Gestión del sistema de archivos en el disco",
+        "Renderizado de gráficos 2D y 3D",
+        "Ejecución de cálculos SIMD",
+        "Codificación y decodificación de vídeo aceleradas por hardware"
+      ],
+      "correct": [1, 2, 3],
+      "explanation": "La lección menciona para las tarjetas gráficas el renderizado de gráficos 2D y 3D, la ejecución de cálculos SIMD (p. ej. para shaders o modelos de IA) y la codificación y decodificación de vídeo aceleradas por hardware. La gestión del sistema de archivos no cuenta entre ellas."
+    }
+  ]
+}

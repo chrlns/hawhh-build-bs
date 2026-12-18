@@ -1,0 +1,42 @@
+{
+  "lesson": "01-14-linux-kernel-development-community",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "¿Qué sistema de gestión de versiones surgió inicialmente para el desarrollo del núcleo de Linux?",
+      "options": [
+        "Subversion",
+        "Git",
+        "Mercurial",
+        "CVS"
+      ],
+      "correct": 1,
+      "explanation": "También el sistema de gestión de versiones Git surgió inicialmente para el desarrollo del núcleo de Linux."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿A través de qué medio se realiza la comunicación de la comunidad de Linux, según la lección, principalmente?",
+      "options": [
+        "A través del sistema de comentarios en kernel.org",
+        "A través del canal de chat #linux-kernel",
+        "A través del sistema de seguimiento de incidencias en GitHub",
+        "A través de la Linux Kernel Mailing List (lkml)"
+      ],
+      "correct": 3,
+      "explanation": "La comunicación de la comunidad se realiza principalmente a través de la Linux Kernel Mailing List (lkml)."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿En qué lenguaje de programación se crean, según la lección, casi siempre los núcleos de sistemas operativos, con algo de ensamblador?",
+      "options": [
+        "Rust",
+        "Java",
+        "C",
+        "Python"
+      ],
+      "correct": 2,
+      "explanation": "La lección responde a la pregunta: casi siempre C, con algo de ensamblador."
+    }
+  ]
+}

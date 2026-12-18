@@ -1,0 +1,42 @@
+{
+  "lesson": "03-15-shared-memory",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "¿Qué llamada al sistema crea una región de memoria compartida o busca una existente?",
+      "options": [
+        "shmat",
+        "msgget",
+        "shmget",
+        "msgsnd"
+      ],
+      "correct": 2,
+      "explanation": "El primer paso del uso de memoria compartida es crear o buscar una región de memoria compartida mediante shmget(key, size, flag)."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Quién es, según la lección, responsable de la sincronización del acceso a un área de memoria compartida?",
+      "options": [
+        "El núcleo del sistema operativo automáticamente",
+        "El planificador del sistema operativo",
+        "La propia región de memoria compartida",
+        "El programador, p. ej., mediante semáforos o mutexes"
+      ],
+      "correct": 3,
+      "explanation": "La sincronización del acceso es responsabilidad del programador; para ello deben utilizarse mecanismos adicionales como semáforos o mutexes."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué llamada se utiliza para enviar un mensaje a una cola de mensajes?",
+      "options": [
+        "msgrcv",
+        "msgctl",
+        "msgsnd",
+        "msgget"
+      ],
+      "correct": 2,
+      "explanation": "El envío de un mensaje se realiza en UNIX mediante msgsnd(msgqid, &msg, length, flag)."
+    }
+  ]
+}

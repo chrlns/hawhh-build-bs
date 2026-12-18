@@ -1,0 +1,42 @@
+{
+  "lesson": "04-01-grundlagen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "¿Qué requisito de la gestión de la memoria principal exige un cálculo dinámico de direcciones en tiempo de ejecución?",
+      "options": [
+        "La asignación y liberación automáticas de memoria principal para los procesos",
+        "El encapsulamiento de cada proceso mediante espacios de direcciones separados",
+        "La reubicabilidad (relocalización) del código de programa en la memoria principal",
+        "El desplazamiento automático de procesos"
+      ],
+      "correct": 2,
+      "explanation": "La reubicabilidad (relocalización) del código de programa en la memoria principal permite un uso flexible de la memoria disponible, pero exige un cálculo dinámico de direcciones en tiempo de ejecución."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Para qué conduce, según la lección, el encapsulamiento de cada proceso mediante espacios de direcciones separados?",
+      "options": [
+        "Alivia a la Memory Management Unit (MMU) en la traducción de direcciones",
+        "Adapta dinámicamente el tamaño de página al tamaño del proceso",
+        "Reduce la tasa de fallos de página manteniendo a la vez la multitarea",
+        "Garantiza la protección y el control de acceso"
+      ],
+      "correct": 3,
+      "explanation": "El encapsulamiento de cada proceso mediante espacios de direcciones separados es esencial para garantizar la protección y el control de acceso; evita que los procesos accedan sin permiso al área de memoria de otros procesos."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "¿Qué requisitos se mencionan en la lección para la gestión de la memoria principal?",
+      "options": [
+        "Asignación y liberación automáticas de memoria principal para los procesos",
+        "Gestión manual de la memoria por parte del programador",
+        "Desplazamiento automático de procesos",
+        "Un tamaño de partición fijo para todos los procesos"
+      ],
+      "correct": [0, 2],
+      "explanation": "Se mencionan, entre otros, la asignación y liberación automáticas de memoria principal, la relocalización, los espacios de direcciones separados y el desplazamiento automático de procesos. Precisamente se elimina la gestión manual para aliviar al programador."
+    }
+  ]
+}

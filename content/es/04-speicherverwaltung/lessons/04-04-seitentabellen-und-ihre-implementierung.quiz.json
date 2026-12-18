@@ -1,0 +1,42 @@
+{
+  "lesson": "04-04-seitentabellen-und-ihre-implementierung",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "¿Qué componente de una entrada de la tabla de páginas indica si la página está en la memoria principal?",
+      "options": [
+        "El bit de referencia",
+        "El bit de validez (valid bit)",
+        "El bit de modificación (dirty bit)",
+        "Los permisos de acceso (read, write, execute)"
+      ],
+      "correct": 1,
+      "explanation": "El bit de validez (valid bit) indica si la página está en la memoria principal. El bit de referencia, en cambio, se activa cuando se accede a la página."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Para qué contiene una entrada una tabla de páginas invertida?",
+      "options": [
+        "Por cada página virtual del espacio de direcciones",
+        "Por cada proceso en ejecución en el sistema",
+        "Por cada número de página virtual con identificador de proceso",
+        "Por cada marco de página físico"
+      ],
+      "correct": 3,
+      "explanation": "A diferencia de las tablas de páginas convencionales, una tabla de páginas invertida contiene una entrada por cada marco de página físico, con lo que el tamaño de la tabla es proporcional a la memoria física."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "¿Qué afirmaciones sobre las tablas de páginas multinivel (de dos niveles) son ciertas?",
+      "options": [
+        "La dirección virtual se divide en índice externo, índice interno y desplazamiento",
+        "No todas las tablas de segundo nivel tienen que mantenerse constantemente en memoria",
+        "Reducen al mínimo el tiempo de la traducción de direcciones",
+        "Cada página virtual tiene una entrada en una única tabla grande"
+      ],
+      "correct": [0, 1],
+      "explanation": "En un sistema de dos niveles la dirección se divide en tres partes y se ahorra espacio de memoria, ya que no todas las tablas de segundo nivel tienen que estar constantemente en memoria. Sin embargo, con este enfoque el tiempo de la traducción de direcciones puede aumentar potencialmente."
+    }
+  ]
+}

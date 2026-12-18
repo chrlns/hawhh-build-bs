@@ -1,0 +1,90 @@
+{
+  "lesson": "04-08-quiz",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "¿Qué fenómeno debe evitarse, según el resumen del capítulo, mediante estrategias adecuadas de gestión de memoria?",
+      "options": [
+        "Paginación",
+        "Thrashing",
+        "Swapping",
+        "Relocalización"
+      ],
+      "correct": 1,
+      "explanation": "En el resumen del capítulo se discute cómo las estrategias de reemplazo y de asignación afectan al rendimiento del sistema y cómo pueden evitarse fenómenos como el thrashing."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Cómo se calcula la dirección real en el método histórico con registro de base y de límite?",
+      "options": [
+        "Restando el registro de límite a la dirección lógica",
+        "Tomando la dirección lógica directamente como dirección real",
+        "Sumando la dirección lógica al valor del registro de base",
+        "Multiplicando la dirección lógica por la dirección de inicio del área"
+      ],
+      "correct": 2,
+      "explanation": "El registro de base contiene la dirección de inicio del área de memoria del proceso; la dirección real se calcula sumando la dirección lógica al valor del registro de base."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué estrategia de colocación en la partición dinámica busca la partición con menor fragmentación?",
+      "options": [
+        "First-Fit (primera partición que cabe)",
+        "Best-Fit (partición con menor fragmentación)",
+        "Next-Fit (siguiente partición que cabe a partir de la última asignación)",
+        "Worst-Fit (partición con mayor fragmentación)"
+      ],
+      "correct": 1,
+      "explanation": "Entre las estrategias de colocación de la partición dinámica se cuentan First-Fit, Next-Fit y Best-Fit, siendo Best-Fit la que elige la partición con menor fragmentación."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué tamaños de página se mencionan en la lección sobre memoria virtual como típicos?",
+      "options": [
+        "4 KiB, 8 KiB o 16 KiB",
+        "1 KiB, 2 KiB o 4 KiB",
+        "64 KiB, 128 KiB o 256 KiB",
+        "1 MiB, 4 MiB o 16 MiB"
+      ],
+      "correct": 0,
+      "explanation": "En la paginación la memoria se divide en bloques del mismo tamaño; según la lección, los tamaños de página típicos son 4 KiB, 8 KiB o 16 KiB."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "¿Qué ventajas de la memoria virtual se mencionan en la lección?",
+      "options": [
+        "Espacios de direcciones más grandes que los físicamente disponibles",
+        "Los programas ya no necesitan memoria secundaria",
+        "Multitarea mejorada, porque pueden mantenerse más procesos al mismo tiempo en memoria",
+        "Los procesos acceden sin aislamiento directamente a la memoria de otros procesos"
+      ],
+      "correct": [0, 2],
+      "explanation": "Entre las ventajas principales se mencionan, entre otras, espacios de direcciones más grandes y una multitarea mejorada. La memoria secundaria sigue siendo necesaria para almacenar las partes del programa que no se necesitan, y cada proceso recibe su propio espacio de direcciones virtual como protección."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿En qué principio se basa, según la lección, la eficiencia del Translation Lookaside Buffer (TLB)?",
+      "options": [
+        "En la fragmentación de la memoria física",
+        "En la multiprogramación",
+        "En la relocalización del código de programa",
+        "En el principio de localidad"
+      ],
+      "correct": 3,
+      "explanation": "La eficiencia del TLB se basa en el principio de localidad, ya que los programas tienden a acceder en intervalos cortos de tiempo a un número relativamente pequeño de páginas."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué consecuencia frecuente de la partición fija de la memoria principal se menciona en la lección?",
+      "options": [
+        "Una representación compacta mediante mapas de bits",
+        "Algoritmos de gestión más complejos",
+        "Un uso ineficiente de la memoria por fragmentación interna",
+        "Un desplazamiento automático a memoria secundaria"
+      ],
+      "correct": 2,
+      "explanation": "En la partición fija se permite una gestión sencilla, pero a menudo se produce un uso ineficiente de la memoria por fragmentación interna."
+    }
+  ]
+}

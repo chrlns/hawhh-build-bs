@@ -1,0 +1,42 @@
+{
+  "lesson": "06-05-hardware-komponenten",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "¿Qué problema de las SSD debe abordarse mediante wear leveling?",
+      "options": [
+        "El acceso aleatorio a los datos no es posible en las SSD",
+        "Las celdas de memoria tienen un número limitado de ciclos de escritura",
+        "Las SSD necesitan discos rotatorios para el acceso a los datos",
+        "El controlador de una SSD no puede distribuir los accesos"
+      ],
+      "correct": 1,
+      "explanation": "La lección explica que las celdas de memoria de las SSD tienen un número limitado de ciclos de escritura, por lo que los algoritmos del controlador deben garantizar, en el marco del wear leveling, una distribución homogénea de las escrituras."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Por qué se define en el núcleo de Linux la frecuencia de la interrupción del temporizador del sistema?",
+      "options": [
+        "Por el número de núcleos del procesador",
+        "Por el tamaño de la memoria principal",
+        "Por la constante HZ",
+        "Por el número de run queues"
+      ],
+      "correct": 2,
+      "explanation": "Según la lección, la interrupción del temporizador del sistema se genera con una frecuencia fija, denominada tick rate y definida por la constante HZ; los valores típicos se sitúan entre 100 y 1000 Hz."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "¿Qué tareas cumple la interrupción del temporizador, según la lección?",
+      "options": [
+        "Actualización del tiempo de actividad del sistema y del reloj del sistema",
+        "Inicialización del sistema de archivos al arrancar el sistema",
+        "Comprobación de las porciones de tiempo de los procesos e inicio de cambios de tarea",
+        "Equilibrado de las run queues en sistemas multiprocesador"
+      ],
+      "correct": [0, 2, 3],
+      "explanation": "La lección menciona, entre otras, la actualización del tiempo de actividad del sistema y del reloj del sistema, el equilibrado de las run queues en sistemas multiprocesador y la comprobación de las porciones de tiempo de los procesos con inicio de cambios de tarea. La inicialización del sistema de archivos no se menciona como tarea de la interrupción del temporizador."
+    }
+  ]
+}

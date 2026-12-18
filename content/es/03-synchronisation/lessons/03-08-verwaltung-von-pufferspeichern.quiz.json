@@ -1,0 +1,42 @@
+{
+  "lesson": "03-08-verwaltung-von-pufferspeichern",
+  "generated": true,
+  "items": [
+    {
+      "type": "multiple-choice",
+      "question": "¿Qué semáforos se utilizan típicamente, según la lección, en el problema del productor-consumidor con búferes?",
+      "options": [
+        "Un mutex para sincronizar el acceso al búfer",
+        "Un semáforo general para contar las plazas del búfer ocupadas",
+        "Un semáforo general para contar las plazas del búfer libres",
+        "Un semáforo binario para contar los procesos productores activos"
+      ],
+      "correct": [0, 1, 2],
+      "explanation": "Típicamente se utilizan tres semáforos: un mutex para el acceso al búfer, un semáforo general para las plazas ocupadas y un semáforo general para las plazas libres."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Con qué se inicializa en la solución con semáforos el contador de plazas libres?",
+      "options": [
+        "Con 0",
+        "Con 1",
+        "Con n, el tamaño del búfer",
+        "Con el número de procesos productores"
+      ],
+      "correct": 2,
+      "explanation": "En la inicialización se cumple: «empty = n; // Zähler für freie Plätze, n = Puffergröße»."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué se debe evitar, según la lección, en el problema del productor-consumidor?",
+      "options": [
+        "Tanto el desbordamiento (demasiados elementos para el búfer) como el subdesbordamiento",
+        "Una prioridad demasiado alta de los procesos consumidores",
+        "La escritura simultánea de todos los productores en el búfer",
+        "La lectura bloqueante sobre un búfer vacío"
+      ],
+      "correct": 0,
+      "explanation": "El reto consiste en sincronizar el acceso y asegurar que no se produzcan ni desbordamiento ni subdesbordamiento."
+    }
+  ]
+}

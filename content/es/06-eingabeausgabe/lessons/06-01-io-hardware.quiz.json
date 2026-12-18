@@ -1,0 +1,42 @@
+{
+  "lesson": "06-01-io-hardware",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "¿Qué dispositivos se mencionan en la lección como dispositivos de salida típicos?",
+      "options": [
+        "Teclados, ratones y sensores",
+        "Discos duros y DVD",
+        "Pantallas, impresoras y brazos robóticos",
+        "Dispositivos de red y sockets"
+      ],
+      "correct": 2,
+      "explanation": "La lección menciona pantallas, impresoras y brazos robóticos como dispositivos de salida típicos (con la indicación de que quizá los brazos robóticos todavía no son tan típicos). En cambio, teclados, ratones y sensores se enumeran como dispositivos de entrada."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Según qué clasificación gruesa se distinguen los dispositivos de entrada/salida desde el punto de vista de la programación?",
+      "options": [
+        "En dispositivos internos y externos",
+        "En dispositivos orientados a bloques (Block Devices) y dispositivos orientados a caracteres (Character Devices)",
+        "En dispositivos analógicos y digitales",
+        "En dispositivos controlados por procesador y autónomos"
+      ],
+      "correct": 1,
+      "explanation": "Según la lección, la clasificación gruesa distingue entre dispositivos orientados a bloques (Block Devices) y dispositivos orientados a caracteres (Character Devices), aunque también hay dispositivos que no se pueden asignar de forma inequívoca."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "¿Qué tareas asume el sistema operativo, según la lección, en el ámbito de la entrada/salida?",
+      "options": [
+        "Inicializa el hardware",
+        "Controla los accesos a los dispositivos",
+        "Desarrolla los periféricos por parte del hardware",
+        "Garantiza una distribución justa de los recursos"
+      ],
+      "correct": [0, 1, 3],
+      "explanation": "La lección describe el sistema operativo como gestor del hardware, ya que lo inicializa, controla los accesos y garantiza una distribución segura y justa de los recursos. El desarrollo por hardware de los periféricos no es ninguna de las tareas mencionadas."
+    }
+  ]
+}

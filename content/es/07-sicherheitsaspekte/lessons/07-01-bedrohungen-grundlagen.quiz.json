@@ -1,0 +1,42 @@
+{
+  "lesson": "07-01-bedrohungen-grundlagen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "¿Con cuáles tres objetivos de protección de la seguridad informática corresponden las tres categorías principales de amenazas según la lección?",
+      "options": [
+        "Confidencialidad, autenticidad y no repudio",
+        "Integridad, disponibilidad y cifrado",
+        "Confidencialidad, integridad y disponibilidad",
+        "Disponibilidad, anonimato e integridad"
+      ],
+      "correct": 2,
+      "explanation": "La lección menciona los objetivos fundamentales de protección de la seguridad informática: confidencialidad, integridad y disponibilidad."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué amenaza según la lección la disponibilidad de los sistemas y los servicios?",
+      "options": [
+        "El peligro de la revelación de datos confidenciales",
+        "La posibilidad de manipulación de datos",
+        "La reutilización de contraseñas en varios sistemas",
+        "Los ataques que buscan la denegación de servicio (Denial of Service)"
+      ],
+      "correct": 3,
+      "explanation": "Los ataques que buscan la denegación de servicio (Denial of Service) amenazan, según la lección, la disponibilidad de los sistemas y los servicios."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "¿Qué contramedidas se mencionan en la visión general como implementadas por los sistemas operativos modernos para dificultar los ataques?",
+      "options": [
+        "Protección de ejecución de datos",
+        "Address Space Layout Randomization",
+        "Reglas de cortafuegos",
+        "Políticas de contraseñas"
+      ],
+      "correct": [0, 1],
+      "explanation": "En la visión general se mencionan la protección de ejecución de datos y Address Space Layout Randomization como contramedidas que implementan los sistemas operativos modernos."
+    }
+  ]
+}
