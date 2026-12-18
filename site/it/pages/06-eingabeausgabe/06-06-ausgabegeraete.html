@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(function(){var d=document.documentElement;d.className+=" js";try{var t=localStorage.getItem("betriebssysteme.theme.v1");if(t==="light"||t==="dark")d.setAttribute("data-theme",t);}catch(e){}})();</script>
+<title>Dispositivi di output – Sistemi operativi</title>
+<link rel="stylesheet" href="../../assets/css/site.css">
+</head>
+<body data-module="betriebssysteme" data-lesson="06-06-ausgabegeraete">
+<header class="site-header">
+<p class="module-line"><a href="../../index.html" class="module-title">Sistemi operativi</a>
+<span class="semester">WiSe 2026/27</span>
+<span class="progress-label" data-progress hidden></span>
+<span class="theme-switch" data-theme-switch role="group" aria-label="Aspetto"><button type="button" data-theme-set="auto" aria-pressed="true">Auto</button><button type="button" data-theme-set="dark" aria-pressed="false">Scuro</button><button type="button" data-theme-set="light" aria-pressed="false">Chiaro</button></span></p>
+<nav class="lang-switch" aria-label="Lingua"><span class="lang-switch-label">Lingua</span> <a href="../../../de/pages/06-eingabeausgabe/06-06-ausgabegeraete.html" hreflang="de" title="Deutsch">DE</a> <a href="../../../en/pages/06-eingabeausgabe/06-06-ausgabegeraete.html" hreflang="en" title="English">EN</a> <a href="../../../fr/pages/06-eingabeausgabe/06-06-ausgabegeraete.html" hreflang="fr" title="Français">FR</a> <a href="../../../es/pages/06-eingabeausgabe/06-06-ausgabegeraete.html" hreflang="es" title="Español">ES</a> <span class="lang-current" aria-current="page" title="Italiano">IT</span> <a class="lang-all" href="../../../index.html">Tutte le lingue</a></nav>
+<nav class="breadcrumb" aria-label="Percorso"><a href="../../index.html">Sistemi operativi</a> / <a href="../../index.html#06-eingabeausgabe">Input/Output</a> / <span aria-current="page">6.6 Dispositivi di output</span></nav>
+</header>
+<div class="layout">
+<nav class="sidebar-nav" aria-label="Navigazione del modulo">
+<p class="sidebar-home"><a href="../../index.html">Home</a></p>
+<details class="nav-chapter">
+<summary>1. Introduzione</summary><ul>
+<li data-lesson="01-01-was-ist-ein-betriebssystem"><a href="../../pages/01-einfuehrung/01-01-was-ist-ein-betriebssystem.html"><span class="lesson-num">1.1</span> Che cos'è un sistema operativo?</a></li>
+<li data-lesson="01-02-betriebssystem-als-schnittstelle-zur-hardware"><a href="../../pages/01-einfuehrung/01-02-betriebssystem-als-schnittstelle-zur-hardware.html"><span class="lesson-num">1.2</span> Sistema operativo come interfaccia verso l'hardware</a></li>
+<li data-lesson="01-03-ressourcenverwaltung"><a href="../../pages/01-einfuehrung/01-03-ressourcenverwaltung.html"><span class="lesson-num">1.3</span> Gestione delle risorse</a></li>
+<li data-lesson="01-04-geschichte"><a href="../../pages/01-einfuehrung/01-04-geschichte.html"><span class="lesson-num">1.4</span> Storia dei sistemi operativi</a></li>
+<li data-lesson="01-05-dritte-generation-1965-1980-ics-und-mehrprogrammbetrieb"><a href="../../pages/01-einfuehrung/01-05-dritte-generation-1965-1980-ics-und-mehrprogrammbetrieb.html"><span class="lesson-num">1.5</span> Terza generazione (1965-1980): circuiti integrati e multiprogrammazione</a></li>
+<li data-lesson="01-06-fuenfte-generation-seit-1990-mobile-geraete-und-ubiquitous-computing"><a href="../../pages/01-einfuehrung/01-06-fuenfte-generation-seit-1990-mobile-geraete-und-ubiquitous-computing.html"><span class="lesson-num">1.6</span> Quinta generazione (dal 1990): dispositivi mobili e ubiquitous computing</a></li>
+<li data-lesson="01-07-konzepte"><a href="../../pages/01-einfuehrung/01-07-konzepte.html"><span class="lesson-num">1.7</span> Concetti dei sistemi operativi</a></li>
+<li data-lesson="01-08-prozesse-und-prozessmanagement"><a href="../../pages/01-einfuehrung/01-08-prozesse-und-prozessmanagement.html"><span class="lesson-num">1.8</span> Processi e gestione dei processi</a></li>
+<li data-lesson="01-09-strukturen"><a href="../../pages/01-einfuehrung/01-09-strukturen.html"><span class="lesson-num">1.9</span> Strutture dei sistemi operativi</a></li>
+<li data-lesson="01-10-mikrokerne"><a href="../../pages/01-einfuehrung/01-10-mikrokerne.html"><span class="lesson-num">1.10</span> Microkernel</a></li>
+<li data-lesson="01-11-virtuelle-maschinen"><a href="../../pages/01-einfuehrung/01-11-virtuelle-maschinen.html"><span class="lesson-num">1.11</span> Macchine virtuali</a></li>
+<li data-lesson="01-12-linux-grundlagen"><a href="../../pages/01-einfuehrung/01-12-linux-grundlagen.html"><span class="lesson-num">1.12</span> Basi di Linux</a></li>
+<li data-lesson="01-13-ueberblick-ueber-das-linux-system"><a href="../../pages/01-einfuehrung/01-13-ueberblick-ueber-das-linux-system.html"><span class="lesson-num">1.13</span> Panoramica del sistema Linux</a></li>
+<li data-lesson="01-14-linux-kernel-development-community"><a href="../../pages/01-einfuehrung/01-14-linux-kernel-development-community.html"><span class="lesson-num">1.14</span> Linux Kernel Development Community</a></li>
+<li data-lesson="01-15-uebungen"><a href="../../pages/01-einfuehrung/01-15-uebungen.html"><span class="lesson-num">1.15</span> Esercizi e compiti</a></li>
+<li data-lesson="01-16-quiz"><a href="../../pages/01-einfuehrung/01-16-quiz.html"><span class="lesson-num">1.16</span> Quiz sulle conoscenze</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>2. Processi</summary><ul>
+<li data-lesson="02-01-prozessmodell"><a href="../../pages/02-prozesse/02-01-prozessmodell.html"><span class="lesson-num">2.1</span> Modello del processo</a></li>
+<li data-lesson="02-02-typisches-prozesslayout-im-hauptspeicher"><a href="../../pages/02-prozesse/02-02-typisches-prozesslayout-im-hauptspeicher.html"><span class="lesson-num">2.2</span> Layout tipico di un processo nella memoria principale</a></li>
+<li data-lesson="02-03-prozessverwaltung"><a href="../../pages/02-prozesse/02-03-prozessverwaltung.html"><span class="lesson-num">2.3</span> Stati e gestione dei processi</a></li>
+<li data-lesson="02-04-prozesshierarchien"><a href="../../pages/02-prozesse/02-04-prozesshierarchien.html"><span class="lesson-num">2.4</span> Gerarchie di processi</a></li>
+<li data-lesson="02-05-threads"><a href="../../pages/02-prozesse/02-05-threads.html"><span class="lesson-num">2.5</span> Thread</a></li>
+<li data-lesson="02-06-threadverwaltung-und-scheduling"><a href="../../pages/02-prozesse/02-06-threadverwaltung-und-scheduling.html"><span class="lesson-num">2.6</span> Gestione e pianificazione (scheduling) dei thread</a></li>
+<li data-lesson="02-07-implementierung"><a href="../../pages/02-prozesse/02-07-implementierung.html"><span class="lesson-num">2.7</span> Implementazione di processi e thread</a></li>
+<li data-lesson="02-08-prozess-scheduling"><a href="../../pages/02-prozesse/02-08-prozess-scheduling.html"><span class="lesson-num">2.8</span> Pianificazione (scheduling) dei processi</a></li>
+<li data-lesson="02-09-shortest-remaining-time-next"><a href="../../pages/02-prozesse/02-09-shortest-remaining-time-next.html"><span class="lesson-num">2.9</span> Shortest Remaining Time Next</a></li>
+<li data-lesson="02-10-multiprozessor-scheduling"><a href="../../pages/02-prozesse/02-10-multiprozessor-scheduling.html"><span class="lesson-num">2.10</span> Scheduling multiprocessore</a></li>
+<li data-lesson="02-11-gang-scheduling"><a href="../../pages/02-prozesse/02-11-gang-scheduling.html"><span class="lesson-num">2.11</span> Gang-Scheduling</a></li>
+<li data-lesson="02-12-cfs"><a href="../../pages/02-prozesse/02-12-cfs.html"><span class="lesson-num">2.12</span> Completely Fair Scheduler (CFS)</a></li>
+<li data-lesson="02-13-prioritaeten-und-gruppen-im-cfs"><a href="../../pages/02-prozesse/02-13-prioritaeten-und-gruppen-im-cfs.html"><span class="lesson-num">2.13</span> Priorità e gruppi nel CFS</a></li>
+<li data-lesson="02-14-echtzeit-scheduling"><a href="../../pages/02-prozesse/02-14-echtzeit-scheduling.html"><span class="lesson-num">2.14</span> Scheduling in tempo reale</a></li>
+<li data-lesson="02-15-uebungen"><a href="../../pages/02-prozesse/02-15-uebungen.html"><span class="lesson-num">2.15</span> Esercizi e compiti</a></li>
+<li data-lesson="02-16-quiz"><a href="../../pages/02-prozesse/02-16-quiz.html"><span class="lesson-num">2.16</span> Quiz sulle conoscenze</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>3. Sincronizzazione e deadlock</summary><ul>
+<li data-lesson="03-01-grundlagen"><a href="../../pages/03-synchronisation/03-01-grundlagen.html"><span class="lesson-num">3.1</span> Introduzione e fondamenti</a></li>
+<li data-lesson="03-02-das-philosophenproblem"><a href="../../pages/03-synchronisation/03-02-das-philosophenproblem.html"><span class="lesson-num">3.2</span> Il problema dei filosofi</a></li>
+<li data-lesson="03-03-zeitkritische-ablaeufe-race-conditions"><a href="../../pages/03-synchronisation/03-03-zeitkritische-ablaeufe-race-conditions.html"><span class="lesson-num">3.3</span> Decorrenze critiche (Race Conditions)</a></li>
+<li data-lesson="03-04-aktives-warten"><a href="../../pages/03-synchronisation/03-04-aktives-warten.html"><span class="lesson-num">3.4</span> Attesa attiva</a></li>
+<li data-lesson="03-05-softwareloesungen-fuer-aktives-warten"><a href="../../pages/03-synchronisation/03-05-softwareloesungen-fuer-aktives-warten.html"><span class="lesson-num">3.5</span> Soluzioni software per l'attesa attiva</a></li>
+<li data-lesson="03-06-hardwareunterstuetzung-test-and-set-befehl"><a href="../../pages/03-synchronisation/03-06-hardwareunterstuetzung-test-and-set-befehl.html"><span class="lesson-num">3.6</span> Supporto hardware: il comando Test-and-Set</a></li>
+<li data-lesson="03-07-semaphore"><a href="../../pages/03-synchronisation/03-07-semaphore.html"><span class="lesson-num">3.7</span> Semafori</a></li>
+<li data-lesson="03-08-verwaltung-von-pufferspeichern"><a href="../../pages/03-synchronisation/03-08-verwaltung-von-pufferspeichern.html"><span class="lesson-num">3.8</span> Gestione dei buffer</a></li>
+<li data-lesson="03-09-barrieren"><a href="../../pages/03-synchronisation/03-09-barrieren.html"><span class="lesson-num">3.9</span> Barriere</a></li>
+<li data-lesson="03-10-monitore"><a href="../../pages/03-synchronisation/03-10-monitore.html"><span class="lesson-num">3.10</span> Monitor</a></li>
+<li data-lesson="03-11-beispiel-erzeuger-verbraucher-problem-mit-monitoren"><a href="../../pages/03-synchronisation/03-11-beispiel-erzeuger-verbraucher-problem-mit-monitoren.html"><span class="lesson-num">3.11</span> Esempio: problema produttore-consumatore con monitor</a></li>
+<li data-lesson="03-12-message-passing"><a href="../../pages/03-synchronisation/03-12-message-passing.html"><span class="lesson-num">3.12</span> Message Passing</a></li>
+<li data-lesson="03-13-posix-synchronisation"><a href="../../pages/03-synchronisation/03-13-posix-synchronisation.html"><span class="lesson-num">3.13</span> Meccanismi di sincronizzazione POSIX</a></li>
+<li data-lesson="03-14-pipes"><a href="../../pages/03-synchronisation/03-14-pipes.html"><span class="lesson-num">3.14</span> Pipe</a></li>
+<li data-lesson="03-15-shared-memory"><a href="../../pages/03-synchronisation/03-15-shared-memory.html"><span class="lesson-num">3.15</span> Memoria condivisa</a></li>
+<li data-lesson="03-16-windows-synchronisation"><a href="../../pages/03-synchronisation/03-16-windows-synchronisation.html"><span class="lesson-num">3.16</span> Meccanismi di sincronizzazione di Windows</a></li>
+<li data-lesson="03-17-deadlocks"><a href="../../pages/03-synchronisation/03-17-deadlocks.html"><span class="lesson-num">3.17</span> Deadlock</a></li>
+<li data-lesson="03-18-strategien-gegen-deadlocks"><a href="../../pages/03-synchronisation/03-18-strategien-gegen-deadlocks.html"><span class="lesson-num">3.18</span> Strategie contro i deadlock</a></li>
+<li data-lesson="03-19-uebungen"><a href="../../pages/03-synchronisation/03-19-uebungen.html"><span class="lesson-num">3.19</span> Esercizi e compiti</a></li>
+<li data-lesson="03-20-quiz"><a href="../../pages/03-synchronisation/03-20-quiz.html"><span class="lesson-num">3.20</span> Quiz sulle conoscenze</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>4. Gestione della memoria</summary><ul>
+<li data-lesson="04-01-grundlagen"><a href="../../pages/04-speicherverwaltung/04-01-grundlagen.html"><span class="lesson-num">4.1</span> Fondamenti</a></li>
+<li data-lesson="04-02-adressberechnung"><a href="../../pages/04-speicherverwaltung/04-02-adressberechnung.html"><span class="lesson-num">4.2</span> Calcolo degli indirizzi</a></li>
+<li data-lesson="04-03-virtueller-speicher"><a href="../../pages/04-speicherverwaltung/04-03-virtueller-speicher.html"><span class="lesson-num">4.3</span> Memoria virtuale</a></li>
+<li data-lesson="04-04-seitentabellen-und-ihre-implementierung"><a href="../../pages/04-speicherverwaltung/04-04-seitentabellen-und-ihre-implementierung.html"><span class="lesson-num">4.4</span> Tabelle delle pagine e loro implementazione</a></li>
+<li data-lesson="04-05-translation-lookaside-buffer-tlb"><a href="../../pages/04-speicherverwaltung/04-05-translation-lookaside-buffer-tlb.html"><span class="lesson-num">4.5</span> Translation Lookaside Buffer (TLB)</a></li>
+<li data-lesson="04-06-implementierung-in-unix-und-windows"><a href="../../pages/04-speicherverwaltung/04-06-implementierung-in-unix-und-windows.html"><span class="lesson-num">4.6</span> Implementazione in Unix e Windows</a></li>
+<li data-lesson="04-07-uebungen"><a href="../../pages/04-speicherverwaltung/04-07-uebungen.html"><span class="lesson-num">4.7</span> Esercizi e compiti</a></li>
+<li data-lesson="04-08-quiz"><a href="../../pages/04-speicherverwaltung/04-08-quiz.html"><span class="lesson-num">4.8</span> Quiz sulle conoscenze</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>5. File system</summary><ul>
+<li data-lesson="05-01-grundlagen"><a href="../../pages/05-dateisysteme/05-01-grundlagen.html"><span class="lesson-num">5.1</span> Fondamenti</a></li>
+<li data-lesson="05-02-dateioperationen-und-verzeichnisoperationen"><a href="../../pages/05-dateisysteme/05-02-dateioperationen-und-verzeichnisoperationen.html"><span class="lesson-num">5.2</span> Operazioni su file e operazioni su directory</a></li>
+<li data-lesson="05-03-datentraeger-und-blockkonzept"><a href="../../pages/05-dateisysteme/05-03-datentraeger-und-blockkonzept.html"><span class="lesson-num">5.3</span> Supporti e concetto di blocco</a></li>
+<li data-lesson="05-04-implementierung"><a href="../../pages/05-dateisysteme/05-04-implementierung.html"><span class="lesson-num">5.4</span> Implementazione di file system</a></li>
+<li data-lesson="05-05-master-boot-record-und-partitionen"><a href="../../pages/05-dateisysteme/05-05-master-boot-record-und-partitionen.html"><span class="lesson-num">5.5</span> Master Boot Record e partizioni</a></li>
+<li data-lesson="05-06-geteilte-dateien"><a href="../../pages/05-dateisysteme/05-06-geteilte-dateien.html"><span class="lesson-num">5.6</span> File utilizzati in comune</a></li>
+<li data-lesson="05-07-virtuelle-dateisysteme"><a href="../../pages/05-dateisysteme/05-07-virtuelle-dateisysteme.html"><span class="lesson-num">5.7</span> File system virtuali</a></li>
+<li data-lesson="05-08-dateisystem-beispiele"><a href="../../pages/05-dateisysteme/05-08-dateisystem-beispiele.html"><span class="lesson-num">5.8</span> Esempi di file system</a></li>
+<li data-lesson="05-09-zuverlaessigkeit"><a href="../../pages/05-dateisysteme/05-09-zuverlaessigkeit.html"><span class="lesson-num">5.9</span> Affidabilità dei file system</a></li>
+<li data-lesson="05-10-fsck-funktionsweise-und-algorithmen"><a href="../../pages/05-dateisysteme/05-10-fsck-funktionsweise-und-algorithmen.html"><span class="lesson-num">5.10</span> fsck - Funzionamento e algoritmi</a></li>
+<li data-lesson="05-11-uebungen"><a href="../../pages/05-dateisysteme/05-11-uebungen.html"><span class="lesson-num">5.11</span> Esercizi e compiti</a></li>
+<li data-lesson="05-12-quiz"><a href="../../pages/05-dateisysteme/05-12-quiz.html"><span class="lesson-num">5.12</span> Quiz sulle conoscenze</a></li>
+</ul></details>
+<details class="nav-chapter" open>
+<summary>6. Input/Output</summary><ul>
+<li data-lesson="06-01-io-hardware"><a href="../../pages/06-eingabeausgabe/06-01-io-hardware.html"><span class="lesson-num">6.1</span> Fondamenti dell'hardware di I/O</a></li>
+<li data-lesson="06-02-block-devices-und-character-devices"><a href="../../pages/06-eingabeausgabe/06-02-block-devices-und-character-devices.html"><span class="lesson-num">6.2</span> Block Devices e Character Devices</a></li>
+<li data-lesson="06-03-zugriffstechniken"><a href="../../pages/06-eingabeausgabe/06-03-zugriffstechniken.html"><span class="lesson-num">6.3</span> Tecniche di accesso</a></li>
+<li data-lesson="06-04-io-software"><a href="../../pages/06-eingabeausgabe/06-04-io-software.html"><span class="lesson-num">6.4</span> Fondamenti del software di I/O</a></li>
+<li data-lesson="06-05-hardware-komponenten"><a href="../../pages/06-eingabeausgabe/06-05-hardware-komponenten.html"><span class="lesson-num">6.5</span> Osservazioni sui singoli componenti hardware</a></li>
+<li data-lesson="06-06-ausgabegeraete"><a href="../../pages/06-eingabeausgabe/06-06-ausgabegeraete.html" class="current" aria-current="page"><span class="lesson-num">6.6</span> Dispositivi di output</a></li>
+<li data-lesson="06-07-io-scheduling"><a href="../../pages/06-eingabeausgabe/06-07-io-scheduling.html"><span class="lesson-num">6.7</span> Pianificazione (scheduling) dell'I/O e ottimizzazione</a></li>
+<li data-lesson="06-08-weitere-herausforderungen"><a href="../../pages/06-eingabeausgabe/06-08-weitere-herausforderungen.html"><span class="lesson-num">6.8</span> Ulteriori sfide</a></li>
+<li data-lesson="06-09-uebungen"><a href="../../pages/06-eingabeausgabe/06-09-uebungen.html"><span class="lesson-num">6.9</span> Esercizi e compiti</a></li>
+<li data-lesson="06-10-quiz"><a href="../../pages/06-eingabeausgabe/06-10-quiz.html"><span class="lesson-num">6.10</span> Quiz sulle conoscenze</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>7. Aspetti della sicurezza</summary><ul>
+<li data-lesson="07-01-bedrohungen-grundlagen"><a href="../../pages/07-sicherheitsaspekte/07-01-bedrohungen-grundlagen.html"><span class="lesson-num">7.1</span> Minacce e fondamenti della sicurezza dei sistemi operativi</a></li>
+<li data-lesson="07-02-angreifertypen-und-ihre-motive"><a href="../../pages/07-sicherheitsaspekte/07-02-angreifertypen-und-ihre-motive.html"><span class="lesson-num">7.2</span> Tipi di attaccanti e le loro motivazioni</a></li>
+<li data-lesson="07-03-zugriffskontrolle"><a href="../../pages/07-sicherheitsaspekte/07-03-zugriffskontrolle.html"><span class="lesson-num">7.3</span> Controllo degli accessi e gestione delle risorse</a></li>
+<li data-lesson="07-04-capabilities"><a href="../../pages/07-sicherheitsaspekte/07-04-capabilities.html"><span class="lesson-num">7.4</span> Capability</a></li>
+<li data-lesson="07-05-authentifizierung"><a href="../../pages/07-sicherheitsaspekte/07-05-authentifizierung.html"><span class="lesson-num">7.5</span> Meccanismi di autenticazione</a></li>
+<li data-lesson="07-06-challenge-response-verfahren"><a href="../../pages/07-sicherheitsaspekte/07-06-challenge-response-verfahren.html"><span class="lesson-num">7.6</span> Procedura challenge-response</a></li>
+<li data-lesson="07-07-webauthn-und-passkeys"><a href="../../pages/07-sicherheitsaspekte/07-07-webauthn-und-passkeys.html"><span class="lesson-num">7.7</span> WebAuthn e passkey</a></li>
+<li data-lesson="07-08-sicherheitsluecken"><a href="../../pages/07-sicherheitsaspekte/07-08-sicherheitsluecken.html"><span class="lesson-num">7.8</span> Sfruttamento delle vulnerabilità</a></li>
+<li data-lesson="07-09-formatstring-angriffe"><a href="../../pages/07-sicherheitsaspekte/07-09-formatstring-angriffe.html"><span class="lesson-num">7.9</span> Attacchi di format string</a></li>
+<li data-lesson="07-10-uebungen"><a href="../../pages/07-sicherheitsaspekte/07-10-uebungen.html"><span class="lesson-num">7.10</span> Esercizi e compiti</a></li>
+<li data-lesson="07-11-quiz"><a href="../../pages/07-sicherheitsaspekte/07-11-quiz.html"><span class="lesson-num">7.11</span> Quiz sulle conoscenze</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>8. Virtualizzazione</summary><ul>
+<li data-lesson="08-01-vorteile"><a href="../../pages/08-virtualisierung/08-01-vorteile.html"><span class="lesson-num">8.1</span> Vantaggi della virtualizzazione</a></li>
+<li data-lesson="08-02-typen"><a href="../../pages/08-virtualisierung/08-02-typen.html"><span class="lesson-num">8.2</span> Tipi di virtualizzazione</a></li>
+<li data-lesson="08-03-bausteine"><a href="../../pages/08-virtualisierung/08-03-bausteine.html"><span class="lesson-num">8.3</span> Componenti tecnici della virtualizzazione</a></li>
+<li data-lesson="08-04-beispiele"><a href="../../pages/08-virtualisierung/08-04-beispiele.html"><span class="lesson-num">8.4</span> Esempi di soluzioni di virtualizzazione</a></li>
+<li data-lesson="08-05-zusammenfassung"><a href="../../pages/08-virtualisierung/08-05-zusammenfassung.html"><span class="lesson-num">8.5</span> Riepilogo</a></li>
+<li data-lesson="08-06-uebungen"><a href="../../pages/08-virtualisierung/08-06-uebungen.html"><span class="lesson-num">8.6</span> Esercizi e compiti</a></li>
+<li data-lesson="08-07-quiz"><a href="../../pages/08-virtualisierung/08-07-quiz.html"><span class="lesson-num">8.7</span> Quiz sulle conoscenze</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>9. Osservazioni conclusive</summary><ul>
+<li data-lesson="09-01-schlussbemerkungen"><a href="../../pages/09-schluss/09-01-schlussbemerkungen.html"><span class="lesson-num">9.1</span> Osservazioni conclusive</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>Appendice</summary><ul>
+<li data-lesson="99-01-kurseinfuehrung-c"><a href="../../pages/99-anhang/99-01-kurseinfuehrung-c.html"><span class="lesson-num">1</span> Breve introduzione al C</a></li>
+</ul></details>
+</nav>
+<main class="content">
+<article>
+<h1>Dispositivi di output</h1>
+<h3 id="dispositivi-di-output">Dispositivi di output</h3>
+<p>I dispositivi di output sono l'interfaccia primaria tra il calcolatore e l'utente. Qui consideriamo sia i metodi di output basati su testo sia quelli grafici.</p>
+<h4 id="output-in-modalit-testuale">Output in modalità testuale</h4>
+<p>La modalità testuale è una forma di output fondamentale, tuttora utilizzata in molti sistemi, in particolare durante il processo di avvio (boot) o in ambienti a console. Sui PC x86 viene tipicamente utilizzato il VGA Mode 3, che offre una risoluzione di 80x25 caratteri.</p>
+<p>La memoria video in modalità testuale è di norma un buffer lineare che, nei sistemi x86, inizia all'indirizzo 0xB8000. Ogni carattere è rappresentato da due byte: un byte per il codice ASCII e un byte per attributi come il colore di sfondo e di primo piano.</p>
+<h4 id="interfacce-grafiche">Interfacce grafiche</h4>
+<p>I sistemi operativi moderni utilizzano prevalentemente interfacce grafiche (GUI). Queste si basano sul concetto di framebuffer, un'area di memoria lineare in cui ogni pixel è rappresentato dai suoi valori di colore. Il framebuffer viene mappato nello spazio degli indirizzi virtuali tramite MMIO e può essere scritto con normali operazioni di copia.</p>
+<p>Uno schema colori tipico è RGB, in cui ogni pixel è rappresentato da tre byte (per rosso, verde e blu). Il framebuffer viene periodicamente copiato nella memoria grafica della scheda grafica, per aggiornare la visualizzazione.</p>
+<p>Sistemi GUI più complessi come il X-Window-System offrono livelli di astrazione aggiuntivi, che consentono a più applicazioni di disegnare contemporaneamente sullo schermo senza influenzarsi a vicenda.</p>
+<h4 id="schede-grafiche-e-loro-architettura">Schede grafiche e loro architettura</h4>
+<p>Le moderne schede grafiche sono sistemi altamente complessi, che vanno ben oltre la semplice rappresentazione dei pixel. Sono responsabili di:</p>
+<ul><li>rendering di grafiche 2D e 3D</li><li>esecuzione di calcoli SIMD, in particolare per shader in applicazioni 3D o per l'addestramento e l'inferenza di modelli di IA</li><li>codifica e decodifica video accelerate dall'hardware</li></ul>
+<p>La programmazione delle schede grafiche avviene tramite API specializzate come OpenGL, Vulkan o DirectX. Queste interfacce astraggono l'architettura hardware complessa e consentono agli sviluppatori di sfruttare in modo efficiente le capacità delle GPU moderne. Vulkan è una strato di astrazione molto sottile e consente (e impone) un accesso molto granulare all'hardware.</p>
+<p>L'integrazione delle schede grafiche nel sistema operativo va ben oltre il concetto tradizionale di Block o Character Device. I moderni acceleratori grafici dispongono, oltre alla memoria video, anche di processori ausiliari propri, sui quali girano sistemi operativi appositamente adattati.</p>
+<section class="quiz" data-quiz="06-06-ausgabegeraete.quiz.json">
+<script type="application/json">{"lesson": "06-06-ausgabegeraete", "generated": true, "items": [{"type": "single-choice", "question": "Quale risoluzione offre il VGA Mode 3, tipicamente utilizzato sui PC x86?", "options": ["40x25 caratteri", "80x25 caratteri", "80x50 caratteri", "160x50 caratteri"], "correct": 1, "explanation": "La lezione indica che sui PC x86 viene tipicamente utilizzato il VGA Mode 3, che offre una risoluzione di 80x25 caratteri."}, {"type": "single-choice", "question": "Quale affermazione, secondo la lezione, riguarda l'API Vulkan?", "options": ["Vulkan è uno strato di astrazione molto sottile e consente un accesso molto granulare all'hardware", "Vulkan offre il più alto grado di astrazione tra tutte le API menzionate", "Vulkan viene utilizzato esclusivamente per l'output in modalità testuale", "Vulkan sostituisce completamente il framebuffer"], "correct": 0, "explanation": "La lezione chiarisce che Vulkan è solo uno strato di astrazione molto sottile e consente (e impone) un accesso molto granulare all'hardware."}, {"type": "multiple-choice", "question": "Di quali compiti sono responsabili le moderne schede grafiche, secondo la lezione?", "options": ["Gestione del file system sul disco rigido", "Rendering di grafiche 2D e 3D", "Esecuzione di calcoli SIMD", "Codifica e decodifica video accelerate dall'hardware"], "correct": [1, 2, 3], "explanation": "La lezione indica per le schede grafiche il rendering di grafiche 2D e 3D, l'esecuzione di calcoli SIMD (ad esempio per shader o modelli di IA) nonché la codifica e la decodifica video accelerate dall'hardware. La gestione del file system non rientra tra questi compiti."}]}</script>
+<h2>Quiz</h2>
+<fieldset class="quiz-item" data-item="0" data-type="single-choice">
+<legend>Domanda 1: Quale risoluzione offre il VGA Mode 3, tipicamente utilizzato sui PC x86?</legend>
+<label class="quiz-option"><input type="radio" name="q0" value="0"> <span>40x25 caratteri</span></label>
+<label class="quiz-option"><input type="radio" name="q0" value="1"> <span>80x25 caratteri</span></label>
+<label class="quiz-option"><input type="radio" name="q0" value="2"> <span>80x50 caratteri</span></label>
+<label class="quiz-option"><input type="radio" name="q0" value="3"> <span>160x50 caratteri</span></label>
+<button type="button" class="quiz-check" disabled>Verifica</button>
+<p class="quiz-feedback" role="status"></p>
+<div class="quiz-explanation" hidden>La lezione indica che sui PC x86 viene tipicamente utilizzato il VGA Mode 3, che offre una risoluzione di 80x25 caratteri.</div>
+</fieldset>
+<fieldset class="quiz-item" data-item="1" data-type="single-choice">
+<legend>Domanda 2: Quale affermazione, secondo la lezione, riguarda l'API Vulkan?</legend>
+<label class="quiz-option"><input type="radio" name="q1" value="0"> <span>Vulkan è uno strato di astrazione molto sottile e consente un accesso molto granulare all'hardware</span></label>
+<label class="quiz-option"><input type="radio" name="q1" value="1"> <span>Vulkan offre il più alto grado di astrazione tra tutte le API menzionate</span></label>
+<label class="quiz-option"><input type="radio" name="q1" value="2"> <span>Vulkan viene utilizzato esclusivamente per l'output in modalità testuale</span></label>
+<label class="quiz-option"><input type="radio" name="q1" value="3"> <span>Vulkan sostituisce completamente il framebuffer</span></label>
+<button type="button" class="quiz-check" disabled>Verifica</button>
+<p class="quiz-feedback" role="status"></p>
+<div class="quiz-explanation" hidden>La lezione chiarisce che Vulkan è solo uno strato di astrazione molto sottile e consente (e impone) un accesso molto granulare all'hardware.</div>
+</fieldset>
+<fieldset class="quiz-item" data-item="2" data-type="multiple-choice">
+<legend>Domanda 3: Di quali compiti sono responsabili le moderne schede grafiche, secondo la lezione?</legend>
+<label class="quiz-option"><input type="checkbox" name="q2" value="0"> <span>Gestione del file system sul disco rigido</span></label>
+<label class="quiz-option"><input type="checkbox" name="q2" value="1"> <span>Rendering di grafiche 2D e 3D</span></label>
+<label class="quiz-option"><input type="checkbox" name="q2" value="2"> <span>Esecuzione di calcoli SIMD</span></label>
+<label class="quiz-option"><input type="checkbox" name="q2" value="3"> <span>Codifica e decodifica video accelerate dall'hardware</span></label>
+<button type="button" class="quiz-check" disabled>Verifica</button>
+<p class="quiz-feedback" role="status"></p>
+<div class="quiz-explanation" hidden>La lezione indica per le schede grafiche il rendering di grafiche 2D e 3D, l'esecuzione di calcoli SIMD (ad esempio per shader o modelli di IA) nonché la codifica e la decodifica video accelerate dall'hardware. La gestione del file system non rientra tra questi compiti.</div>
+</fieldset>
+</section>
+</article>
+<div class="done-box" data-done-toggle hidden><button type="button" class="done-toggle" data-done aria-pressed="false"><span class="done-check" aria-hidden="true">✓</span><span data-done-label>Segna come completata</span></button></div>
+<nav class="prev-next" aria-label="Precedente e successivo">
+<a class="prev" rel="prev" href="../../pages/06-eingabeausgabe/06-05-hardware-komponenten.html">&larr; Osservazioni sui singoli componenti hardware</a>
+<a class="next" rel="next" href="../../pages/06-eingabeausgabe/06-07-io-scheduling.html">Pianificazione (scheduling) dell'I/O e ottimizzazione &rarr;</a>
+</nav>
+<p class="source-note">Fonte: materials/Skript/Betriebssysteme/06_eingabeausgabe.tex</p>
+</main>
+</div>
+<footer class="site-footer">
+<p>Sistemi operativi · WiSe 2026/27 · Prof. Dr.-Ing. Christian Lins</p>
+</footer>
+<script id="ui-strings" type="application/json">{"progress_done": "{done} lezioni completate su {total}", "done_mark": "Segna come completata", "done_unmark": "Completata — clicca per reimpostare", "quiz_solved": "Già risolto.", "quiz_noanswer": "Si prega di scegliere una risposta.", "quiz_correct": "Corretto!", "quiz_wrong1": "Sbagliato. Riprova.", "quiz_wrong2": "Sbagliato — la spiegazione è mostrata sotto."}</script>
+<script src="../../assets/js/app.js"></script>
+</body>
+</html>
