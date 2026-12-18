@@ -1,0 +1,36 @@
+{
+  "lesson": "07-05-authentifizierung",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Em que se baseia o método de Lamport para a geração de senhas de uso único?",
+      "options": [
+        "Em uma cadeia de hash unidirecional",
+        "Em uma criptografia simétrica com segredo compartilhado",
+        "Na combinação de nome de usuário e carimbo de tempo",
+        "Em uma tabela de acesso de duas colunas no kernel"
+      ],
+      "correct": 0,
+      "explanation": "O método de Lamport baseia-se em uma cadeia de hash unidirecional; as senhas de uso único são geradas pela aplicação repetida de uma função hash criptográfica."
+    },
+    {
+      "type": "text-input",
+      "question": "No exemplo da lição, usa-se a função f(x) = (3x² + 5) mod 11 com a senha inicial 13. Que valor resulta a primeira senha de uso único P1 = f(13)?",
+      "answer": "6",
+      "explanation": "No exemplo da lição, vale: P1 = f(13) = (3·13² + 5) mod 11 = 6."
+    },
+    {
+      "type": "single-choice",
+      "question": "Por que o método de Lamport oferece maior segurança do que senhas estáticas?",
+      "options": [
+        "Porque as senhas são mais longas do que as senhas clássicas",
+        "Porque a senha secreta nunca é transmitida pela rede",
+        "Porque mesmo com a interceptação de uma senha não são possíveis inferências sobre as senhas futuras",
+        "Porque cada autenticação requer um novo hardware"
+      ],
+      "correct": 2,
+      "explanation": "Este procedimento oferece maior segurança, pois mesmo com a interceptação de uma senha não são possíveis inferências sobre as senhas futuras."
+    }
+  ]
+}

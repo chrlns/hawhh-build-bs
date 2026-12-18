@@ -1,0 +1,66 @@
+{
+  "lesson": "03-19-uebungen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "O que é, segundo a lição, uma diferença decisiva entre um semáforo e um mutex?",
+      "options": [
+        "Um mutex só pode ser criado pelo kernel do sistema operacional",
+        "Um mutex usualmente só pode ser desbloqueado pelo processo que também o bloqueou",
+        "Um semáforo jamais pode assumir o valor 0",
+        "Um mutex não possui fila de espera para processos bloqueados"
+      ],
+      "correct": 1,
+      "explanation": "Semáforos podem usualmente ser usados por qualquer processo sem restrições; um mutex usualmente só pode ser desbloqueado pelo processo que também o bloqueou."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quais operações pertencem às funções de acesso básicas de um semáforo?",
+      "options": [
+        "P(S) («passar»)",
+        "V(S) («sair»)",
+        "L(S) («lock»)",
+        "X(S) («xor»)"
+      ],
+      "correct": [0, 1],
+      "explanation": "Além da variável de contagem e da fila de espera, a estrutura básica de um semáforo consiste nas duas funções de acesso atômicas P(S) e V(S)."
+    },
+    {
+      "type": "single-choice",
+      "question": "O que a lição diz sobre a instrução test-and-set?",
+      "options": [
+        "Ela ajusta uma variável somente se esta tiver o valor 1",
+        "Ela precisa de uma fila de espera no kernel do sistema operacional",
+        "Ela verifica e ajusta uma variável em um único passo ininterruptível",
+        "Ela impede operações bloqueantes na leitura e na escrita"
+      ],
+      "correct": 2,
+      "explanation": "A instrução test-and-set permite verificar e ajustar uma variável em um único passo ininterruptível, sendo assim a base de hardware para mecanismos de bloqueio."
+    },
+    {
+      "type": "single-choice",
+      "question": "O que caracteriza o endereçamento indireto no message passing?",
+      "options": [
+        "O remetente especifica explicitamente o destinatário da mensagem",
+        "A comunicação ocorre exclusivamente por broadcast",
+        "Remetente e destinatário devem ser processos relacionados",
+        "As mensagens são enviadas a uma estação intermediária, como uma caixa de correio ou uma porta"
+      ],
+      "correct": 3,
+      "explanation": "No endereçamento indireto, as mensagens são enviadas a uma estação intermediária (por exemplo, uma caixa de correio ou uma porta), da qual podem ser retiradas pelo destinatário; isso desacopla remetente e destinatário."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qual é a diferença entre envio bloqueante e envio não bloqueante no message passing?",
+      "options": [
+        "No envio bloqueante, o remetente espera por uma confirmação do destinatário; no envio não bloqueante, ele continua sua execução assim que a mensagem foi enviada",
+        "No envio bloqueante, o destinatário nunca recebe; no envio não bloqueante, ele sempre recebe",
+        "No envio bloqueante, dois processos enviam simultaneamente; no não bloqueante, um após o outro",
+        "No envio bloqueante, a mensagem é descartada; no não bloqueante, é entregue"
+      ],
+      "correct": 0,
+      "explanation": "No envio bloqueante, o remetente é bloqueado até que a mensagem tenha sido confirmada pelo destinatário; no envio não bloqueante, o remetente continua sua execução assim que a mensagem foi enviada."
+    }
+  ]
+}

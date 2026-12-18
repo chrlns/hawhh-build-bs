@@ -84,7 +84,7 @@
         "Eine automatische Auslagerung auf Sekundärspeicher"
       ],
       "correct": 2,
-      "explanation": "Bei der festen Partitionierung ermöglicht jeder Prozess zwar eine einfache Verwaltung, es kommt aber oft zu ineffizienter Speichernutzung durch internen Verschnitt."
+      "explanation": "Bei der festen Partitionierung wird zwar eine einfache Verwaltung ermöglicht, es kommt aber oft zu ineffizienter Speichernutzung durch internen Verschnitt."
     }
   ]
 }

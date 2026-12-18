@@ -1,0 +1,42 @@
+{
+  "lesson": "05-05-master-boot-record-und-partitionen",
+  "generated": true,
+  "items": [
+    {
+      "type": "multiple-choice",
+      "question": "De quais elementos o Master Boot Record (MBR) consta tipicamente, segundo a lição?",
+      "options": [
+        "Código do bootloader",
+        "Uma tabela de partições",
+        "Uma cópia do superblock",
+        "Uma assinatura para identificação do MBR"
+      ],
+      "correct": [0, 1, 3],
+      "explanation": "O MBR consiste tipicamente em um código de bootloader, uma tabela de partições e uma assinatura para identificação do MBR."
+    },
+    {
+      "type": "single-choice",
+      "question": "O que acontece, segundo a lição, depois que o código do MBR identifica a partição ativa?",
+      "options": [
+        "Ele cria uma nova tabela de partições",
+        "Ele copia o superblock para a memória principal",
+        "Ele carrega o bloco de boot dessa partição e transfere o controle para o sistema operacional armazenado nela",
+        "Ele verifica se todos os blocos de dados estão alocados"
+      ],
+      "correct": 2,
+      "explanation": "O código do MBR identifica a partição ativa, carrega seu bloco de boot e transfere o controle para o sistema operacional armazenado nela."
+    },
+    {
+      "type": "single-choice",
+      "question": "O que é iniciado com o código de bootloader do MBR, segundo a lição?",
+      "options": [
+        "Diretamente apenas o kernel",
+        "Ou o kernel ou um loader de sistema como o GRUB",
+        "A lista de blocos livres do sistema de arquivos",
+        "A tabela de partições da unidade de armazenamento"
+      ],
+      "correct": 1,
+      "explanation": "O código de bootloader é um código executável com o qual o kernel ou (mais frequentemente) loaders de sistema mais poderosos, como o GRUB, são inicializados."
+    }
+  ]
+}

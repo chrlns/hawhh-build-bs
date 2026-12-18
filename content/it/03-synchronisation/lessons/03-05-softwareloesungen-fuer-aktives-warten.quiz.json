@@ -1,0 +1,36 @@
+{
+  "lesson": "03-05-softwareloesungen-fuer-aktives-warten",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Da chi e in quale anno è stato presentato l'algoritmo di Peterson?",
+      "options": [
+        "1965 da Edsger W. Dijkstra",
+        "1974 da C.A.R. Hoare e Per Brinch Hansen",
+        "1981 da Gary L. Peterson",
+        "1971 da Coffman, Elphick e Shoshani"
+      ],
+      "correct": 2,
+      "explanation": "L'algoritmo di Peterson è stato presentato nel 1981 da Gary L. Peterson; esso garantisce la mutua esclusione per due processi senza supporto hardware."
+    },
+    {
+      "type": "single-choice",
+      "question": "Che cosa indica la variabile «turn» nell'algoritmo di Peterson?",
+      "options": [
+        "Quanti processori sono disponibili per la sezione critica",
+        "Per quanto tempo un processo resta al massimo nella sezione critica",
+        "Se un processo è interessato a entrare nella sezione critica",
+        "Quale processo può entrare nel prossimo turno nella sezione critica"
+      ],
+      "correct": 3,
+      "explanation": "La variabile «turn» indica quale processo può entrare nel prossimo turno nella sezione critica."
+    },
+    {
+      "type": "text-input",
+      "question": "Come viene talvolta chiamata anche la variabile «interested» nell'algoritmo di Peterson, secondo la lezione?",
+      "answer": "flag",
+      "explanation": "La variabile «interested», un array di booleani che indica se un processo è interessato a entrare nella sezione critica, è talvolta chiamata anche «flag»."
+    }
+  ]
+}

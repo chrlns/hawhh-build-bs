@@ -1,0 +1,42 @@
+{
+  "lesson": "03-12-message-passing",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Che cosa significa invio bloccante nel message passing?",
+      "options": [
+        "Il mittente continua la propria esecuzione appena il messaggio è stato inviato",
+        "Il destinatario viene bloccato finché non arriva un messaggio",
+        "Il mittente viene bloccato finché il messaggio non è stato confermato dal destinatario",
+        "Il mittente verifica la presenza di messaggi in arrivo e continua la propria esecuzione"
+      ],
+      "correct": 2,
+      "explanation": "Nell'invio bloccante il mittente viene bloccato finché il messaggio non è stato confermato dal destinatario."
+    },
+    {
+      "type": "single-choice",
+      "question": "Che cosa caratterizza l'indirizzamento indiretto nel message passing?",
+      "options": [
+        "Il mittente specifica esplicitamente il destinatario del messaggio",
+        "I messaggi vengono inviati a una stazione intermediaria (ad es. una mailbox o una porta), da cui possono essere ritirati dal destinatario",
+        "Ogni messaggio riceve un nuovo numero di mittente univoco",
+        "Il destinatario deve comunicare il proprio indirizzo prima dell'invio"
+      ],
+      "correct": 1,
+      "explanation": "Nell'indirizzamento indiretto i messaggi vengono inviati a una stazione intermediaria (ad es. una mailbox o una porta), il che consente un disaccoppiamento tra mittente e destinatario."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quale relazione descrive, secondo la lezione, la comunicazione broadcast?",
+      "options": [
+        "Relazione n:m",
+        "Relazione n:1",
+        "Relazione 1:1",
+        "Relazione 1:m"
+      ],
+      "correct": 3,
+      "explanation": "La relazione 1:m rappresenta, secondo la lezione, la comunicazione broadcast; la relazione n:1 corrisponde a una porta e la relazione 1:1 a una pipe."
+    }
+  ]
+}

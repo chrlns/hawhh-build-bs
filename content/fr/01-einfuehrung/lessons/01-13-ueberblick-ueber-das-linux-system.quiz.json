@@ -1,0 +1,42 @@
+{
+  "lesson": "01-13-ueberblick-ueber-das-linux-system",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Que comprend, selon la leçon, un système Linux complet (une distribution) ?",
+      "options": [
+        "Uniquement le noyau Linux en code source",
+        "Le noyau Linux avec une pluralité d'applications, de services (Dienstprogramme) et de bibliothèques",
+        "Uniquement les applications et les bibliothèques sans noyau",
+        "Le noyau Linux avec la shell Windows"
+      ],
+      "correct": 1,
+      "explanation": "Un système Linux complet comprend le noyau Linux avec une pluralité d'applications, de services et de bibliothèques."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quelle affirmation sur Linux et Unix est correcte, selon la leçon ?",
+      "options": [
+        "Linux est un Unix « véritable » au sens juridique.",
+        "Linux s'écarte totalement d'Unix en fonctionnalité et en comportement.",
+        "Linux est un clone d'Unix qui imite la fonctionnalité et le comportement d'Unix.",
+        "Linux est une variante d'Unix développée par le Prof. Tanenbaum."
+      ],
+      "correct": 2,
+      "explanation": "Linux n'est pas un Unix « véritable » au sens juridique, mais un clone d'Unix qui imite la fonctionnalité et le comportement d'Unix."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Lesquelles des options suivantes sont des distributions Linux citées dans la leçon ?",
+      "options": [
+        "Debian",
+        "Windows NT",
+        "Red Hat/Fedora",
+        "Arch"
+      ],
+      "correct": [0, 2, 3],
+      "explanation": "Parmi les distributions les plus connues figurent Debian, Red Hat/Fedora, SuSE et Arch ; Windows NT n'est pas une distribution Linux."
+    }
+  ]
+}

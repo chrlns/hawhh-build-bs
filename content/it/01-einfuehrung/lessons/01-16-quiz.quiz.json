@@ -1,0 +1,87 @@
+{
+  "lesson": "01-16-quiz",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Come, secondo la lezione, vennero inseriti i programmi nel computer nello Zuse Z3?",
+      "options": [
+        "Tramite il collegamento fisico di cavi e interruttori",
+        "Tramite la digitazione diretta alla consolle operatore",
+        "Tramite la lettura di nastri perforati",
+        "Tramite il caricamento dalla rete"
+      ],
+      "correct": 2,
+      "explanation": "Nello Zuse Z3 i programmi venivano inseriti tramite la lettura di nastri perforati (nell'ENIAC spesso tramite il collegamento fisico di cavi e interruttori)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quale linguaggio di programmazione di più alto livello fu sviluppato nella seconda generazione e semplificò la programmazione?",
+      "options": [
+        "Java",
+        "Fortran",
+        "C",
+        "Rust"
+      ],
+      "correct": 1,
+      "explanation": "Fortran e altri linguaggi di programmazione di più alto livello vennero sviluppati, il che semplificò la programmazione e aprì l'accesso ai computer a un gruppo più ampio di utenti."
+    },
+    {
+      "type": "text-input",
+      "question": "Qual è la denominazione del primo sistema operativo completo sviluppato per la serie IBM System/360?",
+      "answer": "OS/360",
+      "explanation": "Per la serie IBM System/360 venne sviluppato il primo sistema operativo completo, OS/360."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quale modello amplifica il concetto di microkernel ed è particolarmente adatto per sistemi distribuiti e grandi cluster di calcolatori?",
+      "options": [
+        "Il sistema monolitico",
+        "L'elaborazione a lotti (Batch Processing)",
+        "Il time-sharing",
+        "Il modello client-server"
+      ],
+      "correct": 3,
+      "explanation": "Il modello client-server amplifica il concetto di microkernel ed è particolarmente adatto per sistemi distribuiti e grandi cluster di calcolatori."
+    },
+    {
+      "type": "single-choice",
+      "question": "A che serve il journaling, secondo la lezione?",
+      "options": [
+        "Perché le scritture vengano salvate in forma compressa",
+        "Perché in caso di blackout l'integrità del file system possa essere ripristinata più rapidamente",
+        "Perché tutti gli utenti vengano avvisati delle modifiche ai file",
+        "Perché la memoria principale venga svuotata più rapidamente"
+      ],
+      "correct": 1,
+      "explanation": "Con il journaling le scritture vengono inizialmente registrate in una sorta di protocollo, così che in caso di blackout l'integrità del file system possa essere ripristinata più rapidamente."
+    },
+    {
+      "type": "single-choice",
+      "question": "In cosa risiedeva, secondo la lezione, il successo di Linux rispetto a MINIX, più che nella tecnica?",
+      "options": [
+        "Nell'architettura a microkernel tecnicamente più elegante di Linux",
+        "Nel numero maggiore di sviluppatori negli anni '90",
+        "Nella licenza: Linux era liberamente disponibile grazie alla GPL, MINIX non lo era a quel tempo",
+        "In una migliore idoneità per i server dell'Università di Helsinki"
+      ],
+      "correct": 2,
+      "explanation": "La lezione rileva che il successo aveva ragioni più nella licenza che nella tecnica, poiché Linux era liberamente disponibile grazie alla GPL – a differenza di MINIX in quel periodo."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Su quali sistemi funziona Linux, secondo la lezione (anche su sistemi informatici piuttosto «esotici»)?",
+      "options": [
+        "Su macchine da caffè",
+        "Su smart card",
+        "Su toaster",
+        "Su fax con sistema operativo proprietario"
+      ],
+      "correct": [
+        0,
+        1
+      ],
+      "explanation": "Linux funziona su praticamente ogni piattaforma informatica, «persino su sistemi informatici piuttosto esotici come macchine da caffè e smart card»."
+    }
+  ]
+}

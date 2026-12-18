@@ -1,0 +1,42 @@
+{
+  "lesson": "04-06-implementierung-in-unix-und-windows",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "¿Qué sistema operativo utiliza, según la lección, una estrategia de reemplazo global y un «page daemon»?",
+      "options": [
+        "Windows",
+        "Unix",
+        "Tanto Unix como Windows",
+        "Ni Unix ni Windows"
+      ],
+      "correct": 1,
+      "explanation": "En los sistemas basados en Unix se utiliza una estrategia de reemplazo global y se emplea un «page daemon», que revisa periódicamente el estado de la memoria y desplaza páginas a disco cuando es necesario."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Cuál es la tarea de un proceso «swapper» en los sistemas basados en Unix?",
+      "options": [
+        "Ajusta el tamaño de los working sets de los procesos",
+        "Revisa periódicamente el estado del sistema",
+        "Carga y desplaza procesos completos para regular la presión de memoria",
+        "Simula una aguja de reloj sobre las páginas para la estrategia de reemplazo"
+      ],
+      "correct": 2,
+      "explanation": "El proceso «swapper» en los sistemas basados en Unix carga y desplaza procesos completos para regular la presión de memoria."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "¿Qué afirmaciones valen, según la lección, para Windows?",
+      "options": [
+        "Cada proceso tiene un working set mínimo y uno máximo",
+        "Un «balance set manager» revisa periódicamente el estado del sistema",
+        "Un «page daemon» desplaza páginas a disco cuando es necesario",
+        "Se utiliza una estrategia de reemplazo global"
+      ],
+      "correct": [0, 1],
+      "explanation": "En Windows se utiliza una estrategia de reemplazo local basada en el modelo de working set; cada proceso tiene un working set mínimo y uno máximo, y un «balance set manager» revisa periódicamente el estado del sistema. El page daemon y la estrategia global pertenecen a Unix."
+    }
+  ]
+}

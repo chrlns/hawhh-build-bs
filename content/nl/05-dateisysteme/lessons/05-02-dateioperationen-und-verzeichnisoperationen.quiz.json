@@ -1,0 +1,42 @@
+{
+  "lesson": "05-02-dateioperationen-und-verzeichnisoperationen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welke functie heeft de bestandsoperatie `seek`?",
+      "options": [
+        "Ze wist een bestaand bestand van de gegevensdrager",
+        "Ze stelt de lees-/schrijfpositie in",
+        "Ze wijzigt de toegangsrechten van een bestand",
+        "Ze hernoemt een bestand"
+      ],
+      "correct": 1,
+      "explanation": "Tot de fundamentele bestandsoperaties behoort onder andere het instellen van de lees-/schrijfpositie (`seek`)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wat is een eigenschap van Memory Mapped Files?",
+      "options": [
+        "Ze kunnen alleen schrijvend geopend worden",
+        "Ze functioneren slechts telkens met één enkele proces",
+        "Ze vereisen dat het volledige bestand al in het hoofdgeheugen ligt",
+        "Ze maken het openen van zeer grote bestanden mogelijk die anders niet in het hoofdgeheugen zouden passen"
+      ],
+      "correct": 3,
+      "explanation": "Bij Memory Mapped Files worden bestanden direct in het virtuele geheugen gemapt; bovendien kunnen op deze wijze zeer grote bestanden geopend en bewerkt worden die anders niet in het hoofdgeheugen zouden passen."
+    },
+    {
+      "type": "single-choice",
+      "question": "Met welke operatie wordt volgens de les een map geopend?",
+      "options": [
+        "readdir",
+        "mkdir",
+        "opendir",
+        "closedir"
+      ],
+      "correct": 2,
+      "explanation": "Tot de mapoperaties behoren het aanmaken (`mkdir`), wissen (`rmdir`), openen (`opendir`), sluiten (`closedir`) en lezen (`readdir`) van mappen."
+    }
+  ]
+}

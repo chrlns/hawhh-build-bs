@@ -1,0 +1,42 @@
+{
+  "lesson": "04-05-translation-lookaside-buffer-tlb",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Wat gebeurt er bij een TLB-mis (miss)?",
+      "options": [
+        "Het fysische adres wordt direct teruggegeven",
+        "Een nieuwe pagina wordt van de schijf in het hoofdgeheugen geladen",
+        "De paginatabel wordt geraadpleegd en de TLB wordt bijgewerkt",
+        "Het clock-algoritme vervangt een pagina in het hoofdgeheugen"
+      ],
+      "correct": 2,
+      "explanation": "Volgens de les wordt bij een TLB-mis (miss) de paginatabel geraadpleegd en de TLB bijgewerkt. Alleen bij een hit (hit) wordt het fysische adres direct teruggegeven."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welke vervangingsstrategie gebruikt een «referentiebit» voor elke pagina en simuleert een klokwijzer die over de pagina's loopt?",
+      "options": [
+        "LRU (Least Recently Used)",
+        "Random",
+        "FIFO (First-In-First-Out)",
+        "Clock-algoritme"
+      ],
+      "correct": 3,
+      "explanation": "Het clock-algoritme is een benadering van LRU, gebruikt een «referentiebit» voor elke pagina en simuleert een klokwijzer die over de pagina's loopt."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welke beweringen over geheugentoewijzingsstrategieën zijn correct?",
+      "options": [
+        "Bij de proportionele toewijzing is de toewijzing gebaseerd op de grootte van het proces",
+        "De vaste toewijzing past zich dynamisch aan de behoefte van het proces aan",
+        "Page Fault Frequency (PFF) wijst meer page frames toe wanneer het percentage paginafouten te hoog is",
+        "Het working-set-model neemt van het proces alle pagina's weg behalve de grootste pagina"
+      ],
+      "correct": [0, 2],
+      "explanation": "De proportionele toewijzing is gebaseerd op de grootte van het proces, en PFF past de toewijzing aan op basis van het percentage paginafouten: bij een te hoog percentage worden meer page frames toegewezen. De vaste toewijzing is daarentegen eenvoudig, maar onbuigzaam."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "lesson": "06-07-io-scheduling",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Qual algoritmo de escalonamento de I/O escolhe a requisição com o menor tempo de busca, mas traz o risco de inanição de requisições para setores distantes?",
+      "options": [
+        "First-Come, First-Served (FCFS)",
+        "Shortest Seek Time First (SSTF)",
+        "SCAN (Elevator Algorithm)",
+        "C-SCAN (Circular SCAN)"
+      ],
+      "correct": 1,
+      "explanation": "A lição descreve que o SSTF escolhe a requisição com o menor tempo de busca a partir da posição atual do cabeçote de leitura, mas que isso traz o risco de inanição de requisições para setores distantes."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qual dos escalonadores de I/O do Linux citados é usado principalmente para unidades de estado sólido, segundo a lição?",
+      "options": [
+        "CFQ (Completely Fair Queuing)",
+        "Deadline",
+        "NOOP",
+        "SSTF"
+      ],
+      "correct": 2,
+      "explanation": "A lição apresenta o NOOP como um escalonador FIFO simples, usado principalmente para unidades de estado sólido (SSDs)."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quais afirmações sobre as técnicas de otimização da lição estão corretas?",
+      "options": [
+        "As técnicas de read-ahead antecipam acessos de leitura futuros e carregam dados proativamente no cache",
+        "O write-back adia a escrita no disco rígido para agrupar várias operações de escrita",
+        "O I/O-Merging separa requisições de I/O vizinhas para aumentar o número de acessos físicos",
+        "O sorting ordena as requisições conforme sua posição física na mídia de armazenamento"
+      ],
+      "correct": [0, 1, 3],
+      "explanation": "O read-ahead carrega dados proativamente no cache, o write-back agrupa várias operações de escrita e o sorting ordena as requisições conforme sua posição física. O I/O-Merging combina requisições vizinhas ou sobrepostas para reduzir o número de acessos físicos, não para aumentá-lo."
+    }
+  ]
+}

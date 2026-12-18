@@ -1,0 +1,90 @@
+{
+  "lesson": "05-12-quiz",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Em que ano o sistema de arquivos UNIX-V7 foi introduzido?",
+      "options": [
+        "1969",
+        "1979",
+        "1989",
+        "1991"
+      ],
+      "correct": 1,
+      "explanation": "O sistema de arquivos UNIX-V7 foi introduzido em 1979 e definiu princípios fundamentais que ainda hoje são aplicados em muitos sistemas de arquivos modernos."
+    },
+    {
+      "type": "single-choice",
+      "question": "Como o ext2 organiza a unidade de armazenamento para facilitar o gerenciamento de sistemas de arquivos grandes?",
+      "options": [
+        "Em cilindros",
+        "Em setores",
+        "Em segmentos",
+        "Em grupos de blocos"
+      ],
+      "correct": 3,
+      "explanation": "O ext2 organiza a unidade de armazenamento em grupos de blocos, o que facilita o gerenciamento de sistemas de arquivos grandes e melhora o desempenho."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qual ferramenta o ext2 oferece para verificação e reparo do sistema de arquivos após falhas inesperadas do sistema?",
+      "options": [
+        "chkdsk",
+        "scandisk",
+        "e2fsck",
+        "fsck"
+      ],
+      "correct": 2,
+      "explanation": "O ext2 oferece ferramentas como `e2fsck` para verificação e reparo do sistema de arquivos após falhas inesperadas do sistema."
+    },
+    {
+      "type": "single-choice",
+      "question": "O que cada i-node do sistema de arquivos UNIX-V7 contém, segundo a lição?",
+      "options": [
+        "Os atributos de um arquivo, bem como ponteiros para os blocos de dados correspondentes",
+        "Apenas o nome do arquivo correspondente",
+        "Uma cópia da tabela de partições da partição",
+        "O código do bootloader da partição"
+      ],
+      "correct": 0,
+      "explanation": "Cada i-node contém os atributos de um arquivo, bem como ponteiros para os blocos de dados correspondentes."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qual método de alocação usa uma tabela separada que contém uma entrada para cada bloco da unidade de armazenamento (comparação com o exercício 5)?",
+      "options": [
+        "Alocação contígua",
+        "File Allocation Table (FAT)",
+        "Alocação por meio de lista encadeada",
+        "Sistema de i-nodes"
+      ],
+      "correct": 1,
+      "explanation": "A FAT contém uma entrada para cada bloco da unidade de armazenamento, que aponta para o próximo bloco de um arquivo ou marca o final do arquivo."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qual tamanho de bloco é citado na lição como tamanho padrão frequentemente utilizado?",
+      "options": [
+        "4 KiB",
+        "1 KiB",
+        "8 KiB",
+        "64 KiB"
+      ],
+      "correct": 0,
+      "explanation": "Tamanhos de bloco típicos variam de 1 KiB (UNIX clássico) até 64 KiB (MS-DOS/Windows), sendo 4 KiB um tamanho padrão frequentemente utilizado."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qual problema surge na alocação por meio de lista encadeada em acessos aleatórios?",
+      "options": [
+        "Ocorre inevitavelmente desperdício de espaço em cada arquivo",
+        "O arquivo precisa ser carregado completamente na memória principal",
+        "A cadeia inteira precisa ser percorrida, o que leva a perdas de desempenho",
+        "Não é possível criar arquivos grandes"
+      ],
+      "correct": 2,
+      "explanation": "A alocação por meio de lista encadeada pode levar a perdas de desempenho em acessos aleatórios, pois a cadeia inteira precisa ser percorrida."
+    }
+  ]
+}

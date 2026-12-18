@@ -1,0 +1,8 @@
+{
+  "id": "02-prozesse",
+  "title": "Processen",
+  "number": 2,
+  "description": "Procesmodel, procestoestanden, threads en planning.",
+  "source": "materials/Skript/Betriebssysteme/02_prozesse.tex",
+  "machine_translated": true
+}

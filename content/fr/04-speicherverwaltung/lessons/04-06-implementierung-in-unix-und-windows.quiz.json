@@ -1,0 +1,42 @@
+{
+  "lesson": "04-06-implementierung-in-unix-und-windows",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quel système d'exploitation utilise, selon la leçon, une stratégie de remplacement globale et un « Page Daemon » ?",
+      "options": [
+        "Windows",
+        "Unix",
+        "À la fois Unix et Windows",
+        "Ni Unix ni Windows"
+      ],
+      "correct": 1,
+      "explanation": "Dans les systèmes basés sur Unix, une stratégie de remplacement globale est utilisée et un « Page Daemon » est employé, qui vérifie périodiquement l'état de la mémoire et transfère des pages en mémoire secondaire au besoin."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quelle est la tâche d'un processus « Swapper » dans les systèmes basés sur Unix ?",
+      "options": [
+        "Il ajuste la taille des Working Sets des processus",
+        "Il vérifie périodiquement l'état du système",
+        "Il échange des processus entiers entre la mémoire et le stockage secondaire afin de réguler la pression mémoire",
+        "Il simule une aiguille d'horloge parcourant les pages pour la stratégie de remplacement"
+      ],
+      "correct": 2,
+      "explanation": "Le processus « Swapper » dans les systèmes basés sur Unix échange des processus entiers entre la mémoire et le stockage secondaire afin de réguler la pression mémoire."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quelles affirmations sont valables, selon la leçon, pour Windows ?",
+      "options": [
+        "Chaque processus a un Working Set minimal et maximal",
+        "Un « Balance Set Manager » vérifie périodiquement l'état du système",
+        "Un « Page Daemon » transfère des pages en mémoire secondaire au besoin",
+        "Une stratégie de remplacement globale est utilisée"
+      ],
+      "correct": [0, 1],
+      "explanation": "Dans Windows, on utilise une stratégie de remplacement locale basée sur le modèle du Working Set ; chaque processus a un Working Set minimal et maximal, et un « Balance Set Manager » vérifie périodiquement l'état du système. Le Page Daemon et la stratégie globale appartiennent à Unix."
+    }
+  ]
+}

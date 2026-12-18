@@ -1,0 +1,42 @@
+{
+  "lesson": "01-07-konzepte",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "¿Qué componente constituye, según la lección, la pieza central del sistema operativo y opera en el modo kernel privilegiado?",
+      "options": [
+        "La shell",
+        "El núcleo",
+        "El controlador",
+        "El planificador"
+      ],
+      "correct": 1,
+      "explanation": "El núcleo constituye la pieza central del sistema operativo y opera en el modo kernel privilegiado con acceso directo al hardware."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué niveles de protección utilizan en la práctica los sistemas operativos modernos en CPU x86?",
+      "options": [
+        "Los cuatro anillos, del anillo 0 al anillo 3",
+        "Solo el anillo 0 y el anillo 1",
+        "Solo el anillo 0 (para el núcleo) y el anillo 3 (para los programas de aplicación)",
+        "Solo el anillo 3 (para el núcleo) y el anillo 0 (para los programas de aplicación)"
+      ],
+      "correct": 2,
+      "explanation": "En la práctica, todos los sistemas operativos modernos utilizan solo el anillo 0 (para el núcleo) y el anillo 3 (para los programas de aplicación)."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Cuál es, según la lección, la tarea de la shell?",
+      "options": [
+        "La gestión directa de la memoria de trabajo",
+        "La ejecución de programas de aplicación en modo kernel",
+        "El cifrado de los datos de usuario",
+        "Recibe los comandos del usuario, los interpreta y lanza o detiene procesos"
+      ],
+      "correct": 3,
+      "explanation": "La shell recibe los comandos del usuario, los interpreta y lanza o detiene procesos en consecuencia."
+    }
+  ]
+}

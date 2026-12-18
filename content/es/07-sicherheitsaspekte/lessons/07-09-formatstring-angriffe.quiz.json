@@ -1,0 +1,42 @@
+{
+  "lesson": "07-09-formatstring-angriffe",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "¿Qué especificador de formato puede usar un atacante en un ataque de cadena de formato para sobrescribir posiciones de memoria arbitrarias?",
+      "options": [
+        "%d",
+        "%x",
+        "%n",
+        "%s"
+      ],
+      "correct": 2,
+      "explanation": "Un atacante puede usar especificadores de formato especiales como %n para sobrescribir posiciones de memoria arbitrarias."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué función se menciona en la lección como alternativa segura para manejar las cadenas de formato con más cuidado?",
+      "options": [
+        "puts",
+        "snprintf",
+        "scanf",
+        "strcat"
+      ],
+      "correct": 1,
+      "explanation": "Un manejo cuidadoso de las cadenas de formato y el uso de alternativas seguras como snprintf son contramedidas importantes."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué técnica ayuda según la lección a evitar problemas por punteros colgantes (Dangling Pointers)?",
+      "options": [
+        "La aleatorización de las direcciones de memoria en cada arranque del programa",
+        "El traslado de todos los punteros al área del montículo (heap)",
+        "El «fijar a cero» de los punteros después de la liberación",
+        "La comprobación del tamaño del búfer antes de cada escritura"
+      ],
+      "correct": 2,
+      "explanation": "Un manejo cuidadoso de la memoria y técnicas como el «fijar a cero» de los punteros después de la liberación pueden ayudar a evitar tales problemas."
+    }
+  ]
+}

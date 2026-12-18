@@ -1,0 +1,60 @@
+{
+  "lesson": "07-10-uebungen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Esercizio 1: Indichi i tre obiettivi principali di protezione della sicurezza IT. Quale opzione li indica correttamente?",
+      "options": [
+        "Riservatezza, integrità, disponibilità",
+        "Velamento, crittografia, autenticità",
+        "Integrità, tracciabilità, anonimato",
+        "Disponibilità, riservatezza, responsabilità"
+      ],
+      "correct": 0,
+      "explanation": "La lezione 07-01 indica come obiettivi di protezione della sicurezza IT la riservatezza, l'integrità e la disponibilità."
+    },
+    {
+      "type": "single-choice",
+      "question": "Esercizio 2: Che cosa si intende per dominio di protezione in un sistema operativo?",
+      "options": [
+        "Un insieme di coppie (oggetto, diritti)",
+        "Una lista di tutti gli utenti di una rete",
+        "Un'area di memoria fisicamente delimitata",
+        "Un protocollo per la trasmissione cifrata"
+      ],
+      "correct": 0,
+      "explanation": "La lezione 07-03 definisce un dominio di protezione come un insieme di coppie (oggetto, diritti)."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Esercizio 5: Indichi tre possibilità per l'autenticazione degli utenti. Quali delle seguenti opzioni vengono citate nelle lezioni come metodi di autenticazione?",
+      "options": [
+        "Protezione a password",
+        "Password usa e getta",
+        "Autenticazione biometrica",
+        "Configurazione del firewall"
+      ],
+      "correct": [0, 1, 2],
+      "explanation": "Le lezioni descrivono i metodi a password, le password usa e getta (metodo di Lamport) e gli approcci biometrici come metodi di autenticazione."
+    },
+    {
+      "type": "text-input",
+      "question": "Esercizio 8: Che cos'è l'ASLR? Indichi la denominazione completa dell'acronimo.",
+      "answer": "Address Space Layout Randomization",
+      "explanation": "ASLR sta per Address Space Layout Randomization, come descritto nella lezione 07-08."
+    },
+    {
+      "type": "single-choice",
+      "question": "Esercizio 9: Illustrì il funzionamento del metodo delle password usa e getta di Lamport. Su quale principio si basa?",
+      "options": [
+        "Sequenze di numeri generate casualmente",
+        "Applicazione ripetuta di una funzione di hash crittografica (catena di hash a una via)",
+        "Crittografia simmetrica con chiave condivisa",
+        "Sincronizzazione basata sul tempo con il server"
+      ],
+      "correct": 1,
+      "explanation": "Le password usa e getta nel metodo di Lamport vengono generate applicando ripetutamente una funzione di hash crittografica (catena di hash a una via)."
+    }
+  ]
+}

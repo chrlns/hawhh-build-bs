@@ -1,0 +1,72 @@
+{
+  "lesson": "07-11-quiz",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Hoe wordt een beveiligingsdomein gedefinieerd in UNIX-gebaseerde systemen (met inbegrip van Linux)?",
+      "options": [
+        "Door de combinatie van hostnaam en procesnummer",
+        "Door de combinatie van User ID (UID) en Group ID (GID)",
+        "Door de combinatie van poortnummer en IP-adres",
+        "Door de combinatie van sessietoken en tijdstempel"
+      ],
+      "correct": 1,
+      "explanation": "In UNIX-gebaseerde systemen wordt een domein gedefinieerd door de combinatie van User ID (UID) en Group ID (GID)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welk principe zegt dat elk proces alleen moet zijn uitgerust met de minimaal noodzakelijke rechten om zijn taken te vervullen?",
+      "options": [
+        "Principe van de maximale transparantie",
+        "Principe van de minste complexiteit",
+        "Principe van de minste privileges (Principle of Least Privilege)",
+        "Principe van de vier ogen"
+      ],
+      "correct": 2,
+      "explanation": "Het principe van de minste privileges (Principle of Least Privilege) zegt dat elk proces alleen moet zijn uitgerust met de minimaal noodzakelijke rechten."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welke onveilige functie in C wordt in de les genoemd als typische reden voor een bufferoverflow?",
+      "options": [
+        "sprintf",
+        "strlen",
+        "malloc",
+        "strcpy"
+      ],
+      "correct": 3,
+      "explanation": "De les noemt onveilige functies zoals strcpy in C, die geen controle van de buffergrootte uitvoeren."
+    },
+    {
+      "type": "single-choice",
+      "question": "Waarom zijn «Data-Only Attacks» bijzonder moeilijk te herkennen en te voorkomen?",
+      "options": [
+        "Omdat zij uitsluitend tegen hardwarebibliotheken zijn gericht",
+        "Omdat zij alleen 's nachts uitvoerbaar zijn",
+        "Omdat zij geen duidelijke anomalieën in de programmaloop veroorzaken",
+        "Omdat zij altijd met een versleuteling gepaard gaan"
+      ],
+      "correct": 2,
+      "explanation": "Dergelijke aanvallen manipuleren gegevenswaarden in plaats van de control flow en veroorzaken geen duidelijke anomalieën in de programmaloop."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welke van de volgende aanvalstechnieken worden in het hoofdstuk beschreven als technieken voor het uitbuiten van beveiligingslekken?",
+      "options": [
+        "Bufferoverflow-aanvallen",
+        "Formatstring-aanvallen",
+        "Opdracht-injectie",
+        "Traffic-shape-analyse"
+      ],
+      "correct": [0, 1, 2],
+      "explanation": "Het hoofdstuk behandelt bufferoverflow-aanvallen, formatstring-aanvallen en opdracht-injectie-aanvallen als technieken voor het uitbuiten van beveiligingslekken."
+    },
+    {
+      "type": "text-input",
+      "question": "In het Lamport-voorbeeld van de authenticatieles wordt f(x) = (3x² + 5) mod 11 berekend met de waarden P1 = 6 en P2 = 3. Welke waarde geeft P3 = f(P2)? (Voer alleen het getal in.)",
+      "answer": "10",
+      "explanation": "In het voorbeeld van de les geldt P3 = f(P2) = f(3) = 10."
+    }
+  ]
+}

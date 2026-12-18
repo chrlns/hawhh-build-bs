@@ -1,0 +1,90 @@
+{
+  "lesson": "04-08-quiz",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quale fenomeno, secondo la panoramica del capitolo, deve essere evitato tramite adeguate strategie di gestione della memoria?",
+      "options": [
+        "Paging",
+        "Thrashing",
+        "Swapping",
+        "Relokazione"
+      ],
+      "correct": 1,
+      "explanation": "Nella panoramica del capitolo si discute di come le strategie di sostituzione e di assegnazione influenzino le prestazioni del sistema e di come si possano evitare fenomeni come il thrashing."
+    },
+    {
+      "type": "single-choice",
+      "question": "Come viene calcolato l'indirizzo reale nel metodo storico con i registri di base e di limite?",
+      "options": [
+        "Sottraendo il registro di limite dall'indirizzo logico",
+        "Sovrapponendo direttamente l'indirizzo logico come indirizzo reale",
+        "Sommando l'indirizzo logico al valore del registro di base",
+        "Moltiplicando l'indirizzo logico per l'indirizzo iniziale dell'area"
+      ],
+      "correct": 2,
+      "explanation": "Il registro di base contiene l'indirizzo iniziale dell'area di memoria del processo; l'indirizzo reale viene calcolato sommando l'indirizzo logico al valore del registro di base."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quale strategia di posizionamento nella partizione dinamica cerca la partizione con lo spreco minore?",
+      "options": [
+        "First-Fit (prima partizione adatta)",
+        "Best-Fit (partizione con minor spreco)",
+        "Next-Fit (partizione adatta successiva a partire dall'ultima assegnazione)",
+        "Worst-Fit (partizione con maggior spreco)"
+      ],
+      "correct": 1,
+      "explanation": "Tra le strategie di posizionamento della partizione dinamica si contano First-Fit, Next-Fit e Best-Fit, dove Best-Fit sceglie la partizione con lo spreco minore."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quali dimensioni di pagina vengono indicate come tipiche nella lezione sulla memoria virtuale?",
+      "options": [
+        "4 KiB, 8 KiB o 16 KiB",
+        "1 KiB, 2 KiB o 4 KiB",
+        "64 KiB, 128 KiB o 256 KiB",
+        "1 MiB, 4 MiB o 16 MiB"
+      ],
+      "correct": 0,
+      "explanation": "Nel paging la memoria viene suddivisa in blocchi della stessa dimensione; le dimensioni tipiche di pagina secondo la lezione sono 4 KiB, 8 KiB o 16 KiB."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quali vantaggi della memoria virtuale vengono menzionati nella lezione?",
+      "options": [
+        "Spazi di indirizzi più grandi di quelli fisicamente disponibili",
+        "I programmi non hanno più bisogno della memoria secondaria",
+        "Multitasking migliorato, perché possono essere mantenuti in memoria più processi contemporaneamente",
+        "I processi accedono direttamente alla memoria di altri processi senza isolamento"
+      ],
+      "correct": [0, 2],
+      "explanation": "Tra i principali vantaggi si menzionano, tra gli altri, spazi di indirizzi più grandi e multitasking migliorato. La memoria secondaria continua a essere necessaria per conservare le parti del programma non necessarie, e ogni processo riceve un proprio spazio di indirizzi virtuale per la protezione."
+    },
+    {
+      "type": "single-choice",
+      "question": "Su quale principio si basa, secondo la lezione, l'efficienza del Translation Lookaside Buffer (TLB)?",
+      "options": [
+        "Sulla frammentazione della memoria fisica",
+        "Sul multiprogramming",
+        "Sulla relocazione del codice del programma",
+        "Sul principio di località"
+      ],
+      "correct": 3,
+      "explanation": "L'efficienza del TLB si basa sul principio di località, poiché i programmi tendono ad accedere in periodi brevi a un numero relativamente piccolo di pagine."
+    },
+    {
+      "type": "single-choice",
+      "question": "Che cosa è, secondo la lezione, una conseguenza frequente della partizione fissa della memoria principale?",
+      "options": [
+        "Una rappresentazione compatta tramite bitmap",
+        "Algoritmi di gestione più complessi",
+        "Uso inefficiente della memoria a causa di spreco interno",
+        "Un'espulsione automatica su memoria secondaria"
+      ],
+      "correct": 2,
+      "explanation": "Con la partizione fissa, sebbene si consenta una gestione semplice, si verifica spesso un uso inefficiente della memoria a causa di spreco interno."
+    }
+  ]
+}

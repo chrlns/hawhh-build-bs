@@ -1,0 +1,42 @@
+{
+  "lesson": "05-01-grundlagen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welke taak vervult een map volgens de les?",
+      "options": [
+        "Het bewaart de bestandsinhoud in op elkaar volgende gegevensblokken",
+        "Het bevat de bootloader-code voor het opstarten van het systeem",
+        "Het vormt een afbeelding tussen bestandsnamen en de overeenkomstige bestanden",
+        "Het beheert de checksummen van alle op de gegevensdrager opgeslagen blokken"
+      ],
+      "correct": 2,
+      "explanation": "Een map vormt een afbeelding tussen bestandsnamen en de overeenkomstige bestanden en bevat een lijst van alle bestandsnamen alsmede behorende beheergegevens."
+    },
+    {
+      "type": "single-choice",
+      "question": "Hoe wordt de meest fundamentele vorm van een bestand volgens de les beschreven?",
+      "options": [
+        "Een tabel van bloknummers",
+        "Een pointer naar een partitietabel",
+        "Een lijst van alle map-entries",
+        "Een stroom van bytes"
+      ],
+      "correct": 3,
+      "explanation": "Bestanden kunnen verschillende typen hebben, waarbij de meest fundamentele vorm een stroom van bytes is."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welke van de volgende vermeldingen behoren tot de typische beheergegevens die een map voor bestanden bevat?",
+      "options": [
+        "Grootte",
+        "Versleutelingssleutels",
+        "Eigendoms- en toegangsrechten",
+        "Bootloader-code"
+      ],
+      "correct": [0, 2],
+      "explanation": "Tot de beheergegevens behoren typischerwijs de attributen grootte, opslagdatum, status, eventueel bestandstype alsmede eigendoms- en toegangsrechten."
+    }
+  ]
+}

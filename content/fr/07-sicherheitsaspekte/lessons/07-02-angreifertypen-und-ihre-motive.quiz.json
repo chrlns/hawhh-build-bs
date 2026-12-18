@@ -1,0 +1,42 @@
+{
+  "lesson": "07-02-angreifertypen-und-ihre-motive",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quelle motivation est attribuée aux hackers au sens traditionnel de l'éthique du hacking ?",
+      "options": [
+        "Intérêts stratégiques d'organisations gouvernementales",
+        "Défis intellectuels ou le désir de révéler des failles",
+        "Intérêts financiers d'entreprises concurrentes",
+        "Chantage par le vol de données confidentielles"
+      ],
+      "correct": 1,
+      "explanation": "Selon la leçon, des hackers au sens traditionnel de l'éthique du hacking peuvent être motivés par des défis intellectuels ou par le désir de révéler des failles."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quel est l'objectif lors de l'implémentation d'une Trusted Computing Base (TCB) ?",
+      "options": [
+        "Maintenir l'étendue de l'ensemble du logiciel aussi grande que possible",
+        "Remplacer tous les composants matériels par la virtualisation",
+        "Maintenir l'étendue des composants critiques pour la sécurité aussi faible que possible",
+        "Appliquer les décisions de sécurité exclusivement dans le navigateur"
+      ],
+      "correct": 2,
+      "explanation": "L'objectif est de maintenir l'étendue des composants critiques pour la sécurité aussi faible que possible, afin de faciliter leur vérification et leur sécurisation approfondies."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quels composants la Trusted Computing Base (TCB) comprend-elle typiquement selon la leçon ?",
+      "options": [
+        "Le noyau du système d'exploitation",
+        "Des parties matérielles pertinentes pour la sécurité, comme par exemple des mécanismes de gestion de la mémoire",
+        "Les interfaces graphiques de toutes les applications installées",
+        "Des services de sécurité de base"
+      ],
+      "correct": [0, 1, 3],
+      "explanation": "La TCB comprend typiquement le noyau du système d'exploitation, des parties matérielles pertinentes pour la sécurité et des services de sécurité de base."
+    }
+  ]
+}

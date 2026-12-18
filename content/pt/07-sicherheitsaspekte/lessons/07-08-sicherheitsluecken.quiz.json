@@ -1,0 +1,42 @@
+{
+  "lesson": "07-08-sicherheitsluecken",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Qual característica das CPUs modernas impede que dados em segmentos que não são de código possam ser executados?",
+      "options": [
+        "O Protected Mode",
+        "O bit NX (No-eXecute)",
+        "O Protetor de pilha (Stack-Protector)",
+        "A troca de proteção de memória (Paging)"
+      ],
+      "correct": 1,
+      "explanation": "As CPUs modernas suportam a proteção de execução de dados por meio do bit NX (No-eXecute), que impede que dados em segmentos que não são de código possam ser executados."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qual é o objetivo da técnica Return-to-libc?",
+      "options": [
+        "Código malicioso próprio é introduzido de forma dissimulada diretamente na área de dados",
+        "Todas as bibliotecas do sistema operacional são apagadas",
+        "O retorno é manipulado de modo a apontar para uma função de biblioteca já presente na memória",
+        "Os endereços de memória de todos os programas são randomizados"
+      ],
+      "correct": 2,
+      "explanation": "Em vez de introduzir código próprio de forma dissimulada, o retorno é manipulado de modo a apontar para uma função de biblioteca já presente na memória, frequentemente a função system()."
+    },
+    {
+      "type": "single-choice",
+      "question": "Como funciona a Endereçamento Aleatório do Layout (Address Space Layout Randomization, ASLR)?",
+      "options": [
+        "Ela criptografa o código do programa a cada compilação",
+        "Ela apaga todos os segmentos de dados após cada inicialização do programa",
+        "Ela verifica cada operação de escrita de memória quanto a estouros",
+        "Ela randomiza os endereços de memória de segmentos de programa e bibliotecas a cada inicialização do programa"
+      ],
+      "correct": 3,
+      "explanation": "A ASLR randomiza os endereços de memória de segmentos de programa e bibliotecas a cada inicialização do programa, o que dificulta a previsão de endereços exatos para os atacantes."
+    }
+  ]
+}

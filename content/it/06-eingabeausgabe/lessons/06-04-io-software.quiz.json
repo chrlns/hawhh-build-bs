@@ -1,0 +1,42 @@
+{
+  "lesson": "06-04-io-software",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quale strato, nell'architettura a strati del software di I/O descritta, segue direttamente il driver?",
+      "options": [
+        "Livello hardware (dispositivi fisici e controller)",
+        "Interrupt handler",
+        "Software di I/O indipendente dal dispositivo",
+        "Processi utente e applicazioni"
+      ],
+      "correct": 2,
+      "explanation": "La lezione elenca gli strati dal basso verso l'alto: livello hardware, interrupt handler, driver, software di I/O indipendente dal dispositivo, processi utente e applicazioni. Subito dopo il driver segue quindi il software di I/O indipendente dal dispositivo."
+    },
+    {
+      "type": "single-choice",
+      "question": "Con quali comandi, in Linux, può essere caricato un modulo driver nel kernel in esecuzione?",
+      "options": [
+        "loadmod o kerneladd",
+        "insmod o modprobe",
+        "mkmod o devload",
+        "drvinit o sysmod"
+      ],
+      "correct": 1,
+      "explanation": "La lezione indica che, in Linux, i driver sono spesso implementati come moduli del kernel, che possono essere caricati nel kernel in esecuzione con i comandi `insmod` o `modprobe`."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quale funzione aggiuntiva offre il concetto UNIX di I/O per operazioni specifiche del dispositivo?",
+      "options": [
+        "mmap()",
+        "fstat()",
+        "select()",
+        "ioctl()"
+      ],
+      "correct": 3,
+      "explanation": "Oltre alle funzioni standard `open()`, `close()`, `read()` e `write()`, la lezione indica la funzione aggiuntiva `ioctl()` per operazioni specifiche del dispositivo."
+    }
+  ]
+}

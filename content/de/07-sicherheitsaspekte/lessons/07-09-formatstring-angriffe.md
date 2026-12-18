@@ -6,7 +6,7 @@ order: 9
 ---
 ### Formatstring-Angriffe
 
-Formatstring-Angriffe nutzen Schwachstellen in der Implementierung von Funktionen wie `printf` aus. Wenn ein vom Benutzer kontrollierter Formatstring direkt an eine solche Funktion übergeben wird, kann ein Angreifer spezielle Formatspezifikatoren wie `\%n` verwenden, um beliebige Speicherstellen zu überschreiben.
+Formatstring-Angriffe nutzen Schwachstellen in der Implementierung von Funktionen wie `printf` aus. Wenn ein vom Benutzer kontrollierter Formatstring direkt an eine solche Funktion übergeben wird, kann ein Angreifer spezielle Formatspezifikatoren wie `%n` verwenden, um beliebige Speicherstellen zu überschreiben.
 
 Diese Art von Angriff ist besonders tückisch, da sie ohne Pufferüberlauf auskommt und oft schwieriger zu erkennen ist. Ein sorgfältiger Umgang mit Formatstrings und die Verwendung von sicheren Alternativen wie `snprintf` sind wichtige Gegenmaßnahmen.
 
@@ -14,7 +14,7 @@ Diese Art von Angriff ist besonders tückisch, da sie ohne Pufferüberlauf ausko
 
 Hängende Zeiger entstehen, wenn ein Pointer auf einen Speicherbereich verweist, der bereits freigegeben wurde. Wenn dieser Speicherbereich später neu allokiert und mit Daten gefüllt wird, kann der hängende Zeiger verwendet werden, um auf diese neuen Daten zuzugreifen oder sie zu manipulieren.
 
-Diese Art von Schwachstelle kann zu subtilen und schwer zu findenden Fehlern führen, die von Angreifern ausgenutzt werden können. Sorgfältiges Speichermanagement und die Verwendung von Techniken wie „Null-Setzen" von Zeigern nach der Freigabe können helfen, solche Probleme zu vermeiden.
+Diese Art von Schwachstelle kann zu subtilen und schwer zu findenden Fehlern führen, die von Angreifern ausgenutzt werden können. Sorgfältiges Speichermanagement und die Verwendung von Techniken wie „Null-Setzen“ von Zeigern nach der Freigabe können helfen, solche Probleme zu vermeiden.
 
 ### Angriffe durch Kommando-Injektion
 

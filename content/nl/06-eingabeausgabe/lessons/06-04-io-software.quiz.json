@@ -1,0 +1,42 @@
+{
+  "lesson": "06-04-io-software",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welke laag volgt in de beschreven lagenarchitectuur van de in-/uitvoersoftware direct op het stuurprogramma?",
+      "options": [
+        "Hardwelagen (fysieke apparaten en controllers)",
+        "Interrupt-handler",
+        "Apparaatonthankelijke I/O-software",
+        "Gebruikersprocessen en applicaties"
+      ],
+      "correct": 2,
+      "explanation": "De les somt de lagen op van onder naar boven: hardwelagen, interrupt-handler, stuurprogramma's, apparaatonthankelijke I/O-software, gebruikersprocessen en applicaties. Direct op het stuurprogramma volgt dus de apparaatonthankelijke I/O-software."
+    },
+    {
+      "type": "single-choice",
+      "question": "Met welke opdrachten kan in Linux een stuurprogrammamodule in de lopende kern worden geladen?",
+      "options": [
+        "loadmod of kerneladd",
+        "insmod of modprobe",
+        "mkmod of devload",
+        "drvinit of sysmod"
+      ],
+      "correct": 1,
+      "explanation": "De les meldt voor Linux dat stuurprogramma's vaak geïmplementeerd zijn als kernelmodules die met de opdrachten `insmod` of `modprobe` in de lopende kern kunnen worden geladen."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welke aanvullende functie biedt het UNIX I/O-concept voor apparaatspecifieke operaties aan?",
+      "options": [
+        "mmap()",
+        "fstat()",
+        "select()",
+        "ioctl()"
+      ],
+      "correct": 3,
+      "explanation": "Naast de standaardfuncties `open()`, `close()`, `read()` en `write()` noemt de les de aanvullende `ioctl()`-functie voor apparaatspecifieke operaties."
+    }
+  ]
+}

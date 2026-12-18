@@ -1,0 +1,30 @@
+{
+  "lesson": "03-11-beispiel-erzeuger-verbraucher-problem-mit-monitoren",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quando il metodo «put» nel BoundedBuffer mostrato si blocca?",
+      "options": [
+        "Quando il buffer è vuoto (count == 0)",
+        "Quando il consumatore cancella il buffer",
+        "Quando il buffer è pieno (count == buffer.length)",
+        "Quando due thread chiamano put contemporaneamente"
+      ],
+      "correct": 2,
+      "explanation": "Le chiamate a wait() bloccano il thread quando il buffer è pieno (per i produttori) o vuoto (per i consumatori); quindi put attende quando vale count == buffer.length."
+    },
+    {
+      "type": "single-choice",
+      "question": "A cosa servono le chiamate a «notifyAll()» nell'implementazione?",
+      "options": [
+        "Terminano tutti i thread in attesa dopo ogni operazione",
+        "Informano i thread in attesa sulle modifiche allo stato del buffer",
+        "Ripristinano completamente il buffer dopo ogni operazione",
+        "Creano una copia del buffer per ogni thread"
+      ],
+      "correct": 1,
+      "explanation": "Le chiamate a notifyAll() informano i thread in attesa sulle modifiche allo stato del buffer."
+    }
+  ]
+}

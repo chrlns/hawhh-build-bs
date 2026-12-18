@@ -1,0 +1,42 @@
+{
+  "lesson": "06-07-io-scheduling",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "¿Qué algoritmo de planificación de E/S elige la solicitud con el menor tiempo de búsqueda y conlleva el riesgo de inanición de las solicitudes dirigidas a sectores muy lejanos?",
+      "options": [
+        "First-Come, First-Served (FCFS)",
+        "Shortest Seek Time First (SSTF)",
+        "SCAN (Elevator Algorithm)",
+        "C-SCAN (Circular SCAN)"
+      ],
+      "correct": 1,
+      "explanation": "La lección describe que SSTF elige la solicitud con el menor tiempo de búsqueda desde la posición actual del cabezal de lectura, pero que esto conlleva el riesgo de inanición de las solicitudes dirigidas a sectores muy lejanos."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Cuál de los planificadores de E/S de Linux mencionados se utiliza, según la lección, principalmente para unidades de estado sólido?",
+      "options": [
+        "CFQ (Completely Fair Queuing)",
+        "Deadline",
+        "NOOP",
+        "SSTF"
+      ],
+      "correct": 2,
+      "explanation": "La lección presenta NOOP como un planificador FIFO sencillo que se utiliza principalmente para unidades de estado sólido (SSD)."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "¿Qué afirmaciones sobre las técnicas de optimización de la lección son correctas?",
+      "options": [
+        "Las técnicas de read-ahead anticipan futuras lecturas y cargan datos proactivamente en la caché",
+        "El write-back retrasa la escritura en el disco para agrupar varias operaciones de escritura",
+        "El I/O-Merging separa solicitudes de E/S adyacentes para aumentar el número de accesos físicos",
+        "El sorting ordena las solicitudes según su posición física en el medio de almacenamiento"
+      ],
+      "correct": [0, 1, 3],
+      "explanation": "Read-ahead carga datos proactivamente en la caché, el write-back agrupa varias operaciones de escritura y el sorting ordena las solicitudes según su posición física. El I/O-Merging agrupa solicitudes adyacentes o superpuestas para reducir el número de accesos físicos, no para aumentarlo."
+    }
+  ]
+}

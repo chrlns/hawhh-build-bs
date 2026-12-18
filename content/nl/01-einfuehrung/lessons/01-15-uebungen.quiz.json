@@ -1,0 +1,57 @@
+{
+  "lesson": "01-15-uebungen",
+  "generated": true,
+  "items": [
+    {
+      "type": "text-input",
+      "question": "Wie ontwikkelde Linux?",
+      "answer": "Linus Torvalds",
+      "explanation": "Linux werd ontwikkeld door de Finse student Linus Torvalds (opdracht 3 van de oefenpagina, bevestigd in de les «Linux-grondslagen»)."
+    },
+    {
+      "type": "text-input",
+      "question": "In welk jaar ontstond Linux?",
+      "pattern": "^1991$",
+      "explanation": "De geschiedenis van Linux begint in het jaar 1991 (opdracht 2/3 van de oefenpagina, bevestigd in de les «Linux-grondslagen»)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wat is volgens de les een proces in wezen?",
+      "options": [
+        "Een permanente opslagplaats voor programma's op de schijf",
+        "Een hardwarecomponent van de CPU die opdrachten uitvoert",
+        "Een in het geheugen geladen, uitvoerbaar programma",
+        "Een netwerkverbinding tussen twee applicaties"
+      ],
+      "correct": 2,
+      "explanation": "Een proces is in wezen een in het geheugen geladen, uitvoerbaar programma (bij opdracht 5: verschil programma/proces)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wat vormen systeemoproepen (syscalls) volgens de les?",
+      "options": [
+        "Een gestandaardiseerd bestandssysteem voor alle besturingssystemen",
+        "Een kritische beveiligingsgrens tussen gebruikersmodus en kernelmodus",
+        "Een communicatieprotocol tussen verschillende computers",
+        "Een planner-component van de kern"
+      ],
+      "correct": 1,
+      "explanation": "Systeemoproepen maken de gecontroleerde toegang tot systeembronnen mogelijk en vormen een kritische beveiligingsgrens tussen gebruikersmodus en kernelmodus (bij opdracht 6)."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welke van de volgende zijn volgens de les hoofdcomponenten van een modern besturingssysteem (bij opdracht 7)?",
+      "options": [
+        "Kern",
+        "Shell",
+        "Hypervisor",
+        "BIOS"
+      ],
+      "correct": [
+        0,
+        1
+      ],
+      "explanation": "De hoofdcomponenten omvatten de kern, de shell, stuurprogramma's en verschillende planners respectievelijk managers; hypervisor en BIOS zijn geen besturingssysteem-componenten."
+    }
+  ]
+}

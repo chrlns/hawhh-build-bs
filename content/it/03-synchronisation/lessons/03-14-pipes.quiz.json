@@ -1,0 +1,42 @@
+{
+  "lesson": "03-14-pipes",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Qual è la capacità minima (buffer interno) di una pipe secondo lo standard POSIX?",
+      "options": [
+        "Almeno 16 byte",
+        "Almeno 256 byte",
+        "Almeno 512 byte",
+        "Almeno 4 KiB"
+      ],
+      "correct": 2,
+      "explanation": "Le pipe hanno una capacità fissa (buffer interno), di almeno 512 byte secondo lo standard POSIX."
+    },
+    {
+      "type": "single-choice",
+      "question": "Che cosa distingue le pipe nominate (FIFO) dalle pipe non nominate?",
+      "options": [
+        "Le pipe nominate sono gestite esclusivamente dal kernel del sistema operativo",
+        "Le pipe nominate lavorano secondo il principio LIFO",
+        "Le pipe nominate possono essere utilizzate solo tra processi parenti",
+        "Le pipe nominate consentono la comunicazione tra processi non parenti e sono visibili nel file system"
+      ],
+      "correct": 3,
+      "explanation": "Le pipe non nominate possono essere utilizzate solo tra processi parenti; le pipe nominate (FIFO) consentono la comunicazione tra processi non parenti e sono visibili nel file system."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quando, secondo la lezione, viene bloccato un processo che legge?",
+      "options": [
+        "Quando la pipe viene completamente svuotata e chiusa",
+        "Quando vuole leggere più byte di quelli attualmente presenti nella pipe",
+        "Quando un processo che scrive ha aperto la pipe",
+        "Quando la pipe supera la dimensione di 16 pagine"
+      ],
+      "correct": 1,
+      "explanation": "Un processo che legge viene bloccato se vuole leggere più byte di quelli attualmente presenti nella pipe."
+    }
+  ]
+}

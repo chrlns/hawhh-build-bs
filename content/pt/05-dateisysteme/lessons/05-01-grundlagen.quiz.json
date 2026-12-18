@@ -1,0 +1,42 @@
+{
+  "lesson": "05-01-grundlagen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Qual função um diretório cumpre, segundo a lição?",
+      "options": [
+        "Ele armazena os conteúdos dos arquivos em blocos de dados consecutivos",
+        "Ele contém o código do bootloader para iniciar o sistema",
+        "Ele estabelece uma relação entre nomes de arquivos e os arquivos correspondentes",
+        "Ele gerencia as somas de verificação de todos os blocos armazenados na unidade"
+      ],
+      "correct": 2,
+      "explanation": "Um diretório estabelece uma relação entre nomes de arquivos e os arquivos correspondentes e contém uma lista de todos os nomes de arquivos, bem como as informações de gerenciamento correspondentes."
+    },
+    {
+      "type": "single-choice",
+      "question": "Como é descrita a forma mais fundamental de um arquivo, segundo a lição?",
+      "options": [
+        "Uma tabela de números de bloco",
+        "Um ponteiro para uma tabela de partições",
+        "Uma lista de todas as entradas de diretório",
+        "Um fluxo de bytes"
+      ],
+      "correct": 3,
+      "explanation": "Os arquivos podem apresentar diferentes tipos, sendo a forma mais fundamental um fluxo de bytes."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quais das seguintes informações pertencem às informações de gerenciamento típicas que um diretório contém para os arquivos?",
+      "options": [
+        "Tamanho",
+        "Chaves de criptografia",
+        "Direitos de propriedade e de acesso",
+        "Código do bootloader"
+      ],
+      "correct": [0, 2],
+      "explanation": "As informações de gerenciamento incluem tipicamente os atributos tamanho, data de gravação, status, possivelmente o tipo de arquivo, além dos direitos de propriedade e de acesso."
+    }
+  ]
+}

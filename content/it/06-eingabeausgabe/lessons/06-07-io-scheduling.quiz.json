@@ -1,0 +1,42 @@
+{
+  "lesson": "06-07-io-scheduling",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quale algoritmo di I/O scheduling sceglie la richiesta con il minor tempo di ricerca, comportando però il rischio di inanizione delle richieste relative a settori lontani?",
+      "options": [
+        "First-Come, First-Served (FCFS)",
+        "Shortest Seek Time First (SSTF)",
+        "SCAN (elevator algorithm)",
+        "C-SCAN (circular SCAN)"
+      ],
+      "correct": 1,
+      "explanation": "La lezione descrive come SSTF scelga la richiesta con il minor tempo di ricerca dalla posizione corrente della testa di lettura, ciò che però comporta il rischio di inanizione delle richieste relative a settori lontani."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quale degli scheduler di I/O di Linux menzionati viene, secondo la lezione, utilizzato principalmente per le unità a stato solido?",
+      "options": [
+        "CFQ (Completely Fair Queuing)",
+        "Deadline",
+        "NOOP",
+        "SSTF"
+      ],
+      "correct": 2,
+      "explanation": "La lezione presenta NOOP come un semplice scheduler FIFO, utilizzato principalmente per le unità a stato solido (SSD)."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quali affermazioni sulle tecniche di ottimizzazione della lezione sono corrette?",
+      "options": [
+        "Le tecniche di read-ahead anticipano gli accessi in lettura futuri e caricano proattivamente i dati nella cache",
+        "Il write-back ritarda la scrittura sul disco rigido, per raggruppare più operazioni di scrittura",
+        "L'I/O merging separa le richieste di I/O adiacenti, per aumentare il numero di accessi fisici",
+        "Il sorting ordina le richieste in base alla loro posizione fisica sul supporto di memorizzazione"
+      ],
+      "correct": [0, 1, 3],
+      "explanation": "Il read-ahead carica proattivamente i dati nella cache, il write-back raggruppa più operazioni di scrittura e il sorting ordina le richieste in base alla loro posizione fisica. L'I/O merging aggrega le richieste adiacenti o sovrapposte per ridurre il numero di accessi fisici, non per aumentarlo."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "lesson": "05-03-datentraeger-und-blockkonzept",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "¿Cuánto suele medir un bloque, según se indica en la lección?",
+      "options": [
+        "32 bytes o 1 kilobyte",
+        "512 bytes o 4 kilobytes",
+        "8 kilobytes o 16 kilobytes",
+        "1 MiB o 4 MiB"
+      ],
+      "correct": 1,
+      "explanation": "Un bloque es la unidad direccionable más pequeña y típicamente tiene un tamaño de 512 bytes o 4 kilobytes."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué efecto tiene un tamaño de bloque lógico demasiado grande según la lección?",
+      "options": [
+        "Provoca desperdicio de espacio en archivos pequeños",
+        "Impide la direccionación mediante números de bloque",
+        "Aumenta el esfuerzo de gestión, especialmente con archivos grandes",
+        "Hace innecesarias las copias del superblock"
+      ],
+      "correct": 0,
+      "explanation": "Un tamaño de bloque demasiado grande puede provocar desperdicio de espacio en archivos pequeños, mientras que un tamaño de bloque demasiado pequeño origina un elevado esfuerzo de gestión, especialmente con archivos grandes."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Por qué almacenan frecuentemente los sistemas de archivos copias del superblock en distintas partes?",
+      "options": [
+        "Para poder duplicar el tamaño de bloque en caso de necesidad",
+        "Para poder buscar entradas de directorio más rápido",
+        "Para proteger las entradas de la FAT de manipulaciones",
+        "Para poder reconstruir el sistema de archivos en caso de defectos de hardware como errores de superficie"
+      ],
+      "correct": 3,
+      "explanation": "Los sistemas de archivos suelen guardar copias del superblock para poder reconstruir el sistema de archivos en caso de defectos de hardware, como errores de superficie de los discos duros."
+    }
+  ]
+}

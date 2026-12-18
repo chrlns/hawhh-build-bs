@@ -1,0 +1,42 @@
+{
+  "lesson": "06-03-zugriffstechniken",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welke CPU-instructies worden bij de poortgebaseerde toegang volgens de les gebruikt om gegevens te lezen en te schrijven?",
+      "options": [
+        "load en store",
+        "in en out",
+        "read en write",
+        "mov en jmp"
+      ],
+      "correct": 1,
+      "explanation": "De les noemt als typische instructies van de poortgebaseerde toegang `in` om gegevens te lezen en `out` om gegevens te schrijven."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wat geeft het besturingssysteem de DMA-controller bij een DMA-overdracht?",
+      "options": [
+        "De poort en de klok van het apparaat",
+        "Een lijst van alle openstaande bestanden van het proces",
+        "Het beginadres en de grootte van het betreffende hoofdgeheugengebied",
+        "De volledige interrupt-vector van de apparaatcontroller"
+      ],
+      "correct": 2,
+      "explanation": "Volgens de les geeft het besturingssysteem de DMA-controller het beginadres en de grootte van het betreffende hoofdgeheugengebied, waarna de DMA-controller de transfer zelfstandig stuurt."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welke beweringen over Memory-Mapped I/O zijn volgens de les waar?",
+      "options": [
+        "De toegang maakt gebruik van een afzonderlijke I/O-adresruimte zoals bij de poortgebaseerde toegang",
+        "De registers van de controller worden in de adresruimte van het virtuele geheugen gemapt",
+        "Voor de toegang worden dezelfde instructies gebruikt als voor normale geheugentoegangingen",
+        "Apparaten met eigen geheugengebieden, zoals grafische kaarten, worden zo aangesproken"
+      ],
+      "correct": [1, 2, 3],
+      "explanation": "Bij Memory-Mapped I/O worden de registers en het geheugen van de controller in de adresruimte van het virtuele geheugen gemapt, zodat dezelfde instructies als voor normale geheugentoegangingen gebruikt kunnen worden; ook grafische kaarten met hun videogeheugen worden zo aangesproken. De afzonderlijke I/O-adresruimte hoort daarentegen bij de poortgebaseerde toegang."
+    }
+  ]
+}

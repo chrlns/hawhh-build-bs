@@ -1,0 +1,42 @@
+{
+  "lesson": "03-18-strategien-gegen-deadlocks",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Qual algoritmo é conhecido pela evitação de deadlocks, segundo a lição?",
+      "options": [
+        "O algoritmo de Peterson",
+        "O algoritmo test-and-set",
+        "O algoritmo do banqueiro de Dijkstra",
+        "O algoritmo FIFO"
+      ],
+      "correct": 2,
+      "explanation": "Um algoritmo conhecido para a evitação de deadlocks é o algoritmo do banqueiro de Dijkstra."
+    },
+    {
+      "type": "single-choice",
+      "question": "O que o algoritmo do banqueiro exige, segundo a lição, e o que muitas vezes não está disponível na prática?",
+      "options": [
+        "A execução bloqueante de todos os processos",
+        "Um grafo de alocação de recursos sem ciclos",
+        "A análise periódica de todo o sistema",
+        "Conhecimento prévio das solicitações máximas de recursos de todos os processos"
+      ],
+      "correct": 3,
+      "explanation": "O algoritmo do banqueiro exige conhecimento prévio das solicitações máximas de recursos de todos os processos, o que na prática muitas vezes não está disponível."
+    },
+    {
+      "type": "single-choice",
+      "question": "Como a espera circular é impedida no âmbito do impedimento de deadlocks, segundo a lição?",
+      "options": [
+        "Os recursos são atribuídos aos processos por prioridade",
+        "Os recursos são atribuídos a todos os processos simultaneamente",
+        "Os recursos são solicitados em uma ordem fixa",
+        "Os recursos são tomados à força após pouco tempo"
+      ],
+      "correct": 2,
+      "explanation": "Para evitar a espera circular, os recursos são solicitados em uma ordem fixa."
+    }
+  ]
+}

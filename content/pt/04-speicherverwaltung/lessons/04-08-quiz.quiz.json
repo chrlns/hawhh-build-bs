@@ -1,0 +1,90 @@
+{
+  "lesson": "04-08-quiz",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Qual fenômeno deve ser evitado, segundo a visão geral do capítulo, por meio de estratégias adequadas de gerenciamento de memória?",
+      "options": [
+        "Paging",
+        "Thrashing",
+        "Swapping",
+        "Relocação"
+      ],
+      "correct": 1,
+      "explanation": "Na visão geral do capítulo, discute-se como as estratégias de substituição e de atribuição afetam o desempenho do sistema e como fenômenos como o thrashing podem ser evitados."
+    },
+    {
+      "type": "single-choice",
+      "question": "Como é calculado o endereço real no método histórico com registradores de base e de limite?",
+      "options": [
+        "Pela subtração do registrador de limite do endereço lógico",
+        "Pela adoção direta do endereço lógico como endereço real",
+        "Pela soma do endereço lógico ao valor do registrador de base",
+        "Pela multiplicação do endereço lógico pelo endereço inicial da área"
+      ],
+      "correct": 2,
+      "explanation": "O registrador de base contém o endereço inicial da área de memória do processo; o endereço real é calculado somando o valor do registrador de base ao endereço lógico."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qual estratégia de posicionamento no particionamento dinâmico busca a partição com menor fragmentação?",
+      "options": [
+        "First-Fit (primeira partição adequada)",
+        "Best-Fit (partição com menor fragmentação)",
+        "Next-Fit (próxima partição adequada a partir da última atribuição)",
+        "Worst-Fit (partição com maior fragmentação)"
+      ],
+      "correct": 1,
+      "explanation": "Entre as estratégias de posicionamento do particionamento dinâmico estão First-Fit, Next-Fit e Best-Fit, sendo que o Best-Fit seleciona a partição com menor fragmentação."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quais tamanhos de página são citados como típicos na lição sobre memória virtual?",
+      "options": [
+        "4 KiB, 8 KiB ou 16 KiB",
+        "1 KiB, 2 KiB ou 4 KiB",
+        "64 KiB, 128 KiB ou 256 KiB",
+        "1 MiB, 4 MiB ou 16 MiB"
+      ],
+      "correct": 0,
+      "explanation": "No paging, a memória é dividida em blocos de igual tamanho; os tamanhos típicos de página são, segundo a lição, 4 KiB, 8 KiB ou 16 KiB."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quais vantagens da memória virtual são citadas na lição?",
+      "options": [
+        "Espaços de endereços maiores do que os fisicamente existentes",
+        "Os programas não precisam mais de armazenamento secundário",
+        "Multitarefa melhorada, porque mais processos podem ser mantidos simultaneamente na memória",
+        "Os processos acessam diretamente, sem isolamento, a memória de outros processos"
+      ],
+      "correct": [0, 2],
+      "explanation": "Entre as principais vantagens, são citados, entre outros, espaços de endereços maiores e multitarefa melhorada. O armazenamento secundário continua sendo necessário para guardar as partes do programa não utilizadas, e cada processo recebe um espaço de endereços virtual próprio para proteção."
+    },
+    {
+      "type": "single-choice",
+      "question": "Em que princípio, segundo a lição, baseia-se a eficiência do Translation Lookaside Buffer (TLB)?",
+      "options": [
+        "Na fragmentação da memória física",
+        "Na multiprogramação",
+        "Na relocação do código de programa",
+        "No princípio da lokalidade"
+      ],
+      "correct": 3,
+      "explanation": "A eficiência do TLB baseia-se no princípio da lokalidade, pois os programas tendem a acessar, em curtos períodos de tempo, um número relativamente pequeno de páginas."
+    },
+    {
+      "type": "single-choice",
+      "question": "O que, segundo a lição, é uma consequência frequente do particionamento fixo da memória principal?",
+      "options": [
+        "Uma representação compacta por bitmap",
+        "Algoritmos de gerenciamento mais complexos",
+        "Uso ineficiente da memória devido a fragmentação interna",
+        "Uma descarregada automática para armazenamento secundário"
+      ],
+      "correct": 2,
+      "explanation": "No particionamento fixo, embora se tenha um gerenciamento simples, ocorre frequentemente um uso ineficiente da memória devido a fragmentação interna."
+    }
+  ]
+}

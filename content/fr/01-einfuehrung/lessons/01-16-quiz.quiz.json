@@ -1,0 +1,87 @@
+{
+  "lesson": "01-16-quiz",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Comment les programmes ont-ils été saisis dans l'ordinateur sur le Zuse Z3, selon la leçon ?",
+      "options": [
+        "Par branchement physique de câbles et d'interrupteurs",
+        "Par saisie directe à la console opérateur",
+        "Par lecture de bandes perforées",
+        "Par chargement depuis le réseau"
+      ],
+      "correct": 2,
+      "explanation": "Sur le Zuse Z3, les programmes étaient saisis par lecture de bandes perforées (sur l'ENIAC souvent par branchement physique de câbles et d'interrupteurs)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quel langage de programmation de plus haut niveau a été développé lors de la deuxième génération et a simplifié la programmation ?",
+      "options": [
+        "Java",
+        "Fortran",
+        "C",
+        "Rust"
+      ],
+      "correct": 1,
+      "explanation": "Fortran et d'autres langages de programmation de plus haut niveau furent développés, ce qui simplifia la programmation et ouvrit l'accès aux ordinateurs à un groupe plus large d'utilisateurs."
+    },
+    {
+      "type": "text-input",
+      "question": "Quel est le nom du premier système d'exploitation complet développé pour la série IBM System/360 ?",
+      "answer": "OS/360",
+      "explanation": "Pour la série IBM System/360, le premier système d'exploitation complet OS/360 fut développé."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quel modèle étend le concept du micro-noyau et convient particulièrement aux systèmes répartis et aux grands calculateurs en cluster ?",
+      "options": [
+        "Le système monolithique",
+        "Le traitement par lots (Batch Processing)",
+        "Le temps partagé (Time-Sharing)",
+        "Le modèle client-serveur"
+      ],
+      "correct": 3,
+      "explanation": "Le modèle client-serveur étend le concept du micro-noyau et convient particulièrement aux systèmes répartis et aux grands calculateurs en cluster."
+    },
+    {
+      "type": "single-choice",
+      "question": "À quoi sert le journaling, selon la leçon ?",
+      "options": [
+        "À ce que les accès en écriture soient stockés de manière compressée",
+        "À ce qu'en cas de coupure de courant l'intégrité du système de fichiers puisse être restaurée plus rapidement",
+        "À ce que tous les utilisateurs soient informés des modifications de fichiers",
+        "À ce que la mémoire vive soit vidée plus rapidement"
+      ],
+      "correct": 1,
+      "explanation": "Avec le journaling, les accès en écriture sont d'abord inscrits dans une sorte de journal, afin qu'en cas de coupure de courant l'intégrité du système de fichiers puisse être restaurée plus rapidement."
+    },
+    {
+      "type": "single-choice",
+      "question": "En quoi, selon la leçon, le succès de Linux par rapport à MINIX tenait-il plutôt que dans la technique ?",
+      "options": [
+        "Dans l'architecture micro-noyau techniquement plus élégante de Linux",
+        "Dans le nombre plus grand de développeurs dans les années 1990",
+        "Dans la licence : Linux était librement disponible grâce à la GPL, MINIX à cette époque non",
+        "Dans une meilleure adaptation aux serveurs de l'Université d'Helsinki"
+      ],
+      "correct": 2,
+      "explanation": "La leçon indique que le succès tenait plutôt à des raisons de licence qu'à des raisons techniques, car Linux était librement disponible grâce à la GPL — contrairement à MINIX à cette époque."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Sur quels systèmes Linux fonctionne-t-il, selon la leçon (y compris sur des systèmes informatiques plutôt « exotiques ») ?",
+      "options": [
+        "Sur des machines à café",
+        "Sur des smartcards",
+        "Sur des grille-pain",
+        "Sur des télécopieurs avec système d'exploitation propriétaire"
+      ],
+      "correct": [
+        0,
+        1
+      ],
+      "explanation": "Linux fonctionne sur presque toute plateforme informatique, « même sur des systèmes informatiques plutôt exotiques comme des machines à café et des smartcards »."
+    }
+  ]
+}

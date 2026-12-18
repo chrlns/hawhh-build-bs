@@ -6,7 +6,7 @@ order: 1
 ---
 ## Überblick
 
-In der vernetzten und digitalisierten Welt nehmen Sicherheitsaspekte von Betriebssystemen eine zentrale Rolle ein. Sie bilden das Fundament für den Schutz von Daten, die Integrität von Systemen und die Verfügbarkeit von Diensten. Dieses Kapitel widmet sich der Thematik der Betriebssystemsicherheit
+In der vernetzten und digitalisierten Welt nehmen Sicherheitsaspekte von Betriebssystemen eine zentrale Rolle ein. Sie bilden das Fundament für den Schutz von Daten, die Integrität von Systemen und die Verfügbarkeit von Diensten. Dieses Kapitel widmet sich der Thematik der Betriebssystemsicherheit.
 
 Wir beginnen mit einer Übersicht der Bedrohungslandschaft und der Motivation verschiedener Angreifertypen. Diese Betrachtung führt uns zur fundamentalen Frage, ob es überhaupt möglich ist, vollständig sichere Systeme zu konstruieren. In diesem Kontext wird das Konzept der Trusted Computing Base eingeführt.
 

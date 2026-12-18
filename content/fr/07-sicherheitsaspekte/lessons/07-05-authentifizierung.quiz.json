@@ -1,0 +1,36 @@
+{
+  "lesson": "07-05-authentifizierung",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Sur quelle base la méthode de Lamport pour la génération de mots de passe à usage unique repose-t-elle ?",
+      "options": [
+        "Sur une chaîne de hachage à sens unique",
+        "Sur un chiffrement symétrique avec secret partagé",
+        "Sur la combinaison nom d'utilisateur et horodatage",
+        "Sur une table d'accès à deux colonnes dans le noyau"
+      ],
+      "correct": 0,
+      "explanation": "La méthode de Lamport repose sur une chaîne de hachage à sens unique ; les mots de passe à usage unique sont générés par l'application répétée d'une fonction de hachage cryptographique."
+    },
+    {
+      "type": "text-input",
+      "question": "Dans l'exemple de la leçon, la fonction f(x) = (3x² + 5) mod 11 est utilisée avec le mot de passe initial 13. Quelle valeur donne le premier mot de passe à usage unique P1 = f(13) ?",
+      "answer": "6",
+      "explanation": "Dans l'exemple de la leçon : P1 = f(13) = (3·13² + 5) mod 11 = 6."
+    },
+    {
+      "type": "single-choice",
+      "question": "Pourquoi la méthode de Lamport offre-t-elle une sécurité supérieure aux mots de passe statiques ?",
+      "options": [
+        "Parce que les mots de passe sont plus longs que les mots de passe classiques",
+        "Parce que le mot de passe secret n'est jamais transmis via le réseau",
+        "Parce que même en cas d'interception d'un mot de passe, aucune déduction sur les mots de passe futurs n'est possible",
+        "Parce qu'un nouveau matériel est nécessaire pour chaque authentification"
+      ],
+      "correct": 2,
+      "explanation": "Ce procédé offre une sécurité supérieure, car même en cas d'interception d'un mot de passe, aucune déduction sur les mots de passe futurs n'est possible."
+    }
+  ]
+}

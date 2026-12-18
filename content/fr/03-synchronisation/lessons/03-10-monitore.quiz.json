@@ -1,0 +1,42 @@
+{
+  "lesson": "03-10-monitore",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Par qui les moniteurs ont-ils été introduits, selon la leçon ?",
+      "options": [
+        "Edsger W. Dijkstra et Gary L. Peterson",
+        "C.A.R. Hoare et Per Brinch Hansen",
+        "Coffman et Shoshani",
+        "Gary L. Peterson et Per Brinch Hansen"
+      ],
+      "correct": 1,
+      "explanation": "Les moniteurs sont un concept de synchronisation introduit en 1974 par C.A.R. Hoare et Per Brinch Hansen."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quelles méthodes Java la leçon mentionne-t-elle pour attendre et notifier à l'intérieur d'un moniteur ?",
+      "options": [
+        "wait()",
+        "notify()",
+        "notifyAll()",
+        "sleep()"
+      ],
+      "correct": [0, 1, 2],
+      "explanation": "Les moniteurs offrent des variables de condition : wait() libère le moniteur et attend, notify() réveille un seul thread et notifyAll() réveille tous les threads en attente."
+    },
+    {
+      "type": "single-choice",
+      "question": "Des deux variantes d'utilisation des moniteurs en Java, laquelle est privilégiée pour des raisons de performances, selon la leçon ?",
+      "options": [
+        "Les méthodes synchronisées",
+        "Les deux variantes sont équivalentes",
+        "Les blocs synchronisés",
+        "Les méthodes non synchronisées avec des sémaphores manuels"
+      ],
+      "correct": 2,
+      "explanation": "Dans la très grande majorité des cas, la deuxième variante avec des blocs synchronisés est à préférer pour des raisons de performances."
+    }
+  ]
+}

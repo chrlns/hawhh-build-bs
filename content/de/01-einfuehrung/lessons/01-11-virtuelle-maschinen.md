@@ -21,6 +21,7 @@ Windows NT und macOS (Darwin) sind weitere Beispiele für hybride Kernel, die ve
 Diese hybriden Ansätze streben einen Kompromiss zwischen Leistung, Flexibilität und Wartbarkeit an. Sie erlauben es, die Vorteile verschiedener Strukturen zu nutzen und gleichzeitig ihre jeweiligen Nachteile zu minimieren.
 
 Die Wahl der Betriebssystem-Struktur hängt von verschiedenen Faktoren ab, einschließlich der Zielplattform, der Leistungsanforderungen und der gewünschten Flexibilität. Jeder Ansatz hat seine spezifischen Stärken und Schwächen.
+
 Ein Betriebssystem für ein fest definiertes Computersystem, z. B. ein embedded design, vielleicht mit geringen Ressourcen, wird mit einem fest definierten monolithischen Kern möglicherweise sinnvoller betrieben als mit einem flexiblen, aber komplexeren Microkernel.
 
 :::quiz{src="01-11-virtuelle-maschinen.quiz.json"}:::

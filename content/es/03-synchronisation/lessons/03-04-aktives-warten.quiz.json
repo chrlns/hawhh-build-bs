@@ -1,0 +1,42 @@
+{
+  "lesson": "03-04-aktives-warten",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "¿Qué significa, según la lección, espera activa (busy waiting)?",
+      "options": [
+        "Un proceso es puesto por el núcleo del sistema operativo en estado de reposo",
+        "Un proceso libera sus recursos a favor de otro proceso",
+        "Un proceso comprueba continuamente el estado de una condición hasta que esta se cumple",
+        "Un proceso espera una notificación mediante una señal"
+      ],
+      "correct": 2,
+      "explanation": "La espera activa, también denominada «Busy Waiting», significa que un proceso comprueba continuamente el estado de una condición hasta que esta se cumple."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué ocurre con el proceso en espera durante la espera activa?",
+      "options": [
+        "Devuelve por completo sus recursos al núcleo.",
+        "Consume tiempo de CPU sin realizar trabajo productivo.",
+        "Se encola en la cola de espera de un semáforo.",
+        "Recibe una prioridad más alta en el planificador."
+      ],
+      "correct": 1,
+      "explanation": "Durante la espera activa, el proceso consume tiempo de CPU sin realizar trabajo productivo; por eso el método suele ser ineficiente."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Cuándo se emplea la espera activa en el núcleo de Linux, según la lección?",
+      "options": [
+        "Cuando una técnica de sincronización más avanzada causaría demasiado overhead",
+        "Cuando muchos hilos quieren acceder a la vez al mismo recurso",
+        "Cuando el núcleo recibe una señal de un proceso de usuario",
+        "Cuando un proceso espera más de un segundo a que se cumpla una condición"
+      ],
+      "correct": 0,
+      "explanation": "En Linux la espera activa se emplea en el núcleo en contadas ocasiones, cuando una técnica de sincronización más avanzada causaría demasiado overhead, p. ej., cuando el núcleo solo tiene que esperar unos pocos ciclos de CPU."
+    }
+  ]
+}

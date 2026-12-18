@@ -18,6 +18,7 @@ Diese Tools führen eine Reihe von Prüfungen durch, um verschiedene Arten von I
 - Fehlerhafte Dateiattribute oder Metadaten
 
 Einige Tools prüfen auch die Datenblöcke, indem Checksummen gebildet und mit in den Metadaten gespeicherten Checksummen verglichen werden. Dies ist durchaus sinnvoll, da die Scheiben in mechanischen Festplatten im Laufe der Zeit Oberflächendefekte entwickeln. Diese Defekte sorgen dafür, dass einzelne Blöcke der Festplatte nicht mehr gelesen werden können. Da die Nutzdaten (also die Datenblöcke) einen viel größeren Anteil an den Gesamtdaten haben als die Metadaten des Dateisystems, ist es wahrscheinlicher, dass diese Fehler zuerst in den Nutzdaten auftreten, die bei der oben beschriebenen Konsistenzprüfung nicht auffallen würden.
+
 Auch Solid State Disks (SSDs) altern mit der Zeit, sodass Datenblöcke mit der Zeit immer schwieriger lesbar werden. Aktuelle Dateisysteme wie ZFS oder btrfs speichern daher grundsätzlich Checksummen für alle Datenblöcke, sodass diese Fehler zumindest erkannt werden (wenn auch noch nicht behoben werden).
 
 :::quiz{src="05-09-zuverlaessigkeit.quiz.json"}:::

@@ -1,0 +1,42 @@
+{
+  "lesson": "05-04-implementierung",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "¿Qué información almacena el superblock según la lección?",
+      "options": [
+        "Metadatos críticos sobre el sistema de archivos, como el tamaño de bloque y el número de bloques",
+        "El código del cargador de arranque para iniciar el sistema",
+        "Los contenidos reales de todos los archivos",
+        "La tabla de particiones de todo el soporte"
+      ],
+      "correct": 0,
+      "explanation": "El superblock almacena metadatos críticos sobre el sistema de archivos, como el tamaño de bloque, el número de bloques y referencias a I-nodes."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Cuál es un inconveniente de la asignación continua?",
+      "options": [
+        "Exige recorrer toda la cadena de bloques en cada acceso",
+        "Con archivos que crecen, puede que no haya disponible un área continua suficientemente grande",
+        "Almacena la información de encadenamiento en cada bloque de datos",
+        "Impide accesos secuenciales rápidos en soportes mecánicos"
+      ],
+      "correct": 1,
+      "explanation": "En la asignación continua surgen problemas con la fragmentación y con el crecimiento de los archivos, ya que puede que no haya disponible un área continua suficientemente grande."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué distingue a la File Allocation Table (FAT) de la lista encadenada simple?",
+      "options": [
+        "En la FAT, los bloques de un archivo deben ser físicamente contiguos",
+        "En la FAT, cada bloque de datos contiene el puntero al siguiente bloque",
+        "En la FAT, la información de encadenamiento desaparece por completo",
+        "En la FAT, la información de encadenamiento se almacena en una tabla separada"
+      ],
+      "correct": 3,
+      "explanation": "La FAT es una evolución de la lista encadenada en la que la información de encadenamiento se almacena en una tabla separada y puede mantenerse en la memoria principal."
+    }
+  ]
+}

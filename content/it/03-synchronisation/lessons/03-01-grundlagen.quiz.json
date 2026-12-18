@@ -1,0 +1,42 @@
+{
+  "lesson": "03-01-grundlagen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Che cos'è, secondo la lezione, una sezione critica (critical section)?",
+      "options": [
+        "Un'area del file system che appartiene esclusivamente a un processo",
+        "Un'area di codice in cui un processo o un thread accede a risorse condivise",
+        "Una sezione nello scheduler in cui i processi vengono ordinati per priorità",
+        "Una finestra di tempo in cui solo un processo può ricevere tempo CPU"
+      ],
+      "correct": 1,
+      "explanation": "Una sezione critica è un'area di codice in cui un processo o un thread accede a risorse condivise. Per preservare l'integrità dei dati, in ogni momento vi deve trovarsi al massimo un processo."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quali dei seguenti problemi vengono, secondo la lezione, affrontati dai meccanismi di sincronizzazione?",
+      "options": [
+        "Mutua esclusione (mutual exclusion)",
+        "Controllo del flusso in presenza di dipendenze",
+        "Comunicazione tra processi",
+        "Distribuzione del tempo CPU tra i processi"
+      ],
+      "correct": [0, 1, 2],
+      "explanation": "La lezione indica come problemi principali la mutua esclusione, il controllo del flusso in presenza di dipendenze e la comunicazione tra processi."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quale affermazione riguarda le sezioni critiche, secondo la lezione?",
+      "options": [
+        "Accessi multipli sono consentiti, purché l'integrità dei dati venga preservata",
+        "Solo i processi con priorità elevata possono entrare nella sezione critica",
+        "In ogni momento si trova al massimo un processo in una sezione critica",
+        "Ogni processo deve uscire dalla sezione critica con una barriera"
+      ],
+      "correct": 2,
+      "explanation": "Per preservare l'integrità dei dati ed evitare incoerenze, è necessario garantire che in ogni momento si trovi al massimo un processo in una sezione critica."
+    }
+  ]
+}

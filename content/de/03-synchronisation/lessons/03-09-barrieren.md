@@ -49,6 +49,6 @@ public class Barrier {
 
 In der Praxis würde man nicht diese Java-Implementierung verwenden, sondern die Klasse `CyclicBarrier` aus der Java-Standardbibliothek verwenden.
 
-In dieser Implementierung wird ein binärer Semaphore „mutex" verwendet, um den kritischen Abschnitt zu schützen, in dem die Zählvariable `count` aktualisiert wird.
+In dieser Implementierung wird ein binärer Semaphore „mutex“ verwendet, um den kritischen Abschnitt zu schützen, in dem die Zählvariable `count` aktualisiert wird.
 
 :::quiz{src="03-09-barrieren.quiz.json"}:::

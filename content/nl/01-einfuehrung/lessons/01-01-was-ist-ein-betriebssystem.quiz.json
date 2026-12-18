@@ -1,0 +1,42 @@
+{
+  "lesson": "01-01-was-ist-ein-betriebssystem",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Wat is volgens de definitie in de les een besturingssysteem?",
+      "options": [
+        "Een hardwaremodule die de CPU rechtstreeks stuurt",
+        "Een complexe software die fungeert als tussenlaag tussen de hardware van een computer en de applicatieprogramma's",
+        "Een programmeertaal voor de ontwikkeling van stuurprogramma's",
+        "Een netwerkprotocol voor het verbinden van applicatieprogramma's"
+      ],
+      "correct": 1,
+      "explanation": "De les definieert: een besturingssysteem is een complexe software die fungeert als tussenlaag tussen de hardware van een computer en de applicatieprogramma's."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welke van de volgende taken wordt in de les als kerntaak van een besturingssysteem genoemd?",
+      "options": [
+        "Het ontwerpen van het grafische gebruikersinterface",
+        "Het vervangen van defecte hardwarecomponenten",
+        "De coördinatie van gelijktijdig lopende processen (applicaties)",
+        "Het maken van tekstdocumenten voor de gebruiker"
+      ],
+      "correct": 2,
+      "explanation": "Tot de centrale taken behoren onder meer de coördinatie van gelijktijdig lopende processen (applicaties)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wat betekent volgens de aanwijzingen voor de toepassing het teken «#» voor een shell-opdracht?",
+      "options": [
+        "De opdracht vereist alleen normale gebruikersrechten",
+        "De opdracht is een commentaar en wordt genegeerd",
+        "De opdracht start het grafische oppervlak",
+        "De opdracht vereist root-rechten"
+      ],
+      "correct": 3,
+      "explanation": "De les wijst erop: «# Dit is een opdracht die root-rechten vereist», terwijl «$» normale gebruikersrechten vereist."
+    }
+  ]
+}

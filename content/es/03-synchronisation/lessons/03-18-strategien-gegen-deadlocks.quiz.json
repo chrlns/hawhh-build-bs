@@ -1,0 +1,42 @@
+{
+  "lesson": "03-18-strategien-gegen-deadlocks",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "¿Qué algoritmo es conocido, según la lección, para la evitación de interbloqueos?",
+      "options": [
+        "El algoritmo de Peterson",
+        "El algoritmo Test-and-Set",
+        "El algoritmo del banquero de Dijkstra",
+        "El algoritmo FIFO"
+      ],
+      "correct": 2,
+      "explanation": "Un algoritmo conocido para la evitación de interbloqueos es el algoritmo del banquero de Dijkstra."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué requiere el algoritmo del banquero, según la lección, y que en la práctica a menudo no está disponible?",
+      "options": [
+        "La ejecución bloqueante de todos los procesos",
+        "Un grafo de asignación de recursos sin ciclos",
+        "El análisis periódico de todo el sistema",
+        "Conocimiento previo de las solicitudes máximas de recursos de todos los procesos"
+      ],
+      "correct": 3,
+      "explanation": "El algoritmo del banquero requiere conocimiento previo de las solicitudes máximas de recursos de todos los procesos, lo que en la práctica a menudo no está disponible."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Cómo se impide, según la lección, la espera circular en el marco de la prevención de interbloqueos?",
+      "options": [
+        "Los recursos se asignan a los procesos según prioridad",
+        "Los recursos se asignan a todos los procesos a la vez",
+        "Los recursos se solicitan en un orden fijo",
+        "Los recursos se arrebatan forzadamente tras poco tiempo"
+      ],
+      "correct": 2,
+      "explanation": "Para evitar la espera circular, los recursos se solicitan en un orden fijo."
+    }
+  ]
+}

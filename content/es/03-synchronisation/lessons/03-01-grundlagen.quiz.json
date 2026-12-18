@@ -1,0 +1,42 @@
+{
+  "lesson": "03-01-grundlagen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "¿Qué es, según la lección, una sección crítica (critical section)?",
+      "options": [
+        "Un área del sistema de archivos que pertenece exclusivamente a un proceso",
+        "Un área de código en la que un proceso o hilo accede a recursos compartidos",
+        "Una sección del planificador en la que los procesos se ordenan por prioridad",
+        "Una ventana de tiempo en la que solo un proceso puede recibir tiempo de CPU"
+      ],
+      "correct": 1,
+      "explanation": "Una sección crítica es un área de código en la que un proceso o hilo accede a recursos compartidos. Para mantener la integridad de los datos, en todo momento debe haber como máximo un proceso dentro de ella."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "¿Cuáles de los siguientes problemas son abordados, según la lección, por los mecanismos de sincronización?",
+      "options": [
+        "Exclusión mutua (mutual exclusion)",
+        "Control del flujo en caso de dependencias",
+        "Comunicación entre procesos",
+        "Reparto del tiempo de CPU entre los procesos"
+      ],
+      "correct": [0, 1, 2],
+      "explanation": "La lección menciona como principales problemas la exclusión mutua, el control del flujo en caso de dependencias y la comunicación entre procesos."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué afirmación sobre las secciones críticas es correcta según la lección?",
+      "options": [
+        "Se permiten accesos múltiples, siempre que se mantenga la integridad de los datos",
+        "Solo los procesos con alta prioridad pueden entrar en la sección crítica",
+        "En todo momento se encuentra como máximo un proceso en una sección crítica",
+        "Cada proceso debe abandonar la sección crítica con una barrera"
+      ],
+      "correct": 2,
+      "explanation": "Para mantener la integridad de los datos y evitar inconsistencias, debe garantizarse que en todo momento se encuentre como máximo un proceso dentro de una sección crítica."
+    }
+  ]
+}

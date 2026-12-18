@@ -1,0 +1,42 @@
+{
+  "lesson": "01-02-betriebssystem-als-schnittstelle-zur-hardware",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Waarvoor fungeert het besturingssysteem volgens Tanenbaum in de les?",
+      "options": [
+        "Voor een pure hardware-abstractie zonder eigen softwarecomponenten",
+        "Voor een compiler voor het vertalen van applicatieprogramma's",
+        "Voor een soort «uitgebreide machine»",
+        "Voor een netwerkprotocol voor gedistribueerde systemen"
+      ],
+      "correct": 2,
+      "explanation": "De les bestempelt het besturingssysteem als een soort «uitgebreide machine», die de computer voor applicaties en gebruikers als abstracte, makkelijker hanteerbare eenheid doet verschijnen."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welke systeemfuncties roept volgens het voorbeeld in de les een tekst-editor aan om een bestand te laden?",
+      "options": [
+        "De systeemfuncties create en write",
+        "De systeemfuncties open en read",
+        "De systeemfuncties load en run",
+        "De systeemfuncties start en stop"
+      ],
+      "correct": 1,
+      "explanation": "In het voorbeeld roept een tekst-editor om een bestand te laden de systeemfunctie open, gevolgd door read, aan."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wat definieert de POSIX-API volgens de les?",
+      "options": [
+        "Het grafische ontwerp van het Unix-oppervlak",
+        "Het bestandssysteem-layout van de Intel 80386",
+        "De netwerkprotocollen van het internet",
+        "In het bijzonder systeemoproepen en shell-functies"
+      ],
+      "correct": 3,
+      "explanation": "De POSIX-API is een gestandaardiseerde besturingssysteem-tussenlaag die voornamelijk wordt gebruikt in Unix-achtige systemen en in het bijzonder systeemoproepen en shell-functies definieert."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "lesson": "07-05-authentifizierung",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Op welke grondslag is de Lamport-methode voor het genereren van eenmalige wachtwoorden gebaseerd?",
+      "options": [
+        "Op een eenrichtingshashketen",
+        "Op een symmetrische versleuteling met shared secret",
+        "Op de combinatie van gebruikersnaam en tijdstempel",
+        "Op een tweekoloms toegangstabel in de kern"
+      ],
+      "correct": 0,
+      "explanation": "De Lamport-methode is gebaseerd op een eenrichtingshashketen; de eenmalige wachtwoorden worden gegenereerd door herhaaldelijke toepassing van een cryptografische hashfunctie."
+    },
+    {
+      "type": "text-input",
+      "question": "In het voorbeeld van de les wordt de functie f(x) = (3x² + 5) mod 11 met het uitgangswachtwoord 13 gebruikt. Welke waarde geeft het eerste eenmalige wachtwoord P1 = f(13)?",
+      "answer": "6",
+      "explanation": "In het voorbeeld van de les geldt: P1 = f(13) = (3·13² + 5) mod 11 = 6."
+    },
+    {
+      "type": "single-choice",
+      "question": "Waarom biedt de Lamport-methode een hogere veiligheid dan statische wachtwoorden?",
+      "options": [
+        "Omdat de wachtwoorden langer zijn dan klassieke wachtwoorden",
+        "Omdat het geheime wachtwoord nooit via het netwerk wordt overgedragen",
+        "Omdat zelfs bij het onderscheppen van een wachtwoord geen conclusies over toekomstige wachtwoorden mogelijk zijn",
+        "Omdat voor elke authenticatie nieuwe hardware nodig is"
+      ],
+      "correct": 2,
+      "explanation": "Deze methode biedt een hogere veiligheid, omdat zelfs bij het onderscheppen van een wachtwoord geen conclusies over toekomstige wachtwoorden mogelijk zijn."
+    }
+  ]
+}

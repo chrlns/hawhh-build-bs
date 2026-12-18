@@ -1,0 +1,42 @@
+{
+  "lesson": "07-04-capabilities",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Où les droits d'accès sont-ils stockés dans le cas des Capabilities ?",
+      "options": [
+        "Par objet, dans une liste centrale du système d'exploitation",
+        "Non par objet, mais par sujet (processus ou utilisateur)",
+        "Exclusivement dans le matériel du processeur",
+        "Une seule fois au démarrage du système, dans la mémoire du noyau"
+      ],
+      "correct": 1,
+      "explanation": "Avec les Capabilities, les droits d'accès ne sont pas stockés par objet, mais par sujet (processus ou utilisateur)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quel est un inconvénient essentiel de l'approche par Capabilities ?",
+      "options": [
+        "La nécessité de tenir une ACL propre pour chaque objet",
+        "Des inconvénients de performance par le parcours de longues listes de contrôle d'accès",
+        "La perte de tous les droits d'accès à chaque démarrage de programme",
+        "La difficulté de retirer ou de modifier des droits d'accès sur un objet déterminé"
+      ],
+      "correct": 3,
+      "explanation": "Un inconvénient essentiel est la difficulté de retirer ou de modifier des droits d'accès sur un objet déterminé, car les droits sont stockés de manière décentralisée chez les processus."
+    },
+    {
+      "type": "single-choice",
+      "question": "Dans quelles architectures de système les Capabilities offrent-elles, selon la leçon, en particulier des possibilités intéressantes pour l'implémentation d'un contrôle d'accès fin ?",
+      "options": [
+        "Dans les systèmes à utilisateur unique avec partitionnement fixe",
+        "Dans les systèmes sans gestion de la mémoire",
+        "Dans les systèmes répartis et les architectures à micro-noyau",
+        "Dans les systèmes graphiques purs sans connexion réseau"
+      ],
+      "correct": 2,
+      "explanation": "Les Capabilities offrent en particulier dans les systèmes répartis et les architectures à micro-noyau des possibilités intéressantes pour l'implémentation d'un contrôle d'accès fin."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "lesson": "07-08-sicherheitsluecken",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welk kenmerk van moderne CPU's voorkomt dat gegevens in niet-code-segmenten kunnen worden uitgevoerd?",
+      "options": [
+        "De Protected Mode",
+        "De NX-bit (No-eXecute)",
+        "De Stack-Protector",
+        "De geheugenbeveiligingsomschakeling (Paging)"
+      ],
+      "correct": 1,
+      "explanation": "Moderne CPU's ondersteunen Data Execution Prevention door de NX-bit (No-eXecute), dat voorkomt dat gegevens in niet-code-segmenten kunnen worden uitgevoerd."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wat is het doel van de return-to-libc-techniek?",
+      "options": [
+        "Er wordt eigen schadelijke code rechtstreeks in het gegevensgebied gesmokkeld",
+        "Er worden alle bibliotheken van het besturingssysteem gewist",
+        "Het retouradres wordt zo gemanipuleerd dat het naar een reeds in het geheugen aanwezige bibliotheksfunctie wijst",
+        "De geheugenadressen van alle programma's worden gerandomiseerd"
+      ],
+      "correct": 2,
+      "explanation": "In plaats van eigen code te smokkelen, wordt het retouradres zo gemanipuleerd dat het naar een reeds in het geheugen aanwezige bibliotheksfunctie wijst, vaak de system()-functie."
+    },
+    {
+      "type": "single-choice",
+      "question": "Hoe werkt de Address Space Layout Randomization (ASLR)?",
+      "options": [
+        "Zij versleutelt de programmacode bij elke compilatie",
+        "Zij wist na elke programmastart alle datasegmenten",
+        "Zij controleert elke geheugenschrijfoperatie op overschrijdingen",
+        "Zij randomiseert de geheugenadressen van programmsegmenten en bibliotheken bij elke programmastart"
+      ],
+      "correct": 3,
+      "explanation": "ASLR randomiseert de geheugenadressen van programmsegmenten en bibliotheken bij elke programmastart, wat de voorspelling van exacte adressen voor aanvallers bemoeilijkt."
+    }
+  ]
+}

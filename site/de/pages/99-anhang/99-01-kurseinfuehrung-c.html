@@ -13,7 +13,7 @@
 <span class="semester">WiSe 2026/27</span>
 <span class="progress-label" data-progress hidden></span>
 <span class="theme-switch" data-theme-switch role="group" aria-label="Erscheinungsbild"><button type="button" data-theme-set="auto" aria-pressed="true">Auto</button><button type="button" data-theme-set="dark" aria-pressed="false">Dunkel</button><button type="button" data-theme-set="light" aria-pressed="false">Hell</button></span></p>
-<nav class="lang-switch" aria-label="Sprache"><span class="lang-switch-label">Sprache</span> <span class="lang-current" aria-current="page" title="Deutsch">DE</span> <a href="../../../en/pages/99-anhang/99-01-kurseinfuehrung-c.html" hreflang="en" title="English">EN</a> <a class="lang-all" href="../../../index.html">Alle Sprachen</a></nav>
+<nav class="lang-switch" aria-label="Sprache"><span class="lang-switch-label">Sprache</span> <span class="lang-current" aria-current="page" title="Deutsch">DE</span> <a href="../../../en/pages/99-anhang/99-01-kurseinfuehrung-c.html" hreflang="en" title="English">EN</a> <a href="../../../fr/pages/99-anhang/99-01-kurseinfuehrung-c.html" hreflang="fr" title="Français">FR</a> <a href="../../../es/pages/99-anhang/99-01-kurseinfuehrung-c.html" hreflang="es" title="Español">ES</a> <a href="../../../it/pages/99-anhang/99-01-kurseinfuehrung-c.html" hreflang="it" title="Italiano">IT</a> <a href="../../../pt/pages/99-anhang/99-01-kurseinfuehrung-c.html" hreflang="pt" title="Português">PT</a> <a href="../../../nl/pages/99-anhang/99-01-kurseinfuehrung-c.html" hreflang="nl" title="Nederlands">NL</a> <a class="lang-all" href="../../../index.html">Alle Sprachen</a></nav>
 <nav class="breadcrumb" aria-label="Brotkrumen"><a href="../../index.html">Betriebssysteme</a> / <a href="../../index.html#99-anhang">Anhang</a> / <span aria-current="page">Kurzeinführung C</span></nav>
 </header>
 <div class="layout">
@@ -172,27 +172,28 @@ int main() {
 <h2 id="datentypen">Datentypen</h2>
 <p>C kennt Datentypen für Ganzzahlen und Gleitkommazahlen sowie für Zeichen und mit einer Erweiterung (C99) bzw. seit C23 auch Wahrheitswerte.</p>
 <h3 id="ganzzahlen">Ganzzahlen</h3>
-<p>Grundsätzlich kennt C den Integer-Typ (kurz <code>int</code>) für ganze Zahlen. Wie lang ein <code>int</code> ist, hängt vom verwendeten Compiler bzw. der Prozessorarchitektur ab. Mindestens umfasst <code>int</code> 16 bit, meistens 32 bit oder manchmal sogar 64 bit. Die tatsächliche Länge ist in der Konstante <code>INT_MAX</code> (definiert in <code>limits.h</code>) festgehalten.</p>
+<p>Grundsätzlich kennt C den Integer-Typ (kurz <code>int</code>) für ganze Zahlen.</p>
+<p>Wie lang ein <code>int</code> ist, hängt vom verwendeten Compiler bzw. der Prozessorarchitektur ab. Mindestens umfasst <code>int</code> 16 Bit, meistens 32 Bit oder manchmal sogar 64 Bit. Die tatsächliche Länge ist in der Konstante <code>INT_MAX</code> (definiert in <code>limits.h</code>) festgehalten.</p>
 <h3 id="gleitkommazahlen">Gleitkommazahlen</h3>
-<p>C kennt Gleitkommazahlen mit einfacher (<code>float</code> mit 32bit) und doppelter Genauigkeit (<code>double</code> mit 64bit) nach dem IEEE-754 Standard.</p>
+<p>C kennt Gleitkommazahlen mit einfacher (<code>float</code> mit 32 Bit) und doppelter Genauigkeit (<code>double</code> mit 64 Bit) nach dem IEEE-754-Standard.</p>
 <p>Im Code können die Literale für beide Typen verwendet werden:</p>
 <pre><code class="language-c">float f = 3.14f;   // Einfache Genauigkeit
 double d = 3.1415; // Doppelte Genauigkeit</code></pre>
 <h3 id="zeichen-und-zeichenketten">Zeichen und Zeichenketten</h3>
-<p>Als Zeichentyp wird <code>char</code> verwendet, der meistens 8bit groß ist, manchmal auch 16bit. Die char-Literale werden in einfach Hochkommas gesetzt.</p>
+<p>Als Zeichentyp wird <code>char</code> verwendet, der meistens 8 Bit groß ist, manchmal auch 16 Bit. Die char-Literale werden in einfache Hochkommas gesetzt.</p>
 <p>Beispiel:</p>
 <pre><code class="language-c">	char c = 'A';</code></pre>
 <p>Einen eigenen String-Datentyp für Zeichentypen kennt C leider nicht, es muss daher ein Array von char verwendet werden, für das zumindest ein String als Literal verwendet werden kann.</p>
 <p>Beispiel:</p>
 <pre><code class="language-c">const char* str = "Hallo Welt";</code></pre>
 <h3 id="wahrheitswerte">Wahrheitswerte</h3>
-<p>Lange Zeit hatte C keinen booleschen Typen, man behalf sich, in dem man einem Zahlenwert 0 (false) oder 1 (true) zuwies. Das konnte man selbst in Verzweigungen benutzen:</p>
+<p>Lange Zeit hatte C keinen booleschen Typen, man behalf sich, indem man einem Zahlenwert 0 (false) oder 1 (true) zuwies. Das konnte man selbst in Verzweigungen benutzen:</p>
 <p>Beispiel:</p>
 <pre><code class="language-c">	int wahr = 1;
 	if (wahr) { 
 	//..
 	}</code></pre>
-<p>Dies ist jedoch fehlerträchtig, sodass mit dem C99-Standard eine Headerdatei <code>stdbool.h</code> bereitgestellt wurde, die einen Datentyp <code>bool</code> mit den beiden möglichen Werten <code>true</code> oder <code>false</code> einführt.</p>
+<p>Dies ist jedoch fehlerträchtig, sodass mit dem C99-Standard eine Header-Datei <code>stdbool.h</code> bereitgestellt wurde, die einen Datentyp <code>bool</code> mit den beiden möglichen Werten <code>true</code> oder <code>false</code> einführt.</p>
 <p>Seit dem C23-Standard ist diese Header-Datei nicht mehr nötig, da der Typ <code>bool</code> nun fest eingebaut ist.</p>
 <h3 id="arrays">Arrays</h3>
 <p><em>[in Arbeit]</em></p>

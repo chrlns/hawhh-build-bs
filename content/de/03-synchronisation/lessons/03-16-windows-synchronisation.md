@@ -12,8 +12,8 @@ Die wichtigsten Eigenschaften der Windows Wait-Funktionen sind:
 
 - Sie prüfen, ob spezifizierte Bedingungen vorliegen.
 - Wenn die Bedingungen nicht erfüllt sind, wird der aufrufende Thread blockiert.
-- Sie kehren erst zurück, wenn ein angegebenes Synchronisationsobjekt (oder alle angegebenen Objekte) im Zustand „signalisiert" ist oder ein Timeout eintritt.
-- Nach der Rückkehr wird in der Regel der Zustand des Synchronisationsobjekts verändert (typischerweise zurück zu „nicht-signalisiert").
+- Sie kehren erst zurück, wenn ein angegebenes Synchronisationsobjekt (oder alle angegebenen Objekte) im Zustand „signalisiert“ ist oder ein Timeout eintritt.
+- Nach der Rückkehr wird in der Regel der Zustand des Synchronisationsobjekts verändert (typischerweise zurück zu „nicht-signalisiert“).
 
 Die wichtigsten Wait-Funktionen in Windows sind:
 

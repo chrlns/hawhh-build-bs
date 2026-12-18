@@ -1,0 +1,42 @@
+{
+  "lesson": "03-08-verwaltung-von-pufferspeichern",
+  "generated": true,
+  "items": [
+    {
+      "type": "multiple-choice",
+      "question": "Quels sémaphores sont typiquement utilisés dans le problème du producteur/consommateur avec des mémoires tampons, selon la leçon ?",
+      "options": [
+        "Un mutex pour la synchronisation de l'accès au tampon",
+        "Un sémaphore général pour compter les emplacements de tampon occupés",
+        "Un sémaphore général pour compter les emplacements de tampon libres",
+        "Un sémaphore binaire pour compter les processus producteurs actifs"
+      ],
+      "correct": [0, 1, 2],
+      "explanation": "Typiquement, trois sémaphores sont utilisés : un mutex pour l'accès au tampon, un sémaphore général pour les emplacements occupés et un sémaphore général pour les emplacements libres."
+    },
+    {
+      "type": "single-choice",
+      "question": "Avec quoi le compteur des emplacements libres est-il initialisé dans la solution avec des sémaphores ?",
+      "options": [
+        "Avec 0",
+        "Avec 1",
+        "Avec n, la taille du tampon",
+        "Avec le nombre de processus producteurs"
+      ],
+      "correct": 2,
+      "explanation": "Dans l'initialisation : « empty = n; // Zähler für freie Plätze, n = Puffergröße »."
+    },
+    {
+      "type": "single-choice",
+      "question": "Que doit-on éviter, selon la leçon, dans le problème du producteur/consommateur ?",
+      "options": [
+        "À la fois le débordement (trop d'éléments pour le tampon) et le sous-débordement",
+        "Une priorité trop élevée des processus consommateurs",
+        "L'écriture simultanée de tous les producteurs dans le tampon",
+        "La lecture bloquante sur un tampon vide"
+      ],
+      "correct": 0,
+      "explanation": "Le défi consiste à synchroniser l'accès et à garantir qu'aucun débordement ni aucun sous-débordement ne se produise."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "lesson": "06-03-zugriffstechniken",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quali istruzioni della CPU vengono, secondo la lezione, utilizzate nell'accesso basato su porte per la lettura e la scrittura dei dati?",
+      "options": [
+        "load e store",
+        "in e out",
+        "read e write",
+        "mov e jmp"
+      ],
+      "correct": 1,
+      "explanation": "La lezione indica come istruzioni tipiche dell'accesso basato su porte `in` per la lettura e `out` per la scrittura dei dati."
+    },
+    {
+      "type": "single-choice",
+      "question": "Che cosa fornisce il sistema operativo al controller DMA durante un trasferimento DMA?",
+      "options": [
+        "La porta e il clock del dispositivo",
+        "Una lista di tutti i file aperti del processo",
+        "L'indirizzo iniziale e la dimensione dell'area di memoria principale interessata",
+        "Il vettore di interrupt completo del controller del dispositivo"
+      ],
+      "correct": 2,
+      "explanation": "Secondo la lezione, il sistema operativo fornisce al controller DMA l'indirizzo iniziale e la dimensione dell'area di memoria principale interessata, dopodiché il controller DMA controlla autonomamente il trasferimento."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quali affermazioni sul Memory-Mapped I/O sono corrette secondo la lezione?",
+      "options": [
+        "L'accesso utilizza un spazio degli indirizzi di I/O separato, come nell'accesso basato su porte",
+        "I registri del controller vengono mappati nello spazio degli indirizzi della memoria virtuale",
+        "Per l'accesso vengono utilizzate le stesse istruzioni degli normali accessi alla memoria",
+        "I dispositivi con aree di memoria proprie, ad esempio le schede grafiche, vengono così controllati"
+      ],
+      "correct": [1, 2, 3],
+      "explanation": "Con il Memory-Mapped I/O i registri e la memoria del controller vengono mappati nello spazio degli indirizzi della memoria virtuale, così che possono essere utilizzate le stesse istruzioni degli normali accessi alla memoria; anche le schede grafiche con la loro memoria video vengono così controllate. Lo spazio degli indirizzi di I/O separato appartiene invece all'accesso basato su porte."
+    }
+  ]
+}

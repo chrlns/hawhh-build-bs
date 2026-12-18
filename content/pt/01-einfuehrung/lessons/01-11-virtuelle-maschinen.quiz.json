@@ -1,0 +1,42 @@
+{
+  "lesson": "01-11-virtuelle-maschinen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "O que, segundo a lição, gerencia a atribuição de recursos entre as diferentes máquinas virtuais?",
+      "options": [
+        "A shell",
+        "O kernel",
+        "Um hypervisor (Virtual Machine Monitor)",
+        "A BIOS/firmware"
+      ],
+      "correct": 2,
+      "explanation": "Um hypervisor (ou Virtual Machine Monitor) gerencia a atribuição de recursos entre as diferentes máquinas virtuais."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quais dos seguintes são citados na lição como exemplos de kernels híbridos?",
+      "options": [
+        "MINIX e GNU Hurd",
+        "Windows NT e macOS (Darwin)",
+        "Versões iniciais do Unix e OS/360",
+        "CTSS e MULTICS"
+      ],
+      "correct": 1,
+      "explanation": "Windows NT e macOS (Darwin) são, segundo a lição, outros exemplos de kernels híbridos."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qual kernel, apesar de originalmente concebido de forma monolítica, assumiu com a introdução de módulos de kernel carregáveis algumas características de um sistema modular?",
+      "options": [
+        "O kernel do Windows NT",
+        "O kernel MINIX",
+        "OS/360",
+        "O kernel Linux"
+      ],
+      "correct": 3,
+      "explanation": "O kernel Linux foi originalmente concebido como monolítico, mas assumiu com módulos de kernel carregáveis algumas características de um sistema modular."
+    }
+  ]
+}

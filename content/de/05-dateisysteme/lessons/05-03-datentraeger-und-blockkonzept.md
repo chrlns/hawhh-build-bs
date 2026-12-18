@@ -9,6 +9,7 @@ order: 3
 Dateisysteme werden auf physischen Datenträgern wie Festplatten, SSDs, USB-Sticks oder Speicherkarten implementiert. Diese Datenträger stellen in der Regel einen linearen Speicherbereich zur Verfügung, der in Blöcke unterteilt ist. Ein Block (manchmal auch Sektor genannt) ist die kleinste adressierbare Einheit und hat typischerweise eine Größe von 512 Bytes oder 4 Kilobytes. Die Adressierung erfolgt linear über Blocknummern.
 
 Dateisysteme verwenden als kleinste Organisationseinheit häufig auch Blöcke, die einem oder einem Vielfachen eines physischen Blockes auf dem Datenträger entsprechen. Diese Blöcke werden auch als *logische* Blöcke bezeichnet.
+
 Die Wahl der logischen Blockgröße ist ein wichtiger Aspekt bei der Implementierung eines Dateisystems. Eine zu große Blockgröße kann zu Platzverschwendung bei kleinen Dateien führen, während eine zu kleine Blockgröße einen hohen Verwaltungsaufwand insbesondere bei großen Dateien verursacht. Typische Blockgrößen reichen von 1 KiB (klassisches UNIX) bis zu 64 KiB (MS-DOS/Windows), wobei 4 KiB eine häufig verwendete Standardgröße darstellt.
 
 Um Dateien effizient auf den Datenträgern zu organisieren, verwenden Dateisysteme verschiedene Belegungsmethoden. Dazu gehören die zusammenhängende Belegung, die Belegung mittels verketteter Liste und die Verwendung von Datei-Allokationstabellen (FAT) oder I-Nodes. Diese Methoden ermöglichen es dem Betriebssystem, die logische Struktur von Dateien und Verzeichnissen auf die physische Struktur der Datenträgerblöcke abzubilden.

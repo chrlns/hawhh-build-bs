@@ -1,0 +1,30 @@
+{
+  "lesson": "03-11-beispiel-erzeuger-verbraucher-problem-mit-monitoren",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quand la méthode « put » bloque-t-elle dans le BoundedBuffer montré ?",
+      "options": [
+        "Lorsque le tampon est vide (count == 0)",
+        "Lorsque le consommateur vide le tampon",
+        "Lorsque le tampon est plein (count == buffer.length)",
+        "Lorsque deux threads appellent put simultanément"
+      ],
+      "correct": 2,
+      "explanation": "Les appels à wait() bloquent le thread lorsque le tampon est plein (pour les producteurs) ou vide (pour les consommateurs) ; put attend donc lorsque count == buffer.length est vrai."
+    },
+    {
+      "type": "single-choice",
+      "question": "À quoi servent les appels « notifyAll() » dans l'implémentation ?",
+      "options": [
+        "Ils terminent tous les threads en attente après chaque opération",
+        "Ils informent les threads en attente des modifications de l'état du tampon",
+        "Ils réinitialisent complètement le tampon après chaque opération",
+        "Ils créent une copie du tampon pour chaque thread"
+      ],
+      "correct": 1,
+      "explanation": "Les appels à notifyAll() informent les threads en attente des modifications de l'état du tampon."
+    }
+  ]
+}

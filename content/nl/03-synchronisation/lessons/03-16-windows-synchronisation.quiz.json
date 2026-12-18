@@ -1,0 +1,42 @@
+{
+  "lesson": "03-16-windows-synchronisation",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welke Windows-functie maakt het wachten op meerdere synchronisatieobjecten gelijktijdig mogelijk?",
+      "options": [
+        "WaitForSingleObject",
+        "SignalObjectAndWait",
+        "SetEvent",
+        "WaitForMultipleObjects"
+      ],
+      "correct": 3,
+      "explanation": "WaitForMultipleObjects maakt het wachten op meerdere synchronisatieobjecten gelijktijdig mogelijk; WaitForSingleObject wacht slechts op één enkel object."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welke functie implementeert bij een semaphore de V-operatie (signal)?",
+      "options": [
+        "WaitForSingleObject",
+        "ReleaseMutex",
+        "ReleaseSemaphore",
+        "SetEvent"
+      ],
+      "correct": 2,
+      "explanation": "De overeenkomstige V-operatie wordt geïmplementeerd door de ReleaseSemaphore-functie; deze verhoogt de semaphore-teller en signaleert wachtende threads."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wat combineert de functie «SignalObjectAndWait» volgens de les?",
+      "options": [
+        "Het aanmaken en binden van een synchronisatieobject",
+        "Het wachten op een object met extra timeout",
+        "Het terugzetten van meerdere events in een lus",
+        "Het signaleren van een object met het wachten op een ander in een atomaire operatie"
+      ],
+      "correct": 3,
+      "explanation": "SignalObjectAndWait combineert het signaleren van een object met het wachten op een ander in een atomaire operatie."
+    }
+  ]
+}

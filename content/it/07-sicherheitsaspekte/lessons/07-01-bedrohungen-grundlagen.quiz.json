@@ -1,0 +1,42 @@
+{
+  "lesson": "07-01-bedrohungen-grundlagen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Con quali tre obiettivi di protezione della sicurezza IT corrispondono, secondo la lezione, le tre categorie principali di minacce?",
+      "options": [
+        "Riservatezza, autenticità e non ripudiabilità",
+        "Integrità, disponibilità e crittografia",
+        "Riservatezza, integrità e disponibilità",
+        "Disponibilità, anonimato e integrità"
+      ],
+      "correct": 2,
+      "explanation": "La lezione indica gli obiettivi fondamentali di protezione della sicurezza IT: riservatezza, integrità e disponibilità."
+    },
+    {
+      "type": "single-choice",
+      "question": "Cosa minaccia, secondo la lezione, la disponibilità di sistemi e servizi?",
+      "options": [
+        "Il rischio di divulgazione di dati riservati",
+        "La possibilità di manipolazione dei dati",
+        "Il riutilizzo di password su più sistemi",
+        "Gli attacchi che mirano a un rifiuto di servizio (Denial of Service)"
+      ],
+      "correct": 3,
+      "explanation": "Gli attacchi che mirano a un rifiuto di servizio (Denial of Service) minacciano, secondo la lezione, la disponibilità di sistemi e servizi."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quali contromisure vengono citate nella panoramica come implementate dai sistemi operativi moderni per rendere gli attacchi più difficili?",
+      "options": [
+        "Protezione dall'esecuzione dei dati (DEP)",
+        "Address Space Layout Randomization",
+        "Regole del firewall",
+        "Criteri sulle password"
+      ],
+      "correct": [0, 1],
+      "explanation": "Nella panoramica vengono citate come contromisure la protezione dall'esecuzione dei dati (DEP) e l'Address Space Layout Randomization, che i sistemi operativi moderni implementano."
+    }
+  ]
+}

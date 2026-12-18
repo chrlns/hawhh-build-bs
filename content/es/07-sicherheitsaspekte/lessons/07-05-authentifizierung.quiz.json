@@ -1,0 +1,36 @@
+{
+  "lesson": "07-05-authentifizierung",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "¿Sobre qué base se fundamenta el método de Lamport para generar contraseñas de un solo uso?",
+      "options": [
+        "Sobre una cadena de hash unidireccional",
+        "Sobre un cifrado simétrico con secreto compartido",
+        "Sobre la combinación de nombre de usuario y marca de tiempo",
+        "Sobre una tabla de acceso de dos columnas en el núcleo"
+      ],
+      "correct": 0,
+      "explanation": "El método de Lamport se basa en una cadena de hash unidireccional; las contraseñas de un solo uso se generan aplicando repetidamente una función hash criptográfica."
+    },
+    {
+      "type": "text-input",
+      "question": "En el ejemplo de la lección se utiliza la función f(x) = (3x² + 5) mod 11 con la contraseña inicial 13. ¿Qué valor da la primera contraseña de un solo uso P1 = f(13)?",
+      "answer": "6",
+      "explanation": "En el ejemplo de la lección se cumple: P1 = f(13) = (3·13² + 5) mod 11 = 6."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Por qué el método de Lamport ofrece una mayor seguridad que las contraseñas estáticas?",
+      "options": [
+        "Porque las contraseñas son más largas que las contraseñas clásicas",
+        "Porque la contraseña secreta nunca se transmite por la red",
+        "Porque incluso si se intercepta una contraseña no es posible deducir contraseñas futuras",
+        "Porque para cada autenticación se requiere un hardware nuevo"
+      ],
+      "correct": 2,
+      "explanation": "Este procedimiento ofrece una mayor seguridad, ya que incluso si se intercepta una contraseña no es posible deducir contraseñas futuras."
+    }
+  ]
+}

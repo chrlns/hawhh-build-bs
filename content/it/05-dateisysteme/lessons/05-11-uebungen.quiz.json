@@ -1,0 +1,60 @@
+{
+  "lesson": "05-11-uebungen",
+  "generated": true,
+  "items": [
+    {
+      "type": "multiple-choice",
+      "question": "Quali delle seguenti voci appartengono agli attributi tipici di un file (confronto con l'esercizio 3)?",
+      "options": [
+        "Dimensione",
+        "Diritti di accesso",
+        "Chiavi di crittografia",
+        "Settore di boot"
+      ],
+      "correct": [0, 1],
+      "explanation": "Tra le informazioni di gestione di un file rientrano secondo la lezione, tra l'altro, dimensione, data di memorizzazione, stato, eventualmente tipo di file, nonché diritti di possesso e di accesso."
+    },
+    {
+      "type": "single-choice",
+      "question": "Cosa significa la sigla FAT (confronto con l'esercizio 5)?",
+      "options": [
+        "File Attribute Table",
+        "File Allocation Table",
+        "File Access Table",
+        "Fragment Allocation Table"
+      ],
+      "correct": 1,
+      "explanation": "FAT sta per File Allocation Table; le informazioni di concatenazione vi vengono memorizzate in una tabella separata, che contiene una voce per ogni blocco del supporto."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quale affermazione sui Soft Links nei sistemi Unix è corretta (confronto con l'esercizio 7)?",
+      "options": [
+        "Possono essere creati solo all'interno dello stesso file system",
+        "Non possono riferire a directory",
+        "Possono essere creati oltre i confini del file system",
+        "Puntano direttamente allo stesso I-Node del file originale"
+      ],
+      "correct": 2,
+      "explanation": "I Soft Links possono essere creati oltre i confini del file system e possono riferire a directory; gli Hard Links, invece, solo all'interno dello stesso file system."
+    },
+    {
+      "type": "single-choice",
+      "question": "Che cosa si intende per file system virtuale (VFS) (confronto con l'esercizio 8)?",
+      "options": [
+        "Uno strato di astrazione che fornisce un'interfaccia unificata per diversi file system",
+        "Un file system gestito esclusivamente nella memoria principale",
+        "Una tabella delle partizioni per macchine virtuali",
+        "Un metodo per la compressione dei blocchi di dati"
+      ],
+      "correct": 0,
+      "explanation": "VFS sta per file system virtuali: uno strato di astrazione tra il software applicativo e le diverse implementazioni di file system, con un'interfaccia unificata."
+    },
+    {
+      "type": "text-input",
+      "question": "Qual è il nome dello strumento Unix per il controllo della coerenza di un file system (confronto con l'esercizio 12)?",
+      "answer": "fsck",
+      "explanation": "fsck (File System Consistency Check) è lo strumento Unix descritto nella lezione per il controllo e il ripristino della coerenza nei sistemi basati su Unix."
+    }
+  ]
+}

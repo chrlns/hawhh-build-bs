@@ -1,0 +1,42 @@
+{
+  "lesson": "01-02-betriebssystem-als-schnittstelle-zur-hardware",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Pour quoi le système d'exploitation agit-il, selon Tanenbaum dans la leçon ?",
+      "options": [
+        "Pour une abstraction purement matérielle sans composantes logicielles propres",
+        "Pour un compilateur servant à traduire des programmes d'application",
+        "Pour une sorte de « machine étendue »",
+        "Pour un protocole réseau de systèmes répartis"
+      ],
+      "correct": 2,
+      "explanation": "La leçon désigne le système d'exploitation comme une sorte de « machine étendue » qui fait apparaître l'ordinateur, pour les applications et les utilisateurs, comme une unité abstraite et plus maniable."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quelles fonctions système appelle, selon l'exemple de la leçon, un éditeur de texte pour charger un fichier ?",
+      "options": [
+        "Les fonctions système create et write",
+        "Les fonctions système open et read",
+        "Les fonctions système load et run",
+        "Les fonctions système start et stop"
+      ],
+      "correct": 1,
+      "explanation": "Dans l'exemple, un éditeur de texte appelle, pour charger un fichier, la fonction système open suivie de read."
+    },
+    {
+      "type": "single-choice",
+      "question": "Que définit l'API POSIX selon la leçon ?",
+      "options": [
+        "Le design graphique de l'interface Unix",
+        "La mise en page du système de fichiers de l'Intel 80386",
+        "Les protocoles réseau d'Internet",
+        "Notamment des appels système et des fonctions de shell"
+      ],
+      "correct": 3,
+      "explanation": "L'API POSIX est une interface de système d'exploitation standardisée, utilisée principalement dans les systèmes de type Unix, qui définit notamment des appels système et des fonctions de shell."
+    }
+  ]
+}

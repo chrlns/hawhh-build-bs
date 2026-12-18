@@ -1,0 +1,5 @@
+{"lesson":"08-04-beispiele","generated":true,"items":[
+  {"type":"single-choice","question":"Depuis quelle version Oracle VirtualBox est-il également disponible pour les hôtes MacOS/ARM ?","options":["Version 6.0","Version 6.1","Version 7.0","Version 7.1"],"correct":3,"explanation":"VirtualBox offrait à l'origine uniquement la virtualisation x86 avec support de l'hôte, mais est disponible depuis la version 7.1 également pour les hôtes MacOS/ARM."},
+  {"type":"single-choice","question":"Les FreeBSD Jails sont une extension de quel appel système ?","options":["chroot","cgroups","Namespaces","AppArmor"],"correct":0,"explanation":"Les FreeBSD Jails sont une extension de chroot, un appel système permettant de modifier le répertoire racine d'un processus et de tous ses processus enfants."},
+  {"type":"single-choice","question":"Avec quoi QEMU prend-il en charge le débogage en mode noyau, selon la leçon ?","options":["Avec les Guest Additions","Avec EXDI","Avec les cgroups","Avec AppArmor"],"correct":1,"explanation":"QEMU prend en charge le débogage en mode noyau avec EXDI."}
+]}

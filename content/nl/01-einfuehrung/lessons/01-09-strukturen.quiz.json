@@ -1,0 +1,42 @@
+{
+  "lesson": "01-09-strukturen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Hoe loopt het besturingssysteem in monolithische systemen volgens de les?",
+      "options": [
+        "Als aparte processen in de gebruikersmodus",
+        "Als «een programma» in de kernelmodus, waarbij alle functies een gemeenschappelijke adresruimte delen",
+        "Als een dienstensammlung die via een netwerk gedistribueerd wordt",
+        "Als een virtuele machine op een hypervisor"
+      ],
+      "correct": 1,
+      "explanation": "In monolithische systemen loopt het volledige besturingssysteem als «een programma» in de kernelmodus; alle functies delen een gemeenschappelijke adresruimte."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welke van de volgende zijn volgens de les voorbeelden van monolithische systemen?",
+      "options": [
+        "MINIX en GNU Hurd",
+        "Windows NT en macOS (Darwin)",
+        "Vroege versies van Unix en de Linux-kernel",
+        "CTSS en MULTICS"
+      ],
+      "correct": 2,
+      "explanation": "Vroege versies van Unix en de Linux-kernel worden in de les als voorbeelden van monolithische systemen genoemd."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wat is een nadeel van monolithische systemen volgens de les?",
+      "options": [
+        "Functieaanroepen kunnen alleen met grote overhead gebeuren",
+        "De componenten kunnen geen gemeenschappelijke adresruimte gebruiken",
+        "Directe toegang tot hardwarebronnen is niet mogelijk",
+        "Een fout in een deel van het systeem kan potentieel het hele systeem laten crashen"
+      ],
+      "correct": 3,
+      "explanation": "Een fout in een deel van het systeem kan bij monolithische systemen potentieel het hele systeem laten crashen, wat de stabiliteit en betrouwbaarheid schaadt."
+    }
+  ]
+}

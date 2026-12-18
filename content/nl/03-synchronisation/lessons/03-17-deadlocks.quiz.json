@@ -1,0 +1,42 @@
+{
+  "lesson": "03-17-deadlocks",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Wat is een deadlock (een klemming) volgens de les?",
+      "options": [
+        "Een toestand waarin alle processen sneller lopen dan de planner ze kan beheren",
+        "Een toestand waarin een set van processen (minstens twee) geblokkeerd is en elk wacht op een gebeurtenis die alleen door een ander proces uit deze set kan worden veroorzaakt",
+        "Een toestand waarin een proces eindeloos veel resources aanvraagt",
+        "Een toestand waarin een proces wacht op het einde van al zijn kindprocessen"
+      ],
+      "correct": 1,
+      "explanation": "Een deadlock is een toestand waarbij een set van processen (minstens twee) geblokkeerd is en elk proces wacht op een gebeurtenis die alleen door een ander proces uit deze set kan worden veroorzaakt."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welke van de volgende behoren tot de vier noodzakelijke voorwaarden (Coffman-voorwaarden) voor deadlocks?",
+      "options": [
+        "Houden en wachten (Hold and Wait)",
+        "Voorafgaande kennis van de maximale resource-aanvragen",
+        "Geen verdringing (No Preemption)",
+        "Circulair wachten (Circular Wait)"
+      ],
+      "correct": [0, 2, 3],
+      "explanation": "De vier Coffman-voorwaarden zijn wederzijdse uitsluiting, houden en wachten, geen verdringing en circulair wachten; voorafgaande kennis van aanvragen hoort bij het bankiersalgoritme."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wat betekent volgens de les dat de Coffman-voorwaarden noodzakelijk maar niet voldoende zijn?",
+      "options": [
+        "Een deadlock treedt reeds op wanneer slechts één van de voorwaarden vervuld is",
+        "Een deadlock kan alleen optreden wanneer alle vier de voorwaarden vervuld zijn, maar hoeft zelf dan niet per se in te treden",
+        "De voorwaarden gelden alleen voor Unix-systemen",
+        "De voorwaarden kunnen door de programmeur op elk moment worden opgeheven"
+      ],
+      "correct": 1,
+      "explanation": "Een deadlock kan alleen optreden wanneer alle vier de voorwaarden vervuld zijn, maar hij hoeft niet per se op te treden, zelfs wanneer alle voorwaarden vervuld zijn."
+    }
+  ]
+}

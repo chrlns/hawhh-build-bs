@@ -1,0 +1,42 @@
+{
+  "lesson": "03-04-aktives-warten",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "O que significa espera ativa (busy waiting) segundo a lição?",
+      "options": [
+        "Um processo é colocado em estado de repouso pelo kernel do sistema operacional",
+        "Um processo libera seus recursos para outro processo",
+        "Um processo verifica continuamente o estado de uma condição até que ela esteja satisfeita",
+        "Um processo aguarda uma notificação por sinal"
+      ],
+      "correct": 2,
+      "explanation": "A espera ativa, também chamada de «busy waiting», significa que um processo verifica continuamente o estado de uma condição até que ela esteja satisfeita."
+    },
+    {
+      "type": "single-choice",
+      "question": "O que vale para o processo em espera ativa durante a espera?",
+      "options": [
+        "Ele devolve completamente seus recursos ao kernel.",
+        "Ele consome tempo de CPU sem realizar trabalho produtivo.",
+        "Ele é enfileirado na fila de espera de um semáforo.",
+        "Ele recebe uma prioridade mais alta no escalonador (scheduling)."
+      ],
+      "correct": 1,
+      "explanation": "Durante a espera ativa, o processo consome tempo de CPU sem realizar trabalho produtivo; por isso, o método é frequentemente ineficiente."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quando a espera ativa é usada no kernel do Linux segundo a lição?",
+      "options": [
+        "Quando uma técnica de sincronização mais avançada causaria overhead excessivo",
+        "Quando muitas threads querem acessar o mesmo recurso simultaneamente",
+        "Quando o kernel recebe um sinal de um processo de usuário",
+        "Quando um processo espera por uma condição por mais de um segundo"
+      ],
+      "correct": 0,
+      "explanation": "No Linux, a espera ativa é usada no kernel em poucos pontos, quando uma técnica de sincronização mais avançada causaria overhead excessivo, por exemplo, quando o kernel precisa aguardar por apenas poucos ciclos de CPU."
+    }
+  ]
+}

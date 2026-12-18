@@ -1,0 +1,42 @@
+{
+  "lesson": "01-09-strukturen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Comment le système d'exploitation s'exécute-t-il, selon la leçon, dans les systèmes monolithiques ?",
+      "options": [
+        "Comme des processus séparés en mode utilisateur",
+        "Comme « un seul programme » en mode noyau, où toutes les fonctions partagent un espace d'adressage commun",
+        "Comme une collection de services répartis via un réseau",
+        "Comme machine virtuelle sur un hyperviseur"
+      ],
+      "correct": 1,
+      "explanation": "Dans les systèmes monolithiques, l'ensemble du système d'exploitation s'exécute comme « un seul programme » en mode noyau ; toutes les fonctions partagent un espace d'adressage commun."
+    },
+    {
+      "type": "single-choice",
+      "question": "Lesquelles des options suivantes sont, selon la leçon, des exemples de systèmes monolithiques ?",
+      "options": [
+        "MINIX et GNU Hurd",
+        "Windows NT et macOS (Darwin)",
+        "Les premières versions d'Unix et le noyau Linux",
+        "CTSS et MULTICS"
+      ],
+      "correct": 2,
+      "explanation": "Les premières versions d'Unix et le noyau Linux sont cités dans la leçon comme exemples de systèmes monolithiques."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quel est un inconvénient des systèmes monolithiques, selon la leçon ?",
+      "options": [
+        "Les appels de fonctions ne peuvent avoir lieu qu'avec un grand surcoût",
+        "Les composantes ne peuvent pas utiliser un espace d'adressage commun",
+        "Un accès direct aux ressources matérielles n'est pas possible",
+        "Une erreur dans une partie du système peut potentiellement faire planter l'ensemble du système"
+      ],
+      "correct": 3,
+      "explanation": "Une erreur dans une partie du système peut, dans les systèmes monolithiques, potentiellement faire planter l'ensemble du système, ce qui nuit à la stabilité et à la fiabilité."
+    }
+  ]
+}

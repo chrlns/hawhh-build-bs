@@ -1,0 +1,60 @@
+{
+  "lesson": "07-10-uebungen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Exercício 1: Cite os três objetivos principais de proteção da segurança de TI. Qual opção os cita corretamente?",
+      "options": [
+        "Confidencialidade, integridade, disponibilidade",
+        "Disfarce, criptografia, autenticidade",
+        "Integridade, rastreabilidade, anonimato",
+        "Disponibilidade, confidencialidade, responsabilidade"
+      ],
+      "correct": 0,
+      "explanation": "A lição 07-01 menciona como objetivos de proteção da segurança de TI a confidencialidade, a integridade e a disponibilidade."
+    },
+    {
+      "type": "single-choice",
+      "question": "Exercício 2: O que se entende por um domínio de proteção em um sistema operacional?",
+      "options": [
+        "Um conjunto de pares (objeto, direitos)",
+        "Uma lista de todos os usuários de uma rede",
+        "Uma área de memória fisicamente delimitada",
+        "Um protocolo para transmissão criptografada"
+      ],
+      "correct": 0,
+      "explanation": "A lição 07-03 define um domínio de proteção como um conjunto de pares (objeto, direitos)."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Exercício 5: Cite três possibilidades para a autenticação de usuários. Quais das seguintes opções são mencionadas nas lições como métodos de autenticação?",
+      "options": [
+        "Proteção por senha",
+        "Senhas de uso único",
+        "Autenticação biométrica",
+        "Configuração de firewall"
+      ],
+      "correct": [0, 1, 2],
+      "explanation": "As lições descrevem métodos com senha, senhas de uso único (método de Lamport) e abordagens biométricas como métodos de autenticação."
+    },
+    {
+      "type": "text-input",
+      "question": "Exercício 8: O que é ASLR? Indique a designação completa da abreviação.",
+      "answer": "Address Space Layout Randomization",
+      "explanation": "ASLR significa Address Space Layout Randomization, conforme descrito na lição 07-08."
+    },
+    {
+      "type": "single-choice",
+      "question": "Exercício 9: Explique o modo de funcionamento do método de senhas de uso único de Lamport. Em que princípio ele se baseia?",
+      "options": [
+        "Sequências de números geradas aleatoriamente",
+        "Aplicação repetida de uma função hash criptográfica (cadeia de hash unidirecional)",
+        "Criptografia simétrica com chave compartilhada",
+        "Sincronização baseada em tempo com o servidor"
+      ],
+      "correct": 1,
+      "explanation": "No método de Lamport, as senhas de uso único são geradas pela aplicação repetida de uma função hash criptográfica (cadeia de hash unidirecional)."
+    }
+  ]
+}

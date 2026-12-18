@@ -1,0 +1,42 @@
+{
+  "lesson": "05-05-master-boot-record-und-partitionen",
+  "generated": true,
+  "items": [
+    {
+      "type": "multiple-choice",
+      "question": "Uit welke elementen bestaat de Master Boot Record (MBR) volgens de les typischerwijs?",
+      "options": [
+        "Bootloader-code",
+        "Een partitietabel",
+        "Een kopie van de superblock",
+        "Een signatuur voor de identificatie van de MBR"
+      ],
+      "correct": [0, 1, 3],
+      "explanation": "De MBR bestaat typischerwijs uit een bootloader-code, een partitietabel en een signatuur voor de identificatie van de MBR."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wat gebeurt er volgens de les nadat de MBR-code de actieve partitie geïdentificeerd heeft?",
+      "options": [
+        "Hij legt een nieuwe partitietabel aan",
+        "Hij kopieert de superblock naar het hoofdgeheugen",
+        "Hij laadt het bootblok ervan en draagt de controle over aan het daar opgeslagen besturingssysteem",
+        "Hij controleert alle gegevensblokken op hun bezetting"
+      ],
+      "correct": 2,
+      "explanation": "De MBR-code identificeert de actieve partitie, laadt het bootblok ervan en draagt de controle over aan het daar opgeslagen besturingssysteem."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wat wordt volgens de les opgestart met de bootloader-code van de MBR?",
+      "options": [
+        "Direct alleen de kern",
+        "Ofwel de kern ofwel een systeemloader zoals GRUB",
+        "De vrijelijst van het bestandssysteem",
+        "De partitietabel van de gegevensdrager"
+      ],
+      "correct": 1,
+      "explanation": "De bootloader-code is uitvoerbare code waarmee óf de kern óf (vaak) krachtigere systeemloaders zoals GRUB opgestart wordt."
+    }
+  ]
+}

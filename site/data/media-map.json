@@ -10,5 +10,5 @@
   "plattenlayout.svg": "generiert: content/de/05-dateisysteme/media/plattenlayout.svg",
   "io-schichten.svg": "generiert: content/de/06-eingabeausgabe/media/io-schichten.svg",
   "authentifizierung-faktoren.svg": "generiert: content/de/07-sicherheitsaspekte/media/authentifizierung-faktoren.svg",
-  "vmm-typen.svg": "generiert: content/en/08-virtualisierung/media/vmm-typen.svg"
+  "vmm-typen.svg": "generiert: content/de/08-virtualisierung/media/vmm-typen.svg"
 }

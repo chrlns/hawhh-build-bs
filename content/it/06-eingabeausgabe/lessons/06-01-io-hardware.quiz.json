@@ -1,0 +1,42 @@
+{
+  "lesson": "06-01-io-hardware",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quali dispositivi vengono indicati nella lezione come tipici dispositivi di output?",
+      "options": [
+        "Tastiere, mouse e sensori",
+        "Dischi rigidi e DVD",
+        "Schermi, stampanti e bracci robotici",
+        "Dispositivi di rete e socket"
+      ],
+      "correct": 2,
+      "explanation": "La lezione indica schermi, stampanti e bracci robotici come tipici dispositivi di output (con l'osservazione che i bracci robotici forse non sono ancora così tipici). Tastiere, mouse e sensori vengono invece elencati come dispositivi di input."
+    },
+    {
+      "type": "single-choice",
+      "question": "Secondo quale classazione approssimativa si distinguono i dispositivi di input e di output dal punto di vista della programmazione?",
+      "options": [
+        "In dispositivi interni ed esterni",
+        "In dispositivi orientati a blocchi (Block Devices) e dispositivi orientati ai caratteri (Character Devices)",
+        "In dispositivi analogici e digitali",
+        "In dispositivi controllati dal processore e autonome"
+      ],
+      "correct": 1,
+      "explanation": "Secondo la lezione, la classazione approssimativa distingue tra dispositivi orientati a blocchi (Block Devices) e dispositivi orientati ai caratteri (Character Devices), sebbene esistano anche dispositivi che non è possibile assegnare in modo univoco."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quali compiti svolge il sistema operativo, secondo la lezione, nell'ambito dell'input e dell'output?",
+      "options": [
+        "Inizializza l'hardware",
+        "Controlla gli accessi ai dispositivi",
+        "Sviluppa lato hardware le periferiche",
+        "Garantisce una distribuzione equa delle risorse"
+      ],
+      "correct": [0, 1, 3],
+      "explanation": "La lezione descrive il sistema operativo come gestore dell'hardware, che lo inizializza, controlla gli accessi e garantisce una distribuzione sicura ed equa delle risorse. Lo sviluppo hardware delle periferiche non è invece uno dei suoi compiti menzionati."
+    }
+  ]
+}

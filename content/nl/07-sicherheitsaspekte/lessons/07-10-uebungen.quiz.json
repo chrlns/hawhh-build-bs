@@ -1,0 +1,60 @@
+{
+  "lesson": "07-10-uebungen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Oefening 1: Noem de drie hoofdbeschermingsdoelen van de IT-beveiliging. Welke optie noemt u correct?",
+      "options": [
+        "Vertrouwelijkheid, integriteit, beschikbaarheid",
+        "Versluiering, versleuteling, echtheid",
+        "Integriteit, navolgbaarheid, anonymiteit",
+        "Beschikbaarheid, vertrouwelijkheid, aansprakelijkheid"
+      ],
+      "correct": 0,
+      "explanation": "Les 07-01 noemt als beschermingsdoelen van de IT-beveiliging vertrouwelijkheid, integriteit en beschikbaarheid."
+    },
+    {
+      "type": "single-choice",
+      "question": "Oefening 2: Wat verstaat men onder een beveiligingsdomein in een besturingssysteem?",
+      "options": [
+        "Een verzameling van (object, rechten)-paren",
+        "Een lijst van alle gebruikers van een netwerk",
+        "Een fysisch afgebakend geheugengebied",
+        "Een protocol voor versleutelde overdracht"
+      ],
+      "correct": 0,
+      "explanation": "Les 07-03 definieert een beveiligingsdomein als een verzameling van (object, rechten)-paren."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Oefening 5: Noem drie mogelijkheden voor gebruikersauthenticatie. Welke van de volgende opties worden in de lessen als authenticatiemethoden genoemd?",
+      "options": [
+        "Wachtwoordbeveiliging",
+        "Eenmalige wachtwoorden",
+        "Biometrische authenticatie",
+        "Firewall-configuratie"
+      ],
+      "correct": [0, 1, 2],
+      "explanation": "De lessen beschrijven wachtwoordmethoden, eenmalige wachtwoorden (Lamport-methode) en biometrische benaderingen als authenticatiemethoden."
+    },
+    {
+      "type": "text-input",
+      "question": "Oefening 8: Wat is ASLR? Geef de volledige benaming van de afkorting.",
+      "answer": "Address Space Layout Randomization",
+      "explanation": "ASLR staat voor Address Space Layout Randomization, zoals beschreven in les 07-08."
+    },
+    {
+      "type": "single-choice",
+      "question": "Oefening 9: Leg de werking uit van de methode van Lamport voor eenmalige wachtwoorden. Op welk principe is zij gebaseerd?",
+      "options": [
+        "Willekeurig gegenereerde getallenrijen",
+        "Herhaalde toepassing van een cryptografische hashfunctie (eenrichtingshashketen)",
+        "Symmetrische versleuteling met gedeelde sleutel",
+        "Tijdsgebonden synchronisatie met de server"
+      ],
+      "correct": 1,
+      "explanation": "Bij de Lamport-methode worden de eenmalige wachtwoorden gegenereerd door herhaaldelijke toepassing van een cryptografische hashfunctie (eenrichtingshashketen)."
+    }
+  ]
+}

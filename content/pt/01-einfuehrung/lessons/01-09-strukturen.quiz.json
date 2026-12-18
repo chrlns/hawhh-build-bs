@@ -1,0 +1,42 @@
+{
+  "lesson": "01-09-strukturen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Como o sistema operacional roda em sistemas monolíticos, segundo a lição?",
+      "options": [
+        "Como processos separados no modo usuário",
+        "Como «um programa» no modo kernel, cujas todas as funções compartilham um espaço de endereçamento comum",
+        "Como uma coleção de serviços distribuída pela rede",
+        "Como máquina virtual em um hypervisor"
+      ],
+      "correct": 1,
+      "explanation": "Em sistemas monolíticos, todo o sistema operacional roda como «um programa» no modo kernel; todas as funções compartilham um espaço de endereçamento comum."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quais dos seguintes, segundo a lição, são exemplos de sistemas monolíticos?",
+      "options": [
+        "MINIX e GNU Hurd",
+        "Windows NT e macOS (Darwin)",
+        "Versões iniciais do Unix e o kernel Linux",
+        "CTSS e MULTICS"
+      ],
+      "correct": 2,
+      "explanation": "Versões iniciais do Unix e o kernel Linux são citados na lição como exemplos de sistemas monolíticos."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qual é uma desvantagem dos sistemas monolíticos, segundo a lição?",
+      "options": [
+        "As chamadas de função só podem ocorrer com grande sobrecarga (overhead)",
+        "Os componentes não podem usar um espaço de endereçamento comum",
+        "O acesso direto aos recursos de hardware não é possível",
+        "Um erro em uma parte do sistema pode potencialmente derrubar todo o sistema"
+      ],
+      "correct": 3,
+      "explanation": "Em sistemas monolíticos, um erro em uma parte do sistema pode potencialmente derrubar todo o sistema, o que compromete a estabilidade e a confiabilidade."
+    }
+  ]
+}

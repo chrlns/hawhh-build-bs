@@ -1,0 +1,72 @@
+{
+  "lesson": "07-11-quiz",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Como um domínio de proteção é definido em sistemas baseados em UNIX (incluindo Linux)?",
+      "options": [
+        "Pela combinação de nome de host e número de processo",
+        "Pela combinação de User ID (UID) e Group ID (GID)",
+        "Pela combinação de número de porta e endereço IP",
+        "Pela combinação de token de sessão e carimbo de tempo"
+      ],
+      "correct": 1,
+      "explanation": "Em sistemas baseados em UNIX, um domínio é definido pela combinação de User ID (UID) e Group ID (GID)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qual princípio afirma que cada processo deve ser equipado apenas com os direitos mínimos necessários para cumprir suas tarefas?",
+      "options": [
+        "Princípio da máxima transparência",
+        "Princípio da menor complexidade",
+        "Princípio do menor privilégio (Principle of Least Privilege)",
+        "Princípio dos quatro olhos"
+      ],
+      "correct": 2,
+      "explanation": "O princípio do menor privilégio (Principle of Least Privilege) afirma que cada processo deve ser equipado apenas com os direitos mínimos necessários."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qual função insegura em C é mencionada na lição como motivo típico de um buffer overflow?",
+      "options": [
+        "sprintf",
+        "strlen",
+        "malloc",
+        "strcpy"
+      ],
+      "correct": 3,
+      "explanation": "A lição menciona funções inseguras como strcpy em C, que não realizam nenhuma verificação do tamanho do buffer."
+    },
+    {
+      "type": "single-choice",
+      "question": "Por que os «Data-Only Attacks» são especialmente difíceis de detectar e impedir?",
+      "options": [
+        "Porque são dirigidos exclusivamente a bibliotecas de hardware",
+        "Porque só podem ser executados à noite",
+        "Porque não causam anomalias óbvias no fluxo do programa",
+        "Porque sempre vêm acompanhados de uma criptografia"
+      ],
+      "correct": 2,
+      "explanation": "Tais ataques manipulam valores de dados em vez do fluxo de controle e não causam anomalias óbvias no fluxo do programa."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quais das seguintes técnicas de ataque são descritas no capítulo como técnicas para explorar falhas de segurança?",
+      "options": [
+        "Ataques de buffer overflow",
+        "Ataques de format string",
+        "Injeção de comandos",
+        "Análise de tráfego (Traffic-Shape)"
+      ],
+      "correct": [0, 1, 2],
+      "explanation": "O capítulo trata ataques de buffer overflow, ataques de format string e ataques de injeção de comandos como técnicas para explorar falhas de segurança."
+    },
+    {
+      "type": "text-input",
+      "question": "No exemplo de Lamport da lição sobre autenticação, calcula-se f(x) = (3x² + 5) mod 11 com os valores P1 = 6 e P2 = 3. Que valor resulta P3 = f(P2)? (Digite apenas o número.)",
+      "answer": "10",
+      "explanation": "No exemplo da lição, vale P3 = f(P2) = f(3) = 10."
+    }
+  ]
+}

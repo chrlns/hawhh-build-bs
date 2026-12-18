@@ -18,7 +18,7 @@ Ein zentrales Konzept des UNIX-V7-Dateisystems ist die Verwendung von I-Nodes. J
 
 *[in Arbeit]*
 
-Eine bemerkenswerte Eigenschaft des UNIX-V7-Dateisystems ist die Möglichkeit, jede Partition (jedes Dateisystem) an beliebiger Stelle in der Verzeichnishierarchie einzuhängen („mount"). Dies ermöglicht eine flexible Organisation des Gesamtdateisystems über mehrere physische Datenträger hinweg.
+Eine bemerkenswerte Eigenschaft des UNIX-V7-Dateisystems ist die Möglichkeit, jede Partition (jedes Dateisystem) an beliebiger Stelle in der Verzeichnishierarchie einzuhängen („mount“). Dies ermöglicht eine flexible Organisation des Gesamtdateisystems über mehrere physische Datenträger hinweg.
 
 Die Suche nach einer Datei, beispielsweise `/usr/ast/mbox`, erfolgt schrittweise durch Traversierung der Verzeichnisstruktur, wobei jeder Schritt einen I-Node-Zugriff und möglicherweise mehrere Datenblockzugriffe erfordert.
 

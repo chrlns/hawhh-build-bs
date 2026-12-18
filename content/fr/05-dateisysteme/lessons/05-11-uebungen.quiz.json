@@ -1,0 +1,60 @@
+{
+  "lesson": "05-11-uebungen",
+  "generated": true,
+  "items": [
+    {
+      "type": "multiple-choice",
+      "question": "Lesquelles des informations suivantes font partie des attributs de fichiers typiques (comparaison avec la tâche 3) ?",
+      "options": [
+        "Taille",
+        "Droits d'accès",
+        "Clés de chiffrement",
+        "Secteur de démarrage"
+      ],
+      "correct": [0, 1],
+      "explanation": "Les informations de gestion d'un fichier comprennent, selon la leçon, entre autres la taille, la date de stockage, l'état, éventuellement le type de fichier, ainsi que les droits de possession et d'accès."
+    },
+    {
+      "type": "single-choice",
+      "question": "Que signifie l'abréviation FAT (comparaison avec la tâche 5) ?",
+      "options": [
+        "File Attribute Table",
+        "File Allocation Table",
+        "File Access Table",
+        "Fragment Allocation Table"
+      ],
+      "correct": 1,
+      "explanation": "FAT signifie File Allocation Table ; les informations de chaînage y sont stockées dans une table séparée qui contient une entrée pour chaque bloc du support de données."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quelle affirmation sur les Soft Links dans les systèmes Unix est correcte (comparaison avec la tâche 7) ?",
+      "options": [
+        "Ils ne peuvent être créés qu'à l'intérieur du même système de fichiers",
+        "Ils ne peuvent pas référencer de répertoires",
+        "Ils peuvent être créés au-delà des frontières de systèmes de fichiers",
+        "Ils pointent directement sur le même I-Node que le fichier d'origine"
+      ],
+      "correct": 2,
+      "explanation": "Les Soft Links peuvent être créés au-delà des frontières de systèmes de fichiers et référencer des répertoires ; les Hard Links, en revanche, seulement à l'intérieur du même système de fichiers."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qu'entend-on par un système de fichiers virtuel (VFS) (comparaison avec la tâche 8) ?",
+      "options": [
+        "Une couche d'abstraction qui fournit une interface unifiée pour différents systèmes de fichiers",
+        "Un système de fichiers fonctionnant exclusivement en mémoire vive",
+        "Une table de partitions pour machines virtuelles",
+        "Une méthode de compression de blocs de données"
+      ],
+      "correct": 0,
+      "explanation": "VFS désigne les systèmes de fichiers virtuels : une couche d'abstraction entre le logiciel d'application et les différentes implémentations de systèmes de fichiers, avec une interface unifiée."
+    },
+    {
+      "type": "text-input",
+      "question": "Quel est le nom de l'outil Unix de vérification de la cohérence d'un système de fichiers (comparaison avec la tâche 12) ?",
+      "answer": "fsck",
+      "explanation": "fsck (File System Consistency Check) est l'outil Unix décrit dans la leçon pour la vérification et la restauration de la cohérence des systèmes basés sur Unix."
+    }
+  ]
+}

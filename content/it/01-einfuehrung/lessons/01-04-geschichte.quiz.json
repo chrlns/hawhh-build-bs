@@ -1,0 +1,42 @@
+{
+  "lesson": "01-04-geschichte",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Da quale tecnologia fu caratterizzata la prima generazione dei sistemi informatici (1945-1955)?",
+      "options": [
+        "Transistor ed elaborazione a lotti",
+        "Tubi a vuoto e relè",
+        "Circuiti integrati e multiprogrammazione",
+        "Microprocessori e interfacce grafiche"
+      ],
+      "correct": 1,
+      "explanation": "La prima generazione fu, secondo la lezione, caratterizzata da tubi a vuoto e relè; sistemi operativi nel senso odierno non esistevano ancora."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quale metodo venne introdotto nella seconda generazione per aumentare l'efficienza?",
+      "options": [
+        "La multiprogrammazione",
+        "Il time-sharing",
+        "La macchina virtuale",
+        "L'elaborazione a lotti (Batch Processing)"
+      ],
+      "correct": 3,
+      "explanation": "Con i transistor, nella seconda generazione, venne introdotta l'elaborazione a lotti (Batch Processing), per aumentare l'efficienza."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quali computer dominarono, secondo la lezione, l'epoca della prima generazione?",
+      "options": [
+        "IBM System/360 e CTSS",
+        "ENIAC e MULTICS",
+        "Zuse Z3 e ENIAC",
+        "Intel 8086 e IBM PC"
+      ],
+      "correct": 2,
+      "explanation": "Computer come lo Zuse Z3 e l'ENIAC dominarono l'epoca della prima generazione."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "lesson": "03-08-verwaltung-von-pufferspeichern",
+  "generated": true,
+  "items": [
+    {
+      "type": "multiple-choice",
+      "question": "Quais semáforos são tipicamente usados no problema do produtor-consumidor com buffers, segundo a lição?",
+      "options": [
+        "Um mutex para a sincronização do acesso ao buffer",
+        "Um semáforo genérico para contar os espaços de buffer ocupados",
+        "Um semáforo genérico para contar os espaços de buffer livres",
+        "Um semáforo binário para contar os processos produtores ativos"
+      ],
+      "correct": [0, 1, 2],
+      "explanation": "Tipicamente são usados três semáforos: um mutex para o acesso ao buffer, um semáforo genérico para os espaços ocupados e um semáforo genérico para os espaços livres."
+    },
+    {
+      "type": "single-choice",
+      "question": "Com o que é inicializado o contador de espaços livres na solução com semáforos?",
+      "options": [
+        "Com 0",
+        "Com 1",
+        "Com n, o tamanho do buffer",
+        "Com o número de processos produtores"
+      ],
+      "correct": 2,
+      "explanation": "Na inicialização temos: «empty = n; // Zähler für freie Plätze, n = Puffergröße»."
+    },
+    {
+      "type": "single-choice",
+      "question": "O que deve ser evitado no problema do produtor-consumidor, segundo a lição?",
+      "options": [
+        "Tanto o estouro (elementos demais para o buffer) quanto o esvaziamento",
+        "Uma prioridade muito alta dos processos consumidores",
+        "A escrita simultânea de todos os produtores no buffer",
+        "A leitura bloqueante em um buffer vazio"
+      ],
+      "correct": 0,
+      "explanation": "O desafio consiste em sincronizar o acesso e garantir que não ocorram nem estouro nem esvaziamento."
+    }
+  ]
+}

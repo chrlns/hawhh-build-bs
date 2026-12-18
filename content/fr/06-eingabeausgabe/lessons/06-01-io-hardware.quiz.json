@@ -1,0 +1,42 @@
+{
+  "lesson": "06-01-io-hardware",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quels périphériques sont cités dans la leçon comme périphériques de sortie typiques ?",
+      "options": [
+        "Claviers, souris et capteurs",
+        "Disques durs et DVD",
+        "Écrans, imprimantes et bras robotisés",
+        "Appareils réseau et sockets"
+      ],
+      "correct": 2,
+      "explanation": "La leçon cite les écrans, les imprimantes et les bras robotisés comme périphériques de sortie typiques (avec la remarque que les bras robotisés ne sont peut-être pas encore si typiques). Les claviers, les souris et les capteurs sont en revanche listés comme périphériques d'entrée."
+    },
+    {
+      "type": "single-choice",
+      "question": "Selon quelle classification grossière les périphériques d'entrée et de sortie sont-ils distingués du point de vue de la programmation ?",
+      "options": [
+        "En périphériques internes et externes",
+        "En périphériques orientés bloc (Block Devices) et périphériques orientés caractère (Character Devices)",
+        "En périphériques analogiques et numériques",
+        "En périphériques pilotés par processeur et périphériques autonomes"
+      ],
+      "correct": 1,
+      "explanation": "Selon la leçon, la classification grossière distingue les périphériques orientés bloc (Block Devices) et les périphériques orientés caractère (Character Devices), bien qu'il existe aussi des appareils qui ne peuvent pas être attribués de manière univoque."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quelles tâches le système d'exploitation assume-t-il, selon la leçon, dans le domaine des entrées et sorties ?",
+      "options": [
+        "Il initialise le matériel",
+        "Il contrôle les accès aux périphériques",
+        "Il développe côté matériel les périphériques",
+        "Il assure une répartition équitable des ressources"
+      ],
+      "correct": [0, 1, 3],
+      "explanation": "La leçon décrit le système d'exploitation comme gestionnaire du matériel, en l'initialisant, en contrôlant les accès et en assurant une répartition sûre et équitable des ressources. Le développement côté matériel des périphériques ne fait pas partie des tâches mentionnées."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "lesson": "03-09-barrieren",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Wat beschrijft het basisconcept van een barrière?",
+      "options": [
+        "Elke thread mag onmiddellijk doorgaan zodra hij zijn fase heeft afgerond",
+        "Een vast aantal threads stopt tot alle betrokken threads dat punt hebben bereikt; pas dan mogen allen gelijktijdig doorgaan",
+        "Slechts één thread mag de barrière passeren, alle anderen wachten afzonderlijk",
+        "Threads worden beëindigd zodra zij een barrière hebben bereikt"
+      ],
+      "correct": 1,
+      "explanation": "Bij een barrière stopt een vast aantal threads op een punt en wacht het tot alle betrokken threads dat punt hebben bereikt; pas dan mogen allen gelijktijdig doorgaan."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welke klasse uit de Java-standaardbibliotheek wordt in de praktijk volgens de les gebruikt in plaats van een eigen barrière-implementatie?",
+      "options": [
+        "Semaphore",
+        "ReentrantLock",
+        "CyclicBarrier",
+        "Thread"
+      ],
+      "correct": 2,
+      "explanation": "In de praktijk zou men de getoonde Java-implementatie niet gebruiken, maar de klasse CyclicBarrier uit de Java-standaardbibliotheek."
+    },
+    {
+      "type": "single-choice",
+      "question": "Waarvoor wordt in de getoonde implementatie de binaire semaphore «mutex» gebruikt?",
+      "options": [
+        "Om de kritieke sectie te beschermen waarin de telvariabele count wordt bijgewerkt",
+        "Om de threads te beletten in de gate-wachtrij",
+        "Om het aantal threads in de barrière te verdubbelen",
+        "Om de Java-standaardbibliotheek tegen toegang te beschermen"
+      ],
+      "correct": 0,
+      "explanation": "Een binaire semaphore «mutex» wordt gebruikt om de kritieke sectie te beschermen waarin de telvariabele count wordt bijgewerkt."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "lesson": "04-01-grundlagen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Qual requisito do gerenciamento da memória principal exige um cálculo dinâmico de endereços em tempo de execução?",
+      "options": [
+        "A atribuição e a liberação automáticas de memória principal para processos",
+        "O encapsulamento de cada processo por espaços de endereços separados",
+        "A deslocabilidade (relocação) do código de programa na memória principal",
+        "A descarregada automática (swapping out) de processos"
+      ],
+      "correct": 2,
+      "explanation": "A deslocabilidade (relocação) do código de programa na memória principal permite um uso flexível da memória disponível, mas requer, porém, um cálculo dinâmico de endereços em tempo de execução."
+    },
+    {
+      "type": "single-choice",
+      "question": "Para que leva, segundo a lição, o encapsulamento de cada processo por espaços de endereços separados?",
+      "options": [
+        "Ele alivia a Memory Management Unit (MMU) na conversão de endereços",
+        "Ele ajusta dinamicamente o tamanho da página ao tamanho do processo",
+        "Ele reduz a taxa de faltas de página ao mesmo tempo em que há multitarefa",
+        "Ele garante proteção e controle de acesso"
+      ],
+      "correct": 3,
+      "explanation": "O encapsulamento de cada processo por espaços de endereços separados é essencial para garantir proteção e controle de acesso; ele impede que processos acessem indevidamente a área de memória de outros processos."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quais requisitos são citados na lição para o gerenciamento da memória principal?",
+      "options": [
+        "Atribuição e liberação automáticas de memória principal para processos",
+        "Gerenciamento manual de memória pelo programador",
+        "Descarregada automática (swapping out) de processos",
+        "Um tamanho de partição fixo para todos os processos"
+      ],
+      "correct": [0, 2],
+      "explanation": "São citados, entre outros, a atribuição e a liberação automáticas de memória principal, a relocação, espaços de endereços separados e a descarregada automática de processos. O gerenciamento manual desaparece justamente para livrar o programador dessa tarefa."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "lesson": "03-09-barrieren",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Che cosa descrive il concetto fondamentale di una barriere?",
+      "options": [
+        "Ogni thread può continuare subito dopo aver completato la propria fase",
+        "Un numero stabilito di thread si ferma, finché tutti i thread coinvolti non hanno raggiunto tale punto; solo allora tutti possono continuare contemporaneamente",
+        "Solo un thread può attraversare la barriera, tutti gli altri attendono singolarmente",
+        "I thread vengono terminati appena raggiungono una barriera"
+      ],
+      "correct": 1,
+      "explanation": "Con una barriere, un numero stabilito di thread si ferma in un punto e attende, finché tutti i thread coinvolti non hanno raggiunto tale punto; solo allora tutti possono continuare contemporaneamente."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quale classe della libreria standard di Java viene nella pratica utilizzata, secondo la lezione, al posto di una propria implementazione di barriera?",
+      "options": [
+        "Semaphore",
+        "ReentrantLock",
+        "CyclicBarrier",
+        "Thread"
+      ],
+      "correct": 2,
+      "explanation": "Nella pratica non si userebbe l'implementazione Java mostrata, ma la classe CyclicBarrier della libreria standard di Java."
+    },
+    {
+      "type": "single-choice",
+      "question": "A che cosa viene utilizzato, nell'implementazione mostrata, il semaforo binario «mutex»?",
+      "options": [
+        "Per proteggere la sezione critica in cui la variabile contatore count viene aggiornata",
+        "Per impedire ai thread di accedere alla coda di attesa del gate",
+        "Per raddoppiare il numero di thread nella barriera",
+        "Per proteggere la libreria standard di Java dagli accessi"
+      ],
+      "correct": 0,
+      "explanation": "Viene utilizzato un semaforo binario «mutex» per proteggere la sezione critica in cui la variabile contatore count viene aggiornata."
+    }
+  ]
+}

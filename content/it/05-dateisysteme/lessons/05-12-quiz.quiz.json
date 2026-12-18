@@ -1,0 +1,90 @@
+{
+  "lesson": "05-12-quiz",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "In quale anno è stato introdotto il file system UNIX-V7?",
+      "options": [
+        "1969",
+        "1979",
+        "1989",
+        "1991"
+      ],
+      "correct": 1,
+      "explanation": "Il file system UNIX-V7 è stato introdotto nel 1979 e definì principi fondamentali che ancora oggi trovano applicazione in molti file system moderni."
+    },
+    {
+      "type": "single-choice",
+      "question": "Come organizza ext2 il supporto per agevolarne la gestione di file system grandi?",
+      "options": [
+        "In cilindri",
+        "In settori",
+        "In segmenti",
+        "In gruppi di blocchi"
+      ],
+      "correct": 3,
+      "explanation": "Ext2 organizza il supporto in gruppi di blocchi, il che agevola la gestione dei file system grandi e migliora le prestazioni."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quale strumento offre ext2 per la verifica e la riparazione del file system dopo guasti di sistema inattesi?",
+      "options": [
+        "chkdsk",
+        "scandisk",
+        "e2fsck",
+        "fsck"
+      ],
+      "correct": 2,
+      "explanation": "Ext2 offre strumenti come `e2fsck` per la verifica e la riparazione del file system dopo guasti di sistema inattesi."
+    },
+    {
+      "type": "single-choice",
+      "question": "Che cosa contiene secondo la lezione ogni I-Node del file system UNIX-V7?",
+      "options": [
+        "Gli attributi di un file nonché i puntatori ai relativi blocchi di dati",
+        "Esclusivamente il nome del file corrispondente",
+        "Una copia della tabella delle partizioni della partizione",
+        "Il codice del bootloader della partizione"
+      ],
+      "correct": 0,
+      "explanation": "Ogni I-Node contiene gli attributi di un file nonché i puntatori ai relativi blocchi di dati."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quale metodo di allocazione utilizza una tabella separata che contiene una voce per ogni blocco del supporto (confronto con l'esercizio 5)?",
+      "options": [
+        "Allocazione contigua",
+        "File Allocation Table (FAT)",
+        "Allocazione mediante lista concatenata",
+        "Sistema di I-Nodes"
+      ],
+      "correct": 1,
+      "explanation": "La FAT contiene per ogni blocco del supporto una voce che riferisce al blocco successivo di un file oppure segna la fine del file."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quale dimensione del blocco viene indicata nella lezione come dimensione standard di uso comune?",
+      "options": [
+        "4 KiB",
+        "1 KiB",
+        "8 KiB",
+        "64 KiB"
+      ],
+      "correct": 0,
+      "explanation": "Le dimensioni tipiche dei blocchi vanno da 1 KiB (UNIX classico) fino a 64 KiB (MS-DOS/Windows), dove 4 KiB rappresenta una dimensione standard di uso comune."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quale problema sorge con l'allocazione mediante lista concatenata negli accessi casuali?",
+      "options": [
+        "Si produce inevitabilmente uno spreco di spazio in ogni file",
+        "Il file deve essere caricato interamente nella memoria principale",
+        "È necessario scorrere l'intera catena, il che porta a un peggioramento delle prestazioni",
+        "Non è possibile creare file grandi"
+      ],
+      "correct": 2,
+      "explanation": "L'allocazione mediante lista concatenata può portare a un peggioramento delle prestazioni negli accessi casuali, poiché è necessario scorrere l'intera catena."
+    }
+  ]
+}

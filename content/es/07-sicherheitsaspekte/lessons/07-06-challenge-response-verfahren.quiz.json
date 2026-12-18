@@ -1,0 +1,42 @@
+{
+  "lesson": "07-06-challenge-response-verfahren",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "¿Qué ocurre con la clave privada de una smartcard en la autenticación por posesión?",
+      "options": [
+        "Se transmite al servidor en cada inicio de sesión",
+        "Se borra del microchip de la smartcard después de cada uso",
+        "Se guarda en un servidor de copias de seguridad para su recuperación",
+        "Nunca sale de la smartcard"
+      ],
+      "correct": 3,
+      "explanation": "La ventaja radica en que la clave privada nunca sale de la smartcard, lo que aumenta la seguridad."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "¿Cuáles de los siguientes se mencionan en la lección como características biométricas?",
+      "options": [
+        "Huellas dactilares",
+        "Reconocimiento facial",
+        "Caligrafía",
+        "Análisis de la marcha"
+      ],
+      "correct": [0, 1, 3],
+      "explanation": "Entre las características biométricas mencionadas se encuentran las huellas dactilares, el reconocimiento facial, los patrones de iris, los perfiles de voz, la geometría de la mano y el análisis de la marcha; la caligrafía no se menciona."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué ventaja ofrece el procedimiento challenge-response descrito?",
+      "options": [
+        "Se eliminan por completo las costosas comprobaciones de certificados",
+        "El secreto propiamente dicho (el algoritmo) nunca se transmite por la red",
+        "Se las arregla sin ningún algoritmo secreto",
+        "El Challenge se puede reutilizar indefinidamente"
+      ],
+      "correct": 1,
+      "explanation": "Este procedimiento ofrece la ventaja de que el secreto propiamente dicho (el algoritmo) nunca se transmite por la red."
+    }
+  ]
+}

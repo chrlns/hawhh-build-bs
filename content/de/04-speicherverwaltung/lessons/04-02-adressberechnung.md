@@ -13,6 +13,7 @@ Die dynamische Adressumsetzung zur Laufzeit ist eine zentrale Aufgabe der Memory
 Ein *historisches* Verfahren zur Adressumsetzung verwendete Basis- und Limit-Register. Das Basis-Register enthält die Startadresse des Prozess-Speicherbereichs. Die reale Adresse wird durch Addition der logischen Adresse zum Wert des Basis-Registers berechnet. Das Limit-Register definiert die Endadresse des Prozess-Speicherbereichs und dient zur Überprüfung von Schutzverletzungen.
 
 Der Prozess des Compilierens, Linkens und Ladens eines Programms in den Hauptspeicher verdeutlicht die verschiedenen Stufen der Adressberechnung. Der Compiler erzeugt zunächst logische Adressen für die einzelnen Programm-Module. Der Linker fügt diese Module zusammen und erzeugt einen einheitlichen logischen Adressraum. Erst beim Laden des Programms werden die logischen Adressen durch Setzen des Basis-Registers auf reale Hauptspeicheradressen abgebildet.
+
 Diese vergleichsweise einfachen Verfahren wurden durch das Konzept des virtuellen Speichers ersetzt.
 
 ### Einfache Zuweisungs- und Freigabeverfahren

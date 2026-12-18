@@ -1,0 +1,42 @@
+{
+  "lesson": "07-09-formatstring-angriffe",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quel spécificateur de format un assaillant peut-il utiliser lors d'une attaque par chaîne de formatage pour écraser des emplacements mémoire quelconques ?",
+      "options": [
+        "%d",
+        "%x",
+        "%n",
+        "%s"
+      ],
+      "correct": 2,
+      "explanation": "Un assaillant peut utiliser des spécificateurs de format spéciaux comme %n pour écraser des emplacements mémoire quelconques."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quelle fonction est mentionnée dans la leçon comme alternative sûre pour manipuler les chaînes de formatage avec plus de soin ?",
+      "options": [
+        "puts",
+        "snprintf",
+        "scanf",
+        "strcat"
+      ],
+      "correct": 1,
+      "explanation": "Une manipulation soigneuse des chaînes de formatage et l'utilisation d'alternatives sûres comme snprintf sont des contre-mesures importantes."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quelle technique, selon la leçon, aide à éviter les problèmes liés aux pointeurs pendants (Dangling Pointers) ?",
+      "options": [
+        "La randomisation des adresses mémoire à chaque démarrage de programme",
+        "Le déplacement de tous les pointeurs vers la zone du tas (Heap)",
+        "La mise à zéro des pointeurs après la libération",
+        "La vérification de la taille du tampon avant chaque écriture"
+      ],
+      "correct": 2,
+      "explanation": "Une gestion mémoire soigneuse et des techniques comme la mise à zéro des pointeurs après la libération peuvent aider à éviter de tels problèmes."
+    }
+  ]
+}

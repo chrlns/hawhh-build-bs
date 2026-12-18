@@ -1,0 +1,60 @@
+{
+  "lesson": "07-10-uebungen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Exercice 1 : Citez les trois objectifs de protection principaux de la sécurité informatique. Quelle option les cite correctement ?",
+      "options": [
+        "Confidentialité, intégrité, disponibilité",
+        "Dissimulation, chiffrement, authenticité",
+        "Intégrité, traçabilité, anonymat",
+        "Disponibilité, confidentialité, responsabilité"
+      ],
+      "correct": 0,
+      "explanation": "La leçon 07-01 mentionne comme objectifs de protection de la sécurité informatique la confidentialité, l'intégrité et la disponibilité."
+    },
+    {
+      "type": "single-choice",
+      "question": "Exercice 2 : Qu'entend-on par un domaine de protection dans un système d'exploitation ?",
+      "options": [
+        "Un ensemble de paires (objet, droits)",
+        "Une liste de tous les utilisateurs d'un réseau",
+        "Une zone mémoire physiquement délimitée",
+        "Un protocole de transmission chiffrée"
+      ],
+      "correct": 0,
+      "explanation": "La leçon 07-03 définit un domaine de protection comme un ensemble de paires (objet, droits)."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Exercice 5 : Citez trois possibilités d'authentification des utilisateurs. Quelles options parmi les suivantes sont mentionnées dans les leçons comme méthodes d'authentification ?",
+      "options": [
+        "Protection par mot de passe",
+        "Mots de passe à usage unique",
+        "Authentification biométrique",
+        "Configuration de pare-feu"
+      ],
+      "correct": [0, 1, 2],
+      "explanation": "Les leçons décrivent les méthodes par mot de passe, les mots de passe à usage unique (méthode de Lamport) et les approches biométriques comme méthodes d'authentification."
+    },
+    {
+      "type": "text-input",
+      "question": "Exercice 8 : Qu'est-ce que l'ASLR ? Indiquez la désignation complète de l'abréviation.",
+      "answer": "Address Space Layout Randomization",
+      "explanation": "ASLR signifie Address Space Layout Randomization, comme décrit dans la leçon 07-08."
+    },
+    {
+      "type": "single-choice",
+      "question": "Exercice 9 : Expliquez le fonctionnement de la méthode des mots de passe à usage unique de Lamport. Sur quel principe repose-t-elle ?",
+      "options": [
+        "Séquences de nombres générées aléatoirement",
+        "Application répétée d'une fonction de hachage cryptographique (chaîne de hachage à sens unique)",
+        "Chiffrement symétrique avec clé partagée",
+        "Synchronisation basée sur le temps avec le serveur"
+      ],
+      "correct": 1,
+      "explanation": "Les mots de passe à usage unique sont, dans la méthode de Lamport, générés par l'application répétée d'une fonction de hachage cryptographique (chaîne de hachage à sens unique)."
+    }
+  ]
+}

@@ -144,6 +144,265 @@ UI_STRINGS = {
         "quiz_wrong1": "Wrong. Try again.",
         "quiz_wrong2": "Wrong — the explanation is shown below.",
     },
+    "fr": {
+        "note_default_title": "Note",
+        "try_default_title": "À vous d'essayer",
+        "quiz_heading": "Quiz",
+        "question_n": "Question {n} :",
+        "quiz_check": "Vérifier",
+        "footnotes_heading": "Notes",
+        "source_label": "Source :",
+        "chapters_heading": "Chapitres",
+        "literature_heading": "Bibliographie",
+        "literature_note": "Toutes les sources bibliographiques utilisées "
+                           "dans le cours (de <code>quellen.bib</code>).",
+        "edition_suffix": " édition",
+        "doi_link": "DOI/lien",
+        "home": "Accueil",
+        "nav_aria": "Navigation du module",
+        "breadcrumb_aria": "Fil d'Ariane",
+        "prevnext_aria": "Précédent et suivant",
+        "theme_label": "Apparence",
+        "theme_auto": "Auto",
+        "theme_dark": "Sombre",
+        "theme_light": "Clair",
+        "media_img_missing": "— image non disponible (fichier source manquant "
+                             "dans le sous-module materials)",
+        "media_missing": "{kind} {src} n'est pas disponible (fichier source "
+                         "manquant dans le sous-module materials).",
+        "quiz_missing": "Le fichier quiz {src} est manquant.",
+        "media_download": "Télécharger {kind}",
+        "lang_label": "Langue",
+        "lang_all": "Toutes les langues",
+        "original_badge": "Version originale",
+        "mt_badge": "traduit automatiquement",
+        "creation_notice_title": "Note sur la création",
+        "creation_notice_body": "Cette plateforme d'apprentissage a été créée "
+                                "avec l'aide d'un modèle de langage et peut "
+                                "contenir des erreurs. Veuillez évaluer les "
+                                "informations de manière critique et envoyer "
+                                "vos suggestions d'amélioration à "
+                                "l'enseignant.",
+        "landing_lead": "Bienvenue sur la plateforme d'apprentissage. "
+                        "Choisissez une langue — toutes les versions "
+                        "linguistiques sont disponibles à tout moment ; la "
+                        "progression et les états des quiz sont partagés "
+                        "entre les appareils et les langues.",
+        "progress_done": "{done} leçons sur {total} terminées",
+        "done_mark": "Marquer comme terminée",
+        "done_unmark": "Terminée — cliquer pour réinitialiser",
+        "quiz_solved": "Déjà résolu.",
+        "quiz_noanswer": "Veuillez choisir une réponse.",
+        "quiz_correct": "Correct !",
+        "quiz_wrong1": "Incorrect. Réessayez.",
+        "quiz_wrong2": "Incorrect — l'explication est affichée ci-dessous.",
+    },
+    "es": {
+        "note_default_title": "Nota",
+        "try_default_title": "Pruébalo tú mismo",
+        "quiz_heading": "Cuestionario",
+        "question_n": "Pregunta {n}:",
+        "quiz_check": "Comprobar",
+        "footnotes_heading": "Notas",
+        "source_label": "Fuente:",
+        "chapters_heading": "Capítulos",
+        "literature_heading": "Bibliografía",
+        "literature_note": "Todas las fuentes bibliográficas utilizadas en el "
+                           "apunte (de <code>quellen.bib</code>).",
+        "edition_suffix": " edición",
+        "doi_link": "DOI/enlace",
+        "home": "Inicio",
+        "nav_aria": "Navegación del módulo",
+        "breadcrumb_aria": "Ruta de navegación",
+        "prevnext_aria": "Anterior y siguiente",
+        "theme_label": "Apariencia",
+        "theme_auto": "Auto",
+        "theme_dark": "Oscuro",
+        "theme_light": "Claro",
+        "media_img_missing": "— imagen no disponible (archivo de origen "
+                             "faltante en el submódulo de materiales)",
+        "media_missing": "{kind} {src} no está disponible (archivo de origen "
+                         "faltante en el submódulo de materiales).",
+        "quiz_missing": "Falta el archivo del cuestionario {src}.",
+        "media_download": "Descargar {kind}",
+        "lang_label": "Idioma",
+        "lang_all": "Todos los idiomas",
+        "original_badge": "Versión original",
+        "mt_badge": "traducido automáticamente",
+        "creation_notice_title": "Nota sobre la creación",
+        "creation_notice_body": "Esta plataforma de aprendizaje se creó con "
+                                "la ayuda de un modelo de lenguaje y puede "
+                                "contener errores. Evalúe la información "
+                                "críticamente y envíe sugerencias de mejora "
+                                "al profesor.",
+        "landing_lead": "Bienvenido a la plataforma de aprendizaje. Elija un "
+                        "idioma — todas las versiones lingüísticas están "
+                        "disponibles en cualquier momento; el progreso y el "
+                        "estado de los cuestionarios se comparten entre "
+                        "dispositivos e idiomas.",
+        "progress_done": "{done} de {total} lecciones completadas",
+        "done_mark": "Marcar como completada",
+        "done_unmark": "Completada — clic para restablecer",
+        "quiz_solved": "Ya resuelto.",
+        "quiz_noanswer": "Por favor, elija una respuesta.",
+        "quiz_correct": "¡Correcto!",
+        "quiz_wrong1": "Incorrecto. Inténtelo de nuevo.",
+        "quiz_wrong2": "Incorrecto — la explicación se muestra debajo.",
+    },
+    "it": {
+        "note_default_title": "Nota",
+        "try_default_title": "Prova tu",
+        "quiz_heading": "Quiz",
+        "question_n": "Domanda {n}:",
+        "quiz_check": "Verifica",
+        "footnotes_heading": "Note",
+        "source_label": "Fonte:",
+        "chapters_heading": "Capitoli",
+        "literature_heading": "Bibliografia",
+        "literature_note": "Tutte le fonti bibliografiche utilizzate nel "
+                           "dispense (da <code>quellen.bib</code>).",
+        "edition_suffix": " edizione",
+        "doi_link": "DOI/collegamento",
+        "home": "Home",
+        "nav_aria": "Navigazione del modulo",
+        "breadcrumb_aria": "Percorso",
+        "prevnext_aria": "Precedente e successivo",
+        "theme_label": "Aspetto",
+        "theme_auto": "Auto",
+        "theme_dark": "Scuro",
+        "theme_light": "Chiaro",
+        "media_img_missing": "— immagine non disponibile (file sorgente "
+                             "mancante nel sottomodulo dei materiali)",
+        "media_missing": "{kind} {src} non è disponibile (file sorgente "
+                         "mancante nel sottomodulo dei materiali).",
+        "quiz_missing": "Il file del quiz {src} è mancante.",
+        "media_download": "Scarica {kind}",
+        "lang_label": "Lingua",
+        "lang_all": "Tutte le lingue",
+        "original_badge": "Versione originale",
+        "mt_badge": "tradotto automaticamente",
+        "creation_notice_title": "Nota sulla creazione",
+        "creation_notice_body": "Questa piattaforma di apprendimento è stata "
+                                "creata con l'aiuto di un modello linguistico "
+                                "e può contenere errori. Valuta criticamente "
+                                "le informazioni e invia suggerimenti di "
+                                "miglioramento al docente.",
+        "landing_lead": "Benvenuto nella piattaforma di apprendimento. "
+                        "Scegli una lingua — tutte le versioni linguistiche "
+                        "sono disponibili in qualsiasi momento; i progressi e "
+                        "gli stati dei quiz sono condivisi tra dispositivi e "
+                        "lingue.",
+        "progress_done": "{done} lezioni completate su {total}",
+        "done_mark": "Segna come completata",
+        "done_unmark": "Completata — clicca per reimpostare",
+        "quiz_solved": "Già risolto.",
+        "quiz_noanswer": "Si prega di scegliere una risposta.",
+        "quiz_correct": "Corretto!",
+        "quiz_wrong1": "Sbagliato. Riprova.",
+        "quiz_wrong2": "Sbagliato — la spiegazione è mostrata sotto.",
+    },
+    "pt": {
+        "note_default_title": "Nota",
+        "try_default_title": "Experimente você mesmo",
+        "quiz_heading": "Questionário",
+        "question_n": "Pergunta {n}:",
+        "quiz_check": "Verificar",
+        "footnotes_heading": "Notas",
+        "source_label": "Fonte:",
+        "chapters_heading": "Capítulos",
+        "literature_heading": "Bibliografia",
+        "literature_note": "Todas as fontes bibliográficas utilizadas nas "
+                           "notas do curso (de <code>quellen.bib</code>).",
+        "edition_suffix": " edição",
+        "doi_link": "DOI/link",
+        "home": "Página inicial",
+        "nav_aria": "Navegação do módulo",
+        "breadcrumb_aria": "Trilha de navegação",
+        "prevnext_aria": "Anterior e próximo",
+        "theme_label": "Aparência",
+        "theme_auto": "Auto",
+        "theme_dark": "Escuro",
+        "theme_light": "Claro",
+        "media_img_missing": "— imagem não disponível (arquivo de origem "
+                             "ausente no submodule de materiais)",
+        "media_missing": "{kind} {src} não está disponível (arquivo de origem "
+                         "ausente no submodule de materiais).",
+        "quiz_missing": "O arquivo do questionário {src} está ausente.",
+        "media_download": "Baixar {kind}",
+        "lang_label": "Idioma",
+        "lang_all": "Todos os idiomas",
+        "original_badge": "Versão original",
+        "mt_badge": "traduzido automaticamente",
+        "creation_notice_title": "Nota sobre a criação",
+        "creation_notice_body": "Esta plataforma de aprendizagem foi criada "
+                                "com a ajuda de um modelo de linguagem e pode "
+                                "conter erros. Avalie as informações "
+                                "criticamente e envie sugestões de melhoria "
+                                "ao instrutor.",
+        "landing_lead": "Bem-vindo à plataforma de aprendizagem. Escolha um "
+                        "idioma — todas as versões linguísticas estão "
+                        "disponíveis a qualquer momento; o progresso e os "
+                        "estados dos questionários são compartilhados entre "
+                        "dispositivos e idiomas.",
+        "progress_done": "{done} de {total} lições concluídas",
+        "done_mark": "Marcar como concluída",
+        "done_unmark": "Concluída — clique para redefinir",
+        "quiz_solved": "Já resolvido.",
+        "quiz_noanswer": "Por favor, escolha uma resposta.",
+        "quiz_correct": "Correto!",
+        "quiz_wrong1": "Incorreto. Tente novamente.",
+        "quiz_wrong2": "Incorreto — a explicação é mostrada abaixo.",
+    },
+    "nl": {
+        "note_default_title": "Opmerking",
+        "try_default_title": "Probeer het zelf",
+        "quiz_heading": "Quiz",
+        "question_n": "Vraag {n}:",
+        "quiz_check": "Controleren",
+        "footnotes_heading": "Aantekeningen",
+        "source_label": "Bron:",
+        "chapters_heading": "Hoofdstukken",
+        "literature_heading": "Literatuur",
+        "literature_note": "Alle literatuurbronen die in het script zijn "
+                           "gebruikt (uit <code>quellen.bib</code>).",
+        "edition_suffix": " editie",
+        "doi_link": "DOI/link",
+        "home": "Startpagina",
+        "nav_aria": "Module-navigatie",
+        "breadcrumb_aria": "Kruimelpad",
+        "prevnext_aria": "Vorige en volgende",
+        "theme_label": "Weergave",
+        "theme_auto": "Auto",
+        "theme_dark": "Donker",
+        "theme_light": "Licht",
+        "media_img_missing": "— afbeelding niet beschikbaar (bronbestand "
+                             "ontbreekt in de materials-submodule)",
+        "media_missing": "{kind} {src} is niet beschikbaar (bronbestand "
+                         "ontbreekt in de materials-submodule).",
+        "quiz_missing": "Quizbestand {src} ontbreekt.",
+        "media_download": "{kind} downloaden",
+        "lang_label": "Taal",
+        "lang_all": "Alle talen",
+        "original_badge": "Originele versie",
+        "mt_badge": "machinaal vertaald",
+        "creation_notice_title": "Opmerking bij de totstandkoming",
+        "creation_notice_body": "Dit leerplatform is met behulp van een "
+                                "taalmodel gemaakt en kan fouten bevatten. "
+                                "Beoordeel de informatie kritisch en stuur "
+                                "verbetersuggesties naar de docent.",
+        "landing_lead": "Welkom op het leerplatform. Kies een taal — alle "
+                        "taalversies zijn op elk moment onderling "
+                        "beschikbaar; voortgang en quizstanden gelden "
+                        "apparaat- en taaloverkoepelend.",
+        "progress_done": "{done} van de {total} lessen voltooid",
+        "done_mark": "Markeren als voltooid",
+        "done_unmark": "Voltooid — klik om terug te zetten",
+        "quiz_solved": "Al opgelost.",
+        "quiz_noanswer": "Kies een antwoord.",
+        "quiz_correct": "Correct!",
+        "quiz_wrong1": "Helaas fout. Probeer het nog eens.",
+        "quiz_wrong2": "Helaas fout — de uitleg staat hieronder.",
+    },
 }
 
 # Laufzeit-Teilmenge fuer app.js (Fortschritt + Quiz-Feedback).

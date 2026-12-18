@@ -16,7 +16,7 @@ Die Verwendung von Shared Memory in UNIX erfolgt typischerweise in drei Schritte
     shmid = shmget(key, size, flag)
     ```
 
-2. Einbinden in den Adressraum eines Prozesses („Shared Memory Attach"):
+2. Einbinden in den Adressraum eines Prozesses („Shared Memory Attach“):
 
     ```
     virt_addr = shmat(shmid, &addr, flag)

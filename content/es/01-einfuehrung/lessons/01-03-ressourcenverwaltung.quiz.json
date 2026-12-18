@@ -1,0 +1,46 @@
+{
+  "lesson": "01-03-ressourcenverwaltung",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "¿Cuál de las siguientes tareas pertenece, según la lección, a la gestión de recursos de un sistema operativo?",
+      "options": [
+        "El diseño de la carcasa del ordenador",
+        "La planificación del tiempo de CPU (planificación)",
+        "La copia de seguridad automática de documentos de usuario",
+        "La compresión de paquetes de red"
+      ],
+      "correct": 1,
+      "explanation": "A la gestión de recursos pertenecen, según la lección, entre otras cosas la planificación del tiempo de CPU (planificación), la gestión de memoria y la gestión de dispositivos de entrada y salida."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "¿Cuáles de los siguientes aspectos menciona la lección como parte de la gestión de recursos?",
+      "options": [
+        "Gestión de memoria (memoria de trabajo y memoria fija)",
+        "Gestión de dispositivos de entrada y salida",
+        "Coordinación de procesos e hilos en concurrencia",
+        "Diseño de la interfaz gráfica de usuario"
+      ],
+      "correct": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "La lección enumera la planificación del tiempo de CPU, la gestión de memoria, la gestión de dispositivos de entrada y salida, así como la coordinación de procesos e hilos en concurrencia."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿De qué se encarga el sistema operativo, según la lección, en el uso de los recursos de hardware?",
+      "options": [
+        "De la asignación exclusiva de la CPU al primer programa",
+        "De un uso ilimitado de la memoria de trabajo por parte de todos los programas",
+        "De una distribución justa de los recursos entre los programas en ejecución",
+        "Del final automático de los programas en concurrencia"
+      ],
+      "correct": 2,
+      "explanation": "El sistema operativo decide qué programa puede acceder a qué recursos y cuándo, y se asegura de una distribución justa de los recursos entre los programas en ejecución."
+    }
+  ]
+}

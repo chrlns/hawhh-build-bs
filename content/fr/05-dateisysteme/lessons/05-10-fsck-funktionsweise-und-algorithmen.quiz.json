@@ -1,0 +1,42 @@
+{
+  "lesson": "05-10-fsck-funktionsweise-und-algorithmen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quelle vérification fsck effectue-t-il en premier lieu ?",
+      "options": [
+        "Vérification de la structure de répertoires",
+        "Vérification du Superblock",
+        "Vérification des compteurs de liens",
+        "Nettoyage de la liste de libres"
+      ],
+      "correct": 1,
+      "explanation": "Tout d'abord, le Superblock est vérifié quant à sa validité et sa cohérence ; en cas de défauts graves, fsck peut recourir à une copie de sauvegarde."
+    },
+    {
+      "type": "single-choice",
+      "question": "Que fait fsck lorsqu'un bloc n'est marqué ni comme occupé ni comme libre ?",
+      "options": [
+        "Il supprime toutes les entrées de répertoire du fichier concerné",
+        "Il ignore le bloc et continue sans vérification",
+        "Il l'ajoute à la liste de libres ou crée un nouveau fichier dans le répertoire « Lost+Found »",
+        "Il écrit une copie du Superblock sur le bloc"
+      ],
+      "correct": 2,
+      "explanation": "Si un bloc n'est marqué ni comme occupé ni comme libre, fsck l'ajoute à la liste de libres ou crée un nouveau fichier dans le répertoire « Lost+Found »."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quelles techniques, selon la leçon, des systèmes de fichiers tels que ext4 ou ZFS implémentent-ils pour réduire la probabilité d'incohérences ?",
+      "options": [
+        "Journaling",
+        "Copy-on-Write",
+        "Fragmentation",
+        "Duplication de la taille de bloc"
+      ],
+      "correct": [0, 1],
+      "explanation": "Des systèmes de fichiers tels que ext4 ou ZFS implémentent des techniques supplémentaires comme le journaling ou le Copy-on-Write afin de réduire la probabilité d'incohérences et d'accélérer la restauration."
+    }
+  ]
+}

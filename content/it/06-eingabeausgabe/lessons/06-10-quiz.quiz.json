@@ -1,0 +1,90 @@
+{
+  "lesson": "06-10-quiz",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Perché l'accesso ai dati nei Block Devices è casuale?",
+      "options": [
+        "Perché i blocchi di dati vengono elaborati in una coda",
+        "Perché ogni blocco è indirizzabile direttamente",
+        "Perché i dispositivi inviano un flusso continuo di caratteri",
+        "Perché il controller DMA memorizza nella buffer tutti i blocchi di dati in anticipo"
+      ],
+      "correct": 1,
+      "explanation": "La lezione sui Block Devices indica come caratteristica essenziale l'accesso casuale a questi blocchi di dati, poiché ogni blocco è indirizzabile direttamente."
+    },
+    {
+      "type": "single-choice",
+      "question": "Come informa il controller DMA il sistema operativo del fine di un trasferimento?",
+      "options": [
+        "Mediante un interrupt",
+        "Tramite interrogazione (polling) del controller da parte della CPU",
+        "Tramite un timeout dell'interrupt del timer di sistema",
+        "Tramite un'istruzione di scrittura basata su porte della CPU"
+      ],
+      "correct": 0,
+      "explanation": "La lezione sul DMA afferma: al termine dell'operazione il controller DMA informa il sistema operativo del fine del trasferimento mediante un interrupt."
+    },
+    {
+      "type": "single-choice",
+      "question": "Tramite quale componente un dispositivo segnala un interrupt, secondo la lezione?",
+      "options": [
+        "Tramite il controller DMA",
+        "Tramite il driver",
+        "Tramite il Programmable Interrupt Controller (PIC)",
+        "Tramite il software di I/O indipendente dal dispositivo"
+      ],
+      "correct": 2,
+      "explanation": "Lo svolgimento del trattamento dell'interrupt descritto, secondo la lezione, inizia con un dispositivo che segnala un interrupt tramite il Programmable Interrupt Controller (PIC)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quali valori vengono indicati nella lezione come tipici per la tick rate (HZ) nel kernel Linux?",
+      "options": [
+        "Tra 10 e 100 Hz",
+        "Tra 100 e 1000 Hz",
+        "Tra 1000 e 10000 Hz",
+        "Fissamente 50 Hz, indipendentemente dalla configurazione"
+      ],
+      "correct": 1,
+      "explanation": "La lezione su orologi e timer indica valori tipici per HZ compresi tra 100 e 1000 Hz, a seconda dell'architettura e della configurazione di sistema."
+    },
+    {
+      "type": "single-choice",
+      "question": "A partire da quale indirizzo inizia di norma la memoria video in modalità testuale nei sistemi x86?",
+      "options": [
+        "0x00000",
+        "0x70000",
+        "0xB8000",
+        "0xC0000"
+      ],
+      "correct": 2,
+      "explanation": "La lezione sui dispositivi di output indica che la memoria video in modalità testuale è un buffer lineare che, nei sistemi x86, inizia di norma all'indirizzo 0xB8000."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quale scheduler di I/O di Linux garantisce, secondo la lezione, una latenza massima per le richieste di lettura e di scrittura?",
+      "options": [
+        "Deadline",
+        "CFQ (Completely Fair Queuing)",
+        "NOOP",
+        "SSTF"
+      ],
+      "correct": 0,
+      "explanation": "Tra gli scheduler di I/O di Linux, il scheduler Deadline garantisce una latenza massima per le richieste di lettura e di scrittura, CFQ ripartisce equamente la banda di I/O e NOOP è un semplice scheduler FIFO."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quali dei seguenti algoritmi vengono presentati nella lezione come algoritmi di I/O scheduling per gli accessi ai dischi rigidi?",
+      "options": [
+        "SCAN (elevator algorithm)",
+        "Round Robin",
+        "C-SCAN (circular SCAN)",
+        "First-Come, First-Served (FCFS)"
+      ],
+      "correct": [0, 2, 3],
+      "explanation": "La lezione presenta FCFS, SSTF, SCAN e C-SCAN come algoritmi di I/O scheduling. Round Robin non viene trattato in questo capitolo come algoritmo di I/O scheduling."
+    }
+  ]
+}

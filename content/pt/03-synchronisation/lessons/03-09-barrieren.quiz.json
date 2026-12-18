@@ -1,0 +1,42 @@
+{
+  "lesson": "03-09-barrieren",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "O que descreve o conceito básico de uma barreira?",
+      "options": [
+        "Cada thread pode continuar imediatamente assim que concluir sua fase",
+        "Um número definido de threads para até que todas as threads envolvidas tenham chegado a esse ponto; só então todas podem continuar ao mesmo tempo",
+        "Apenas uma thread pode atravessar a barreira, todas as outras esperam individualmente",
+        "As threads são encerradas assim que atingem uma barreira"
+      ],
+      "correct": 1,
+      "explanation": "Em uma barreira, um número definido de threads para em um ponto e espera até que todas as threads envolvidas tenham chegado a esse ponto; só então todas podem continuar ao mesmo tempo."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qual classe da biblioteca padrão do Java é usada na prática, segundo a lição, no lugar de uma implementação própria de barreira?",
+      "options": [
+        "Semaphore",
+        "ReentrantLock",
+        "CyclicBarrier",
+        "Thread"
+      ],
+      "correct": 2,
+      "explanation": "Na prática, não se usaria a implementação Java mostrada, mas sim a classe CyclicBarrier da biblioteca padrão do Java."
+    },
+    {
+      "type": "single-choice",
+      "question": "Para que o semáforo binário «mutex» é usado na implementação mostrada?",
+      "options": [
+        "Para proteger a seção crítica em que a variável de contagem count é atualizada",
+        "Para impedir as threads na fila de espera do gate",
+        "Para dobrar o número de threads na barreira",
+        "Para proteger a biblioteca padrão do Java contra acessos"
+      ],
+      "correct": 0,
+      "explanation": "Um semáforo binário «mutex» é usado para proteger a seção crítica em que a variável de contagem count é atualizada."
+    }
+  ]
+}

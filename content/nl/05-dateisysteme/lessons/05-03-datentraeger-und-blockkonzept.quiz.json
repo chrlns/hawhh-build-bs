@@ -1,0 +1,42 @@
+{
+  "lesson": "05-03-datentraeger-und-blockkonzept",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Hoe groot is een blok typischerwijs, zoals in de les genoemd?",
+      "options": [
+        "32 bytes of 1 kilobyte",
+        "512 bytes of 4 kilobytes",
+        "8 kilobyte of 16 kilobyte",
+        "1 MiB of 4 MiB"
+      ],
+      "correct": 1,
+      "explanation": "Een blok is de kleinste adresseerbare eenheid en heeft typischerwijs een grootte van 512 bytes of 4 kilobytes."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welk effect heeft een te grote logische blokgrootte volgens de les?",
+      "options": [
+        "Ze leidt tot ruimteverspilling bij kleine bestanden",
+        "Ze verhindert de adressering via bloknummers",
+        "Ze verhoogt de beheerlast, met name bij grote bestanden",
+        "Ze maakt kopieën van de superblock overbodig"
+      ],
+      "correct": 0,
+      "explanation": "Een te grote blokgrootte kan leiden tot ruimteverspilling bij kleine bestanden, terwijl een te kleine blokgrootte een hoge beheerlast veroorzaakt, met name bij grote bestanden."
+    },
+    {
+      "type": "single-choice",
+      "question": "Waarom bewaren bestandssystemen vaak kopieën van de superblock op verschillende plekken?",
+      "options": [
+        "Om de blokgrootte bij behoefte te kunnen verdubbelen",
+        "Om map-entries sneller te kunnen doorzoeken",
+        "Om de FAT-entries te beschermen tegen manipulatie",
+        "Om het bestandssysteem bij hardware-defecten zoals oppervlaktefouten weer te kunnen reconstrueren"
+      ],
+      "correct": 3,
+      "explanation": "Bestandssystemen bewaren vaak kopieën van de superblock om het bestandssysteem bij hardware-defecten zoals oppervlaktefouten van harde schijven weer te kunnen reconstrueren."
+    }
+  ]
+}

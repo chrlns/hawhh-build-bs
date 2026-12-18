@@ -1,0 +1,42 @@
+{
+  "lesson": "07-09-formatstring-angriffe",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quale specificatore di formato può usare un attaccante in un attacco di format string per sovrascrivere posizioni di memoria arbitrarie?",
+      "options": [
+        "%d",
+        "%x",
+        "%n",
+        "%s"
+      ],
+      "correct": 2,
+      "explanation": "Un attaccante può usare specifici specificatori di formato come %n per sovrascrivere posizioni di memoria arbitrarie."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quale funzione viene citata nella lezione come alternativa sicura per gestire le stringhe di formato con maggiore cautela?",
+      "options": [
+        "puts",
+        "snprintf",
+        "scanf",
+        "strcat"
+      ],
+      "correct": 1,
+      "explanation": "Un trattamento accurato delle stringhe di formato e l'uso di alternative sicure come snprintf sono importanti contromisure."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quale tecnica, secondo la lezione, aiuta a evitare i problemi dovuti ai puntatori pendenti (Dangling Pointers)?",
+      "options": [
+        "La randomizzazione degli indirizzi di memoria a ogni avvio del programma",
+        "Lo spostamento di tutti i puntatori nell'area heap",
+        "L'«azzeramento» dei puntatori dopo la liberazione",
+        "Il controllo della dimensione del buffer prima di ogni scrittura"
+      ],
+      "correct": 2,
+      "explanation": "Una gestione attenta della memoria e tecniche come l'«azzeramento» dei puntatori dopo la liberazione possono aiutare a evitare questi problemi."
+    }
+  ]
+}

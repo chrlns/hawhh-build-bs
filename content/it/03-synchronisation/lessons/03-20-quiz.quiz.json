@@ -1,0 +1,84 @@
+{
+  "lesson": "03-20-quiz",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Da chi è stato formulato per la prima volta il problema dei filosofi?",
+      "options": [
+        "Gary L. Peterson",
+        "Edsger Dijkstra",
+        "C.A.R. Hoare",
+        "Per Brinch Hansen"
+      ],
+      "correct": 1,
+      "explanation": "Il problema dei filosofi è stato formulato per la prima volta da Edsger Dijkstra; esso illustra le sfide nell'assegnazione delle risorse e nell'evitamento dei deadlock."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quali dei seguenti appartengono ai requisiti delle soluzioni per la mutua esclusione?",
+      "options": [
+        "Sottrazione delle risorse (preemption)",
+        "Progresso",
+        "Equità",
+        "Attesa limitata"
+      ],
+      "correct": [1, 2, 3],
+      "explanation": "La lezione indica tra gli altri la mutua esclusione, il progresso, l'attesa limitata, le prestazioni, l'equità e la scalabilità come requisiti; la sottrazione delle risorse, invece, è una strategia contro i deadlock."
+    },
+    {
+      "type": "single-choice",
+      "question": "Che cosa acquisisce, secondo la lezione, un thread quando entra in un metodo o in un blocco sincronizzato?",
+      "options": [
+        "Una nuova coda di thread",
+        "Un contatore di semaforo aggiuntivo",
+        "Il lock del monitor dell'oggetto corrispondente",
+        "L'accesso esclusivo all'intero spazio di indirizzamento"
+      ],
+      "correct": 2,
+      "explanation": "Quando un thread entra in un metodo o in un blocco sincronizzato, acquisisce il lock del monitor dell'oggetto corrispondente; gli altri thread vengono bloccati finché egli non lascia il monitor."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quante pagine utilizza Linux, secondo la lezione, per impostazione predefinita come buffer per le pipe?",
+      "options": [
+        "4 pagine",
+        "16 pagine",
+        "32 pagine",
+        "64 pagine"
+      ],
+      "correct": 1,
+      "explanation": "Linux utilizza per impostazione predefinita 16 pagine come buffer per le pipe (vedi PIPE_DEF_BUFFERS in include/linux/pipe_fs_i.h)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quale funzione rilascia in Windows un mutex?",
+      "options": [
+        "SetEvent",
+        "ReleaseSemaphore",
+        "WaitForSingleObject",
+        "ReleaseMutex"
+      ],
+      "correct": 3,
+      "explanation": "Il rilascio del mutex avviene in Windows tramite la funzione ReleaseMutex."
+    },
+    {
+      "type": "text-input",
+      "question": "Come si chiama nel message passing la relazione 1:1 in cui il messaggio viene trasmesso come flusso di byte?",
+      "answer": "Pipe",
+      "explanation": "Tra le forme dell'indirizzamento indiretto, la lezione indica la relazione 1:1 come pipe (messaggio come flusso di byte)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quali valori può assumere S in un semaforo binario (mutex)?",
+      "options": [
+        "Qualsiasi intero negativo",
+        "Solo i valori 0 e 1",
+        "Qualsiasi intero positivo",
+        "I valori -1, 0 e 1"
+      ],
+      "correct": 1,
+      "explanation": "Un semaforo binario è un caso speciale del semaforo generico in cui S può assumere solo i valori 0 e 1."
+    }
+  ]
+}

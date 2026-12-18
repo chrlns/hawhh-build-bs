@@ -1,0 +1,42 @@
+{
+  "lesson": "01-04-geschichte",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "¿Qué tecnología caracterizó a la primera generación de sistemas informáticos (1945-1955)?",
+      "options": [
+        "Transistores y procesamiento por lotes",
+        "Válvulas de vacío y relés",
+        "Circuitos integrados y multiprogramación",
+        "Microprocesadores e interfaces gráficas"
+      ],
+      "correct": 1,
+      "explanation": "La primera generación estuvo marcada, según la lección, por las válvulas de vacío y los relés; aún no existían sistemas operativos en el sentido actual."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué método se introdujo en la segunda generación para aumentar la eficiencia?",
+      "options": [
+        "La multiprogramación",
+        "El time-sharing",
+        "La máquina virtual",
+        "El procesamiento por lotes (batch processing)"
+      ],
+      "correct": 3,
+      "explanation": "Con los transistores, en la segunda generación se introdujo el procesamiento por lotes (batch processing) para aumentar la eficiencia."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué ordenadores dominaron, según la lección, la época de la primera generación?",
+      "options": [
+        "IBM System/360 y CTSS",
+        "ENIAC y MULTICS",
+        "Zuse Z3 y ENIAC",
+        "Intel 8086 e IBM PC"
+      ],
+      "correct": 2,
+      "explanation": "Ordenadores como el Zuse Z3 y el ENIAC dominaron la época de la primera generación."
+    }
+  ]
+}

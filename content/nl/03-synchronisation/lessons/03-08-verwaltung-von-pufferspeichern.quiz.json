@@ -1,0 +1,42 @@
+{
+  "lesson": "03-08-verwaltung-von-pufferspeichern",
+  "generated": true,
+  "items": [
+    {
+      "type": "multiple-choice",
+      "question": "Welke semaphores worden bij het producent-consumentprobleem met buffers volgens de les typischerwijze gebruikt?",
+      "options": [
+        "Een mutex voor synchronisatie van de buffer-toegang",
+        "Een algemene semaphore voor het tellen van de bezette bufferplaatsen",
+        "Een algemene semaphore voor het tellen van de vrije bufferplaatsen",
+        "Een binaire semaphore voor het tellen van de actieve producentprocessen"
+      ],
+      "correct": [0, 1, 2],
+      "explanation": "Typischerwijze worden drie semaphores gebruikt: een mutex voor de buffer-toegang, een algemene semaphore voor de bezette en een algemene semaphore voor de vrije bufferplaatsen."
+    },
+    {
+      "type": "single-choice",
+      "question": "Waarbij de oplossing met semaphores wordt de teller voor vrije plaatsen mee geïnitieerd?",
+      "options": [
+        "Met 0",
+        "Met 1",
+        "Met n, de buffergrootte",
+        "Met het aantal producentprocessen"
+      ],
+      "correct": 2,
+      "explanation": "Bij de initialisatie geldt: «empty = n; // Zähler für freie Plätze, n = Puffergröße»."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wat moet bij het producent-consumentprobleem volgens de les vermeden worden?",
+      "options": [
+        "Zowel overflow (te veel elementen voor de buffer) als underflow",
+        "Een te hoge prioriteit van de consumentenprocessen",
+        "Het gelijktijdig schrijven van alle producenten in de buffer",
+        "Het blokkerende lezen op een lege buffer"
+      ],
+      "correct": 0,
+      "explanation": "De uitdaging bestaat erin de toegang te synchroniseren en ervoor te zorgen dat noch overflow noch underflow optreedt."
+    }
+  ]
+}

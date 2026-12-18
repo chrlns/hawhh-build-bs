@@ -1,0 +1,42 @@
+{
+  "lesson": "01-05-dritte-generation-1965-1980-ics-und-mehrprogrammbetrieb",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quelle innovation de la troisième génération permit l'exécution parallèle de plusieurs travaux sur un même système ?",
+      "options": [
+        "Le traitement par lots (Batch Processing)",
+        "Le temps partagé (Time-Sharing)",
+        "Le modèle client-serveur",
+        "La multiprogrammation"
+      ],
+      "correct": 3,
+      "explanation": "L'une des innovations les plus importantes de la troisième génération fut l'introduction de la multiprogrammation, qui permit l'exécution parallèle de plusieurs travaux sur un même système."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quels systèmes permirent à plusieurs utilisateurs de travailler simultanément de manière interactive sur un ordinateur ?",
+      "options": [
+        "CP/M et DOS",
+        "CTSS et MULTICS",
+        "OS/360 et Windows",
+        "Android et iOS"
+      ],
+      "correct": 1,
+      "explanation": "Des systèmes de temps partagé comme CTSS (Compatible Time-Sharing System) au MIT et MULTICS permirent un travail interactif et permirent à plusieurs utilisateurs de travailler simultanément sur un ordinateur."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quels CPU polyvalents formèrent, à partir de 1978, la base du boom du PC ?",
+      "options": [
+        "Intel 80386",
+        "Intel Pentium",
+        "Intel 8086/8088",
+        "Processeurs ARM"
+      ],
+      "correct": 2,
+      "explanation": "Des CPU polyvalents, à commencer par l'Intel 8086/8088 (CPU 16 bits, à partir de 1978), formèrent la base du boom du PC."
+    }
+  ]
+}

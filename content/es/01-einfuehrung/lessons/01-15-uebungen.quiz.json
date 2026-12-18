@@ -1,0 +1,57 @@
+{
+  "lesson": "01-15-uebungen",
+  "generated": true,
+  "items": [
+    {
+      "type": "text-input",
+      "question": "¿Quién desarrolló Linux?",
+      "answer": "Linus Torvalds",
+      "explanation": "Linux fue desarrollado por el estudiante finés Linus Torvalds (tarea 3 de la página de ejercicios, acreditado en la lección «Fundamentos de Linux»)."
+    },
+    {
+      "type": "text-input",
+      "question": "¿En qué año surgió Linux?",
+      "pattern": "^1991$",
+      "explanation": "La historia de Linux comienza en 1991 (tarea 2/3 de la página de ejercicios, acreditado en la lección «Fundamentos de Linux»)."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué es esencialmente un proceso, según la lección?",
+      "options": [
+        "Un lugar de almacenamiento permanente para programas en el disco duro",
+        "Un componente de hardware de la CPU que ejecuta instrucciones",
+        "Un programa cargado en memoria y ejecutable",
+        "Una conexión de red entre dos aplicaciones"
+      ],
+      "correct": 2,
+      "explanation": "Un proceso es esencialmente un programa cargado en memoria y ejecutable (sobre la tarea 5: diferencia programa/proceso)."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué constituyen las llamadas al sistema (syscalls), según la lección?",
+      "options": [
+        "Un sistema de archivos estandarizado para todos los sistemas operativos",
+        "Una frontera de seguridad crítica entre el modo usuario y el modo kernel",
+        "Un protocolo de comunicación entre distintos ordenadores",
+        "Un componente de planificación del núcleo"
+      ],
+      "correct": 1,
+      "explanation": "Las llamadas al sistema permiten el acceso controlado a los recursos del sistema y constituyen una frontera de seguridad crítica entre el modo usuario y el modo kernel (sobre la tarea 6)."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "¿Cuáles de los siguientes son, según la lección, componentes principales de un sistema operativo moderno (sobre la tarea 7)?",
+      "options": [
+        "Núcleo",
+        "Shell",
+        "Hipervisor",
+        "BIOS"
+      ],
+      "correct": [
+        0,
+        1
+      ],
+      "explanation": "Los componentes principales incluyen el núcleo, la shell, los controladores y varios planificadores o administradores; el hipervisor y el BIOS no son componentes de sistemas operativos."
+    }
+  ]
+}

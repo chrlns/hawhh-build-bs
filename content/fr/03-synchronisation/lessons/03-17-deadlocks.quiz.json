@@ -1,0 +1,42 @@
+{
+  "lesson": "03-17-deadlocks",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Qu'est-ce qu'un interblocage (deadlock), selon la leçon ?",
+      "options": [
+        "Un état dans lequel tous les processus s'exécutent plus vite que l'ordonnanceur ne peut les gérer",
+        "Un état dans lequel un ensemble de processus (au moins deux) est bloqué et chaque processus attend un événement que seul un autre processus de cet ensemble peut déclencher",
+        "Un état dans lequel un processus demande d'interminables ressources",
+        "Un état dans lequel un processus attend la fin de tous ses processus fils"
+      ],
+      "correct": 1,
+      "explanation": "Un interblocage est un état dans lequel un ensemble de processus (au moins deux) est bloqué et chaque processus attend un événement que seul un autre processus de cet ensemble peut déclencher."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Lesquelles des éléments suivants font partie des quatre conditions nécessaires (conditions de Coffman) aux interblocages ?",
+      "options": [
+        "Détention et attente (Hold and Wait)",
+        "Connaissance préalable des demandes maximales de ressources",
+        "Non-préemption (No Preemption)",
+        "Attente circulaire (Circular Wait)"
+      ],
+      "correct": [0, 2, 3],
+      "explanation": "Les quatre conditions de Coffman sont l'exclusion mutuelle, la détention et attente, la non-préemption et l'attente circulaire ; la connaissance préalable des demandes relève de l'algorithme du banquier."
+    },
+    {
+      "type": "single-choice",
+      "question": "Que signifie, selon la leçon, que les conditions de Coffman sont nécessaires mais non suffisantes ?",
+      "options": [
+        "Un interblocage se produit déjà lorsqu'une seule des conditions est réunie",
+        "Un interblocage ne peut survenir que si les quatre conditions sont réunies, mais il n'est pas nécessairement destiné à se produire",
+        "Les conditions ne valent que pour les systèmes Unix",
+        "Les conditions peuvent être supprimées à tout moment par le programmeur"
+      ],
+      "correct": 1,
+      "explanation": "Un interblocage ne peut survenir que si les quatre conditions sont réunies, mais il n'est pas nécessairement destiné à se produire, même si toutes les conditions sont réunies."
+    }
+  ]
+}

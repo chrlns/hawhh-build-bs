@@ -1,0 +1,46 @@
+{
+  "lesson": "01-03-ressourcenverwaltung",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quelle tâche suivante appartient, selon la leçon, à la gestion des ressources d'un système d'exploitation ?",
+      "options": [
+        "La conception du boîtier de l'ordinateur",
+        "L'ordonnancement du temps CPU (Scheduling)",
+        "La sauvegarde automatique des documents utilisateur",
+        "La compression de paquets réseau"
+      ],
+      "correct": 1,
+      "explanation": "Selon la leçon, la gestion des ressources comprend entre autres l'ordonnancement du temps CPU (Scheduling), la gestion de la mémoire et la gestion des périphériques d'entrée et de sortie."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quels aspects suivants la leçon cite-t-elle comme faisant partie de la gestion des ressources ?",
+      "options": [
+        "La gestion de la mémoire (mémoire vive et stockage fixe)",
+        "La gestion des périphériques d'entrée et de sortie",
+        "La coordination de processus et de threads concurrents",
+        "La conception de l'interface graphique utilisateur"
+      ],
+      "correct": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "La leçon énumère l'ordonnancement du temps CPU, la gestion de la mémoire, la gestion des périphériques d'entrée et de sortie ainsi que la coordination de processus et de threads concurrents."
+    },
+    {
+      "type": "single-choice",
+      "question": "De quoi le système d'exploitation se charge-t-il, selon la leçon, lors de l'utilisation des ressources matérielles ?",
+      "options": [
+        "D'une attribution exclusive du CPU au premier programme",
+        "D'une utilisation illimitée de la mémoire vive par tous les programmes",
+        "D'une répartition équitable des ressources entre les programmes en cours d'exécution",
+        "De la terminaison automatique de programmes concurrents"
+      ],
+      "correct": 2,
+      "explanation": "Le système d'exploitation décide quel programme peut accéder à quelles ressources et quand, et veille à une répartition équitable des ressources entre les programmes en cours d'exécution."
+    }
+  ]
+}

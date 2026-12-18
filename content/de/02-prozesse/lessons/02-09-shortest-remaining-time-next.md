@@ -17,6 +17,7 @@ Round-Robin wird oftmals in der einen oder anderen Variante eingesetzt, oft in V
 :::info{title="Unterbrechung von laufenden Prozessen"}
 Wie unterbricht das Betriebssystem einen laufenden Prozess?
 Dies ist mit einem Timer-Interrupt möglich: der Kernel programmiert den Timer auf die Länge des Quantums und der Interrupt-Handler des Timers sorgt dafür, dass der Scheduler aufgerufen wird. Der Scheduler kann dann den nächsten Prozess auswählen.
+
 Es muss natürlich sichergestellt sein, dass der laufende Prozess die Interrupts nicht deaktivieren oder verändern kann. Im User Mode ist ihm das nicht möglich.
 :::
 
@@ -26,7 +27,7 @@ Bei diesem Ansatz wird jedem Prozess eine Priorität zugewiesen. Der Scheduler w
 
 ### Traditionelles UNIX-Scheduling
 
-Das traditionelle UNIX-Scheduling basiert auf einem Multilevel-Feedback-Algorithmus mit Round-Robin innerhalb der einzelnen Prioritätsklassen. Die Prioritäten werden regelmäßig (typischerweise einmal pro Sekunde) neu berechnet, wobei der CPU-Verbrauch, ein „Nice“-Wert und eine Basisprioritätberücksichtigt werden. Dieses System bevorzugt interaktive Prozesse und erlaubt es Benutzern, die Priorität ihrer Prozesse durch Anpassung des Nice-Werts zu beeinflussen.
+Das traditionelle UNIX-Scheduling basiert auf einem Multilevel-Feedback-Algorithmus mit Round-Robin innerhalb der einzelnen Prioritätsklassen. Die Prioritäten werden regelmäßig (typischerweise einmal pro Sekunde) neu berechnet, wobei der CPU-Verbrauch, ein „Nice“-Wert und eine Basispriorität berücksichtigt werden. Dieses System bevorzugt interaktive Prozesse und erlaubt es Benutzern, die Priorität ihrer Prozesse durch Anpassung des Nice-Werts zu beeinflussen.
 
 ### Windows Scheduling
 

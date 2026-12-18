@@ -1,0 +1,46 @@
+{
+  "lesson": "01-08-prozesse-und-prozessmanagement",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Che cosa significa, secondo la lezione, il concetto «tutto è un file» nei sistemi simili a Unix?",
+      "options": [
+        "Ogni programma viene memorizzato come file nella memoria principale",
+        "Ogni processo esegue con i diritti di un file",
+        "Anche le componenti hardware vengono rappresentate come file (file di dispositivo)",
+        "Ogni chiamata di sistema viene scritta in un file di log"
+      ],
+      "correct": 2,
+      "explanation": "Nei sistemi simili a Unix viene utilizzato il concetto «tutto è un file», cioè anche le componenti hardware vengono rappresentate come file (file di dispositivo)."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quali delle seguenti affermazioni sui file system sono, secondo la lezione, corrette?",
+      "options": [
+        "Windows utilizza ad esempio NTFS.",
+        "Linux utilizza spesso ext4.",
+        "FreeBSD si basa sul moderno file system ZFS.",
+        "Con il journaling le scritture vengono evitate."
+      ],
+      "correct": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "La lezione cita NTFS per Windows, spesso ext4 per Linux e ZFS per FreeBSD. Con il journaling le scritture non vengono evitate, ma registrate inizialmente in una sorta di protocollo."
+    },
+    {
+      "type": "single-choice",
+      "question": "Cosa attiva spesso, secondo la lezione, le chiamate di sistema sulle CPU x86/amd64?",
+      "options": [
+        "Le istruzioni mov o push",
+        "Le istruzioni int 0x80 o syscall",
+        "Le istruzioni jmp o call",
+        "Le istruzioni in o out"
+      ],
+      "correct": 1,
+      "explanation": "Sulle CPU x86/amd64 le chiamate di sistema vengono spesso attivate tramite istruzioni speciali come int 0x80 o syscall."
+    }
+  ]
+}

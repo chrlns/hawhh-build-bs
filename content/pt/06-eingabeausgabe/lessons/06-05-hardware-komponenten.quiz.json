@@ -1,0 +1,42 @@
+{
+  "lesson": "06-05-hardware-komponenten",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Qual problema dos SSDs deve ser tratado por meio do wear leveling?",
+      "options": [
+        "O acesso aleatório a dados não é possível em SSDs",
+        "As células de memória apresentam um número limitado de ciclos de escrita",
+        "SSDs necessitam de discos rotativos para o acesso a dados",
+        "O controlador de um SSD não consegue distribuir os acessos"
+      ],
+      "correct": 1,
+      "explanation": "A lição explica que as células de memória nos SSDs apresentam um número limitado de ciclos de escrita, e que, por isso, algoritmos do controlador devem garantir, no âmbito do wear leveling, uma distribuição homogênea dos acessos de escrita."
+    },
+    {
+      "type": "single-choice",
+      "question": "O que define a frequência da interrupção do timer do sistema no kernel Linux?",
+      "options": [
+        "O número de núcleos do processador",
+        "O tamanho da memória principal",
+        "A constante HZ",
+        "O número de run queues"
+      ],
+      "correct": 2,
+      "explanation": "Segundo a lição, a interrupção do timer do sistema é acionada com uma frequência fixa, chamada de tick rate e definida pela constante HZ; os valores típicos ficam entre 100 e 1000 Hz."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quais tarefas a interrupção do timer cumpre, segundo a lição?",
+      "options": [
+        "Atualização do uptime do sistema e do relógio do sistema",
+        "Inicialização do sistema de arquivos na inicialização do sistema",
+        "Verificação das fatias de tempo dos processos e iniciação de trocas de tarefa",
+        "Balanceamento das run queues em sistemas multiprocessadores"
+      ],
+      "correct": [0, 2, 3],
+      "explanation": "A lição menciona, entre outras, a atualização do uptime do sistema e do relógio do sistema, o balanceamento das run queues em sistemas multiprocessadores e a verificação das fatias de tempo dos processos com iniciação de trocas de tarefa. A inicialização do sistema de arquivos não é citada como tarefa da interrupção do timer."
+    }
+  ]
+}

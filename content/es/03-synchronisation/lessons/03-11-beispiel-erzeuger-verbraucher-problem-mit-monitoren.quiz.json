@@ -1,0 +1,30 @@
+{
+  "lesson": "03-11-beispiel-erzeuger-verbraucher-problem-mit-monitoren",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "¿Cuándo bloquea el método «put» en el BoundedBuffer mostrado?",
+      "options": [
+        "Cuando el búfer está vacío (count == 0)",
+        "Cuando el consumidor vacía el búfer",
+        "Cuando el búfer está lleno (count == buffer.length)",
+        "Cuando dos hilos llaman a put al mismo tiempo"
+      ],
+      "correct": 2,
+      "explanation": "Las llamadas a wait() bloquean el hilo cuando el búfer está lleno (para los productores) o vacío (para los consumidores); por tanto, put espera cuando se cumple count == buffer.length."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Para qué sirven las llamadas a «notifyAll()» en la implementación?",
+      "options": [
+        "Terminan todos los hilos en espera después de cada operación",
+        "Informan a los hilos en espera de los cambios en el estado del búfer",
+        "Restablecen por completo el búfer después de cada operación",
+        "Crean una copia del búfer para cada hilo"
+      ],
+      "correct": 1,
+      "explanation": "Las llamadas a notifyAll() informan a los hilos en espera de los cambios en el estado del búfer."
+    }
+  ]
+}

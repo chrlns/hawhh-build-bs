@@ -1,0 +1,42 @@
+{
+  "lesson": "06-03-zugriffstechniken",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "¿Qué instrucciones de CPU se utilizan, según la lección, en el acceso basado en puertos para leer y escribir datos?",
+      "options": [
+        "load y store",
+        "in y out",
+        "read y write",
+        "mov y jmp"
+      ],
+      "correct": 1,
+      "explanation": "La lección menciona como instrucciones típicas del acceso basado en puertos `in` para leer y `out` para escribir datos."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué entrega el sistema operativo al controlador DMA en una transferencia DMA?",
+      "options": [
+        "El puerto y el reloj del dispositivo",
+        "Una lista de todos los archivos abiertos del proceso",
+        "La dirección inicial y el tamaño del área de memoria principal en cuestión",
+        "El vector de interrupciones completo del controlador del dispositivo"
+      ],
+      "correct": 2,
+      "explanation": "Según la lección, el sistema operativo entrega al controlador DMA la dirección inicial y el tamaño del área de memoria principal en cuestión, tras lo cual el controlador DMA controla por sí solo la transferencia."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "¿Qué afirmaciones sobre Memory-Mapped I/O son ciertas según la lección?",
+      "options": [
+        "El acceso utiliza un espacio de direcciones de E/S separado, como en el acceso basado en puertos",
+        "Los registros del controlador se mapean en el espacio de direcciones de la memoria virtual",
+        "Para el acceso se utilizan las mismas instrucciones que para los accesos normales a memoria",
+        "Así se dirigen los dispositivos con áreas de memoria propias, p. ej. las tarjetas gráficas"
+      ],
+      "correct": [1, 2, 3],
+      "explanation": "En Memory-Mapped I/O, los registros y la memoria del controlador se mapean en el espacio de direcciones de la memoria virtual, de modo que pueden usarse las mismas instrucciones que para los accesos normales a memoria; las tarjetas gráficas con su memoria de vídeo también se dirigen así. El espacio de direcciones de E/S separado, en cambio, pertenece al acceso basado en puertos."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "lesson": "01-14-linux-kernel-development-community",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Qual sistema de controle de versões surgiu inicialmente para o desenvolvimento do kernel Linux?",
+      "options": [
+        "Subversion",
+        "Git",
+        "Mercurial",
+        "CVS"
+      ],
+      "correct": 1,
+      "explanation": "O sistema de controle de versões Git também surgiu inicialmente para o desenvolvimento do kernel Linux."
+    },
+    {
+      "type": "single-choice",
+      "question": "Por qual meio, segundo a lição, acontece principalmente a comunicação da comunidade Linux?",
+      "options": [
+        "Pelo sistema de comentários em kernel.org",
+        "Pelo canal de chat #linux-kernel",
+        "Pelo sistema de issue tracker no GitHub",
+        "Pela Linux Kernel Mailing List (lkml)"
+      ],
+      "correct": 3,
+      "explanation": "A comunicação da comunidade acontece principalmente pela Linux Kernel Mailing List (lkml)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Em qual linguagem de programação os kernels de sistemas operacionais, segundo a lição, são quase sempre criados, com um pouco de assembly?",
+      "options": [
+        "Rust",
+        "Java",
+        "C",
+        "Python"
+      ],
+      "correct": 2,
+      "explanation": "A lição responde à pergunta: Quase sempre C, com um pouco de assembly."
+    }
+  ]
+}

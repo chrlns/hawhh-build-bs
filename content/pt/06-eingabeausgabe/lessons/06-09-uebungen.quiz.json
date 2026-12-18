@@ -1,0 +1,66 @@
+{
+  "lesson": "06-09-uebungen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "O que é uma característica essencial dos Block Devices?",
+      "options": [
+        "Acesso aleatório, já que cada bloco é endereçável diretamente",
+        "Acesso caractere a caractere sem endereçabilidade dos dados",
+        "Fluxo contínuo de caracteres sem buffering",
+        "Acesso exclusivamente pelo espaço de endereçamento baseado em portas"
+      ],
+      "correct": 0,
+      "explanation": "Sobre o exercício 2 (diferença entre dispositivos orientados a blocos e orientados a caracteres): a lição cita como característica essencial dos Block Devices o acesso aleatório, já que cada bloco é endereçável diretamente."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qual é a principal tarefa de um controlador na arquitetura de I/O?",
+      "options": [
+        "Ele substitui o driver no sistema operacional",
+        "Ele gerencia a divisão de partições dos discos rígidos",
+        "Ele funciona como intermediário entre a unidade central de processamento e os dispositivos de entrada/saída",
+        "Ele assume a codificação de vídeo para a saída gráfica"
+      ],
+      "correct": 2,
+      "explanation": "Sobre o exercício 3 (o que é um controlador): a lição descreve os controladores como intermediários entre a unidade central de processamento e os dispositivos de entrada/saída, cujas principais tarefas são o controle e a supervisão dos dispositivos conectados."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quais dos seguintes dispositivos são, segundo a lição, exemplos clássicos de Block Devices?",
+      "options": [
+        "Discos rígidos",
+        "Unidades de estado sólido (SSDs)",
+        "Teclados",
+        "Mouses"
+      ],
+      "correct": [0, 1],
+      "explanation": "Sobre o exercício 4 (exemplos de dispositivos orientados a blocos): a lição cita discos rígidos e SSDs como exemplos clássicos de Block Devices, enquanto teclados e mouses contam-se entre os Character Devices."
+    },
+    {
+      "type": "single-choice",
+      "question": "O que distingue o Memory-Mapped I/O do acesso baseado em portas?",
+      "options": [
+        "No Memory-Mapped I/O usa-se um espaço de endereçamento de I/O separado",
+        "No Memory-Mapped I/O usam-se as mesmas instruções dos acessos normais de memória",
+        "No Memory-Mapped I/O não é necessário um controlador",
+        "No Memory-Mapped I/O os dados são transferidos exclusivamente por DMA"
+      ],
+      "correct": 1,
+      "explanation": "Sobre o exercício 5 (acesso baseado em portas vs. Memory-Mapped I/O): no acesso baseado em portas usa-se um espaço de endereçamento de I/O separado; no Memory-Mapped I/O, em contrapartida, os registros do controlador são mapeados na memória virtual e acessados com as mesmas instruções dos acessos normais de memória."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qual é uma vantagem do Direct Memory Access (DMA)?",
+      "options": [
+        "Grandes volumes de dados só podem então ser transferidos sem buffer",
+        "Interrupções deixam de ser necessárias em transferências DMA",
+        "A CPU não é exigida para cada transferência de dados",
+        "O driver não é mais necessário quando se usa DMA"
+      ],
+      "correct": 2,
+      "explanation": "Sobre o exercício 6 (o que é DMA): a lição explica que o DMA transfere grandes volumes de dados diretamente entre dispositivos de I/O e a memória principal, sem exigir a CPU para cada transferência de dados."
+    }
+  ]
+}

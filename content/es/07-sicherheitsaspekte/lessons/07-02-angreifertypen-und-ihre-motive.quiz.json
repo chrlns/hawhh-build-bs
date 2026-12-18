@@ -1,0 +1,42 @@
+{
+  "lesson": "07-02-angreifertypen-und-ihre-motive",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "¿Qué motivación se atribuye a los hackers en el sentido tradicional de la ética hacker?",
+      "options": [
+        "Intereses estratégicos de organizaciones gubernamentales",
+        "Desafíos intelectuales o el deseo de descubrir debilidades",
+        "Intereses financieros de empresas competidoras",
+        "Chantaje mediante el robo de datos confidenciales"
+      ],
+      "correct": 1,
+      "explanation": "Los hackers en el sentido tradicional de la ética hacker pueden estar, según la lección, motivados por desafíos intelectuales o por el deseo de descubrir debilidades."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Cuál es el objetivo al implementar una Trusted Computing Base (TCB)?",
+      "options": [
+        "Mantener el alcance del software total lo más grande posible",
+        "Sustituir todos los componentes de hardware mediante virtualización",
+        "Mantener el alcance de los componentes críticos para la seguridad lo más reducido posible",
+        "Hacer cumplir las decisiones de seguridad exclusivamente en el navegador"
+      ],
+      "correct": 2,
+      "explanation": "El objetivo es mantener el alcance de los componentes críticos para la seguridad lo más reducido posible, para facilitar su revisión y aseguramiento exhaustivos."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "¿Qué componentes incluye típicamente la Trusted Computing Base (TCB) según la lección?",
+      "options": [
+        "El núcleo del sistema operativo",
+        "Partes relevantes para la seguridad del hardware, como por ejemplo mecanismos de gestión de memoria",
+        "Las interfaces gráficas de todas las aplicaciones instaladas",
+        "Servicios básicos de seguridad"
+      ],
+      "correct": [0, 1, 3],
+      "explanation": "La TCB incluye típicamente el núcleo del sistema operativo, partes relevantes para la seguridad del hardware y servicios básicos de seguridad."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "lesson": "01-08-prozesse-und-prozessmanagement",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Que signifie, selon la leçon, le concept « tout est un fichier » dans les systèmes de type Unix ?",
+      "options": [
+        "Chaque programme est stocké comme fichier dans la mémoire vive",
+        "Chaque processus s'exécute avec les droits d'un fichier",
+        "Même les composantes matérielles sont représentées comme un fichier (fichier de périphérique)",
+        "Chaque appel système est écrit dans un fichier journal"
+      ],
+      "correct": 2,
+      "explanation": "Dans les systèmes de type Unix, on utilise le concept « tout est un fichier », c.-à-d. que même les composantes matérielles sont représentées comme un fichier (fichier de périphérique)."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Lesquelles des affirmations suivantes sur les systèmes de fichiers sont correctes, selon la leçon ?",
+      "options": [
+        "Windows utilise par exemple NTFS.",
+        "Linux utilise souvent ext4.",
+        "FreeBSD mise sur le système de fichiers moderne ZFS.",
+        "Avec le journaling, les accès en écriture sont évités."
+      ],
+      "correct": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "La leçon cite NTFS pour Windows, souvent ext4 pour Linux et ZFS pour FreeBSD. Avec le journaling, les accès en écriture ne sont pas évités, mais inscrits d'abord dans une sorte de journal."
+    },
+    {
+      "type": "single-choice",
+      "question": "Par quoi les appels système sont-ils souvent déclenchés sur les CPU x86/amd64, selon la leçon ?",
+      "options": [
+        "Par les instructions mov ou push",
+        "Par les instructions int 0x80 ou syscall",
+        "Par les instructions jmp ou call",
+        "Par les instructions in ou out"
+      ],
+      "correct": 1,
+      "explanation": "Sur les CPU x86/amd64, les appels système sont souvent déclenchés par des instructions spéciales comme int 0x80 ou syscall."
+    }
+  ]
+}

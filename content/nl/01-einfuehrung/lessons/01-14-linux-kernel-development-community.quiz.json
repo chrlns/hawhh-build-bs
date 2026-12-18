@@ -1,0 +1,42 @@
+{
+  "lesson": "01-14-linux-kernel-development-community",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welk versiebeheersysteem ontstond oorspronkelijk voor de ontwikkeling van de Linux-kernel?",
+      "options": [
+        "Subversion",
+        "Git",
+        "Mercurial",
+        "CVS"
+      ],
+      "correct": 1,
+      "explanation": "Ook het versiebeheersysteem Git ontstond oorspronkelijk voor de ontwikkeling van de Linux-kernel."
+    },
+    {
+      "type": "single-choice",
+      "question": "Over welk medium loopt de communicatie van de Linux-community volgens de les voornamelijk?",
+      "options": [
+        "Over het commentaarsysteem op kernel.org",
+        "Over het chatkanaal #linux-kernel",
+        "Over het issue-tracker-systeem op GitHub",
+        "Over de Linux Kernel Mailing List (lkml)"
+      ],
+      "correct": 3,
+      "explanation": "De communicatie van de community loopt voornamelijk via de Linux Kernel Mailing List (lkml)."
+    },
+    {
+      "type": "single-choice",
+      "question": "In welke programmeertaal worden besturingssysteem-kernen volgens de les vrijwel altijd gemaakt, met een beetje assembler?",
+      "options": [
+        "Rust",
+        "Java",
+        "C",
+        "Python"
+      ],
+      "correct": 2,
+      "explanation": "De les beantwoordt de vraag: vrijwel altijd C, met een beetje assembler."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "lesson": "03-04-aktives-warten",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Wat betekent drukwachten (Busy Waiting) volgens de les?",
+      "options": [
+        "Een proces wordt door de kern van het besturingssysteem in een ruststand gebracht",
+        "Een proces geeft zijn resources vrij aan een ander proces",
+        "Een proces controleert continu de toestand van een voorwaarde tot deze vervuld is",
+        "Een proces wacht op een kennisgeving via een signaal"
+      ],
+      "correct": 2,
+      "explanation": "Drukwachten, ook aangeduid als «busy waiting», betekent dat een proces continu de toestand van een voorwaarde controleert tot deze vervuld is."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wat geldt tijdens het drukwachten voor het wachtende proces?",
+      "options": [
+        "Het geeft zijn resources volledig terug aan de kern.",
+        "Het verbruikt CPU-tijd zonder productief werk uit te voeren.",
+        "Het wordt in de wachtrij van een semaphore gerangschikt.",
+        "Het krijgt een hogere prioriteit in de planner."
+      ],
+      "correct": 1,
+      "explanation": "Tijdens het drukwachten verbruikt het proces CPU-tijd zonder productief werk uit te voeren; daarom is de methode vaak inefficiënt."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wanneer wordt drukwachten in Linux in de kern ingezet volgens de les?",
+      "options": [
+        "Wanneer een gevorderdere synchronisatietechniek te veel overhead zou veroorzaken",
+        "Wanneer veel threads gelijktijdig toegang tot dezelfde resource willen",
+        "Wanneer de kern een signaal van een gebruikersproces ontvangt",
+        "Wanneer een proces langer dan één seconde op een voorwaarde wacht"
+      ],
+      "correct": 0,
+      "explanation": "In Linux wordt drukwachten in de kern op enkele plaatsen ingezet wanneer een gevorderdere synchronisatietechniek te veel overhead zou veroorzaken, bijvoorbeeld wanneer de kern slechts enkele CPU-cycles hoeft te wachten."
+    }
+  ]
+}

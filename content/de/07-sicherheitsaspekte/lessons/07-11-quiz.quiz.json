@@ -40,7 +40,7 @@
     },
     {
       "type": "single-choice",
-      "question": "Warum sind „Data-Only Attacks\" besonders schwer zu erkennen und zu verhindern?",
+      "question": "Warum sind „Data-Only Attacks“ besonders schwer zu erkennen und zu verhindern?",
       "options": [
         "Weil sie ausschließlich gegen Hardware-Bibliotheken gerichtet sind",
         "Weil sie nur nachts ausführbar sind",

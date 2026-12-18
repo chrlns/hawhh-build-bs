@@ -1,0 +1,42 @@
+{
+  "lesson": "01-09-strukturen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "¿Cómo se ejecuta el sistema operativo en los sistemas monolíticos, según la lección?",
+      "options": [
+        "Como procesos separados en modo usuario",
+        "Como «un programa» en modo kernel, que todas las funciones comparten un espacio de direcciones común",
+        "Como una colección de servicios distribuidos por una red",
+        "Como una máquina virtual sobre un hipervisor"
+      ],
+      "correct": 1,
+      "explanation": "En los sistemas monolíticos, todo el sistema operativo se ejecuta como «un programa» en modo kernel; todas las funciones comparten un espacio de direcciones común."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Cuáles de los siguientes son, según la lección, ejemplos de sistemas monolíticos?",
+      "options": [
+        "MINIX y GNU Hurd",
+        "Windows NT y macOS (Darwin)",
+        "Las primeras versiones de Unix y el núcleo de Linux",
+        "CTSS y MULTICS"
+      ],
+      "correct": 2,
+      "explanation": "Las primeras versiones de Unix y el núcleo de Linux se mencionan en la lección como ejemplos de sistemas monolíticos."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué es un inconveniente de los sistemas monolíticos según la lección?",
+      "options": [
+        "Las llamadas a funciones solo pueden realizarse con gran sobrecarga",
+        "Los componentes no pueden utilizar un espacio de direcciones común",
+        "No es posible un acceso directo a los recursos de hardware",
+        "Un error en una parte del sistema puede potencialmente provocar el bloqueo total del sistema"
+      ],
+      "correct": 3,
+      "explanation": "En los sistemas monolíticos, un error en una parte del sistema puede potencialmente provocar el bloqueo total del sistema, lo que prejudica la estabilidad y la fiabilidad."
+    }
+  ]
+}

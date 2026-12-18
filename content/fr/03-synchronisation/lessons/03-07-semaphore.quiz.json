@@ -1,0 +1,42 @@
+{
+  "lesson": "03-07-semaphore",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Qui a introduit le concept des sémaphores en 1965 ?",
+      "options": [
+        "Gary L. Peterson",
+        "C.A.R. Hoare",
+        "Edsger W. Dijkstra",
+        "Per Brinch Hansen"
+      ],
+      "correct": 2,
+      "explanation": "Les sémaphores sont un concept de synchronisation des processus, introduit en 1965 par Edsger W. Dijkstra."
+    },
+    {
+      "type": "single-choice",
+      "question": "Que se passe-t-il lors de l'opération P(S), lorsque S == 0 ?",
+      "options": [
+        "S est mis à 1 et le processus a le droit d'entrer",
+        "Le processus est placé dans la file d'attente",
+        "S est décrémenté et le processus peut entrer",
+        "Le processus est terminé et ses ressources libérées"
+      ],
+      "correct": 1,
+      "explanation": "P(S) (« Passer ») tente d'obtenir l'autorisation de passer : lorsque S == 0, le processus est placé dans la file d'attente ; sinon, S est décrémenté."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quelle est la différence pratique décisive entre sémaphores et mutex, selon la leçon (p. ex. dans pthreads) ?",
+      "options": [
+        "Les sémaphores ne peuvent être utilisés que par le noyau du système d'exploitation",
+        "Les mutex ne peuvent être utilisés que par des threads, jamais par des processus",
+        "Les sémaphores ne peuvent pas gérer de file d'attente",
+        "Un mutex ne peut généralement être déverrouillé que par le processus qui l'a également verrouillé"
+      ],
+      "correct": 3,
+      "explanation": "Les sémaphores peuvent généralement être utilisés par tout processus sans restriction, tandis qu'un mutex ne peut généralement être déverrouillé que par le processus qui l'a également verrouillé."
+    }
+  ]
+}

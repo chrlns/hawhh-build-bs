@@ -13,7 +13,7 @@
 <span class="semester">WiSe 2026/27</span>
 <span class="progress-label" data-progress hidden></span>
 <span class="theme-switch" data-theme-switch role="group" aria-label="Erscheinungsbild"><button type="button" data-theme-set="auto" aria-pressed="true">Auto</button><button type="button" data-theme-set="dark" aria-pressed="false">Dunkel</button><button type="button" data-theme-set="light" aria-pressed="false">Hell</button></span></p>
-<nav class="lang-switch" aria-label="Sprache"><span class="lang-switch-label">Sprache</span> <span class="lang-current" aria-current="page" title="Deutsch">DE</span> <a href="../../../en/pages/03-synchronisation/03-07-semaphore.html" hreflang="en" title="English">EN</a> <a class="lang-all" href="../../../index.html">Alle Sprachen</a></nav>
+<nav class="lang-switch" aria-label="Sprache"><span class="lang-switch-label">Sprache</span> <span class="lang-current" aria-current="page" title="Deutsch">DE</span> <a href="../../../en/pages/03-synchronisation/03-07-semaphore.html" hreflang="en" title="English">EN</a> <a href="../../../fr/pages/03-synchronisation/03-07-semaphore.html" hreflang="fr" title="Français">FR</a> <a href="../../../es/pages/03-synchronisation/03-07-semaphore.html" hreflang="es" title="Español">ES</a> <a href="../../../it/pages/03-synchronisation/03-07-semaphore.html" hreflang="it" title="Italiano">IT</a> <a href="../../../pt/pages/03-synchronisation/03-07-semaphore.html" hreflang="pt" title="Português">PT</a> <a href="../../../nl/pages/03-synchronisation/03-07-semaphore.html" hreflang="nl" title="Nederlands">NL</a> <a class="lang-all" href="../../../index.html">Alle Sprachen</a></nav>
 <nav class="breadcrumb" aria-label="Brotkrumen"><a href="../../index.html">Betriebssysteme</a> / <a href="../../index.html#03-synchronisation">Synchronisation und Deadlocks</a> / <span aria-current="page">3.7 Semaphore</span></nav>
 </header>
 <div class="layout">
@@ -156,8 +156,8 @@
 <article>
 <h1>Semaphore</h1>
 <p>Semaphore sind ein Konzept zur Prozesssynchronisation, das 1965 von Edsger W. Dijkstra eingeführt wurde. Ein Semaphor ist ein Sperrmechanismus, der Prozesse unter bestimmten Bedingungen blockiert oder wieder freigibt. Die Grundstruktur eines Semaphors besteht aus einer Integer-Zählvariable S ≥ 0, einer Warteschlange für Prozesse und zwei atomaren Zugriffsfunktionen:</p>
-<ul><li>P(S) („Passieren"): Versucht, die Erlaubnis zum Passieren zu erhalten. Bei S == 0 wird der Prozess in die Warteschlange eingereiht, ansonsten wird S dekrementiert und der Prozess kann eintreten.</li><li>V(S) („Verlassen"): Signalisiert das Verlassen des kritischen Abschnitts, inkrementiert S und weckt ggf. einen wartenden Prozess auf.</li></ul>
-<p>Die Implementierung von Semaphoren erfolgt typischerweise durch das Betriebssystem, wobei die Nicht-Unterbrechbarkeit der Operationen durch Hardwareunterstützung (z. B. durch den „TestAndSet"-Befehl) gewährleistet wird.</p>
+<ul><li>P(S) („Passieren“): Versucht, die Erlaubnis zum Passieren zu erhalten. Bei S == 0 wird der Prozess in die Warteschlange eingereiht, ansonsten wird S dekrementiert und der Prozess kann eintreten.</li><li>V(S) („Verlassen“): Signalisiert das Verlassen des kritischen Abschnitts, inkrementiert S und weckt ggf. einen wartenden Prozess auf.</li></ul>
+<p>Die Implementierung von Semaphoren erfolgt typischerweise durch das Betriebssystem, wobei die Nicht-Unterbrechbarkeit der Operationen durch Hardwareunterstützung (z. B. durch den „TestAndSet“-Befehl) gewährleistet wird.</p>
 <h3 id="allgemeine-semaphore">Allgemeine Semaphore</h3>
 <p>Allgemeine Semaphore werden mit einem Wert n &gt; 0 initialisiert und können zur Verwaltung von mehreren Ressourcen verwendet werden. Die Operationen P(S) und V(S) sind wie folgt definiert:</p>
 <pre><code>P(S): while (S == 0) {
@@ -169,7 +169,7 @@ V(S): S++;
       if (&lt;mindestens ein Prozess wartet auf S&gt;) {
          &lt;wecke einen wartenden Prozess&gt;;
       }</code></pre>
-<p>Allgemeine Semaphore eignen sich besonders gut für die Verwaltung von Pufferspeichern und das Einhalten von Reihenfolgebedingungen, wie beim „Erzeuger-Verbraucher"-Problem.</p>
+<p>Allgemeine Semaphore eignen sich besonders gut für die Verwaltung von Pufferspeichern und das Einhalten von Reihenfolgebedingungen, wie beim „Erzeuger-Verbraucher“-Problem.</p>
 <h3 id="binaere-semaphore-mutex">Binäre Semaphore (Mutex)</h3>
 <p>Ein binäres Semaphor, manchmal auch als Mutex (Mutual Exclusion) bezeichnet, ist ein Spezialfall des allgemeinen Semaphors, bei dem S nur die Werte 0 und 1 annehmen kann. Es wird typischerweise für den wechselseitigen Ausschluss beim Zugriff auf gemeinsam genutzte Ressourcen verwendet. Die Operationen sind ähnlich wie bei allgemeinen Semaphoren, jedoch wird S bei der V-Operation direkt auf 1 gesetzt:</p>
 <pre><code>P(S): while (S == 0) {

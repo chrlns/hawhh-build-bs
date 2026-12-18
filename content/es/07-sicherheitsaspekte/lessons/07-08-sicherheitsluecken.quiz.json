@@ -1,0 +1,42 @@
+{
+  "lesson": "07-08-sicherheitsluecken",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "¿Qué característica de las CPU modernas impide que los datos en segmentos que no son de código puedan ser ejecutados?",
+      "options": [
+        "El Protected Mode",
+        "El bit NX (No-eXecute)",
+        "El Stack-Protector",
+        "La conmutación de protección de memoria (paging)"
+      ],
+      "correct": 1,
+      "explanation": "Las CPU modernas admiten la protección de ejecución de datos mediante el bit NX (No-eXecute), que impide que los datos en segmentos que no son de código puedan ser ejecutados."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Cuál es el objetivo de la técnica Return-to-libc?",
+      "options": [
+        "Se introduce código malicioso propio directamente en el área de datos",
+        "Se borran todas las bibliotecas del sistema operativo",
+        "Se manipula el retorno de modo que apunte a una función de biblioteca ya presente en la memoria",
+        "Se aleatorizan las direcciones de memoria de todos los programas"
+      ],
+      "correct": 2,
+      "explanation": "En lugar de introducir código propio, se manipula el retorno de modo que apunte a una función de biblioteca ya presente en la memoria, a menudo la función system()."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Cómo funciona la Address Space Layout Randomization (ASLR)?",
+      "options": [
+        "Cifra el código del programa en cada compilación",
+        "Borra todos los segmentos de datos después de cada arranque del programa",
+        "Comprueba cada operación de escritura de memoria en busca de desbordamientos",
+        "Aleatoriza las direcciones de memoria de los segmentos del programa y de las bibliotecas en cada arranque del programa"
+      ],
+      "correct": 3,
+      "explanation": "ASLR aleatoriza las direcciones de memoria de los segmentos del programa y de las bibliotecas en cada arranque del programa, lo que dificulta para los atacantes predecir direcciones exactas."
+    }
+  ]
+}

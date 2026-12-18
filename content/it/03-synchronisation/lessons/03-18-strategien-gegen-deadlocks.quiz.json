@@ -1,0 +1,42 @@
+{
+  "lesson": "03-18-strategien-gegen-deadlocks",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quale algoritmo è noto, secondo la lezione, per l'evitamento del deadlock?",
+      "options": [
+        "L'algoritmo di Peterson",
+        "L'algoritmo Test-and-Set",
+        "L'algoritmo del banchiere di Dijkstra",
+        "L'algoritmo FIFO"
+      ],
+      "correct": 2,
+      "explanation": "Un algoritmo noto per l'evitamento del deadlock è l'algoritmo del banchiere di Dijkstra."
+    },
+    {
+      "type": "single-choice",
+      "question": "Che cosa richiede l'algoritmo del banchiere, secondo la lezione, cosa che in pratica spesso non è disponibile?",
+      "options": [
+        "L'esecuzione bloccante di tutti i processi",
+        "Un grafo di allocazione delle risorse senza cicli",
+        "L'analisi periodica dell'intero sistema",
+        "La conoscenza anticipata delle richieste massime di risorse di tutti i processi"
+      ],
+      "correct": 3,
+      "explanation": "L'algoritmo del banchiere richiede la conoscenza anticipata delle richieste massime di risorse di tutti i processi, cosa che in pratica spesso non è disponibile."
+    },
+    {
+      "type": "single-choice",
+      "question": "Come viene, secondo la lezione, impedita l'attesa circolare nell'ambito della prevenzione del deadlock?",
+      "options": [
+        "Le risorse vengono assegnate ai processi in base alla priorità",
+        "Le risorse vengono assegnate a tutti i processi contemporaneamente",
+        "Le risorse vengono richieste in una sequenza fissa",
+        "Le risorse vengono sottratte forzatamente dopo poco tempo"
+      ],
+      "correct": 2,
+      "explanation": "Per evitare l'attesa circolare, le risorse vengono richieste in una sequenza fissa."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "lesson": "05-11-uebungen",
+  "generated": true,
+  "items": [
+    {
+      "type": "multiple-choice",
+      "question": "Quais das seguintes itens pertencem aos atributos de arquivo típicos (comparação com a tarefa 3)?",
+      "options": [
+        "Tamanho",
+        "Direitos de acesso",
+        "Chaves de criptografia",
+        "Setor de boot"
+      ],
+      "correct": [0, 1],
+      "explanation": "Segundo a lição, entre as informações de gerenciamento de um arquivo estão, entre outras, tamanho, data de gravação, status, possivelmente o tipo de arquivo, além dos direitos de propriedade e de acesso."
+    },
+    {
+      "type": "single-choice",
+      "question": "O que significa a sigla FAT (comparação com a tarefa 5)?",
+      "options": [
+        "File Attribute Table",
+        "File Allocation Table",
+        "File Access Table",
+        "Fragment Allocation Table"
+      ],
+      "correct": 1,
+      "explanation": "FAT significa File Allocation Table; as informações de encadeamento são ali armazenadas em uma tabela separada, que contém uma entrada para cada bloco da unidade de armazenamento."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qual afirmação sobre soft links em sistemas Unix está correta (comparação com a tarefa 7)?",
+      "options": [
+        "Eles só podem ser criados dentro do mesmo sistema de arquivos",
+        "Eles não podem apontar para diretórios",
+        "Eles podem ser criados através de fronteiras de sistemas de arquivos",
+        "Eles apontam diretamente para o mesmo i-node que o arquivo original"
+      ],
+      "correct": 2,
+      "explanation": "Soft links podem ser criados através de fronteiras de sistemas de arquivos e apontar para diretórios; hard links, por outro lado, apenas dentro do mesmo sistema de arquivos."
+    },
+    {
+      "type": "single-choice",
+      "question": "O que se entende por um sistema de arquivos virtual (VFS) (comparação com a tarefa 8)?",
+      "options": [
+        "Uma camada de abstração que disponibiliza uma interface unificada para diferentes sistemas de arquivos",
+        "Um sistema de arquivos operado exclusivamente na memória principal",
+        "Uma tabela de partições para máquinas virtuais",
+        "Um método para compressão de blocos de dados"
+      ],
+      "correct": 0,
+      "explanation": "VFS significa sistemas de arquivos virtuais: uma camada de abstração entre o software de aplicação e as diversas implementações de sistemas de arquivos, com interface unificada."
+    },
+    {
+      "type": "text-input",
+      "question": "Qual é o nome da ferramenta Unix para verificação de consistência de um sistema de arquivos (comparação com a tarefa 12)?",
+      "answer": "fsck",
+      "explanation": "fsck (File System Consistency Check) é a ferramenta Unix descrita na lição para verificação e recuperação de consistência em sistemas baseados em Unix."
+    }
+  ]
+}

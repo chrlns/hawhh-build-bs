@@ -1,0 +1,42 @@
+{
+  "lesson": "03-14-pipes",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Hoe groot is de capaciteit (interne buffer) van een pipe volgens de POSIX-norm minimaal?",
+      "options": [
+        "Minstens 16 bytes",
+        "Minstens 256 bytes",
+        "Minstens 512 bytes",
+        "Minstens 4 KiB"
+      ],
+      "correct": 2,
+      "explanation": "Pipes hebben een vaste capaciteit (interne buffer), minimaal 512 bytes volgens de POSIX-norm."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wat onderscheidt benoemde pipes (FIFO's) van onbenoemde pipes?",
+      "options": [
+        "Benoemde pipes worden uitsluitend beheerd door de kern van het besturingssysteem",
+        "Benoemde pipes werken naar het LIFO-principe",
+        "Benoemde pipes kunnen alleen tussen verwante processen gebruikt worden",
+        "Benoemde pipes staan de communicatie tussen niet-verwante processen toe en zijn zichtbaar in het bestandssysteem"
+      ],
+      "correct": 3,
+      "explanation": "Onbenoemde pipes kunnen alleen tussen verwante processen gebruikt worden; benoemde pipes (FIFO's) staan de communicatie tussen niet-verwante processen toe en zijn zichtbaar in het bestandssysteem."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wanneer wordt een lezend proces volgens de les geblokkeerd?",
+      "options": [
+        "Wanneer de pipe volledig geleegd en gesloten wordt",
+        "Wanneer het meer bytes wil lezen dan er momenteel in de pipe aanwezig zijn",
+        "Wanneer een schrijvend proces de pipe heeft geopend",
+        "Wanneer de pipe de grootte van 16 pagina's overschrijdt"
+      ],
+      "correct": 1,
+      "explanation": "Een lezend proces wordt geblokkeerd wanneer het meer bytes wil lezen dan er momenteel in de pipe aanwezig zijn."
+    }
+  ]
+}

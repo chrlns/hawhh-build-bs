@@ -3,7 +3,13 @@
     "id": "betriebssysteme",
     "title": {
       "de": "Betriebssysteme",
-      "en": "Operating Systems"
+      "en": "Operating Systems",
+      "fr": "Systèmes d'exploitation",
+      "es": "Sistemas operativos",
+      "it": "Sistemi operativi",
+      "pt": "Sistemas operacionais",
+      "nl": "Besturingssystemen",
+      "ar": "أنظمة التشغيل"
     },
     "semester": "WiSe 2026/27"
   },
@@ -11,6 +17,7 @@
   "languages": [
     "de",
     "en",
+    "ar",
     "fr",
     "es",
     "it",

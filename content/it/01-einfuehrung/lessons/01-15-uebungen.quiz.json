@@ -1,0 +1,57 @@
+{
+  "lesson": "01-15-uebungen",
+  "generated": true,
+  "items": [
+    {
+      "type": "text-input",
+      "question": "Chi sviluppò Linux?",
+      "answer": "Linus Torvalds",
+      "explanation": "Linux fu sviluppato dallo studente finlandese Linus Torvalds (compito 3 della pagina degli esercizi, attestato nella lezione «Basi di Linux»)."
+    },
+    {
+      "type": "text-input",
+      "question": "In quale anno nacque Linux?",
+      "pattern": "^1991$",
+      "explanation": "La storia di Linux inizia nel 1991 (compito 2/3 della pagina degli esercizi, attestato nella lezione «Basi di Linux»)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Che cos'è un processo essenzialmente, secondo la lezione?",
+      "options": [
+        "Un luogo di memorizzazione permanente per programmi sul disco rigido",
+        "Una componente hardware della CPU che esegue comandi",
+        "Un programma caricato nella memoria ed eseguibile",
+        "Una connessione di rete tra due applicazioni"
+      ],
+      "correct": 2,
+      "explanation": "Un processo è essenzialmente un programma caricato nella memoria ed eseguibile (rispetto al compito 5: differenza programma/processo)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Che cosa costituiscono, secondo la lezione, le chiamate di sistema (syscall)?",
+      "options": [
+        "Un file system standardizzato per tutti i sistemi operativi",
+        "Un confine di sicurezza critico tra modalità utente e modalità kernel",
+        "Un protocollo di comunicazione tra computer diversi",
+        "Una componente scheduler del kernel"
+      ],
+      "correct": 1,
+      "explanation": "Le chiamate di sistema consentono l'accesso controllato alle risorse di sistema e costituiscono un confine di sicurezza critico tra modalità utente e modalità kernel (rispetto al compito 6)."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quali dei seguenti sono, secondo la lezione, componenti principali di un moderno sistema operativo (rispetto al compito 7)?",
+      "options": [
+        "Kernel",
+        "Shell",
+        "Hypervisor",
+        "BIOS"
+      ],
+      "correct": [
+        0,
+        1
+      ],
+      "explanation": "Le componenti principali comprendono il kernel, la shell, i driver e vari scheduler o manager; hypervisor e BIOS non sono componenti di un sistema operativo."
+    }
+  ]
+}

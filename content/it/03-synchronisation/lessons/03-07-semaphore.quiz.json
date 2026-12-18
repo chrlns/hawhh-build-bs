@@ -1,0 +1,42 @@
+{
+  "lesson": "03-07-semaphore",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Chi ha introdotto nel 1965 il concetto di semafori?",
+      "options": [
+        "Gary L. Peterson",
+        "C.A.R. Hoare",
+        "Edsger W. Dijkstra",
+        "Per Brinch Hansen"
+      ],
+      "correct": 2,
+      "explanation": "I semafori sono un concetto per la sincronizzazione dei processi, introdotto nel 1965 da Edsger W. Dijkstra."
+    },
+    {
+      "type": "single-choice",
+      "question": "Che cosa succede, nell'operazione P(S), se S == 0?",
+      "options": [
+        "S viene impostata a 1 e il processo può entrare",
+        "Il processo viene inserito nella coda di attesa",
+        "S viene decrementato e il processo può entrare",
+        "Il processo viene terminato e le sue risorse rilasciate"
+      ],
+      "correct": 1,
+      "explanation": "P(S) («passare») cerca di ottenere l'autorizzazione a passare: se S == 0, il processo viene inserito nella coda di attesa; altrimenti S viene decrementato."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quale differenza pratica decisiva tra semafori e mutex (ad es. in pthreads) indica la lezione?",
+      "options": [
+        "I semafori possono essere utilizzati solo dal kernel del sistema operativo",
+        "I mutex possono essere utilizzati solo dai thread, mai dai processi",
+        "I semafori non possono gestire una coda di attesa",
+        "Un mutex può di norma essere sbloccato solo dal processo che lo ha anche bloccato"
+      ],
+      "correct": 3,
+      "explanation": "I semafori possono di norma essere utilizzati da qualsiasi processo senza restrizioni, mentre un mutex può di norma essere sbloccato solo dal processo che lo ha anche bloccato."
+    }
+  ]
+}

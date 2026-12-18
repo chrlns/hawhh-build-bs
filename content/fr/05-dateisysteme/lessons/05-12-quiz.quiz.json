@@ -1,0 +1,90 @@
+{
+  "lesson": "05-12-quiz",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "En quelle année le système de fichiers UNIX-V7 a-t-il été introduit ?",
+      "options": [
+        "1969",
+        "1979",
+        "1989",
+        "1991"
+      ],
+      "correct": 1,
+      "explanation": "Le système de fichiers UNIX-V7 a été introduit en 1979 et a défini des principes fondamentaux qui trouvent encore aujourd'hui application dans de nombreux systèmes de fichiers modernes."
+    },
+    {
+      "type": "single-choice",
+      "question": "Comment ext2 organise-t-il le support de données pour faciliter la gestion de grands systèmes de fichiers ?",
+      "options": [
+        "En cylindres",
+        "En secteurs",
+        "En segments",
+        "En groupes de blocs"
+      ],
+      "correct": 3,
+      "explanation": "Ext2 organise le support de données en groupes de blocs, ce qui facilite la gestion de grands systèmes de fichiers et améliore les performances."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quel outil ext2 offre-t-il pour la vérification et la réparation du système de fichiers après des pannes système inattendues ?",
+      "options": [
+        "chkdsk",
+        "scandisk",
+        "e2fsck",
+        "fsck"
+      ],
+      "correct": 2,
+      "explanation": "Ext2 offre des outils tels que `e2fsck` pour la vérification et la réparation du système de fichiers après des pannes système inattendues."
+    },
+    {
+      "type": "single-choice",
+      "question": "Que contient, selon la leçon, chaque I-Node du système de fichiers UNIX-V7 ?",
+      "options": [
+        "Les attributs d'un fichier ainsi que des pointeurs vers les blocs de données correspondants",
+        "Exclusivement le nom du fichier correspondant",
+        "Une copie de la table de partitions de la partition",
+        "Le code du bootloader de la partition"
+      ],
+      "correct": 0,
+      "explanation": "Chaque I-Node contient les attributs d'un fichier ainsi que des pointeurs vers les blocs de données correspondants."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quelle méthode d'allocation utilise une table séparée contenant une entrée pour chaque bloc du support de données (comparaison avec l'exercice 5) ?",
+      "options": [
+        "Allocation contiguë",
+        "File Allocation Table (FAT)",
+        "Allocation par liste chaînée",
+        "Système d'I-Node"
+      ],
+      "correct": 1,
+      "explanation": "La FAT contient, pour chaque bloc du support de données, une entrée qui référence soit le bloc suivant d'un fichier, soit marque la fin du fichier."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quelle taille de bloc, selon la leçon, est mentionnée comme taille standard couramment utilisée ?",
+      "options": [
+        "4 KiB",
+        "1 KiB",
+        "8 KiB",
+        "64 KiB"
+      ],
+      "correct": 0,
+      "explanation": "Les tailles de bloc typiques vont de 1 KiB (UNIX classique) à 64 KiB (MS-DOS/Windows), 4 KiB représentant une taille standard couramment utilisée."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quel problème survient avec l'allocation par liste chaînée lors d'accès aléatoires ?",
+      "options": [
+        "Il y a nécessairement gaspillage d'espace pour chaque fichier",
+        "Le fichier doit être entièrement chargé en mémoire principale",
+        "Toute la chaîne doit être parcourue, ce qui entraîne des pertes de performances",
+        "Aucun fichier volumineux ne peut être créé"
+      ],
+      "correct": 2,
+      "explanation": "L'allocation par liste chaînée peut entraîner des pertes de performances lors d'accès aléatoires, car toute la chaîne doit être parcourue."
+    }
+  ]
+}

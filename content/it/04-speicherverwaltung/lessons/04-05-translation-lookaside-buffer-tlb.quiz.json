@@ -1,0 +1,42 @@
+{
+  "lesson": "04-05-translation-lookaside-buffer-tlb",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Che cosa succede in caso di miss del TLB (miss)?",
+      "options": [
+        "L'indirizzo fisico viene restituito direttamente",
+        "Una nuova pagina viene caricata dal disco rigido nella memoria principale",
+        "Si consulta la tabella delle pagine e il TLB viene aggiornato",
+        "L'algoritmo Clock sostituisce una pagina nella memoria principale"
+      ],
+      "correct": 2,
+      "explanation": "Secondo la lezione, in caso di miss del TLB (miss) si consulta la tabella delle pagine e il TLB viene aggiornato. Solo in caso di hit (hit) l'indirizzo fisico viene restituito direttamente."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quale strategia di sostituzione utilizza un «bit di riferimento» per ogni pagina e simula una lancetta d'orologio che scorre sulle pagine?",
+      "options": [
+        "LRU (Least Recently Used)",
+        "Random",
+        "FIFO (First-In-First-Out)",
+        "Algoritmo Clock"
+      ],
+      "correct": 3,
+      "explanation": "L'algoritmo Clock è un'approssimazione di LRU, utilizza un «bit di riferimento» per ogni pagina e simula una lancetta d'orologio che scorre sulle pagine."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quali affermazioni sulle strategie di assegnazione della memoria sono corrette?",
+      "options": [
+        "Nell'assegnazione proporzionale l'assegnazione si basa sulla dimensione del processo",
+        "L'assegnazione fissa si adatta dinamicamente alle esigenze del processo",
+        "Il Page Fault Frequency (PFF) assegna più page frame quando la taxa di errori di pagina è troppo alta",
+        "Il modello Working Set sottrae al processo tutte le pagine tranne la pagina più grande"
+      ],
+      "correct": [0, 2],
+      "explanation": "L'assegnazione proporzionale si basa sulla dimensione del processo e il PFF adatta l'assegnazione in base alla taxa di errori di pagina: se la taxa è troppo alta, vengono assegnati più page frame. L'assegnazione fissa, invece, è semplice ma poco flessibile."
+    }
+  ]
+}

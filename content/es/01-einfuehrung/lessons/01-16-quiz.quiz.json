@@ -1,0 +1,87 @@
+{
+  "lesson": "01-16-quiz",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "¿Cómo se introducían los programas en el ordenador en el Zuse Z3, según la lección?",
+      "options": [
+        "Mediante el conexionado físico de cables e interruptores",
+        "Mediante la pulsación directa en la consola de operador",
+        "Mediante la lectura de cintas perforadas",
+        "Mediante la carga desde la red"
+      ],
+      "correct": 2,
+      "explanation": "En el Zuse Z3 los programas se introducían mediante la lectura de cintas perforadas (en la ENIAC a menudo mediante el conexionado físico de cables e interruptores)."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué lenguaje de programación de más alto nivel se desarrolló en la segunda generación y simplificó la programación?",
+      "options": [
+        "Java",
+        "Fortran",
+        "C",
+        "Rust"
+      ],
+      "correct": 1,
+      "explanation": "Se desarrollaron Fortran y otros lenguajes de programación de más alto nivel, lo que simplificó la programación y abrió el acceso a los ordenadores a un grupo más amplio de usuarios."
+    },
+    {
+      "type": "text-input",
+      "question": "¿Cuál es la denominación del primer sistema operativo integral que se desarrolló para la serie IBM System/360?",
+      "answer": "OS/360",
+      "explanation": "Para la serie IBM System/360 se desarrolló el primer sistema operativo integral, OS/360."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué modelo amplía el concepto de micro kernel y resulta especialmente adecuado para sistemas distribuidos y grandes clústeres de ordenadores?",
+      "options": [
+        "El sistema monolítico",
+        "El procesamiento por lotes (batch processing)",
+        "El time-sharing",
+        "El modelo cliente-servidor"
+      ],
+      "correct": 3,
+      "explanation": "El modelo cliente-servidor amplía el concepto de micro kernel y es especialmente adecuado para sistemas distribuidos y grandes clústeres de ordenadores."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Para qué sirve el journaling, según la lección?",
+      "options": [
+        "Para que las operaciones de escritura se guarden comprimidas",
+        "Para que en caso de corte de corriente la integridad del sistema de archivos pueda restaurarse más rápidamente",
+        "Para que todos los usuarios sean notificados de los cambios en los archivos",
+        "Para que la memoria de trabajo se vacíe más rápidamente"
+      ],
+      "correct": 1,
+      "explanation": "Con el journaling, las operaciones de escritura se escriben primero en una especie de diario (protocolo), para que en caso de corte de corriente la integridad del sistema de archivos pueda restaurarse más rápidamente."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿En qué basó Linux, según la lección, su éxito frente a MINIX, más que en la técnica?",
+      "options": [
+        "En la arquitectura de micro kernel técnicamente más elegante de Linux",
+        "En el mayor número de desarrolladores en la década de 1990",
+        "En el licenciamiento: Linux estaba disponible gratuitamente gracias a la GPL, MINIX no en esa época",
+        "En su mayor adecuación para los servidores de la Universidad de Helsinki"
+      ],
+      "correct": 2,
+      "explanation": "La lección señala que el éxito tuvo más razones en el licenciamiento que en la técnica, ya que Linux estaba disponible gratuitamente gracias a la GPL, en contraste con MINIX en esa época."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "¿En qué sistemas funciona Linux, según la lección (también en sistemas informáticos algo «exóticos»)?",
+      "options": [
+        "En cafeteras",
+        "En smartcards",
+        "En tostadoras",
+        "En aparatos de fax con sistema operativo propietario"
+      ],
+      "correct": [
+        0,
+        1
+      ],
+      "explanation": "Linux funciona en casi cualquier plataforma informática, «incluso en sistemas informáticos algo exóticos como cafeteras y smartcards»."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "04-speicherverwaltung",
+  "title": "Gestión de memoria",
+  "number": 4,
+  "description": "Cálculo de direcciones, paginación y memoria virtual.",
+  "source": "materials/Skript/Betriebssysteme/04_speicherverwaltung.tex",
+  "machine_translated": true
+}

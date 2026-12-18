@@ -6,9 +6,9 @@ order: 6
 ---
 ### Hardwareunterstützung: Test-and-Set-Befehl
 
-Um die Effizienz des aktiven Wartens zu verbessern und atomare Operationen zu ermöglichen, bieten moderne Prozessoren spezielle Hardwarebefehle wie den „Test-and-Set"-Befehl. Dieser Befehl ermöglicht es, eine Variable in einem einzigen, nicht unterbrechbaren Schritt zu überprüfen und zu setzen.
+Um die Effizienz des aktiven Wartens zu verbessern und atomare Operationen zu ermöglichen, bieten moderne Prozessoren spezielle Hardwarebefehle wie den „Test-and-Set“-Befehl. Dieser Befehl ermöglicht es, eine Variable in einem einzigen, nicht unterbrechbaren Schritt zu überprüfen und zu setzen.
 
-Der „Test-and-Set"-Befehl kann wie folgt in Pseudocode dargestellt werden (also die Hardware implementiert dies ungefähr so):
+Der „Test-and-Set“-Befehl kann wie folgt in Pseudocode dargestellt werden (also die Hardware implementiert dies ungefähr so):
 
 ```
 boolean TestAndSet(int* i) {

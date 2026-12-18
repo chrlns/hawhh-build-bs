@@ -1,0 +1,42 @@
+{
+  "lesson": "05-07-virtuelle-dateisysteme",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quale compito adempie un file system virtuale (VFS) secondo la lezione?",
+      "options": [
+        "Raddoppia la dimensione del blocco per aumentare le prestazioni",
+        "Fornisce uno strato di astrazione con un'interfaccia unificata per diversi file system",
+        "Registra tutte le modifiche prima che vengano scritte sul supporto",
+        "Comprime automaticamente i blocchi di dati di un file system"
+      ],
+      "correct": 1,
+      "explanation": "I file system virtuali rappresentano uno strato di astrazione tra il software applicativo e le diverse implementazioni di file system e offrono un'interfaccia unificata per l'accesso."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quali dei seguenti gruppi di operazioni, secondo la lezione, fanno parte delle strutture dati e delle funzioni definite dal VFS in Linux?",
+      "options": [
+        "Operazioni sul superblock",
+        "Operazioni sulle dentry",
+        "Operazioni di swap",
+        "Operazioni di frammentazione"
+      ],
+      "correct": [0, 1],
+      "explanation": "Il VFS in Linux definisce, tra l'altro, operazioni sul superblock, operazioni sulle I-Nodes, operazioni sui file e operazioni sulle dentry."
+    },
+    {
+      "type": "single-choice",
+      "question": "A quale scopo serve il file system procfs menzionato nella lezione?",
+      "options": [
+        "Per la gestione delle tabelle delle partizioni",
+        "Per il journaling delle modifiche",
+        "Per informazioni sui processi",
+        "Per il controllo delle somma di controllo dei blocchi di dati"
+      ],
+      "correct": 2,
+      "explanation": "Il VFS consente l'implementazione di file system speciali per scopi specifici, ad esempio procfs per informazioni sui processi."
+    }
+  ]
+}

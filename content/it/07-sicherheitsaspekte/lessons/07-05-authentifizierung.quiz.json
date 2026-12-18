@@ -1,0 +1,36 @@
+{
+  "lesson": "07-05-authentifizierung",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Su quale base si fonda il metodo di Lamport per la generazione di password usa e getta?",
+      "options": [
+        "Su una catena di hash a una via",
+        "Su una crittografia simmetrica con shared secret",
+        "Sulla combinazione di nome utente e timestamp",
+        "Su una tabella di accesso a due colonne nel kernel"
+      ],
+      "correct": 0,
+      "explanation": "Il metodo di Lamport si basa su una catena di hash a una via; le password usa e getta vengono generate applicando ripetutamente una funzione di hash crittografica."
+    },
+    {
+      "type": "text-input",
+      "question": "Nell'esempio della lezione viene utilizzata la funzione f(x) = (3x² + 5) mod 11 con la password iniziale 13. Quale valore dà la prima password usa e getta P1 = f(13)?",
+      "answer": "6",
+      "explanation": "Nell'esempio della lezione vale: P1 = f(13) = (3·13² + 5) mod 11 = 6."
+    },
+    {
+      "type": "single-choice",
+      "question": "Perché il metodo di Lamport offre una sicurezza superiore rispetto alle password statiche?",
+      "options": [
+        "Perché le password sono più lunghe delle password classiche",
+        "Perché la password segreta non viene mai trasmessa sulla rete",
+        "Perché anche in caso di intercettazione di una password non sono deducibili le password future",
+        "Perché per ogni autenticazione è necessario un nuovo hardware"
+      ],
+      "correct": 2,
+      "explanation": "Questo procedimento offre una sicurezza superiore, poiché anche in caso di intercettazione di una password non sono deducibili le password future."
+    }
+  ]
+}

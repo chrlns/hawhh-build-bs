@@ -1,0 +1,42 @@
+{
+  "lesson": "05-09-zuverlaessigkeit",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welk hulpmiddel voor consistentiecontrole wordt volgens de les voor NTFS-bestandssystemen ingezet?",
+      "options": [
+        "fsck",
+        "scandisk",
+        "chkdsk",
+        "e2fsck"
+      ],
+      "correct": 2,
+      "explanation": "De les noemt `scandisk` voor FAT-bestandssystemen, `chkdsk` voor NTFS en `fsck` voor op Unix gebaseerde systemen."
+    },
+    {
+      "type": "single-choice",
+      "question": "Waarom bewaren actuele bestandssystemen zoals ZFS of btrfs in principe checksummen voor alle gegevensblokken?",
+      "options": [
+        "Om de lees_snelheid van de gegevensblokken te verhogen",
+        "Om fouten bij de leesbaarheid van de gegevensblokken in elk geval te kunnen detecteren",
+        "Om dubbele blokken automatisch op te ruimen",
+        "Om de superblock bij een systeemcrash te beschermen"
+      ],
+      "correct": 1,
+      "explanation": "Omdat ook SSD's in de loop der tijd verouderen en gegevensblokken steeds moeilijker leesbaar worden, bewaren dergelijke bestandssystemen checksummen, zodat de fouten in elk geval gedetecteerd worden (ook al worden ze nog niet verholpen)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wat veroorzaken oppervlakte-defecten op een mechanische harde schijf volgens de les?",
+      "options": [
+        "De partitietabel wordt onleesbaar",
+        "De superblock van het bestandssysteem wordt beschadigd",
+        "Enkele blokken van de harde schijf kunnen niet meer gelezen worden",
+        "Alle metadata gaat onherroepelijk verloren"
+      ],
+      "correct": 2,
+      "explanation": "De in de loop der tijd ontstane oppervlakte-defecten zorgen ervoor dat afzonderlijke blokken van de harde schijf niet meer gelezen kunnen worden."
+    }
+  ]
+}

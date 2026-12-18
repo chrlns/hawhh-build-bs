@@ -1,0 +1,90 @@
+{
+  "lesson": "05-12-quiz",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "¿En qué año se introdujo el sistema de archivos UNIX-V7?",
+      "options": [
+        "1969",
+        "1979",
+        "1989",
+        "1991"
+      ],
+      "correct": 1,
+      "explanation": "El sistema de archivos UNIX-V7 se introdujo en 1979 y definió principios fundamentales que todavía hoy se aplican en muchos sistemas de archivos modernos."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Cómo organiza ext2 el soporte para facilitar la gestión de sistemas de archivos grandes?",
+      "options": [
+        "En cilindros",
+        "En sectores",
+        "En segmentos",
+        "En grupos de bloques"
+      ],
+      "correct": 3,
+      "explanation": "Ext2 organiza el soporte en grupos de bloques, lo que facilita la gestión de sistemas de archivos grandes y mejora el rendimiento."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué herramienta ofrece ext2 para comprobar y reparar el sistema de archivos tras fallos del sistema inesperados?",
+      "options": [
+        "chkdsk",
+        "scandisk",
+        "e2fsck",
+        "fsck"
+      ],
+      "correct": 2,
+      "explanation": "Ext2 ofrece herramientas como `e2fsck` para comprobar y reparar el sistema de archivos tras fallos del sistema inesperados."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué contiene según la lección cada I-node del sistema de archivos UNIX-V7?",
+      "options": [
+        "Los atributos de un archivo además de punteros a sus bloques de datos correspondientes",
+        "Únicamente el nombre del archivo correspondiente",
+        "Una copia de la tabla de particiones de la partición",
+        "El código del cargador de arranque de la partición"
+      ],
+      "correct": 0,
+      "explanation": "Cada I-node contiene los atributos de un archivo además de punteros a sus bloques de datos correspondientes."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué método de asignación utiliza una tabla separada que contiene una entrada por cada bloque del soporte (comparación con el ejercicio 5)?",
+      "options": [
+        "Asignación continua",
+        "File Allocation Table (FAT)",
+        "Asignación mediante lista encadenada",
+        "Sistema de I-nodes"
+      ],
+      "correct": 1,
+      "explanation": "La FAT contiene una entrada por cada bloque del soporte, que bien referencia al siguiente bloque de un archivo o bien marca el final del archivo."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué tamaño de bloque se menciona en la lección como tamaño estándar de uso frecuente?",
+      "options": [
+        "4 KiB",
+        "1 KiB",
+        "8 KiB",
+        "64 KiB"
+      ],
+      "correct": 0,
+      "explanation": "Los tamaños de bloque típicos van desde 1 KiB (UNIX clásico) hasta 64 KiB (MS-DOS/Windows), siendo 4 KiB un tamaño estándar de uso frecuente."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué problema surge con la asignación mediante lista encadenada en accesos aleatorios?",
+      "options": [
+        "Se produce inevitablemente desperdicio de espacio en cada archivo",
+        "El archivo debe cargarse por completo en la memoria principal",
+        "Hay que recorrer la cadena completa, lo que provoca pérdidas de rendimiento",
+        "No se pueden crear archivos grandes"
+      ],
+      "correct": 2,
+      "explanation": "La asignación mediante lista encadenada puede provocar pérdidas de rendimiento en accesos aleatorios, ya que hay que recorrer la cadena completa."
+    }
+  ]
+}

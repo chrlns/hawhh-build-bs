@@ -13,7 +13,7 @@ Es gibt vier Hauptstrategien im Umgang mit Deadlocks.
 Diese Strategie zielt darauf ab, mindestens eine der vier notwendigen Bedingungen für Deadlocks strukturell unmöglich zu machen:
 
 - **Aufhebung des wechselseitigen Ausschlusses:** Dies ist oft nicht möglich, da viele Ressourcen exklusiven Zugriff erfordern.
-- **Verhinderung von „Hold and Wait":** Prozesse müssen alle benötigten Ressourcen auf einmal anfordern. Dies kann zu ineffizienter Ressourcennutzung führen.
+- **Verhinderung von „Hold and Wait“:** Prozesse müssen alle benötigten Ressourcen auf einmal anfordern. Dies kann zu ineffizienter Ressourcennutzung führen.
 - **Einführung von Verdrängung:** Ressourcen können Prozessen zwangsweise entzogen werden. Dies ist für viele Ressourcentypen nicht praktikabel.
 - **Vermeidung zirkulären Wartens:** Ressourcen werden in einer festen Reihenfolge angefordert. Dies kann die Flexibilität des Systems einschränken, ist aber oft die einzig praktikable Möglichkeit bei der Programmierung.
 

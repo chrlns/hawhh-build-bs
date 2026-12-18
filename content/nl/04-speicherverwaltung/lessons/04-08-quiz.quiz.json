@@ -1,0 +1,90 @@
+{
+  "lesson": "04-08-quiz",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welk verschijnsel moet volgens het hoofdstukoverzicht door geschikte strategieën van het geheugenbeheer worden vermeden?",
+      "options": [
+        "Paging",
+        "Thrashing",
+        "Swapping",
+        "Relokatie"
+      ],
+      "correct": 1,
+      "explanation": "In het hoofdstukoverzicht wordt besproken hoe vervangings- en toewijzingsstrategieën de prestaties van het systeem beïnvloeden en hoe verschijnselen zoals thrashing kunnen worden vermeden."
+    },
+    {
+      "type": "single-choice",
+      "question": "Hoe wordt bij de historische methode met basis- en limietregister het echte adres berekend?",
+      "options": [
+        "Door het limietregister af te trekken van het logische adres",
+        "Door het logische adres direct over te nemen als echte adres",
+        "Door het logische adres op te tellen bij de waarde van het basisregister",
+        "Door het logische adres te vermenigvuldigen met het startadres van het gebied"
+      ],
+      "correct": 2,
+      "explanation": "Het basisregister bevat het startadres van het procesgeheugengebied; het echte adres wordt berekend door het logische adres op te tellen bij de waarde van het basisregister."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welke placeerstrategie bij de dynamische partitionering zoekt de partitie met de minste fragmentatie?",
+      "options": [
+        "First-Fit (eerste passende partitie)",
+        "Best-Fit (partitie met de minste fragmentatie)",
+        "Next-Fit (volgende passende partitie vanaf de laatste toewijzing)",
+        "Worst-Fit (partitie met de grootste fragmentatie)"
+      ],
+      "correct": 1,
+      "explanation": "Tot de placeerstrategieën van de dynamische partitionering behoren First-Fit, Next-Fit en Best-Fit, waarbij Best-Fit de partitie met de minste fragmentatie kiest."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welke paginagroottes worden in de les over het virtuele geheugen als typisch genoemd?",
+      "options": [
+        "4 KiB, 8 KiB of 16 KiB",
+        "1 KiB, 2 KiB of 4 KiB",
+        "64 KiB, 128 KiB of 256 KiB",
+        "1 MiB, 4 MiB of 16 MiB"
+      ],
+      "correct": 0,
+      "explanation": "Bij paging wordt het geheugen verdeeld in even grote blokken; typische paginagroottes zijn volgens de les 4 KiB, 8 KiB of 16 KiB."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welke voordelen van het virtuele geheugen worden in de les genoemd?",
+      "options": [
+        "Grotere adressruimtes dan er fysisch aanwezig zijn",
+        "Programma's hebben geen secundair geheugen meer nodig",
+        "Verbeterde multitasking, omdat er meer processen tegelijk in het geheugen kunnen worden gehouden",
+        "Processen grijpen zonder isolatie direct toegang tot het geheugen van andere processen"
+      ],
+      "correct": [0, 2],
+      "explanation": "Als hoofdvoordelen worden onder meer grotere adressruimtes en verbeterde multitasking genoemd. Het secundaire geheugen blijft nodig voor het opslaan van de niet benodigde programmadelen, en elk proces krijgt voor de beveiliging een eigen virtuele adresruimte."
+    },
+    {
+      "type": "single-choice",
+      "question": "Op welk principe is volgens de les de efficiëntie van de Translation Lookaside Buffer (TLB) gebaseerd?",
+      "options": [
+        "Op de fragmentatie van het fysische geheugen",
+        "Op de multiprogrammering",
+        "Op de relokatie van programmecode",
+        "Op het principe van localiteit"
+      ],
+      "correct": 3,
+      "explanation": "De efficiëntie van de TLB is gebaseerd op het principe van localiteit, omdat programma's de neiging hebben om in korte tijdsperioden toegang te vragen tot een relatief kleine hoeveelheid pagina's."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wat is volgens de les een veelvoorkomend gevolg van de vaste partitionering van het hoofdgeheugen?",
+      "options": [
+        "Een compacte weergave door bitmaps",
+        "Complexere beheeralgoritmen",
+        "Inefficiënt geheugengebruik door interne fragmentatie",
+        "Een automatische uitwisseling naar secundair geheugen"
+      ],
+      "correct": 2,
+      "explanation": "Bij de vaste partitionering wordt wel eenvoudig beheer mogelijk gemaakt, maar er treedt vaak inefficiënt geheugengebruik op door interne fragmentatie."
+    }
+  ]
+}

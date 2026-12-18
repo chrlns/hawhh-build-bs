@@ -1,0 +1,42 @@
+{
+  "lesson": "06-05-hardware-komponenten",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welk probleem van SSD's moet door wear leveling worden aangepakt?",
+      "options": [
+        "De willekeurige toegang tot gegevens is bij SSD's niet mogelijk",
+        "Geheugencellen vertonen een beperkt aantal schrijfcycli",
+        "SSD's hebben roterende schijven nodig voor de gegevenstoegang",
+        "De controller van een SSD kan geen toegangen verdelen"
+      ],
+      "correct": 1,
+      "explanation": "De les legt uit dat geheugencellen bij SSD's een beperkt aantal schrijfcycli hebben, waardoor controller-algoritmen binnen het kader van wear leveling een homogene verdeling van de schrijftoegangen moeten waarborgen."
+    },
+    {
+      "type": "single-choice",
+      "question": "Waardoor wordt in de Linux-kern de frequentie van de systeem-timer-interrupt gedefinieerd?",
+      "options": [
+        "Door het aantal processorkernen",
+        "Door de grootte van het hoofdgeheugen",
+        "Door de constante HZ",
+        "Door het aantal run-queues"
+      ],
+      "correct": 2,
+      "explanation": "Volgens de les wordt de systeem-timer-interrupt met een vaste frequentie opgeroepen, die als tick-rate wordt aangeduid en door de constante HZ gedefinieerd is; typische waarden liggen tussen 100 en 1000 Hz."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welke taken vervult de timer-interrupt volgens de les?",
+      "options": [
+        "Vernieuwing van de systeem-uptime en de systeemklok",
+        "Initialisatie van het bestandssysteem bij het opstarten van het systeem",
+        "Controleren van de tijdsleuven van processen en initiatie van takenwisselingen",
+        "Balanceren van de run-queues op multiprocessorsystemen"
+      ],
+      "correct": [0, 2, 3],
+      "explanation": "De les noemt onder andere de vernieuwing van de systeem-uptime en de systeemklok, het balanceren van de run-queues op multiprocessorsystemen alsook het controleren van de tijdsleuven van processen met initiatie van takenwisselingen. De initialisatie van het bestandssysteem wordt niet als taak van de timer-interrupt genoemd."
+    }
+  ]
+}

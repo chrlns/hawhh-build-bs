@@ -1,0 +1,46 @@
+{
+  "lesson": "01-08-prozesse-und-prozessmanagement",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Wat betekent in Unix-achtige systemen het concept «Alles is een bestand» volgens de les?",
+      "options": [
+        "Elk programma wordt als bestand in het werkgeheugen opgeslagen",
+        "Elk proces draait met de rechten van een bestand",
+        "Ook hardwarecomponenten worden als bestand (apparaatbestand) weergegeven",
+        "Elke systeemoproep wordt in een logboekbestand geschreven"
+      ],
+      "correct": 2,
+      "explanation": "In Unix-achtige systemen wordt het concept «Alles is een bestand» gebruikt, d.w.z. ook hardwarecomponenten worden als bestand (apparaatbestand) weergegeven."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welke van de volgende uitspraken over bestandssystemen zijn volgens de les correct?",
+      "options": [
+        "Windows gebruikt bijvoorbeeld NTFS.",
+        "Linux gebruikt vaak ext4.",
+        "FreeBSD vertrouwt op het moderne ZFS-bestandssysteem.",
+        "Bij journaling worden schrijfacties vermeden."
+      ],
+      "correct": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "De les noemt NTFS voor Windows, vaak ext4 voor Linux en ZFS voor FreeBSD. Bij journaling worden schrijfacties niet vermeden, maar eerst in een soort logboek geschreven."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wardoor worden op x86-/amd64 CPU's systeemoproepen volgens de les vaak veroorzaakt?",
+      "options": [
+        "Door de instructies mov of push",
+        "Door de instructies int 0x80 of syscall",
+        "Door de instructies jmp of call",
+        "Door de instructies in of out"
+      ],
+      "correct": 1,
+      "explanation": "Op x86-/amd64 CPU's worden systeemoproepen vaak door speciale instructies zoals int 0x80 of syscall veroorzaakt."
+    }
+  ]
+}

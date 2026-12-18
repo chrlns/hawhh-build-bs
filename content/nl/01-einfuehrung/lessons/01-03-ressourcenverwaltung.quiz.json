@@ -1,0 +1,46 @@
+{
+  "lesson": "01-03-ressourcenverwaltung",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welke van de volgende taken behoort volgens de les tot het bronnenbeheer van een besturingssysteem?",
+      "options": [
+        "Het ontwerpen van de computerbehuizing",
+        "De CPU-tijdplanning (scheduling)",
+        "Het automatische back-uppen van gebruikersdocumenten",
+        "De compressie van netwerkpakketten"
+      ],
+      "correct": 1,
+      "explanation": "Tot het bronnenbeheer behoren volgens de les onder meer de CPU-tijdplanning (scheduling), het geheugenbeheer en het beheer van invoer- en uitvoerapparaten."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welke van de volgende aspecten noemt de les als onderdeel van het bronnenbeheer?",
+      "options": [
+        "Geheugenbeheer (werkgeheugen en vast geheugen)",
+        "Het beheer van invoer- en uitvoerapparaten",
+        "De coördinatie van concurrente processen en threads",
+        "Het ontwerp van het grafische gebruikersinterface"
+      ],
+      "correct": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "De les somt de CPU-tijdplanning, het geheugenbeheer, het beheer van invoer- en uitvoerapparaten en de coördinatie van concurrente processen en threads op."
+    },
+    {
+      "type": "single-choice",
+      "question": "Zorgt het besturingssysteem volgens de les voor wat bij het gebruik van de hardwarebronnen?",
+      "options": [
+        "Voor een exclusieve toewijzing van de CPU aan het eerste programma",
+        "Voor een onbeperkt gebruik van het werkgeheugen door alle programma's",
+        "Voor een eerlijke verdeling van de bronnen onder de lopende programma's",
+        "Voor het automatische beëindigen van concurrente programma's"
+      ],
+      "correct": 2,
+      "explanation": "Het besturingssysteem beslist welk programma wanneer op welke bronnen mag toegang, en zorgt voor een eerlijke verdeling van de bronnen onder de lopende programma's."
+    }
+  ]
+}

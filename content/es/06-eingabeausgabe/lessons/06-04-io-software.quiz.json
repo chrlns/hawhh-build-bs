@@ -1,0 +1,42 @@
+{
+  "lesson": "06-04-io-software",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "¿Qué capa sigue directamente al controlador de dispositivos en la arquitectura por capas descrita del software de entrada/salida?",
+      "options": [
+        "Nivel de hardware (dispositivos físicos y controladores)",
+        "Manejador de interrupciones",
+        "Software de E/S independiente del dispositivo",
+        "Procesos de usuario y aplicaciones"
+      ],
+      "correct": 2,
+      "explanation": "La lección enumera las capas de abajo hacia arriba: nivel de hardware, manejador de interrupciones, controlador de dispositivos, software de E/S independiente del dispositivo, procesos de usuario y aplicaciones. Por tanto, directamente detrás del controlador de dispositivos sigue el software de E/S independiente del dispositivo."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Con qué instrucciones se puede cargar en Linux un módulo de controlador de dispositivos en el núcleo en ejecución?",
+      "options": [
+        "loadmod o kerneladd",
+        "insmod o modprobe",
+        "mkmod o devload",
+        "drvinit o sysmod"
+      ],
+      "correct": 1,
+      "explanation": "La lección señala, para Linux, que los controladores de dispositivos suelen implementarse como módulos del núcleo, que pueden cargarse en el núcleo en ejecución con las instrucciones `insmod` o `modprobe`."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué función adicional ofrece el concepto de E/S de UNIX para operaciones específicas del dispositivo?",
+      "options": [
+        "mmap()",
+        "fstat()",
+        "select()",
+        "ioctl()"
+      ],
+      "correct": 3,
+      "explanation": "Además de las funciones estándar `open()`, `close()`, `read()` y `write()`, la lección menciona la función adicional `ioctl()` para operaciones específicas del dispositivo."
+    }
+  ]
+}

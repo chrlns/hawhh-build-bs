@@ -1,0 +1,87 @@
+{
+  "lesson": "01-16-quiz",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Hoe werden programma's bij de Zuse Z3 volgens de les in de computer ingevoerd?",
+      "options": [
+        "Door het fysieke omsteekken van kabels en schakelaars",
+        "Door direct typen op de bedieningsconsole",
+        "Door het inlezen van punchstroken",
+        "Door het laden uit het netwerk"
+      ],
+      "correct": 2,
+      "explanation": "Bij de Zuse Z3 werden programma's door het inlezen van punchstroken ingevoerd (bij de ENIAC vaak door het fysieke omsteekken van kabels en schakelaars)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welke hogere programmeertaal werd in de tweede generatie ontwikkeld en vereenvoudigde de programmering?",
+      "options": [
+        "Java",
+        "Fortran",
+        "C",
+        "Rust"
+      ],
+      "correct": 1,
+      "explanation": "Fortran en andere hogere programmeertalen werden ontwikkeld, wat de programmering vereenvoudigde en de toegang tot computers opende voor een bredere groep gebruikers."
+    },
+    {
+      "type": "text-input",
+      "question": "Hoe luidt de benaming van het eerste omvattende besturingssysteem dat voor de IBM System/360-serie werd ontwikkeld?",
+      "answer": "OS/360",
+      "explanation": "Voor de IBM System/360-serie werd het eerste omvattende besturingssysteem OS/360 ontwikkeld."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welk model werkt het microkernel-concept uit en is bijzonder geschikt voor gedistribueerde systemen en grote cluster-rekenaars?",
+      "options": [
+        "Het monolithische systeem",
+        "De batchverwerking (batch processing)",
+        "Het time-sharing",
+        "Het client-server-model"
+      ],
+      "correct": 3,
+      "explanation": "Het client-server-model werkt het microkernel-concept uit en is bijzonder geschikt voor gedistribueerde systemen en grote cluster-rekenaars."
+    },
+    {
+      "type": "single-choice",
+      "question": "Waarvoor dient journaling volgens de les?",
+      "options": [
+        "Zodat schrijfacties gecomprimeerd opgeslagen worden",
+        "Zodat bij stroomuitval de integriteit van het bestandssysteem sneller hersteld kan worden",
+        "Zodat alle gebruikers op bestands wijzigingen worden gewezen",
+        "Zodat het werkgeheugen sneller geleegd wordt"
+      ],
+      "correct": 1,
+      "explanation": "Bij journaling worden schrijfacties eerst in een soort logboek geschreven, zodat bij stroomuitval de integriteit van het bestandssysteem sneller hersteld kan worden."
+    },
+    {
+      "type": "single-choice",
+      "question": "Waar lag het succes van Linux ten opzichte van MINIX volgens de les eerder dan in de techniek?",
+      "options": [
+        "Aan de technologisch eleganter microkernel-architectuur van Linux",
+        "Aan de grotere aantal ontwikkelaars in de jaren 1990",
+        "Aan de licentiatie: Linux was dankzij GPL vrij beschikbaar, MINIX destijds niet",
+        "Aan de betere geschiktheid voor de servers van de Universiteit Helsinki"
+      ],
+      "correct": 2,
+      "explanation": "De les stelt vast dat het succes eerder gronden had in de licentiatie dan in de techniek, omdat Linux dankzij GPL vrij beschikbaar was – in tegenstelling tot MINIX in die tijd."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Op welke systemen loopt Linux volgens de les (ook op eerder «exotische» computersystemen)?",
+      "options": [
+        "Op koffieautomaten",
+        "Op smartcards",
+        "Op toasters",
+        "Op faxtoestellen met proprietair besturingssysteem"
+      ],
+      "correct": [
+        0,
+        1
+      ],
+      "explanation": "Linux loopt op vrijwel elk computerplatform, «zelfs op eerder exotische computersystemen zoals koffieautomaten en smartcards»."
+    }
+  ]
+}

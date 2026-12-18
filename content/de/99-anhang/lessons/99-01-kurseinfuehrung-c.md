@@ -38,11 +38,12 @@ C kennt Datentypen für Ganzzahlen und Gleitkommazahlen sowie für Zeichen und m
 ### Ganzzahlen
 
 Grundsätzlich kennt C den Integer-Typ (kurz `int`) für ganze Zahlen.
-Wie lang ein `int` ist, hängt vom verwendeten Compiler bzw. der Prozessorarchitektur ab. Mindestens umfasst `int` 16 bit, meistens 32 bit oder manchmal sogar 64 bit. Die tatsächliche Länge ist in der Konstante `INT_MAX` (definiert in `limits.h`) festgehalten.
+
+Wie lang ein `int` ist, hängt vom verwendeten Compiler bzw. der Prozessorarchitektur ab. Mindestens umfasst `int` 16 Bit, meistens 32 Bit oder manchmal sogar 64 Bit. Die tatsächliche Länge ist in der Konstante `INT_MAX` (definiert in `limits.h`) festgehalten.
 
 ### Gleitkommazahlen
 
-C kennt Gleitkommazahlen mit einfacher (`float` mit 32bit) und doppelter Genauigkeit (`double` mit 64bit) nach dem IEEE-754 Standard.
+C kennt Gleitkommazahlen mit einfacher (`float` mit 32 Bit) und doppelter Genauigkeit (`double` mit 64 Bit) nach dem IEEE-754-Standard.
 
 Im Code können die Literale für beide Typen verwendet werden:
 
@@ -53,7 +54,7 @@ double d = 3.1415; // Doppelte Genauigkeit
 
 ### Zeichen und Zeichenketten
 
-Als Zeichentyp wird `char` verwendet, der meistens 8bit groß ist, manchmal auch 16bit. Die char-Literale werden in einfach Hochkommas gesetzt.
+Als Zeichentyp wird `char` verwendet, der meistens 8 Bit groß ist, manchmal auch 16 Bit. Die char-Literale werden in einfache Hochkommas gesetzt.
 
 Beispiel:
 
@@ -71,7 +72,7 @@ const char* str = "Hallo Welt";
 
 ### Wahrheitswerte
 
-Lange Zeit hatte C keinen booleschen Typen, man behalf sich, in dem man einem Zahlenwert 0 (false) oder 1 (true) zuwies. Das konnte man selbst in Verzweigungen benutzen:
+Lange Zeit hatte C keinen booleschen Typen, man behalf sich, indem man einem Zahlenwert 0 (false) oder 1 (true) zuwies. Das konnte man selbst in Verzweigungen benutzen:
 
 Beispiel:
 
@@ -82,7 +83,7 @@ Beispiel:
 	}
 ```
 
-Dies ist jedoch fehlerträchtig, sodass mit dem C99-Standard eine Headerdatei
+Dies ist jedoch fehlerträchtig, sodass mit dem C99-Standard eine Header-Datei
 `stdbool.h` bereitgestellt wurde, die einen Datentyp `bool` mit den beiden möglichen Werten `true` oder `false` einführt.
 
 Seit dem C23-Standard ist diese Header-Datei nicht mehr nötig, da der Typ `bool` nun fest eingebaut ist.

@@ -1,0 +1,42 @@
+{
+  "lesson": "03-17-deadlocks",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Che cos'è un deadlock (uno stallo), secondo la lezione?",
+      "options": [
+        "Una condizione in cui tutti i processi eseguono più velocemente dello scheduler che riesce a gestirli",
+        "Una condizione in cui un insieme di processi (almeno due) è bloccato e ciascuno attende un evento che può essere provocato solo da un altro processo di tale insieme",
+        "Una condizione in cui un processo richiede risorse senza fine",
+        "Una condizione in cui un processo attende la fine di tutti i processi figli"
+      ],
+      "correct": 1,
+      "explanation": "Un deadlock è una condizione in cui un insieme di processi (almeno due) è bloccato e ogni processo attende un evento che può essere provocato solo da un altro processo di tale insieme."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quanti dei seguenti appartengono alle quattro condizioni necessarie (condizioni di Coffman) per i deadlock?",
+      "options": [
+        "Tenere e attendere (hold and wait)",
+        "Conoscenza anticipata delle richieste massime di risorse",
+        "Nessuna sottrazione (no preemption)",
+        "Attesa circolare (circular wait)"
+      ],
+      "correct": [0, 2, 3],
+      "explanation": "Le quattro condizioni di Coffman sono: mutua esclusione, tenere e attendere, nessuna sottrazione e attesa circolare; la conoscenza anticipata delle richieste appartiene all'algoritmo del banchiere."
+    },
+    {
+      "type": "single-choice",
+      "question": "Che cosa significa, secondo la lezione, che le condizioni di Coffman sono necessarie ma non sufficienti?",
+      "options": [
+        "Un deadlock si verifica già se è soddisfatta una sola delle condizioni",
+        "Un deadlock può verificarsi solo se tutte e quattro le condizioni sono soddisfatte, ma non deve necessariamente verificarsi nemmeno in tal caso",
+        "Le condizioni valgono solo per i sistemi Unix",
+        "Le condizioni possono essere annullate dal programmatore in qualsiasi momento"
+      ],
+      "correct": 1,
+      "explanation": "Un deadlock può verificarsi solo se tutte e quattro le condizioni sono soddisfatte, ma non deve necessariamente verificarsi, anche se tutte le condizioni sono soddisfatte."
+    }
+  ]
+}

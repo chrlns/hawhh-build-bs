@@ -1,0 +1,42 @@
+{
+  "lesson": "05-04-implementierung",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quali informazioni memorizza il superblock secondo la lezione?",
+      "options": [
+        "Metadati critici sul file system come la dimensione del blocco e il numero di blocchi",
+        "Il codice del bootloader per l'avvio del sistema",
+        "I contenuti effettivi di tutti i file",
+        "La tabella delle partizioni dell'intero supporto"
+      ],
+      "correct": 0,
+      "explanation": "Il superblock memorizza metadati critici sul file system, come la dimensione del blocco, il numero di blocchi e i riferimenti agli I-Nodes."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qual è uno svantaggio dell'allocazione contigua?",
+      "options": [
+        "Richiede di scorrere l'intera catena di blocchi a ogni accesso",
+        "Con file in crescita potrebbe non essere disponibile un'area contigua sufficientemente grande",
+        "Memorizza le informazioni di concatenazione in ogni blocco di dati",
+        "Impedisce accessi sequenziali veloci sui supporti meccanici"
+      ],
+      "correct": 1,
+      "explanation": "Nell'allocazione contigua sorgono problemi con la frammentazione e con la crescita dei file, poiché potrebbe non essere disponibile un'area contigua sufficientemente grande."
+    },
+    {
+      "type": "single-choice",
+      "question": "Che cosa distingue la File Allocation Table (FAT) dalla semplice lista concatenata?",
+      "options": [
+        "Con la FAT i blocchi di un file devono essere fisicamente adiacenti",
+        "Con la FAT ogni blocco di dati contiene il puntatore al blocco successivo",
+        "Con la FAT le informazioni di concatenazione vengono eliminate completamente",
+        "Con la FAT le informazioni di concatenazione vengono memorizzate in una tabella separata"
+      ],
+      "correct": 3,
+      "explanation": "La FAT è un ulteriore sviluppo della lista concatenata, in cui le informazioni di concatenazione vengono memorizzate in una tabella separata e possono essere mantenute nella memoria principale."
+    }
+  ]
+}

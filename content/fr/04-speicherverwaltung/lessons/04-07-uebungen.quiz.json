@@ -1,0 +1,42 @@
+{
+  "lesson": "04-07-uebungen",
+  "generated": true,
+  "items": [
+    {
+      "type": "text-input",
+      "question": "Quelle est l'abréviation de Memory Management Unit ?",
+      "answer": "MMU",
+      "explanation": "La Memory Management Unit est abrégée en MMU ; selon le chapitre, elle traduit les adresses logiques en adresses réelles de la mémoire principale."
+    },
+    {
+      "type": "text-input",
+      "question": "Comment appelle-t-on l'ensemble des pages actuellement nécessaires d'un processus ?",
+      "answer": "Working Set",
+      "explanation": "Le Working Set d'un processus est, selon la leçon, l'ensemble des pages actuellement nécessaires ; un processus peut travailler efficacement si ce Working Set se trouve en mémoire principale."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quelles stratégies de remplacement sont citées dans les exercices (question 13) à comparer ?",
+      "options": [
+        "FIFO",
+        "LRU",
+        "Clock",
+        "Scan"
+      ],
+      "correct": [0, 1, 2],
+      "explanation": "La question 13 des exercices stipule : « Discutez des avantages et inconvénients des stratégies de remplacement FIFO, LRU et Clock. » Scan n'est pas cité dans les exercices."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quels systèmes d'exploitation sont opposés dans la question 16 des exercices lors de la comparaison des stratégies de gestion de la mémoire ?",
+      "options": [
+        "Linux et macOS",
+        "Windows et MS-DOS",
+        "UNIX et Windows",
+        "Unix et Linux"
+      ],
+      "correct": 2,
+      "explanation": "La question 16 des exercices stipule : « Comparez les stratégies de gestion de la mémoire de UNIX et de Windows. » Cela correspond à la leçon sur l'implémentation dans Unix et Windows."
+    }
+  ]
+}

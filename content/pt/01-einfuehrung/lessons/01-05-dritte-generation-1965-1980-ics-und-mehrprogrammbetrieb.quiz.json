@@ -1,0 +1,42 @@
+{
+  "lesson": "01-05-dritte-generation-1965-1980-ics-und-mehrprogrammbetrieb",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Qual inovação da terceira geração permitiu a execução paralela de vários jobs em um sistema?",
+      "options": [
+        "O processamento em lote (batch processing)",
+        "O time-sharing",
+        "O modelo cliente-servidor",
+        "A multiprogramação"
+      ],
+      "correct": 3,
+      "explanation": "Uma das inovações mais importantes da terceira geração foi a introdução da multiprogramação, que permitiu a execução paralela de vários jobs em um sistema."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quais sistemas permitiram que vários usuários trabalhassem de forma interativa e simultânea em um computador?",
+      "options": [
+        "CP/M e DOS",
+        "CTSS e MULTICS",
+        "OS/360 e Windows",
+        "Android e iOS"
+      ],
+      "correct": 1,
+      "explanation": "Sistemas de time-sharing como o CTSS (Compatible Time-Sharing System) no MIT e o MULTICS possibilitaram o trabalho interativo e permitiram que vários usuários trabalhassem simultaneamente em um computador."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quais CPUs de uso geral formaram, a partir de 1978, a base para o boom dos PCs?",
+      "options": [
+        "Intel 80386",
+        "Intel Pentium",
+        "Intel 8086/8088",
+        "Processadores ARM"
+      ],
+      "correct": 2,
+      "explanation": "CPUs de uso geral, começando com o Intel 8086/8088 (CPUs de 16 bits, a partir de 1978), formaram a base para o boom dos PCs."
+    }
+  ]
+}

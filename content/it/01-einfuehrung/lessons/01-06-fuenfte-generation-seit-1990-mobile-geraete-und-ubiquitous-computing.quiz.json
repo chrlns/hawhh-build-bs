@@ -1,0 +1,42 @@
+{
+  "lesson": "01-06-fuenfte-generation-seit-1990-mobile-geraete-und-ubiquitous-computing",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quale sistema operativo mobile è, secondo la lezione, basato su Linux?",
+      "options": [
+        "iOS",
+        "Windows",
+        "Android",
+        "macOS"
+      ],
+      "correct": 2,
+      "explanation": "La lezione cita sistemi operativi mobili come Android (basato su Linux) e iOS (presumibilmente basato su una variante di Unix)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Il concetto di Ubiquitous Computing significa più o meno:",
+      "options": [
+        "Elaborazione dati sicura nei cluster",
+        "Elaborazione dati onnipresente",
+        "Elaborazione dati distribuita nei grandi calcolatori",
+        "Elaborazione dati in tempo reale nei veicoli"
+      ],
+      "correct": 1,
+      "explanation": "La lezione traduce Ubiquitous Computing più o meno con «elaborazione dati onnipresente» e lo fa risalire ai sistemi embedded e ai dispositivi IoT."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quali requisiti devono spesso soddisfare, secondo la lezione, i sistemi embedded e i dispositivi IoT?",
+      "options": [
+        "Ampia memoria principale e interfacce grafiche",
+        "Ampia banda di rete e servizi cloud",
+        "Funzionamento multiutente e unità di rete condivise",
+        "Capacità in tempo reale e consumo minimo di risorse"
+      ],
+      "correct": 3,
+      "explanation": "I sistemi embedded e i dispositivi IoT richiedono spesso, secondo la lezione, capacità in tempo reale e un consumo minimo di risorse."
+    }
+  ]
+}

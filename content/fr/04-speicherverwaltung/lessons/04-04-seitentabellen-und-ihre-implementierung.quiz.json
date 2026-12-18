@@ -1,0 +1,42 @@
+{
+  "lesson": "04-04-seitentabellen-und-ihre-implementierung",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quel élément d'une entrée dans la table de pages indique si la page se trouve en mémoire principale ?",
+      "options": [
+        "Le bit de référence",
+        "Le bit de validité (valid bit)",
+        "Le bit de modification (dirty bit)",
+        "Les droits d'accès (read, write, execute)"
+      ],
+      "correct": 1,
+      "explanation": "Le bit de validité (valid bit) indique si la page se trouve en mémoire principale. Le bit de référence, en revanche, est activé lorsqu'on accède à la page."
+    },
+    {
+      "type": "single-choice",
+      "question": "Pour quelle entité une table de pages inversée contient-elle une entrée ?",
+      "options": [
+        "Pour chaque page virtuelle de l'espace d'adresses",
+        "Pour chaque processus en cours d'exécution dans le système",
+        "Pour chaque numéro de page virtuel avec identifiant de processus",
+        "Pour chaque trame de page physique"
+      ],
+      "correct": 3,
+      "explanation": "Contrairement aux tables de pages conventionnelles, une table de pages inversée contient une entrée pour chaque trame de page physique, ce qui rend la taille de la table proportionnelle à la mémoire physique."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quelles affirmations sur les tables de pages multi-niveaux (à deux niveaux) sont correctes ?",
+      "options": [
+        "L'adresse virtuelle est divisée en index externe, index interne et offset",
+        "Toutes les tables de second niveau n'ont pas besoin d'être constamment en mémoire",
+        "Elles réduisent au minimum le temps de conversion d'adresses",
+        "Chaque page virtuelle a une entrée dans une seule grande table"
+      ],
+      "correct": [0, 1],
+      "explanation": "Dans un système à deux niveaux, l'adresse est divisée en trois parties et de l'espace mémoire est économisé, car toutes les tables de second niveau n'ont pas besoin d'être constamment en mémoire. Le temps de conversion d'adresses peut toutefois potentiellement augmenter avec cette approche."
+    }
+  ]
+}

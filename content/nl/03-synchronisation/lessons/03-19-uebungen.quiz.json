@@ -1,0 +1,66 @@
+{
+  "lesson": "03-19-uebungen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Wat is volgens de les een beslissend verschil tussen een semaphore en een mutex?",
+      "options": [
+        "Een mutex kan alleen door de kern van het besturingssysteem worden aangemaakt",
+        "Een mutex mag gewoonlijk alleen door het proces worden ontgrendeld dat hem ook vergrendeld heeft",
+        "Een semaphore kan nooit de waarde 0 aannemen",
+        "Een mutex bezit geen wachtrij voor geblokkeerde processen"
+      ],
+      "correct": 1,
+      "explanation": "Semaphores kunnen gewoonlijk door elk proces zonder beperkingen worden gebruikt; een mutex mag gewoonlijk alleen door het proces worden ontgrendeld dat hem ook vergrendeld heeft."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welke operaties behoren tot de basis-toegangsfuncties van een semaphore?",
+      "options": [
+        "P(S) («passeren»)",
+        "V(S) («verlaten»)",
+        "L(S) («locken»)",
+        "X(S) («xorren»)"
+      ],
+      "correct": [0, 1],
+      "explanation": "De basisstructuur van een semaphore bestaat naast de telvariabele en de wachtrij uit de twee atomaire toegangsfuncties P(S) en V(S)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wat zegt de les over de test-and-set-instructie?",
+      "options": [
+        "Zij zet een variabele alleen wanneer deze de waarde 1 heeft",
+        "Zij vereist daarvoor een wachtrij in de kern van het besturingssysteem",
+        "Zij controleert en zet een variabele in één enkele, niet-onderbreekbare stap",
+        "Zij voorkomt blokkerende operaties bij lezen en schrijven"
+      ],
+      "correct": 2,
+      "explanation": "De test-and-set-instructie stelt in staat een variabele in één enkele, niet-onderbreekbare stap te controleren en te zetten, en is daarmee de hardwarebasis voor vergrendelingsmechanismen."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wat kenmerkt de indirecte adressering bij message passing?",
+      "options": [
+        "De zender specificeert expliciet de ontvanger van het bericht",
+        "De communicatie gebeurt uitsluitend via broadcast",
+        "Zender en ontvanger moeten verwante processen zijn",
+        "Berichten worden naar een tussenstation verzonden, zoals een mailbox of een poort"
+      ],
+      "correct": 3,
+      "explanation": "Bij indirecte adressering worden berichten naar een tussenstation (bijv. een mailbox of een poort) verzonden, waar zij door de ontvanger opgehaald worden; dat ontkoppelt zender en ontvanger."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wat is het verschil tussen blokkerend en niet-blokkerend verzenden bij message passing?",
+      "options": [
+        "Bij blokkerend verzenden wacht de zender op een bevestiging van de ontvanger; bij niet-blokkerend verzenden zet hij zijn uitvoering voort zodra het bericht is verzonden",
+        "Bij blokkerend verzenden ontvangt de ontvanger nooit; bij niet-blokkerend verzenden ontvangt hij altijd",
+        "Bij blokkerend verzenden zenden twee processen gelijktijdig; bij niet-blokkerend na elkaar",
+        "Bij blokkerend verzenden wordt het bericht verworpen; bij niet-blokkerend bezorgd"
+      ],
+      "correct": 0,
+      "explanation": "Bij blokkerend verzenden wordt de zender geblokkeerd tot het bericht door de ontvanger is bevestigd; bij niet-blokkerend verzenden zet de zender zijn uitvoering voort zodra het bericht is verzonden."
+    }
+  ]
+}

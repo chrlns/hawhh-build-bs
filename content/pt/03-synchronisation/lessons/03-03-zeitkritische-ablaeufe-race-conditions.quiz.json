@@ -1,0 +1,42 @@
+{
+  "lesson": "03-03-zeitkritische-ablaeufe-race-conditions",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quando ocorre uma race condition segundo a lição?",
+      "options": [
+        "Quando um processo recebe mais tempo de CPU do que outros processos",
+        "Quando o resultado de uma operação depende da sequência temporal ou do momento (timing) de outros eventos incontroláveis",
+        "Quando dois processos esperam simultaneamente por recursos diferentes",
+        "Quando o kernel do sistema operacional executa várias threads em um único núcleo"
+      ],
+      "correct": 1,
+      "explanation": "Uma race condition ocorre quando o resultado de uma operação depende da sequência temporal ou do momento (timing) de outros eventos incontroláveis."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qual é o resultado no exemplo da conta bancária, da qual Alice e Bob sacam 50 euros cada?",
+      "options": [
+        "O saldo é de 0 euros, porque a conta fica estourada.",
+        "O saldo é de 100 euros, porque ambos os saques são recusados.",
+        "O saldo é de 50 euros, embora tenham sido sacados 100 euros no total.",
+        "O saldo é de 150 euros, porque as duas atualizações são somadas."
+      ],
+      "correct": 2,
+      "explanation": "Devido à race condition, o saldo final é de 50 euros, embora tenham sido sacados 100 euros no total – os resultados são inconsistentes."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quais medidas a lição menciona para evitar race conditions?",
+      "options": [
+        "Mecanismos de sincronização como mutexes, semáforos ou operações atômicas",
+        "Desligar o multithreading durante as seções críticas",
+        "Dobrar o tamanho das variáveis compartilhadas",
+        "Salvar todas as variáveis no disco periodicamente"
+      ],
+      "correct": 0,
+      "explanation": "Para evitar race conditions, é necessário usar mecanismos de sincronização como mutexes, semáforos ou operações atômicas, de modo que as seções críticas sejam executadas de forma controlada."
+    }
+  ]
+}

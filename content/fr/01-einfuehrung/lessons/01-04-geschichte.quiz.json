@@ -1,0 +1,42 @@
+{
+  "lesson": "01-04-geschichte",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Par quelle technologie la première génération de systèmes informatiques (1945-1955) était-elle caractérisée ?",
+      "options": [
+        "Transistors et traitement par lots",
+        "Tubes à vide et relais",
+        "Circuits intégrés et multiprogrammation",
+        "Microprocesseurs et interfaces graphiques"
+      ],
+      "correct": 1,
+      "explanation": "Selon la leçon, la première génération était caractérisée par les tubes à vide et les relais ; il n'existait pas encore de systèmes d'exploitation au sens actuel."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quelle méthode a été introduite lors de la deuxième génération pour accroître l'efficacité ?",
+      "options": [
+        "La multiprogrammation",
+        "Le temps partagé (Time-Sharing)",
+        "La machine virtuelle",
+        "Le traitement par lots (Batch Processing)"
+      ],
+      "correct": 3,
+      "explanation": "Avec les transistors, le traitement par lots (Batch Processing) fut introduit, lors de la deuxième génération, afin d'accroître l'efficacité."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quels ordinateurs dominèrent, selon la leçon, l'époque de la première génération ?",
+      "options": [
+        "IBM System/360 et CTSS",
+        "ENIAC et MULTICS",
+        "Zuse Z3 et ENIAC",
+        "Intel 8086 et IBM PC"
+      ],
+      "correct": 2,
+      "explanation": "Des ordinateurs comme le Zuse Z3 et l'ENIAC dominèrent l'époque de la première génération."
+    }
+  ]
+}

@@ -4,7 +4,7 @@ chapter: 02-prozesse
 lesson: 02-05-threads
 order: 5
 ---
-Threads, auch als „leichtgewichtige Prozesse“ bezeichnet, stellen eine weitere Abstraktion in modernen Betriebssystemen dar. Ein Thread kann als ein unabhängiger Subprozess definiert werden, der innerhalb eines normalen Prozesses (Programms) abläuft. Im Gegensatz zu vollständigen Prozessen teilen sich alle Threads eines Prozesses denselben Adressraum, was ihnen ermöglicht, auf gemeinsame Variablen und Ressourcen zuzugreifen. Jeder Thread verfügt über einen eigenen Programmzähler, Stack sowie Zustandsinformationen, was als eigener „Ausführungsfaden“ (daher auch der Begriff *Thread*)bezeichnet wird.
+Threads, auch als „leichtgewichtige Prozesse“ bezeichnet, stellen eine weitere Abstraktion in modernen Betriebssystemen dar. Ein Thread kann als ein unabhängiger Subprozess definiert werden, der innerhalb eines normalen Prozesses (Programms) abläuft. Im Gegensatz zu vollständigen Prozessen teilen sich alle Threads eines Prozesses denselben Adressraum, was ihnen ermöglicht, auf gemeinsame Variablen und Ressourcen zuzugreifen. Jeder Thread verfügt über einen eigenen Programmzähler, Stack sowie Zustandsinformationen, was als eigener „Ausführungsfaden“ (daher auch der Begriff *Thread*) bezeichnet wird.
 
 ### Unterschiede zwischen Prozessen und Threads
 

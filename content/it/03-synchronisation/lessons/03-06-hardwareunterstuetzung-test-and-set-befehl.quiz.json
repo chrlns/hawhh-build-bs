@@ -1,0 +1,30 @@
+{
+  "lesson": "03-06-hardwareunterstuetzung-test-and-set-befehl",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Che cosa consente il comando Test-and-Set, secondo la lezione?",
+      "options": [
+        "Leggere in modo atomico più variabili",
+        "Verificare e impostare una variabile in un unico passaggio non interrompibile",
+        "Proteggere una variabile tramite interrupt hardware",
+        "Condividere una variabile tra tutti i core del processore"
+      ],
+      "correct": 1,
+      "explanation": "Il comando Test-and-Set consente di verificare e impostare una variabile in un unico passaggio non interrompibile."
+    },
+    {
+      "type": "single-choice",
+      "question": "Che cosa restituisce il comando TestAndSet, secondo lo pseudocodice, se la variabile passata ha valore 0?",
+      "options": [
+        "false, la variabile resta invariata",
+        "false, la variabile viene impostata a 1",
+        "true, la variabile viene impostata a 1",
+        "true, la variabile viene lasciata a 0"
+      ],
+      "correct": 2,
+      "explanation": "Nello pseudocodice vale: se *i == 0, allora *i viene impostata a 1 e viene restituito true; altrimenti viene restituito false."
+    }
+  ]
+}

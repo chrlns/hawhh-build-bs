@@ -16,10 +16,10 @@ Monitore bieten zusätzlich zu den synchronisierten Methoden auch Bedingungsvari
 
 ### Monitore in Java
 
-In Java ist das Monitor-Konzept direkt in die Sprache integriert. Jedes Java-Objekt besitzt implizit einen Monitor, der durch das Schlüsselwort „synchronized" aktiviert werden kann. Die Verwendung von Monitoren in Java erfolgt auf zwei Arten:
+In Java ist das Monitor-Konzept direkt in die Sprache integriert. Jedes Java-Objekt besitzt implizit einen Monitor, der durch das Schlüsselwort „synchronized“ aktiviert werden kann. Die Verwendung von Monitoren in Java erfolgt auf zwei Arten:
 
-1. Synchronisierte Methoden: Durch Voranstellen des Schlüsselworts „synchronized" vor eine Methodendeklaration wird der gesamte Methodenrumpf (zusammen mit allen anderen entsprechenden synchronisierten Methoden der Klasse) zu einem kritischen Abschnitt.
-2. Synchronisierte Blöcke: Durch Verwendung des „synchronized"-Blocks innerhalb einer Methode kann ein bestimmter Codeabschnitt als kritischer Bereich definiert werden.
+1. Synchronisierte Methoden: Durch Voranstellen des Schlüsselworts „synchronized“ vor eine Methodendeklaration wird der gesamte Methodenrumpf (zusammen mit allen anderen entsprechenden synchronisierten Methoden der Klasse) zu einem kritischen Abschnitt.
+2. Synchronisierte Blöcke: Durch Verwendung des „synchronized“-Blocks innerhalb einer Methode kann ein bestimmter Codeabschnitt als kritischer Bereich definiert werden.
 
 Beispiel für eine synchronisierte Methode:
 

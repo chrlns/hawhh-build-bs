@@ -1,0 +1,42 @@
+{
+  "lesson": "07-02-angreifertypen-und-ihre-motive",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quale motivazione viene attribuita agli hacker nel senso tradizionale dell'etica hacker?",
+      "options": [
+        "Interessi strategici di organizzazioni governative",
+        "Sfide intellettuali o il desiderio di scoprire vulnerabilità",
+        "Interessi finanziari di aziende concorrenti",
+        "Ricatto tramite il furto di dati riservati"
+      ],
+      "correct": 1,
+      "explanation": "Gli hacker nel senso tradizionale dell'etica hacker possono essere, secondo la lezione, motivati da sfide intellettuali o dal desiderio di scoprire vulnerabilità."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qual è l'obiettivo nell'implementazione di una Trusted Computing Base (TCB)?",
+      "options": [
+        "Mantenere l'entità del software complessivo il più grande possibile",
+        "Sostituire tutte le componenti hardware tramite virtualizzazione",
+        "Mantenere l'entità delle componenti critiche per la sicurezza il più piccola possibile",
+        "Applicare le decisioni sulla sicurezza esclusivamente nel browser"
+      ],
+      "correct": 2,
+      "explanation": "L'obiettivo è mantenere l'entità delle componenti critiche per la sicurezza il più piccola possibile, per facilitarne la verifica approfondita e la messa in sicurezza."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quali componenti comprende tipicamente la Trusted Computing Base (TCB), secondo la lezione?",
+      "options": [
+        "Il kernel del sistema operativo",
+        "Parti della hardware rilevanti per la sicurezza, come ad esempio i meccanismi per la gestione della memoria",
+        "Le interfacce grafiche di tutte le applicazioni installate",
+        "Servizi di sicurezza di base"
+      ],
+      "correct": [0, 1, 3],
+      "explanation": "La TCB comprende tipicamente il kernel del sistema operativo, le parti della hardware rilevanti per la sicurezza e i servizi di sicurezza di base."
+    }
+  ]
+}

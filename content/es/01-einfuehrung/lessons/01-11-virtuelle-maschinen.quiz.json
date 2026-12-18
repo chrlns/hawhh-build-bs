@@ -1,0 +1,42 @@
+{
+  "lesson": "01-11-virtuelle-maschinen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "¿Qué gestiona, según la lección, la asignación de recursos entre las distintas máquinas virtuales?",
+      "options": [
+        "La shell",
+        "El núcleo",
+        "Un hipervisor (Virtual Machine Monitor)",
+        "El BIOS/firmware"
+      ],
+      "correct": 2,
+      "explanation": "Un hipervisor (o Virtual Machine Monitor) gestiona la asignación de recursos entre las distintas máquinas virtuales."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Cuáles de los siguientes se mencionan en la lección como ejemplos de núcleos híbridos?",
+      "options": [
+        "MINIX y GNU Hurd",
+        "Windows NT y macOS (Darwin)",
+        "Primeras versiones de Unix y OS/360",
+        "CTSS y MULTICS"
+      ],
+      "correct": 1,
+      "explanation": "Windows NT y macOS (Darwin) son, según la lección, otros ejemplos de núcleos híbridos."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué núcleo ha adoptado, mediante la introducción de módulos del kernel cargables, propiedades de un sistema modular a pesar de su concepción originalmente monolítica?",
+      "options": [
+        "El núcleo de Windows NT",
+        "El núcleo de MINIX",
+        "OS/360",
+        "El núcleo de Linux"
+      ],
+      "correct": 3,
+      "explanation": "El núcleo de Linux fue concibido originalmente como monolítico, pero ha adoptado mediante módulos del kernel cargables algunas propiedades de un sistema modular."
+    }
+  ]
+}

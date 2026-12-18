@@ -1,0 +1,42 @@
+{
+  "lesson": "01-01-was-ist-ein-betriebssystem",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Qu'est-ce qu'un système d'exploitation selon la définition de la leçon ?",
+      "options": [
+        "Un module matériel qui pilote directement le CPU",
+        "Un logiciel complexe qui agit comme interface entre le matériel d'un ordinateur et les programmes d'application",
+        "Un langage de programmation pour le développement de pilotes de périphériques",
+        "Un protocole réseau pour relier des programmes d'application"
+      ],
+      "correct": 1,
+      "explanation": "La leçon définit : un système d'exploitation est un logiciel complexe qui agit comme interface entre le matériel d'un ordinateur et les programmes d'application."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quelle tâche suivante est citée dans la leçon comme tâche centrale d'un système d'exploitation ?",
+      "options": [
+        "La conception de l'interface graphique utilisateur",
+        "Le remplacement de composantes matérielles défectueuses",
+        "La coordination de processus (applications) s'exécutant simultanément",
+        "La création de documents texte pour l'utilisateur"
+      ],
+      "correct": 2,
+      "explanation": "Parmi les tâches centrales figurent, entre autres, la coordination de processus (applications) s'exécutant simultanément."
+    },
+    {
+      "type": "single-choice",
+      "question": "Que signifie, selon les remarques sur la pratique, le caractère « # » devant une commande shell ?",
+      "options": [
+        "La commande ne exige que des droits utilisateur normaux",
+        "La commande est un commentaire et est ignorée",
+        "La commande démarre l'interface graphique",
+        "La commande exige des droits root"
+      ],
+      "correct": 3,
+      "explanation": "La leçon indique : « # Dies ist ein Befehl, der root-Rechte erfordert », tandis que « $ » ne exige que des droits utilisateur normaux."
+    }
+  ]
+}

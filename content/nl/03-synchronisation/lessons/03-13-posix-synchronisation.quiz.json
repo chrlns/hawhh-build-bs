@@ -1,0 +1,42 @@
+{
+  "lesson": "03-13-posix-synchronisation",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Wat zijn signalen in UNIX-systemen volgens de les?",
+      "options": [
+        "Hardware-timers voor de procesplanning",
+        "Gedeelde geheugengebieden tussen processen",
+        "Software-interrupts die asynchroon aan processen verzonden kunnen worden",
+        "Wachtrijen voor geblokkeerde processen in de kern"
+      ],
+      "correct": 2,
+      "explanation": "Signalen zijn software-interrupts die asynchroon aan processen verzonden kunnen worden en dienen voor inter-procescommunicatie en processturing."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welk signaal wordt volgens de les gebruikt om een proces te beëindigen?",
+      "options": [
+        "SIGSEGV",
+        "SIGKILL",
+        "SIGALRM",
+        "SIGSTOP"
+      ],
+      "correct": 1,
+      "explanation": "SIGKILL dient volgens de les voor de processturing, bijvoorbeeld om een proces te beëindigen."
+    },
+    {
+      "type": "single-choice",
+      "question": "Waarvoor wordt het signaal SIGSEGV volgens de les gebruikt?",
+      "options": [
+        "Voor tijdgestuurde gebeurtenissen zoals timers",
+        "Om een proces te beëindigen",
+        "Voor de foutafhandeling bij geheugen-toegangsfouten",
+        "Voor de communicatie tussen processen"
+      ],
+      "correct": 2,
+      "explanation": "SIGSEGV wordt volgens de les gebruikt voor de foutafhandeling bij geheugen-toegangsfouten."
+    }
+  ]
+}

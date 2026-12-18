@@ -1,0 +1,46 @@
+{
+  "lesson": "01-08-prozesse-und-prozessmanagement",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "¿Qué significa en sistemas similares a Unix el concepto «Todo es un archivo», según la lección?",
+      "options": [
+        "Cada programa se almacena como archivo en la memoria de trabajo",
+        "Cada proceso se ejecuta con los permisos de un archivo",
+        "Incluso los componentes de hardware se representan como archivo (archivo de dispositivo)",
+        "Cada llamada al sistema se escribe en un archivo de registro"
+      ],
+      "correct": 2,
+      "explanation": "En sistemas similares a Unix se utiliza el concepto «Todo es un archivo», es decir, incluso los componentes de hardware se representan como archivo (archivo de dispositivo)."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "¿Cuáles de las siguientes afirmaciones sobre los sistemas de archivos son correctas según la lección?",
+      "options": [
+        "Windows utiliza, por ejemplo, NTFS.",
+        "Linux utiliza a menudo ext4.",
+        "FreeBSD se apoya en el moderno sistema de archivos ZFS.",
+        "Con el journaling se evitan las operaciones de escritura."
+      ],
+      "correct": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "La lección menciona NTFS para Windows, a menudo ext4 para Linux y ZFS para FreeBSD. Con el journaling las operaciones de escritura no se evitan, sino que se escriben primero en una especie de diario (protocolo)."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Mediante qué se activan en las CPU x86/amd64, según la lección, a menudo las llamadas al sistema?",
+      "options": [
+        "Mediante las instrucciones mov o push",
+        "Mediante las instrucciones int 0x80 o syscall",
+        "Mediante las instrucciones jmp o call",
+        "Mediante las instrucciones in u out"
+      ],
+      "correct": 1,
+      "explanation": "En las CPU x86/amd64 las llamadas al sistema a menudo se activan mediante instrucciones específicas como int 0x80 o syscall."
+    }
+  ]
+}

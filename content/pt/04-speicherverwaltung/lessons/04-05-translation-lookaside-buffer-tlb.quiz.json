@@ -1,0 +1,42 @@
+{
+  "lesson": "04-05-translation-lookaside-buffer-tlb",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "O que acontece em uma falha de TLB (miss)?",
+      "options": [
+        "O endereço físico é retornado diretamente",
+        "Uma nova página é carregada do disco rígido para a memória principal",
+        "A tabela de páginas é consultada e o TLB é atualizado",
+        "O algoritmo do relógio substitui uma página na memória principal"
+      ],
+      "correct": 2,
+      "explanation": "Segundo a lição, em uma falha de TLB (miss) a tabela de páginas é consultada e o TLB é atualizado. Apenas em um acerto (hit) o endereço físico é retornado diretamente."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qual estratégia de substituição usa um «bit de referência» para cada página e simula um ponteiro de relógio que percorre as páginas?",
+      "options": [
+        "LRU (Least Recently Used)",
+        "Random",
+        "FIFO (First-In-First-Out)",
+        "Algoritmo do relógio (clock)"
+      ],
+      "correct": 3,
+      "explanation": "O algoritmo do relógio é uma aproximação do LRU, usa um «bit de referência» para cada página e simula um ponteiro de relógio que percorre as páginas."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quais afirmações sobre estratégias de atribuição de memória estão corretas?",
+      "options": [
+        "Na atribuição proporcional, a atribuição baseia-se no tamanho do processo",
+        "A atribuição fixa ajusta-se dinamicamente à necessidade do processo",
+        "O Page Fault Frequency (PFF) atribui mais quadros de página quando a taxa de faltas de página está muito alta",
+        "O modelo de working set retira do processo todas as páginas, exceto a maior página"
+      ],
+      "correct": [0, 2],
+      "explanation": "A atribuição proporcional baseia-se no tamanho do processo, e o PFF ajusta a atribuição com base na taxa de faltas de página: quando a taxa está muito alta, mais quadros de página são atribuídos. A atribuição fixa, por outro lado, é simples, mas inflexível."
+    }
+  ]
+}

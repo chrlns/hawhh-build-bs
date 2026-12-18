@@ -1,0 +1,84 @@
+{
+  "lesson": "03-20-quiz",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Par qui le problème des philosophes a-t-il été formulé pour la première fois ?",
+      "options": [
+        "Gary L. Peterson",
+        "Edsger Dijkstra",
+        "C.A.R. Hoare",
+        "Per Brinch Hansen"
+      ],
+      "correct": 1,
+      "explanation": "Le problème des philosophes a été formulé pour la première fois par Edsger Dijkstra ; il illustre les difficultés de l'attribution de ressources et de l'évitement des interblocages."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Lesquelles des éléments suivants font partie des exigences relatives aux solutions d'exclusion mutuelle ?",
+      "options": [
+        "Préemption des ressources (Preemption)",
+        "Progression",
+        "Équité",
+        "Attente bornée"
+      ],
+      "correct": [1, 2, 3],
+      "explanation": "La leçon cite notamment, comme exigences, l'exclusion mutuelle, la progression, l'attente bornée, la performance, l'équité et l'évolutivité ; la préemption des ressources est en revanche une stratégie contre les interblocages."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qu'un thread acquiert-il, selon la leçon, lorsqu'il entre dans une méthode synchronisée ou un bloc synchronisé ?",
+      "options": [
+        "Une nouvelle file d'attente de threads",
+        "Un compteur de sémaphore supplémentaire",
+        "Le verrou du moniteur de l'objet correspondant",
+        "Un accès exclusif à l'ensemble de l'espace d'adressage"
+      ],
+      "correct": 2,
+      "explanation": "Lorsqu'un thread entre dans une méthode synchronisée ou un bloc synchronisé, il acquiert le verrou du moniteur de l'objet correspondant ; d'autres threads sont bloqués jusqu'à ce qu'il quitte le moniteur."
+    },
+    {
+      "type": "single-choice",
+      "question": "Combien de pages Linux utilise-t-il par défaut, selon la leçon, comme tampon pour les pipes ?",
+      "options": [
+        "4 pages",
+        "16 pages",
+        "32 pages",
+        "64 pages"
+      ],
+      "correct": 1,
+      "explanation": "Linux utilise par défaut 16 pages comme tampon pour les pipes (voir PIPE_DEF_BUFFERS dans include/linux/pipe_fs_i.h)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quelle fonction libère un mutex dans Windows ?",
+      "options": [
+        "SetEvent",
+        "ReleaseSemaphore",
+        "WaitForSingleObject",
+        "ReleaseMutex"
+      ],
+      "correct": 3,
+      "explanation": "La libération du mutex s'effectue dans Windows par la fonction ReleaseMutex."
+    },
+    {
+      "type": "text-input",
+      "question": "Comment appelle-t-on, dans le passage de messages, la relation 1:1 dans laquelle le message est transmis sous forme de flux d'octets ?",
+      "answer": "Pipe",
+      "explanation": "Parmi les formes de l'adressage indirect, la leçon cite la relation 1:1 comme pipe (message sous forme de flux d'octets)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quelles valeurs S peut-il prendre dans un sémaphore binaire (mutex) ?",
+      "options": [
+        "Tout entier négatif",
+        "Seulement les valeurs 0 et 1",
+        "Tout entier positif",
+        "Les valeurs -1, 0 et 1"
+      ],
+      "correct": 1,
+      "explanation": "Un sémaphore binaire est un cas particulier du sémaphore général, où S ne peut prendre que les valeurs 0 et 1."
+    }
+  ]
+}

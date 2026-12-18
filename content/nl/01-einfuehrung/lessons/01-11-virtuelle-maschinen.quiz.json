@@ -1,0 +1,42 @@
+{
+  "lesson": "01-11-virtuelle-maschinen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Wat beheert volgens de les de brontoewijzing tussen de verschillende virtuele machines?",
+      "options": [
+        "De shell",
+        "De kern",
+        "Een hypervisor (Virtual Machine Monitor)",
+        "De BIOS/firmware"
+      ],
+      "correct": 2,
+      "explanation": "Een hypervisor (of Virtual Machine Monitor) beheert de brontoewijzing tussen de verschillende virtuele machines."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welke van de volgende worden in de les als voorbeelden van hybride kernels genoemd?",
+      "options": [
+        "MINIX en GNU Hurd",
+        "Windows NT en macOS (Darwin)",
+        "Vroege Unix-versies en OS/360",
+        "CTSS en MULTICS"
+      ],
+      "correct": 1,
+      "explanation": "Windows NT en macOS (Darwin) zijn volgens de les verdere voorbeelden van hybride kernels."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welke kernel heeft door de introductie van laadbare kernelmodules ondanks zijn oorspronkelijk monolithische conceptie eigenschappen van een modulair systeem overgenomen?",
+      "options": [
+        "De Windows NT-kernel",
+        "De MINIX-kernel",
+        "OS/360",
+        "De Linux-kernel"
+      ],
+      "correct": 3,
+      "explanation": "De Linux-kernel was oorspronkelijk monolithisch geconstrueerd, maar heeft door laadbare kernelmodules enkele eigenschappen van een modulair systeem overgenomen."
+    }
+  ]
+}

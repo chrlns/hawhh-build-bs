@@ -1,0 +1,42 @@
+{
+  "lesson": "05-07-virtuelle-dateisysteme",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quelle tâche remplit un système de fichiers virtuel (VFS) selon la leçon ?",
+      "options": [
+        "Il double la taille de bloc pour augmenter les performances",
+        "Il fournit une couche d'abstraction avec une interface unifiée pour différents systèmes de fichiers",
+        "Il consigne toutes les modifications avant qu'elles ne soient écrites sur le support de données",
+        "Il compresse automatiquement les blocs de données d'un système de fichiers"
+      ],
+      "correct": 1,
+      "explanation": "Les systèmes de fichiers virtuels constituent une couche d'abstraction entre le logiciel d'application et les différentes implémentations de systèmes de fichiers, et offrent une interface unifiée pour l'accès."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Lesquelles des groupes d'opérations suivants font partie, selon la leçon, des structures de données et fonctions définies par le VFS dans Linux ?",
+      "options": [
+        "Opérations Superblock",
+        "Opérations Dentry",
+        "Opérations Swap",
+        "Opérations de fragmentation"
+      ],
+      "correct": [0, 1],
+      "explanation": "Le VFS dans Linux définit, entre autres, des opérations Superblock, des opérations I-Node, des opérations fichier et des opérations Dentry."
+    },
+    {
+      "type": "single-choice",
+      "question": "Dans quel but le système de fichiers procfs, mentionné dans la leçon, sert-il ?",
+      "options": [
+        "Pour la gestion des tables de partitions",
+        "Pour la journalisation des modifications",
+        "Pour les informations de processus",
+        "Pour la vérification des sommes de contrôle des blocs de données"
+      ],
+      "correct": 2,
+      "explanation": "Le VFS permet l'implémentation de systèmes de fichiers spéciaux pour des besoins spécifiques, par exemple procfs pour les informations de processus."
+    }
+  ]
+}

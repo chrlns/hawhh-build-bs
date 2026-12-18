@@ -21,7 +21,7 @@ Soft Links hingegen sind eigenständige Dateien, die lediglich den Pfad zu einer
 
 - Sie können über Dateisystemgrenzen hinweg erstellt werden.
 - Sie können auf Verzeichnisse verweisen.
-- Wenn die Zieldatei gelöscht wird, wird der Soft Link ungültig („dangling link").
+- Wenn die Zieldatei gelöscht wird, wird der Soft Link ungültig („dangling link“).
 
 Die Erstellung von Links erfolgt in Unix-Systemen über den `ln` Befehl. Ein Hard Link wird mit `ln datei1 linkdateiname1` erstellt, während ein Soft Link mit `ln -s datei1 linkdateiname1` erzeugt wird.
 

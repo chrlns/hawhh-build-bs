@@ -1,0 +1,42 @@
+{
+  "lesson": "03-15-shared-memory",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welke systeemoproep legt een shared-memory-regio aan of zoekt een bestaande?",
+      "options": [
+        "shmat",
+        "msgget",
+        "shmget",
+        "msgsnd"
+      ],
+      "correct": 2,
+      "explanation": "De eerste stap bij het gebruik van shared memory is het aanleggen of opzoeken van een shared-memory-regio via shmget(key, size, flag)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wie is volgens de les verantwoordelijk voor de synchronisatie van de toegang tot een shared-memory-gebied?",
+      "options": [
+        "De kern van het besturingssysteem automatisch",
+        "De planner van het besturingssysteem",
+        "De shared-memory-regio zelf",
+        "De programmeur, bijvoorbeeld door semaphores of mutexen"
+      ],
+      "correct": 3,
+      "explanation": "De synchronisatie van de toegang ligt in de verantwoordelijkheid van de programmeur; hiervoor moeten extra mechanismen zoals semaphores of mutexen gebruikt worden."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welke aanroep wordt gebruikt om een bericht naar een message queue te verzenden?",
+      "options": [
+        "msgrcv",
+        "msgctl",
+        "msgsnd",
+        "msgget"
+      ],
+      "correct": 2,
+      "explanation": "Het verzenden van een bericht gebeurt in UNIX via msgsnd(msgqid, &msg, length, flag)."
+    }
+  ]
+}

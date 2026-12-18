@@ -1,0 +1,42 @@
+{
+  "lesson": "07-01-bedrohungen-grundlagen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Avec quels trois objectifs de protection de la sécurité informatique les trois catégories principales des menaces correspondent-elles selon la leçon ?",
+      "options": [
+        "Confidentialité, authenticité et non-répudiation",
+        "Intégrité, disponibilité et chiffrement",
+        "Confidentialité, intégrité et disponibilité",
+        "Disponibilité, anonymat et intégrité"
+      ],
+      "correct": 2,
+      "explanation": "La leçon mentionne les objectifs de protection fondamentaux de la sécurité informatique : la confidentialité, l'intégrité et la disponibilité."
+    },
+    {
+      "type": "single-choice",
+      "question": "Par quoi la disponibilité des systèmes et des services est-elle menacée selon la leçon ?",
+      "options": [
+        "Le risque de divulgation de données confidentielles",
+        "La possibilité de manipulation de données",
+        "La réutilisation de mots de passe sur plusieurs systèmes",
+        "Les attaques visant un refus de service (Denial of Service)"
+      ],
+      "correct": 3,
+      "explanation": "Les attaques visant un refus de service (Denial of Service) menacent, selon la leçon, la disponibilité des systèmes et des services."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quelles contre-mesures sont mentionnées dans l'aperçu comme étant implémentées par les systèmes d'exploitation modernes pour rendre les attaques plus difficiles ?",
+      "options": [
+        "Protection contre l'exécution de données",
+        "Address Space Layout Randomization",
+        "Jeux de règles de pare-feu",
+        "Politiques de mots de passe"
+      ],
+      "correct": [0, 1],
+      "explanation": "Dans l'aperçu, la protection contre l'exécution de données et l'Address Space Layout Randomization sont mentionnées comme contre-mesures que les systèmes d'exploitation modernes implémentent."
+    }
+  ]
+}

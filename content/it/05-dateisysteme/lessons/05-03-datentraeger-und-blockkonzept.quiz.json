@@ -1,0 +1,42 @@
+{
+  "lesson": "05-03-datentraeger-und-blockkonzept",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quanto è grande tipicamente un blocco, come indicato nella lezione?",
+      "options": [
+        "32 byte o 1 kilobyte",
+        "512 byte o 4 kilobyte",
+        "8 kilobyte o 16 kilobyte",
+        "1 MiB o 4 MiB"
+      ],
+      "correct": 1,
+      "explanation": "Un blocco è la più piccola unità indirizzabile e ha tipicamente una dimensione di 512 byte o 4 kilobyte."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quale effetto ha una dimensione logica del blocco troppo grande secondo la lezione?",
+      "options": [
+        "Porta a uno spreco di spazio nei piccoli file",
+        "Impedisce l'indirizzamento tramite numeri di blocco",
+        "Aumenta l'impegno di gestione, in particolare per i file grandi",
+        "Rende superflue le copie del superblock"
+      ],
+      "correct": 0,
+      "explanation": "Una dimensione del blocco troppo grande può portare a uno spreco di spazio nei piccoli file, mentre una dimensione troppo piccola comporta un elevato impegno di gestione, in particolare per i file grandi."
+    },
+    {
+      "type": "single-choice",
+      "question": "Perché i file system memorizzano spesso copie del superblock in varie parti?",
+      "options": [
+        "Per poter raddoppiare la dimensione del blocco se necessario",
+        "Per poter cercare più rapidamente le voci di directory",
+        "Per proteggere le voci FAT da manipolazioni",
+        "Per poter ricostruire di nuovo il file system in caso di difetti hardware come errori di superficie"
+      ],
+      "correct": 3,
+      "explanation": "I file system memorizzano spesso copie del superblock per poter ricostruire di nuovo il file system in caso di difetti hardware come errori di superficie dei dischi fissi."
+    }
+  ]
+}

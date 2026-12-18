@@ -1,0 +1,42 @@
+{
+  "lesson": "05-07-virtuelle-dateisysteme",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welke taak vervult een virtueel bestandssysteem (VFS) volgens de les?",
+      "options": [
+        "Het verdubbelt de blokgrootte voor prestatiewinst",
+        "Het stelt een abstractielaag met een uniforme interface voor verschillende bestandssystemen beschikbaar",
+        "Het logt alle wijzigingen voordat ze naar de gegevensdrager geschreven worden",
+        "Het comprimeert de gegevensblokken van een bestandssysteem automatisch"
+      ],
+      "correct": 1,
+      "explanation": "Virtuele bestandssystemen stellen een abstractielaag voor tussen de applicatiesoftware en de verschillende bestandssysteem-implementaties en bieden een uniforme interface voor de toegang."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welke van de volgende operatiegroepen behoren volgens de les tot de door het VFS in Linux gedefinieerde gegevensstructuren en functies?",
+      "options": [
+        "Superblock-operaties",
+        "Dentry-operaties",
+        "Swap-operaties",
+        "Fragmentatie-operaties"
+      ],
+      "correct": [0, 1],
+      "explanation": "Het VFS in Linux definieert onder andere superblock-operaties, I-Node-operaties, bestandsoperaties en dentry-operaties."
+    },
+    {
+      "type": "single-choice",
+      "question": "Voor welk doel dient het in de les genoemde bestandssysteem procfs?",
+      "options": [
+        "Voor het beheer van partitietabellen",
+        "Voor het journaliseren van wijzigingen",
+        "Voor procesinformatie",
+        "Voor de checksumcontrole van gegevensblokken"
+      ],
+      "correct": 2,
+      "explanation": "Het VFS maakt de implementatie van speciale bestandssystemen voor bepaalde doeleinden mogelijk, bijvoorbeeld procfs voor procesinformatie."
+    }
+  ]
+}

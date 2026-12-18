@@ -1,0 +1,42 @@
+{
+  "lesson": "03-09-barrieren",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "¿Qué describe el concepto básico de una barrera?",
+      "options": [
+        "Cada hilo puede continuar de inmediato en cuanto ha completado su fase",
+        "Un número determinado de hilos se detiene hasta que todos los hilos implicados han alcanzado ese punto; solo entonces todos pueden continuar a la vez",
+        "Solo un hilo puede pasar la barrera, todos los demás esperan por separado",
+        "Los hilos son terminados en cuanto alcanzan una barrera"
+      ],
+      "correct": 1,
+      "explanation": "En una barrera, un número determinado de hilos se detiene en un punto y espera hasta que todos los hilos implicados han alcanzado ese punto; solo entonces todos pueden continuar a la vez."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Qué clase de la biblioteca estándar de Java se utiliza en la práctica, según la lección, en lugar de una implementación propia de barrera?",
+      "options": [
+        "Semaphore",
+        "ReentrantLock",
+        "CyclicBarrier",
+        "Thread"
+      ],
+      "correct": 2,
+      "explanation": "En la práctica no se usaría la implementación en Java mostrada, sino la clase CyclicBarrier de la biblioteca estándar de Java."
+    },
+    {
+      "type": "single-choice",
+      "question": "¿Para qué se utiliza en la implementación mostrada el semáforo binario «mutex»?",
+      "options": [
+        "Para proteger la sección crítica en la que se actualiza la variable contadora count",
+        "Para impedir que los hilos pasen a la cola de espera de la puerta",
+        "Para duplicar el número de hilos en la barrera",
+        "Para proteger la biblioteca estándar de Java frente a accesos"
+      ],
+      "correct": 0,
+      "explanation": "Se utiliza un semáforo binario «mutex» para proteger la sección crítica en la que se actualiza la variable contadora count."
+    }
+  ]
+}

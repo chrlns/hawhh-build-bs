@@ -1,0 +1,46 @@
+{
+  "lesson": "01-03-ressourcenverwaltung",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quale dei seguenti compiti appartiene, secondo la lezione, alla gestione delle risorse di un sistema operativo?",
+      "options": [
+        "La progettazione del case del computer",
+        "La pianificazione del tempo CPU (scheduling)",
+        "Il backup automatico dei documenti dell'utente",
+        "La compressione dei pacchetti di rete"
+      ],
+      "correct": 1,
+      "explanation": "Alla gestione delle risorse rientrano, secondo la lezione, tra l'altro la pianificazione del tempo CPU (scheduling), la gestione della memoria e la gestione dei dispositivi di input/output."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quali dei seguenti aspetti chiama la lezione parte della gestione delle risorse?",
+      "options": [
+        "Gestione della memoria (memoria principale e memoria di massa)",
+        "Gestione dei dispositivi di input/output",
+        "Coordinamento di processi e thread concorrenti",
+        "Progettazione dell'interfaccia utente grafica"
+      ],
+      "correct": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "La lezione elenca la pianificazione del tempo CPU, la gestione della memoria, la gestione dei dispositivi di input/output nonché il coordinamento di processi e thread concorrenti."
+    },
+    {
+      "type": "single-choice",
+      "question": "Di che cosa si assicura il sistema operativo, secondo la lezione, nell'uso delle risorse hardware?",
+      "options": [
+        "Di un'assegnazione esclusiva della CPU al primo programma",
+        "Di un uso illimitato della memoria principale da parte di tutti i programmi",
+        "Di una distribuzione equa delle risorse tra i programmi in esecuzione",
+        "Della terminazione automatica dei programmi concorrenti"
+      ],
+      "correct": 2,
+      "explanation": "Il sistema operativo decide quale programma può accedere a quali risorse e quando, e si assicura che vi sia una distribuzione equa delle risorse tra i programmi in esecuzione."
+    }
+  ]
+}

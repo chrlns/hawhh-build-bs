@@ -1,0 +1,8 @@
+{
+  "id": "02-prozesse",
+  "title": "Processi",
+  "number": 2,
+  "description": "Modello del processo, stati del processo, thread e pianificazione (scheduling).",
+  "source": "materials/Skript/Betriebssysteme/02_prozesse.tex",
+  "machine_translated": true
+}

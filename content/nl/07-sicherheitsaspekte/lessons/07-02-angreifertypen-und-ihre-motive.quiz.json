@@ -1,0 +1,42 @@
+{
+  "lesson": "07-02-angreifertypen-und-ihre-motive",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welke motivatie wordt aan hackers in de traditionele zin van de hackerethiek toegedicht?",
+      "options": [
+        "Strategische belangen van regeringsorganisaties",
+        "Intellectuele uitdagingen of het verlangen om zwakke punten bloot te leggen",
+        "Financiële belangen van concurrentiebedrijven",
+        "Afpersing door diefstal van vertrouwelijke gegevens"
+      ],
+      "correct": 1,
+      "explanation": "Hackers in de traditionele zin van de hackerethiek kunnen volgens de les gemotiveerd worden door intellectuele uitdagingen of het verlangen om zwakke punten bloot te leggen."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wat is het doel bij het implementeren van een Trusted Computing Base (TCB)?",
+      "options": [
+        "De omvang van de totale software zo groot mogelijk te houden",
+        "Alle hardwarecomponenten door virtualisatie te vervangen",
+        "De omvang van de veiligheidskritieke componenten zo klein mogelijk te houden",
+        "Veiligheidsbeslissingen uitsluitend in de browser af te dwingen"
+      ],
+      "correct": 2,
+      "explanation": "Het doel is de omvang van de veiligheidskritieke componenten zo klein mogelijk te houden, om hun grondige controle en zekerstelling te vergemakkelijken."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welke componenten omvat de Trusted Computing Base (TCB) typischerwijze volgens de les?",
+      "options": [
+        "De kern van het besturingssysteem",
+        "Veiligheidsrelevante delen van de hardware, zoals bijvoorbeeld mechanismen voor geheugenbeheer",
+        "Grafische oppervlakten van alle geïnstalleerde applicaties",
+        "Fundamentele veiligheidsdiensten"
+      ],
+      "correct": [0, 1, 3],
+      "explanation": "De TCB omvat typischerwijze de kern van het besturingssysteem, veiligheidsrelevante delen van de hardware en fundamentele veiligheidsdiensten."
+    }
+  ]
+}

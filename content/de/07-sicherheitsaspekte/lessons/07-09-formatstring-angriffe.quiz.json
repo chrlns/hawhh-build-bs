@@ -32,11 +32,11 @@
       "options": [
         "Das Randomisieren der Speicheradressen bei jedem Programmstart",
         "Das Verschieben aller Zeiger in den Heap-Bereich",
-        "Das „Null-Setzen\" von Zeigern nach der Freigabe",
+        "Das „Null-Setzen“ von Zeigern nach der Freigabe",
         "Das Überprüfen der Puffergröße vor jedem Schreiben"
       ],
       "correct": 2,
-      "explanation": "Sorgfältiges Speichermanagement und Techniken wie das „Null-Setzen\" von Zeigern nach der Freigabe können helfen, solche Probleme zu vermeiden."
+      "explanation": "Sorgfältiges Speichermanagement und Techniken wie das „Null-Setzen“ von Zeigern nach der Freigabe können helfen, solche Probleme zu vermeiden."
     }
   ]
 }

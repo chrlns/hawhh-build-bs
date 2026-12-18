@@ -1,0 +1,42 @@
+{
+  "lesson": "06-05-hardware-komponenten",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quale problema delle SSD deve essere affrontato tramite il wear leveling?",
+      "options": [
+        "Nelle SSD non è possibile un accesso casuale ai dati",
+        "Le celle di memoria hanno un numero limitato di cicli di scrittura",
+        "Le SSD necessitano di dischi rotanti per l'accesso ai dati",
+        "Il controller di una SSD non può distribuire gli accessi"
+      ],
+      "correct": 1,
+      "explanation": "La lezione spiega che le celle di memoria nelle SSD hanno un numero limitato di cicli di scrittura, per cui gli algoritmi del controller devono garantire, nell'ambito del wear leveling, una distribuzione omogenea degli accessi in scrittura."
+    },
+    {
+      "type": "single-choice",
+      "question": "Come viene definita nel kernel Linux la frequenza dell'interrupt del timer di sistema?",
+      "options": [
+        "In base al numero di core del processore",
+        "In base alla dimensione della memoria principale",
+        "Tramite la costante HZ",
+        "In base al numero delle run queue"
+      ],
+      "correct": 2,
+      "explanation": "Secondo la lezione, l'interrupt del timer di sistema viene generato a una frequenza fissa, definita come tick rate e determinata dalla costante HZ; i valori tipici sono compresi tra 100 e 1000 Hz."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quali compiti svolge l'interrupt del timer, secondo la lezione?",
+      "options": [
+        "Aggiornamento del tempo di attività (uptime) del sistema e dell'orologio di sistema",
+        "Inizializzazione del file system all'avvio del sistema",
+        "Verifica delle porzioni di tempo dei processi e avvio di cambi di task",
+        "Bilanciamento delle run queue nei sistemi multiprocessore"
+      ],
+      "correct": [0, 2, 3],
+      "explanation": "La lezione indica, tra l'altro, l'aggiornamento del tempo di attività del sistema e dell'orologio di sistema, il bilanciamento delle run queue nei sistemi multiprocessore, nonché la verifica delle porzioni di tempo dei processi con avvio di cambi di task. L'inizializzazione del file system non viene indicata come compito dell'interrupt del timer."
+    }
+  ]
+}

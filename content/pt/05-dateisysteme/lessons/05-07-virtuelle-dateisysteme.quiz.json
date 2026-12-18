@@ -1,0 +1,42 @@
+{
+  "lesson": "05-07-virtuelle-dateisysteme",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Qual função um sistema de arquivos virtual (VFS) cumpre, segundo a lição?",
+      "options": [
+        "Ele dobra o tamanho do bloco para aumentar o desempenho",
+        "Ele disponibiliza uma camada de abstração com uma interface unificada para diferentes sistemas de arquivos",
+        "Ele registra todas as alterações antes de serem gravadas na unidade de armazenamento",
+        "Ele comprime automaticamente os blocos de dados de um sistema de arquivos"
+      ],
+      "correct": 1,
+      "explanation": "Os sistemas de arquivos virtuais constituem uma camada de abstração entre o software de aplicação e as diversas implementações de sistemas de arquivos e oferecem uma interface unificada para o acesso."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quais dos seguintes grupos de operações fazem parte, segundo a lição, das estruturas de dados e funções definidas pelo VFS no Linux?",
+      "options": [
+        "Operações de superblock",
+        "Operações de dentry",
+        "Operações de swap",
+        "Operações de fragmentação"
+      ],
+      "correct": [0, 1],
+      "explanation": "O VFS no Linux define, entre outros, operações de superblock, operações de i-node, operações de arquivo e operações de dentry."
+    },
+    {
+      "type": "single-choice",
+      "question": "Para qual finalidade serve o sistema de arquivos procfs, mencionado na lição?",
+      "options": [
+        "Para o gerenciamento de tabelas de partições",
+        "Para o journaling de alterações",
+        "Para informações de processos",
+        "Para a verificação de somas de verificação dos blocos de dados"
+      ],
+      "correct": 2,
+      "explanation": "O VFS permite a implementação de sistemas de arquivos especiais para fins específicos, por exemplo procfs para informações de processos."
+    }
+  ]
+}

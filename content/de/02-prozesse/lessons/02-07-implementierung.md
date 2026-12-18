@@ -12,7 +12,7 @@ Die Prozesserzeugung in Unix/Linux erfolgt traditionell durch den `fork()`-Syste
 
 Für die Implementierung von Threads bietet Linux eine spezielle Variante des `fork()`-Befehls: `clone()`[^fn1]. Der `clone()`-Systemaufruf bietet die Möglichkeit, den Anteil des gemeinsamen Prozesskontexts und Adressraums über Parameter präzise festzulegen. Dies ermöglicht eine feingranulare Kontrolle darüber, welche Ressourcen zwischen dem Elternprozess und dem neu erstellten Task geteilt werden sollen.
 
-Die ersten Implementierungen von Fork waren ineffizient, weil tatsächlich der Speicher des Elternprozesses kopiert wurde. Dies geschieht heute nicht mehr, da es dank virtuellem Speicher möglich ist, den Speicher solange mit dem Elternprozess zu teilen bis ein Schreibzugriff erfolgt (copy on write). Folgt auf fork ein exec Systemaufruf fällt dieses unnötige Kopieren weg. Inzwischen existiert im POSIX-API auch ein Systemaufruf posix_spawn, der das Erstellen eines komplett neuen Prozesses vereinfacht.
+Die ersten Implementierungen von Fork waren ineffizient, weil tatsächlich der Speicher des Elternprozesses kopiert wurde. Dies geschieht heute nicht mehr, da es dank virtuellem Speicher möglich ist, den Speicher solange mit dem Elternprozess zu teilen bis ein Schreibzugriff erfolgt (copy on write). Folgt auf fork ein exec Systemaufruf fällt dieses unnötige Kopieren weg. Inzwischen existiert in der POSIX-API auch ein Systemaufruf posix_spawn, der das Erstellen eines komplett neuen Prozesses vereinfacht.
 
 ### Implementierung in Windows
 

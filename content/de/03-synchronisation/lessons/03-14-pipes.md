@@ -14,7 +14,7 @@ Sie unterstützen blockierende Operationen für Lesen und Schreiben. UNIX gewäh
 
 Es gibt zwei Arten von Pipes in UNIX:
 
-1. Unbenannte Pipes: Diese können nur zwischen verwandten Prozessen verwendet werden und werden mit dem „pipe"-Systemaufruf erstellt.
+1. Unbenannte Pipes: Diese können nur zwischen verwandten Prozessen verwendet werden und werden mit dem „pipe“-Systemaufruf erstellt.
 2. Benannte Pipes (FIFOs): Diese erlauben die Kommunikation zwischen nicht verwandten Prozessen und sind im Dateisystem sichtbar.
 
 Die Funktionsweise von Pipes lässt sich wie folgt beschreiben:
