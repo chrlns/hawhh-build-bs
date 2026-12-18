@@ -18,7 +18,7 @@ Abschließend werfen wir einen Blick auf die praktische Implementierung der Spei
 
 ### Thrashing
 
-Thrashing ist ein Zustand, in dem ein System den Großteil seiner Zeit nur noch mit dem Auslagern und Wiedereinlagern von Seiten verbringt, statt nutzbare Arbeit zu leisten. Er entsteht, wenn die kombinierten Arbeitsmengen (Working Sets) aller aktiven Prozesse den physischen Hauptspeicher übersteigen: Seitenfehltreffer (Page Faults) nehmen zu, das System lagert weiter aus, die Fehltreffer nehmen erneut zu — ein Teufelskreis. Typische Symptome sind eine hohe Auslagerungsrate bei gleichzeitig geringer CPU-Auslastung. Gegenmaßnahmen sind das Load Controlling (Reduktion der aktiven Prozesse, z. B. durch Suspenden) sowie das Working-Set- und das Page-Fault-Frequency-Modell, bei denen die Seitenfehlerquote beobachtet und die Speicherzuweisung daran angepasst wird.
+Thrashing ist ein Zustand, in dem ein System den Großteil seiner Zeit nur noch mit dem Auslagern und Wiedereinlagern von Seiten verbringt, statt nutzbare Arbeit zu leisten. Er entsteht, wenn die kombinierten Arbeitsmengen (Working Sets) aller aktiven Prozesse den physischen Hauptspeicher übersteigen: Seitenfehler (Page Faults) nehmen zu, das System lagert weiter aus, die Seitenfehler nehmen erneut zu — ein Teufelskreis. Typische Symptome sind eine hohe Auslagerungsrate bei gleichzeitig geringer CPU-Auslastung. Gegenmaßnahmen sind das Load Controlling (Reduktion der aktiven Prozesse, z. B. durch Suspenden) sowie das Working-Set- und das Page-Fault-Frequency-Modell, bei denen die Seitenfehlerquote beobachtet und die Speicherzuweisung daran angepasst wird.
 
 ### Anforderungen an die Hauptspeicherverwaltung
 
