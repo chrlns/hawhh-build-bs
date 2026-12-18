@@ -403,6 +403,106 @@ UI_STRINGS = {
         "quiz_wrong1": "Helaas fout. Probeer het nog eens.",
         "quiz_wrong2": "Helaas fout — de uitleg staat hieronder.",
     },
+    "ar": {
+        "note_default_title": "تنبيه",
+        "try_default_title": "جرّب بنفسك",
+        "quiz_heading": "اختبار",
+        "question_n": "السؤال {n}:",
+        "quiz_check": "تحقّق",
+        "footnotes_heading": "الحواشي",
+        "source_label": "المصدر:",
+        "chapters_heading": "الفصول",
+        "literature_heading": "المراجع",
+        "literature_note": "جميع المراجع الواردة في المقرر "
+                           "(من ملف <code>quellen.bib</code>).",
+        "edition_suffix": " الطبعة",
+        "doi_link": "معرّف DOI/رابط",
+        "home": "الصفحة الرئيسية",
+        "nav_aria": "التنقل في الوحدة",
+        "breadcrumb_aria": "مسار التنقل",
+        "prevnext_aria": "التقدّم والرجوع",
+        "theme_label": "المظهر",
+        "theme_auto": "تلقائي",
+        "theme_dark": "داكن",
+        "theme_light": "فاتح",
+        "media_img_missing": "— الصورة غير متوفرة (الملف المصدر غير موجود في "
+                             "وحدة materials)",
+        "media_missing": "{kind} {src} غير متوفر (الملف المصدر غير موجود في "
+                         "وحدة materials).",
+        "quiz_missing": "ملف الاختبار {src} غير موجود.",
+        "media_download": "تنزيل {kind}",
+        "lang_label": "اللغة",
+        "lang_all": "جميع اللغات",
+        "original_badge": "النص الأصلي",
+        "mt_badge": "مترجم آليًا",
+        "creation_notice_title": "تنبيه بشأن إنشاء المنصة",
+        "creation_notice_body": "أُنشئت هذه المنصة التعليمية بمساعدة نموذج "
+                                "لغوي، وقد تحتوي على أخطاء. يرجى التحقق "
+                                "النقدي من المعلومات وإرسال ملاحظات "
+                                "التحسين إلى المدرّس.",
+        "landing_lead": "مرحبًا بكم في منصة التعلّم. اختر لغة — جميع نسخ "
+                        "اللغات متاحة للتبديل في أي وقت؛ يتقدّم التعلّم ونتائج "
+                        "الاختبارات عبر الأجهزة واللغات.",
+        "progress_done": "تم إنجاز {done} من {total} الدروس",
+        "done_mark": "تعليم كمنجز",
+        "done_unmark": "منجز — انقر لإلغاء التعليم",
+        "quiz_solved": "تم حله مسبقًا.",
+        "quiz_noanswer": "يرجى اختيار إجابة.",
+        "quiz_correct": "صحيح!",
+        "quiz_wrong1": "للأسف خطأ. حاول مرة أخرى.",
+        "quiz_wrong2": "للأسف خطأ — الشرح موجود أدناه.",
+    },
+    "pl": {
+        "note_default_title": "Uwaga",
+        "try_default_title": "Wypróbuj samodzielnie",
+        "quiz_heading": "Quiz",
+        "question_n": "Pytanie {n}:",
+        "quiz_check": "Sprawdź",
+        "footnotes_heading": "Przypisy",
+        "source_label": "Źródło:",
+        "chapters_heading": "Rozdziały",
+        "literature_heading": "Literatura",
+        "literature_note": "Wszystkie źródła literaturowe wykorzystane "
+                           "w skrypcie (z pliku <code>quellen.bib</code>).",
+        "edition_suffix": " wyd.",
+        "doi_link": "DOI/link",
+        "home": "Strona główna",
+        "nav_aria": "Nawigacja modułu",
+        "breadcrumb_aria": "Ścieżka nawigacji",
+        "prevnext_aria": "Dalej i wstecz",
+        "theme_label": "Wygląd",
+        "theme_auto": "Auto",
+        "theme_dark": "Ciemny",
+        "theme_light": "Jasny",
+        "media_img_missing": "— Obraz niedostępny (plik źródłowy brakuje "
+                             "w podmodule materials)",
+        "media_missing": "{kind} {src} niedostępne (plik źródłowy brakuje "
+                         "w podmodule materials).",
+        "quiz_missing": "Plik quizu {src} nie istnieje.",
+        "media_download": "Pobierz {kind}",
+        "lang_label": "Język",
+        "lang_all": "Wszystkie języki",
+        "original_badge": "Wersja oryginalna",
+        "mt_badge": "tłumaczone maszynowo",
+        "creation_notice_title": "Uwaga dotycząca tworzenia platformy",
+        "creation_notice_body": "Ta platforma edukacyjna została stworzona "
+                                "przy pomocy modelu językowego i może "
+                                "zawierać błędy. Prosimy o krytyczną "
+                                "weryfikację informacji i przesyłanie uwag "
+                                "do prowadzącego.",
+        "landing_lead": "Witamy na platformie edukacyjnej. Wybierz język — "
+                        "wszystkie wersje językowe są w każdej chwili "
+                        "dostępne; postęp nauki i wyniki quizów obowiązują "
+                        "niezależnie od urządzenia i języka.",
+        "progress_done": "Ukończono {done} z {total} lekcji",
+        "done_mark": "Oznacz jako ukończone",
+        "done_unmark": "Ukończone — kliknij, aby cofnąć",
+        "quiz_solved": "Już rozwiązane.",
+        "quiz_noanswer": "Proszę wybrać odpowiedź.",
+        "quiz_correct": "Poprawnie!",
+        "quiz_wrong1": "Niestety błędnie. Spróbuj ponownie.",
+        "quiz_wrong2": "Niestety błędnie — wyjaśnienie jest poniżej.",
+    },
 }
 
 # Laufzeit-Teilmenge fuer app.js (Fortschritt + Quiz-Feedback).
