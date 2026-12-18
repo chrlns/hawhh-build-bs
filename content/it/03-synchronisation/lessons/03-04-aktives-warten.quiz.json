@@ -1,0 +1,42 @@
+{
+  "lesson": "03-04-aktives-warten",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Che cosa significa attesa attiva (busy waiting), secondo la lezione?",
+      "options": [
+        "Un processo viene portato dal kernel del sistema operativo in uno stato di inattività",
+        "Un processo rilascia le proprie risorse a favore di un altro processo",
+        "Un processo controlla continuamente lo stato di una condizione, finché questa non è soddisfatta",
+        "Un processo attende una notifica tramite segnale"
+      ],
+      "correct": 2,
+      "explanation": "L'attesa attiva, chiamata anche «busy waiting», significa che un processo controlla continuamente lo stato di una condizione, finché questa non è soddisfatta."
+    },
+    {
+      "type": "single-choice",
+      "question": "Che cosa vale, durante l'attesa attiva, per il processo in attesa?",
+      "options": [
+        "Ritorna completamente le sue risorse al kernel.",
+        "Consuma tempo CPU senza svolgere lavoro produttivo.",
+        "Viene inserito nella coda di un semaforo.",
+        "Riceve una priorità più elevata nello scheduler."
+      ],
+      "correct": 1,
+      "explanation": "Durante l'attesa attiva il processo consuma tempo CPU senza svolgere lavoro produttivo; per questo il metodo è spesso inefficiente."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quando, secondo la lezione, l'attesa attiva viene utilizzata nel kernel di Linux?",
+      "options": [
+        "Quando una tecnica di sincronizzazione più avanzata causerebbe troppo overhead",
+        "Quando molti thread vogliono accedere contemporaneamente alla stessa risorsa",
+        "Quando il kernel riceve un segnale da un processo utente",
+        "Quando un processo attende una condizione per più di un secondo"
+      ],
+      "correct": 0,
+      "explanation": "In Linux l'attesa attiva nel kernel è utilizzata in pochi punti, quando una tecnica di sincronizzazione più avanzata causerebbe troppo overhead, ad esempio se il kernel deve attendere la modifica della condizione solo pochi cicli di CPU."
+    }
+  ]
+}

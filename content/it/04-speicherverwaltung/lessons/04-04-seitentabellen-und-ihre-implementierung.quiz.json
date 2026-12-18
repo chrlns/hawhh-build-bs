@@ -1,0 +1,42 @@
+{
+  "lesson": "04-04-seitentabellen-und-ihre-implementierung",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quale componente di una voce della tabella delle pagine indica se la pagina si trova nella memoria principale?",
+      "options": [
+        "Il bit di riferimento",
+        "Il bit di validità (valid bit)",
+        "Il bit di modifica (dirty bit)",
+        "I diritti di accesso (read, write, execute)"
+      ],
+      "correct": 1,
+      "explanation": "Il bit di validità (valid bit) indica se la pagina si trova nella memoria principale. Il bit di riferimento, invece, viene impostato quando si accede alla pagina."
+    },
+    {
+      "type": "single-choice",
+      "question": "Per che cosa contiene una voce una tabella delle pagine invertita?",
+      "options": [
+        "Per ogni pagina virtuale dello spazio di indirizzi",
+        "Per ogni processo in esecuzione nel sistema",
+        "Per ogni numero di pagina virtuale con ID di processo",
+        "Per ogni page frame fisico"
+      ],
+      "correct": 3,
+      "explanation": "A differenza delle tabelle delle pagine convenzionali, una tabella delle pagine invertita contiene una voce per ogni page frame fisico, il che rende la dimensione della tabella proporzionale alla memoria fisica."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quali affermazioni sulle tabelle delle pagine multilivello (a due livelli) sono vere?",
+      "options": [
+        "L'indirizzo virtuale viene suddiviso in indice esterno, indice interno e offset",
+        "Non tutte le tabelle di secondo livello devono essere mantenute costantemente in memoria",
+        "Riducono al minimo il tempo per la traduzione degli indirizzi",
+        "Ogni pagina virtuale ha una voce in un'unica tabella grande"
+      ],
+      "correct": [0, 1],
+      "explanation": "In un sistema a due livelli l'indirizzo viene suddiviso in tre parti e si salva spazio in memoria, poiché non tutte le tabelle di secondo livello devono essere costantemente in memoria. Il tempo per la traduzione degli indirizzi può però potenzialmente aumentare con questo approccio."
+    }
+  ]
+}

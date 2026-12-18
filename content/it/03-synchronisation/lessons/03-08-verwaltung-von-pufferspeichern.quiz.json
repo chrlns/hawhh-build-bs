@@ -1,0 +1,42 @@
+{
+  "lesson": "03-08-verwaltung-von-pufferspeichern",
+  "generated": true,
+  "items": [
+    {
+      "type": "multiple-choice",
+      "question": "Quali semafori vengono tipicamente utilizzati, secondo la lezione, nel problema produttore-consumatore con buffer?",
+      "options": [
+        "Un mutex per la sincronizzazione dell'accesso al buffer",
+        "Un semaforo generico per il conteggio degli slot del buffer occupati",
+        "Un semaforo generico per il conteggio degli slot del buffer liberi",
+        "Un semaforo binario per il conteggio dei processi produttori attivi"
+      ],
+      "correct": [0, 1, 2],
+      "explanation": "Tipicamente si utilizzano tre semafori: un mutex per l'accesso al buffer, un semaforo generico per gli slot occupati e un semaforo generico per gli slot liberi."
+    },
+    {
+      "type": "single-choice",
+      "question": "Con cosa viene inizializzato, nella soluzione con i semafori, il contatore degli slot liberi?",
+      "options": [
+        "Con 0",
+        "Con 1",
+        "Con n, la dimensione del buffer",
+        "Con il numero di processi produttori"
+      ],
+      "correct": 2,
+      "explanation": "Nell'inizializzazione vale: «empty = n; // Zähler für freie Plätze, n = Puffergröße»."
+    },
+    {
+      "type": "single-choice",
+      "question": "Che cosa, secondo la lezione, deve essere evitato nel problema produttore-consumatore?",
+      "options": [
+        "Sia l'overflow (troppi elementi per il buffer) sia l'underflow",
+        "Una priorità troppo elevata dei processi consumatori",
+        "La scrittura simultanea di tutti i produttori nel buffer",
+        "La lettura bloccante su un buffer vuoto"
+      ],
+      "correct": 0,
+      "explanation": "La sfida consiste nel sincronizzare l'accesso e nel garantire che non si verifichino né overflow né underflow."
+    }
+  ]
+}

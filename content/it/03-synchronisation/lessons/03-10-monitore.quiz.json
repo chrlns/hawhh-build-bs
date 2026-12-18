@@ -1,0 +1,42 @@
+{
+  "lesson": "03-10-monitore",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Da chi sono stati introdotti i monitor, secondo la lezione?",
+      "options": [
+        "Edsger W. Dijkstra e Gary L. Peterson",
+        "C.A.R. Hoare e Per Brinch Hansen",
+        "Coffman e Shoshani",
+        "Gary L. Peterson e Per Brinch Hansen"
+      ],
+      "correct": 1,
+      "explanation": "I monitor sono un concetto di sincronizzazione introdotto nel 1974 da C.A.R. Hoare e Per Brinch Hansen."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quali metodi Java mette a disposizione, secondo la lezione, per l'attesa e la notifica all'interno di un monitor?",
+      "options": [
+        "wait()",
+        "notify()",
+        "notifyAll()",
+        "sleep()"
+      ],
+      "correct": [0, 1, 2],
+      "explanation": "I monitor offrono variabili di condizione: wait() rilascia il monitor e attende, notify() sveglia un singolo thread e notifyAll() sveglia tutti i thread in attesa."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quale delle due varianti di uso dei monitor in Java viene preferita, secondo la lezione, per motivi di prestazioni?",
+      "options": [
+        "Metodi sincronizzati",
+        "Entrambe le varianti sono equivalenti",
+        "Blocchi sincronizzati",
+        "Metodi non sincronizzati con semafori manuali"
+      ],
+      "correct": 2,
+      "explanation": "Nella grandissima dei casi è preferibile, per motivi di prestazioni, la seconda variante con blocchi sincronizzati."
+    }
+  ]
+}

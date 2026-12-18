@@ -1,0 +1,42 @@
+{
+  "lesson": "01-09-strukturen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Come viene eseguito il sistema operativo nei sistemi monolitici, secondo la lezione?",
+      "options": [
+        "Come processi separati in modalità utente",
+        "Come «un programma» in modalità kernel, che condivide con tutte le funzioni uno spazio di indirizzamento comune",
+        "Come raccolta di servizi distribuiti tramite una rete",
+        "Come macchina virtuale su un hypervisor"
+      ],
+      "correct": 1,
+      "explanation": "Nei sistemi monolitici l'intero sistema operativo viene eseguito come «un programma» in modalità kernel; tutte le funzioni condividono uno spazio di indirizzamento comune."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quali dei seguenti, secondo la lezione, sono esempi di sistemi monolitici?",
+      "options": [
+        "MINIX e GNU Hurd",
+        "Windows NT e macOS (Darwin)",
+        "Le prime versioni di Unix e il kernel Linux",
+        "CTSS e MULTICS"
+      ],
+      "correct": 2,
+      "explanation": "Le prime versioni di Unix e il kernel Linux vengono citati nella lezione come esempi di sistemi monolitici."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qual è uno svantaggio dei sistemi monolitici, secondo la lezione?",
+      "options": [
+        "Le chiamate di funzione possono avvenire solo con un grande overhead",
+        "Le componenti non possono utilizzare uno spazio di indirizzamento comune",
+        "Un accesso diretto alle risorse hardware non è possibile",
+        "Un errore in una parte del sistema può potenzialmente far bloccare l'intero sistema"
+      ],
+      "correct": 3,
+      "explanation": "Un errore in una parte del sistema può, nei sistemi monolitici, potenzialmente far bloccare l'intero sistema, il che compromette la stabilità e l'affidabilità."
+    }
+  ]
+}

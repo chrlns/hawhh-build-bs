@@ -1,0 +1,42 @@
+{
+  "lesson": "05-09-zuverlaessigkeit",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quale strumento per il controllo della coerenza viene usato secondo la lezione per i file system NTFS?",
+      "options": [
+        "fsck",
+        "scandisk",
+        "chkdsk",
+        "e2fsck"
+      ],
+      "correct": 2,
+      "explanation": "La lezione cita `scandisk` per i file system FAT, `chkdsk` per NTFS e `fsck` per i sistemi basati su Unix."
+    },
+    {
+      "type": "single-choice",
+      "question": "Perché i file system attuali come ZFS o btrfs memorizzano in linea di principio somma di controllo per tutti i blocchi di dati?",
+      "options": [
+        "Per aumentare la velocità di lettura dei blocchi di dati",
+        "Per poter riconoscere almeno gli errori nella leggibilità dei blocchi di dati",
+        "Per ripulire automaticamente i blocchi doppi",
+        "Per proteggere il superblock in caso di arresto anomalo del sistema"
+      ],
+      "correct": 1,
+      "explanation": "Poiché anche gli SSD invecchiano con il tempo e i blocchi di dati diventano sempre più difficili da leggere, tali file system memorizzano somma di controllo, così che gli errori vengano almeno riconosciuti (sebbene non ancora corretti)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Che cosa provocano i difetti di superficie su un disco fisso meccanico secondo la lezione?",
+      "options": [
+        "La tabella delle partizioni diventa illeggibile",
+        "Il superblock del file system viene danneggiato",
+        "Singoli blocchi del disco non possono più essere letti",
+        "Tutti i metadati vanno perduti in modo irreparabile"
+      ],
+      "correct": 2,
+      "explanation": "I difetti di superficie che si formano nel corso del tempo fanno sì che singoli blocchi del disco non possano più essere letti."
+    }
+  ]
+}

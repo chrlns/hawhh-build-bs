@@ -1,0 +1,42 @@
+{
+  "lesson": "01-07-konzepte",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quale componente costituisce, secondo la lezione, il cuore del sistema operativo e opera in modalità kernel privilegiata?",
+      "options": [
+        "La shell",
+        "Il kernel",
+        "Il driver",
+        "Lo scheduler"
+      ],
+      "correct": 1,
+      "explanation": "Il kernel costituisce il cuore del sistema operativo e opera in modalità kernel privilegiata con accesso diretto all'hardware."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quali livelli di protezione utilizzano nella pratica i sistemi operativi moderni sulle CPU x86?",
+      "options": [
+        "Tutti e quattro gli anelli, dal Ring 0 al Ring 3",
+        "Solo il Ring 0 e il Ring 1",
+        "Solo il Ring 0 (per il kernel) e il Ring 3 (per i programmi applicativi)",
+        "Solo il Ring 3 (per il kernel) e il Ring 0 (per i programmi applicativi)"
+      ],
+      "correct": 2,
+      "explanation": "Nella pratica tutti i sistemi operativi moderni utilizzano solo il Ring 0 (per il kernel) e il Ring 3 (per i programmi applicativi)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qual è, secondo la lezione, il compito della shell?",
+      "options": [
+        "La gestione diretta della memoria principale",
+        "L'esecuzione di programmi applicativi in modalità kernel",
+        "La crittografia dei dati dell'utente",
+        "Riceve i comandi dell'utente, li interpreta e avvia o arresta processi"
+      ],
+      "correct": 3,
+      "explanation": "La shell riceve i comandi dell'utente, li interpreta e avvia o arresta i processi di conseguenza."
+    }
+  ]
+}

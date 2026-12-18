@@ -1,0 +1,42 @@
+{
+  "lesson": "07-08-sicherheitsluecken",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quale caratteristica delle CPU moderne impedisce l'esecuzione di dati nei segmenti non di codice?",
+      "options": [
+        "La protected mode",
+        "Il bit NX (No-eXecute)",
+        "Lo stack protector",
+        "La commutazione di memoria a pagine (paging)"
+      ],
+      "correct": 1,
+      "explanation": "Le CPU moderne supportano la protezione dall'esecuzione dei dati tramite il bit NX (No-eXecute), che impedisce l'esecuzione di dati nei segmenti non di codice."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qual è l'obiettivo della tecnica return-to-libc?",
+      "options": [
+        "Introdurre di nascosto codice malevolo direttamente nell'area dati",
+        "Cancellare tutte le librerie del sistema operativo",
+        "Manipolare il ritorno in modo che punti a una funzione di libreria già presente in memoria",
+        "Randomizzare gli indirizzi di memoria di tutti i programmi"
+      ],
+      "correct": 2,
+      "explanation": "Invece di introdurre di nascosto il proprio codice, il ritorno viene manipolato in modo che punti a una funzione di libreria già presente in memoria, spesso la funzione system()."
+    },
+    {
+      "type": "single-choice",
+      "question": "Come funziona l'Address Space Layout Randomization (ASLR)?",
+      "options": [
+        "Crittografa il codice del programma a ogni compilazione",
+        "Cancella tutti i segmenti dati dopo ogni avvio del programma",
+        "Controlla ogni operazione di scrittura in memoria alla ricerca di oltrepassamenti",
+        "Randomizza gli indirizzi di memoria dei segmenti di programma e delle librerie a ogni avvio del programma"
+      ],
+      "correct": 3,
+      "explanation": "L'ASLR randomizza gli indirizzi di memoria dei segmenti di programma e delle librerie a ogni avvio del programma, il che rende più difficile per gli attaccanti la previsione di indirizzi esatti."
+    }
+  ]
+}

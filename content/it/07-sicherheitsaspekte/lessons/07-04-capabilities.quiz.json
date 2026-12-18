@@ -1,0 +1,42 @@
+{
+  "lesson": "07-04-capabilities",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Dove vengono memorizzati i diritti di accesso con le capability?",
+      "options": [
+        "Per oggetto, in una lista centrale del sistema operativo",
+        "Non per oggetto, ma per soggetto (processo o utente)",
+        "Esclusivamente nell'hardware del processore",
+        "Solo una volta all'avvio del sistema, nella memoria del kernel"
+      ],
+      "correct": 1,
+      "explanation": "Con le capability i diritti di accesso non vengono memorizzati per oggetto, ma per soggetto (processo o utente)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qual è un importante svantaggio dell'approccio a capability?",
+      "options": [
+        "La necessità di mantenere una propria ACL per ogni oggetto",
+        "Svantaggi prestazionali dovuti all'esplorazione di lunghe liste di controllo degli accessi",
+        "La perdita di tutti i diritti di accesso a ogni avvio di programma",
+        "La difficoltà di revocare o modificare i diritti di accesso su un oggetto determinato"
+      ],
+      "correct": 3,
+      "explanation": "Un importante svantaggio è la difficoltà di revocare o modificare i diritti di accesso su un oggetto determinato, poiché i diritti sono memorizzati in modo decentralizzato presso i processi."
+    },
+    {
+      "type": "single-choice",
+      "question": "In quali architetture di sistema offrono le capability, secondo la lezione, in particolare interessanti possibilità per l'implementazione di un controllo degli accessi ad alta granularità?",
+      "options": [
+        "Nei sistemi a singolo utente con partizione fissa",
+        "Nei sistemi senza gestione della memoria",
+        "Nei sistemi distribuiti e nelle architetture a microkernel",
+        "Nei sistemi grafici puri senza connessione di rete"
+      ],
+      "correct": 2,
+      "explanation": "Le capability offrono, in particolare nei sistemi distribuiti e nelle architetture a microkernel, interessanti possibilità per l'implementazione di un controllo degli accessi ad alta granularità."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "lesson": "05-02-dateioperationen-und-verzeichnisoperationen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quale funzione ha l'operazione su file `seek`?",
+      "options": [
+        "Elimina un file esistente dal supporto",
+        "Imposta la posizione di lettura/scrittura",
+        "Modifica i diritti di accesso di un file",
+        "Rinomina un file"
+      ],
+      "correct": 1,
+      "explanation": "Tra le operazioni fondamentali su file vi è, tra l'altro, l'impostazione della posizione di lettura/scrittura (`seek`)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Che cosa è una caratteristica dei Memory Mapped Files?",
+      "options": [
+        "Possono essere aperti solo in scrittura",
+        "Funzionano solo con un singolo processo alla volta",
+        "Richiedono che l'intero file si trovi già nella memoria principale",
+        "Consentono l'apertura di file molto grandi che altrimenti non entrerebbero nella memoria principale"
+      ],
+      "correct": 3,
+      "explanation": "Con i Memory Mapped Files i file vengono mappati direttamente nella memoria virtuale; inoltre, in questo modo è possibile aprire e modificare file molto grandi che altrimenti non entrerebbero nella memoria principale."
+    },
+    {
+      "type": "single-choice",
+      "question": "Con quale operazione viene aperta una directory secondo la lezione?",
+      "options": [
+        "readdir",
+        "mkdir",
+        "opendir",
+        "closedir"
+      ],
+      "correct": 2,
+      "explanation": "Tra le operazioni su directory vi sono la creazione (`mkdir`), l'eliminazione (`rmdir`), l'apertura (`opendir`), la chiusura (`closedir`) e la lettura (`readdir`) di directory."
+    }
+  ]
+}

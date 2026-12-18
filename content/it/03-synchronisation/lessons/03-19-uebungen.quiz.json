@@ -1,0 +1,66 @@
+{
+  "lesson": "03-19-uebungen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quale differenza decisiva tra un semaforo e un mutex indica la lezione?",
+      "options": [
+        "Un mutex può essere creato solo dal kernel del sistema operativo",
+        "Un mutex può di norma essere sbloccato solo dal processo che lo ha anche bloccato",
+        "Un semaforo non può mai assumere il valore 0",
+        "Un mutex non possiede una coda per i processi bloccati"
+      ],
+      "correct": 1,
+      "explanation": "I semafori possono di norma essere utilizzati da qualsiasi processo senza restrizioni; un mutex può di norma essere sbloccato solo dal processo che lo ha anche bloccato."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quali operazioni appartengono alle funzioni di accesso fondamentali di un semaforo?",
+      "options": [
+        "P(S) («passare»)",
+        "V(S) («lasciare»)",
+        "L(S) («bloccare»)",
+        "X(S) («XOR»)"
+      ],
+      "correct": [0, 1],
+      "explanation": "Oltre alla variabile contatore e alla coda di attesa, la struttura di base di un semaforo è costituita dalle due funzioni di accesso atomiche P(S) e V(S)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Che cosa dice la lezione sul comando Test-and-Set?",
+      "options": [
+        "Imposta una variabile solo se questa ha valore 1",
+        "Richiede a tale scopo una coda di attesa nel kernel del sistema operativo",
+        "Verifica e imposta una variabile in un unico passaggio non interrompibile",
+        "Impedisce operazioni bloccanti in lettura e scrittura"
+      ],
+      "correct": 2,
+      "explanation": "Il comando Test-and-Set consente di verificare e impostare una variabile in un unico passaggio non interrompibile, ed è quindi la base hardware per i meccanismi di blocco."
+    },
+    {
+      "type": "single-choice",
+      "question": "Che cosa caratterizza l'indirizzamento indiretto nel message passing?",
+      "options": [
+        "Il mittente specifica esplicitamente il destinatario del messaggio",
+        "La comunicazione avviene esclusivamente tramite broadcast",
+        "Mittente e destinatario devono essere processi parenti",
+        "I messaggi vengono inviati a una stazione intermediaria come una mailbox o una porta"
+      ],
+      "correct": 3,
+      "explanation": "Nell'indirizzamento indiretto i messaggi vengono inviati a una stazione intermediaria (ad es. una mailbox o una porta), da cui vengono ritirati dal destinatario; ciò disaccoppia mittente e destinatario."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qual è la differenza tra invio bloccante e invio non bloccante nel message passing?",
+      "options": [
+        "Nell'invio bloccante il mittente attende una conferma del destinatario; nell'invio non bloccante continua la propria esecuzione appena il messaggio è stato inviato",
+        "Nell'invio bloccante il destinatario non riceve mai; nell'invio non bloccante riceve sempre",
+        "Nell'invio bloccante due processi inviano contemporaneamente; nell'invio non bloccante a turno",
+        "Nell'invio bloccante il messaggio viene scartato; nell'invio non bloccante consegnato"
+      ],
+      "correct": 0,
+      "explanation": "Nell'invio bloccante il mittente viene bloccato finché il messaggio non è stato confermato dal destinatario; nell'invio non bloccante il mittente continua la propria esecuzione appena il messaggio è stato inviato."
+    }
+  ]
+}

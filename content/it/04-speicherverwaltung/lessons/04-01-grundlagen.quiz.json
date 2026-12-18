@@ -1,0 +1,42 @@
+{
+  "lesson": "04-01-grundlagen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quale requisito della gestione della memoria principale richiede un calcolo dinamico degli indirizzi a runtime?",
+      "options": [
+        "L'assegnazione e il rilascio automatici di memoria principale per i processi",
+        "L'incapsulamento di ogni processo mediante spazi di indirizzi separati",
+        "La spostabilità (relocazione) del codice del programma nella memoria principale",
+        "L'espulsione (swapping) automatica dei processi"
+      ],
+      "correct": 2,
+      "explanation": "La spostabilità (relocazione) del codice del programma nella memoria principale consente un uso flessibile della memoria disponibile, ma richiede però un calcolo dinamico degli indirizzi a runtime."
+    },
+    {
+      "type": "single-choice",
+      "question": "A che cosa porta, secondo la lezione, l'incapsulamento di ogni processo mediante spazi di indirizzi separati?",
+      "options": [
+        "Solleva la Memory Management Unit (MMU) nella traduzione degli indirizzi",
+        "Adatta dinamicamente la dimensione della pagina alla dimensione del processo",
+        "Riduce la taxa di errori di pagina in condizioni di multitasking",
+        "Garantisce la protezione e il controllo degli accessi"
+      ],
+      "correct": 3,
+      "explanation": "L'incapsulamento di ogni processo mediante spazi di indirizzi separati è essenziale per garantire la protezione e il controllo degli accessi; esso impedisce ai processi di accedere abusivamente all'area di memoria di altri processi."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quali requisiti vengono menzionati nella lezione per la gestione della memoria principale?",
+      "options": [
+        "Assegnazione e rilascio automatici di memoria principale per i processi",
+        "Gestione manuale della memoria da parte del programmatore",
+        "Espulsione (swapping) automatica dei processi",
+        "Una dimensione di partizione fissa per tutti i processi"
+      ],
+      "correct": [0, 2],
+      "explanation": "Vengono menzionati, tra gli altri, l'assegnazione e il rilascio automatici di memoria principale, la relocazione, gli spazi di indirizzi separati e l'espulsione automatica dei processi. La gestione manuale viene eliminata proprio per sollevare il programmatore da questo compito."
+    }
+  ]
+}

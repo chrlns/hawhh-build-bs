@@ -1,0 +1,42 @@
+{
+  "lesson": "03-03-zeitkritische-ablaeufe-race-conditions",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quando si verifica una race condition, secondo la lezione?",
+      "options": [
+        "Quando un processo riceve più tempo CPU rispetto ad altri processi",
+        "Quando il risultato di un'operazione dipende dall'ordine temporale o dal tempismo di altri eventi non controllabili",
+        "Quando due processi attendono contemporaneamente risorse diverse",
+        "Quando il kernel del sistema operativo esegue più thread su un solo core"
+      ],
+      "correct": 1,
+      "explanation": "Una race condition si verifica quando il risultato di un'operazione dipende dall'ordine temporale o dal tempismo di altri eventi non controllabili."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qual è il risultato nell'esempio del conto bancario da cui Alice e Bob prelevano ciascuno 50 euro?",
+      "options": [
+        "Il saldo ammonta a 0 euro, perché il conto va in scoperto.",
+        "Il saldo ammonta a 100 euro, perché entrambi i prelievi vengono rifiutati.",
+        "Il saldo ammonta a 50 euro, sebbene siano stati prelevati in totale 100 euro.",
+        "Il saldo ammonta a 150 euro, perché entrambi gli aggiornamenti vengono sommati."
+      ],
+      "correct": 2,
+      "explanation": "A causa della race condition il saldo finale ammonta a 50 euro, sebbene siano stati prelevati in totale 100 euro: i risultati sono incoerenti."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quali misure indica la lezione per evitare le race conditions?",
+      "options": [
+        "Meccanismi di sincronizzazione come mutex-lock, semafori o operazioni atomiche",
+        "Disattivare il multithreading durante le sezioni critiche",
+        "Raddoppiare la dimensione delle variabili condivise",
+        "Salvare periodicamente tutte le variabili su disco"
+      ],
+      "correct": 0,
+      "explanation": "Per evitare le race conditions, è necessario impiegare meccanismi di sincronizzazione come mutex-lock, semafori o operazioni atomiche, così che le sezioni critiche vengano eseguite in modo controllato."
+    }
+  ]
+}

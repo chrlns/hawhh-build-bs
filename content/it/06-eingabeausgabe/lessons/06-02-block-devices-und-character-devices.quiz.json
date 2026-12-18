@@ -1,0 +1,42 @@
+{
+  "lesson": "06-02-block-devices-und-character-devices",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Con quali dimensioni i Block Devices trasmettono tipicamente i dati a blocchi?",
+      "options": [
+        "Da 64 a 512 byte",
+        "Da 512 a 32768 byte",
+        "Da 4 KB a 1 MB",
+        "Da 1 MB a 16 MB"
+      ],
+      "correct": 1,
+      "explanation": "La lezione indica che i Block Devices trasmettono i dati sempre a blocchi, tipicamente di dimensioni comprese tra 512 e 32768 byte."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quale dei seguenti dispositivi viene indicato nella lezione come tipico rappresentante degli Character Devices?",
+      "options": [
+        "Dischi rigidi",
+        "Unità a stato solido (Solid-State-Drives)",
+        "Dispositivi di rete",
+        "Unità DVD"
+      ],
+      "correct": 2,
+      "explanation": "Come tipici rappresentanti degli Character Devices la lezione indica mouse, tastiere e dispositivi di rete. I dischi rigidi e le SSD sono esempi classici di Block Devices."
+    },
+    {
+      "type": "single-choice",
+      "question": "Dove possono essere implementati i controller, secondo la lezione?",
+      "options": [
+        "Solo integrati nella scheda madre",
+        "Solo come schede di espansione separate",
+        "Solo direttamente nel dispositivo stesso",
+        "Integrati nella scheda madre, come schede di espansione separate o direttamente nel dispositivo stesso"
+      ],
+      "correct": 3,
+      "explanation": "La lezione indica tutte e tre le possibilità: i controller possono essere integrati nella scheda madre, realizzati come schede di espansione separate o implementati direttamente nel dispositivo stesso."
+    }
+  ]
+}

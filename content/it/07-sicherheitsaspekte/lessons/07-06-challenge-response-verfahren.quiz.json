@@ -1,0 +1,42 @@
+{
+  "lesson": "07-06-challenge-response-verfahren",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Che cosa succede, nell'autenticazione per possesso, alla chiave privata di una smart card?",
+      "options": [
+        "Viene trasmessa al server a ogni login",
+        "Viene cancellata dal microchip della smart card dopo ogni utilizzo",
+        "Viene salvata su un server di backup per il ripristino",
+        "Non lascia mai la smart card"
+      ],
+      "correct": 3,
+      "explanation": "Il vantaggio è che la chiave privata non lascia mai la smart card, il che aumenta la sicurezza."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quali tra i seguenti vengono citati nella lezione come caratteristiche biometriche?",
+      "options": [
+        "Impronte digitali",
+        "Riconoscimento facciale",
+        "Scrittura",
+        "Analisi del passo"
+      ],
+      "correct": [0, 1, 3],
+      "explanation": "Tra le caratteristiche biometriche citate rientrano impronte digitali, riconoscimento facciale, irrisi, profili vocali, geometria della mano e analisi del passo; la scrittura non viene citata."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quale vantaggio offre il procedimento challenge-response descritto?",
+      "options": [
+        "Le verifiche onerose dei certificati vengono eliminate completamente",
+        "Il segreto vero e proprio (l'algoritmo) non viene mai trasmesso sulla rete",
+        "Fa a meno di qualsiasi algoritmo segreto",
+        "La challenge può essere riutilizzata un numero arbitrario di volte"
+      ],
+      "correct": 1,
+      "explanation": "Questo procedimento offre il vantaggio che il segreto vero e proprio (l'algoritmo) non viene mai trasmesso sulla rete."
+    }
+  ]
+}

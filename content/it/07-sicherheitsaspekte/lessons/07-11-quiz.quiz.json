@@ -1,0 +1,72 @@
+{
+  "lesson": "07-11-quiz",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Come viene definito un dominio di protezione nei sistemi basati su UNIX (inclusi Linux)?",
+      "options": [
+        "Con la combinazione di hostname e numero di processo",
+        "Con la combinazione di User ID (UID) e Group ID (GID)",
+        "Con la combinazione di numero di porta e indirizzo IP",
+        "Con la combinazione di session token e timestamp"
+      ],
+      "correct": 1,
+      "explanation": "Nei sistemi basati su UNIX un dominio viene definito dalla combinazione di User ID (UID) e Group ID (GID)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quale principio stabilisce che ogni processo dovrebbe essere dotato solo dei diritti minimi necessari per portare a termine i propri compiti?",
+      "options": [
+        "Il principio della massima trasparenza",
+        "Il principio della minima complessità",
+        "Il principio dei minimi privilegi (Principle of Least Privilege)",
+        "Il principio dei quattro occhi"
+      ],
+      "correct": 2,
+      "explanation": "Il principio dei minimi privilegi (Principle of Least Privilege) stabilisce che ogni processo dovrebbe essere dotato solo dei diritti minimi necessari."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quale funzione non sicura in C viene citata nella lezione come motivo tipico di un buffer overflow?",
+      "options": [
+        "sprintf",
+        "strlen",
+        "malloc",
+        "strcpy"
+      ],
+      "correct": 3,
+      "explanation": "La lezione cita funzioni non sicure come strcpy in C, che non effettuano alcun controllo della dimensione del buffer."
+    },
+    {
+      "type": "single-choice",
+      "question": "Perché i «Data-Only Attacks» sono particolarmente difficili da rilevare e da prevenire?",
+      "options": [
+        "Perché sono rivolti esclusivamente alle librerie hardware",
+        "Perché sono eseguibili solo di notte",
+        "Perché non causano anomalie evidenti nell'esecuzione del programma",
+        "Perché sono sempre accompagnati da una crittografia"
+      ],
+      "correct": 2,
+      "explanation": "Questi attacchi manipolano valori dei dati invece del flusso di controllo e non causano anomalie evidenti nell'esecuzione del programma."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quali delle seguenti tecniche di attacco vengono descritte nel capitolo come tecniche per lo sfruttamento delle vulnerabilità?",
+      "options": [
+        "Attacchi con buffer overflow",
+        "Attacchi di format string",
+        "Iniezione di comandi",
+        "Analisi del traffic shaping"
+      ],
+      "correct": [0, 1, 2],
+      "explanation": "Il capitolo tratta gli attacchi con buffer overflow, gli attacchi di format string e gli attacchi con iniezione di comandi come tecniche per lo sfruttamento delle vulnerabilità."
+    },
+    {
+      "type": "text-input",
+      "question": "Nell'esempio Lamport della lezione sull'autenticazione viene calcolato f(x) = (3x² + 5) mod 11 con i valori P1 = 6 e P2 = 3. Quale valore dà P3 = f(P2)? (Inserire solo il numero.)",
+      "answer": "10",
+      "explanation": "Nell'esempio della lezione vale P3 = f(P2) = f(3) = 10."
+    }
+  ]
+}

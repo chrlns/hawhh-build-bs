@@ -1,0 +1,42 @@
+{
+  "lesson": "05-01-grundlagen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quale funzione adempie una directory secondo la lezione?",
+      "options": [
+        "Memorizza i contenuti dei file in blocchi di dati consecutivi",
+        "Contiene il codice del bootloader per l'avvio (boot) del sistema",
+        "Stabilisce una corrispondenza tra i nomi dei file e i file corrispondenti",
+        "Gestisce le somma di controllo di tutti i blocchi memorizzati sul supporto"
+      ],
+      "correct": 2,
+      "explanation": "Una directory stabilisce una corrispondenza tra i nomi dei file e i file corrispondenti e contiene una lista di tutti i nomi dei file insieme alle relative informazioni di gestione."
+    },
+    {
+      "type": "single-choice",
+      "question": "Come viene descritta la forma più elementare di un file secondo la lezione?",
+      "options": [
+        "Una tabella di numeri di blocco",
+        "Un puntatore a una tabella delle partizioni",
+        "Una lista di tutte le voci di directory",
+        "Un flusso di byte"
+      ],
+      "correct": 3,
+      "explanation": "I file possono presentare tipi diversi, dove la forma più elementare è un flusso di byte."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quali delle seguenti voci appartengono alle tipiche informazioni di gestione che una directory contiene per i file?",
+      "options": [
+        "Dimensione",
+        "Chiavi di crittografia",
+        "Diritti di possesso e di accesso",
+        "Codice del bootloader"
+      ],
+      "correct": [0, 2],
+      "explanation": "Le informazioni di gestione comprendono tipicamente gli attributi dimensione, data di memorizzazione, stato, eventualmente tipo di file, nonché diritti di possesso e di accesso."
+    }
+  ]
+}

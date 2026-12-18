@@ -1,0 +1,42 @@
+{
+  "lesson": "04-07-uebungen",
+  "generated": true,
+  "items": [
+    {
+      "type": "text-input",
+      "question": "Qual è l'abbreviazione di Memory Management Unit?",
+      "answer": "MMU",
+      "explanation": "La Memory Management Unit viene abbreviata in MMU; secondo il capitolo essa mappa gli indirizzi logici sugli indirizzi reali della memoria principale."
+    },
+    {
+      "type": "text-input",
+      "question": "Come si chiama l'insieme delle pagine attualmente necessarie di un processo?",
+      "answer": "Working Set",
+      "explanation": "Il Working Set di un processo è, secondo la lezione, l'insieme delle pagine attualmente necessarie; un processo può lavorare in modo efficiente se questo Working Set si trova nella memoria principale."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quali strategie di sostituzione vengono menzionate negli esercizi (compito 13) da confrontare?",
+      "options": [
+        "FIFO",
+        "LRU",
+        "Clock",
+        "Scan"
+      ],
+      "correct": [0, 1, 2],
+      "explanation": "Il compito 13 degli esercizi recita: «Discutete i vantaggi e gli svantaggi delle strategie di sostituzione FIFO, LRU e Clock.» Scan non viene menzionato negli esercizi."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quali sistemi operativi vengono messi a confronto nel compito 16 degli esercizi per il confronto delle strategie di gestione della memoria?",
+      "options": [
+        "Linux e macOS",
+        "Windows e MS-DOS",
+        "UNIX e Windows",
+        "Unix e Linux"
+      ],
+      "correct": 2,
+      "explanation": "Il compito 16 degli esercizi recita: «Confrontate le strategie di gestione della memoria di UNIX e Windows.» Ciò corrisponde alla lezione sull'implementazione in Unix e Windows."
+    }
+  ]
+}

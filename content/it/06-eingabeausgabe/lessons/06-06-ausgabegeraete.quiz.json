@@ -1,0 +1,42 @@
+{
+  "lesson": "06-06-ausgabegeraete",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quale risoluzione offre il VGA Mode 3, tipicamente utilizzato sui PC x86?",
+      "options": [
+        "40x25 caratteri",
+        "80x25 caratteri",
+        "80x50 caratteri",
+        "160x50 caratteri"
+      ],
+      "correct": 1,
+      "explanation": "La lezione indica che sui PC x86 viene tipicamente utilizzato il VGA Mode 3, che offre una risoluzione di 80x25 caratteri."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quale affermazione, secondo la lezione, riguarda l'API Vulkan?",
+      "options": [
+        "Vulkan è uno strato di astrazione molto sottile e consente un accesso molto granulare all'hardware",
+        "Vulkan offre il più alto grado di astrazione tra tutte le API menzionate",
+        "Vulkan viene utilizzato esclusivamente per l'output in modalità testuale",
+        "Vulkan sostituisce completamente il framebuffer"
+      ],
+      "correct": 0,
+      "explanation": "La lezione chiarisce che Vulkan è solo uno strato di astrazione molto sottile e consente (e impone) un accesso molto granulare all'hardware."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Di quali compiti sono responsabili le moderne schede grafiche, secondo la lezione?",
+      "options": [
+        "Gestione del file system sul disco rigido",
+        "Rendering di grafiche 2D e 3D",
+        "Esecuzione di calcoli SIMD",
+        "Codifica e decodifica video accelerate dall'hardware"
+      ],
+      "correct": [1, 2, 3],
+      "explanation": "La lezione indica per le schede grafiche il rendering di grafiche 2D e 3D, l'esecuzione di calcoli SIMD (ad esempio per shader o modelli di IA) nonché la codifica e la decodifica video accelerate dall'hardware. La gestione del file system non rientra tra questi compiti."
+    }
+  ]
+}

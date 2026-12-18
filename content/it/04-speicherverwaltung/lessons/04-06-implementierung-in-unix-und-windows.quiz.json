@@ -1,0 +1,42 @@
+{
+  "lesson": "04-06-implementierung-in-unix-und-windows",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Quale sistema operativo utilizza, secondo la lezione, una strategia di sostituzione globale e un «Page Daemon»?",
+      "options": [
+        "Windows",
+        "Unix",
+        "Sia Unix che Windows",
+        "Né Unix né Windows"
+      ],
+      "correct": 1,
+      "explanation": "Nei sistemi basati su Unix si utilizza una strategia di sostituzione globale e si impiega un «Page Daemon», che verifica periodicamente lo stato della memoria ed espelle le pagine quando necessario."
+    },
+    {
+      "type": "single-choice",
+      "question": "Qual è il compito di un processo «Swapper» nei sistemi basati su Unix?",
+      "options": [
+        "Adatta la dimensione dei Working Set dei processi",
+        "Verifica periodicamente lo stato del sistema",
+        "Carica ed espelle interi processi per regolare la pressione di memoria",
+        "Simula una lancetta d'orologio sulle pagine per la strategia di sostituzione"
+      ],
+      "correct": 2,
+      "explanation": "Il processo «Swapper» nei sistemi basati su Unix carica ed espelle interi processi per regolare la pressione di memoria."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Quali affermazioni valgono per Windows secondo la lezione?",
+      "options": [
+        "Ogni processo ha un Working Set minimo e massimo",
+        "Un «Balance Set Manager» verifica periodicamente lo stato del sistema",
+        "Un «Page Daemon» espelle le pagine quando necessario",
+        "Si utilizza una strategia di sostituzione globale"
+      ],
+      "correct": [0, 1],
+      "explanation": "In Windows si utilizza una strategia di sostituzione locale basata sul modello Working Set; ogni processo ha un Working Set minimo e massimo e un «Balance Set Manager» verifica periodicamente lo stato del sistema. Il Page Daemon e la strategia globale appartengono a Unix."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "lesson": "03-13-posix-synchronisation",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Che cosa sono i segnali nei sistemi UNIX, secondo la lezione?",
+      "options": [
+        "Timer hardware per la pianificazione dei processi",
+        "Aree di memoria condivise tra processi",
+        "Interrupt software, che possono essere inviati asincronamente ai processi",
+        "Code di attesa per processi bloccati nel kernel"
+      ],
+      "correct": 2,
+      "explanation": "I segnali sono interrupt software, che possono essere inviati asincronamente ai processi e servono per la comunicazione tra processi e il controllo dei processi."
+    },
+    {
+      "type": "single-choice",
+      "question": "Quale segnale viene usato, secondo la lezione, per terminare un processo?",
+      "options": [
+        "SIGSEGV",
+        "SIGKILL",
+        "SIGALRM",
+        "SIGSTOP"
+      ],
+      "correct": 1,
+      "explanation": "SIGKILL serve, secondo la lezione, al controllo dei processi, ad esempio per terminare un processo."
+    },
+    {
+      "type": "single-choice",
+      "question": "A che cosa viene usato il segnale SIGSEGV, secondo la lezione?",
+      "options": [
+        "Per eventi a tempo determinato come i timer",
+        "Per terminare un processo",
+        "Per la gestione degli errori in caso di errori di accesso alla memoria",
+        "Per la comunicazione tra processi"
+      ],
+      "correct": 2,
+      "explanation": "SIGSEGV viene usato, secondo la lezione, per la gestione degli errori in caso di errori di accesso alla memoria."
+    }
+  ]
+}
