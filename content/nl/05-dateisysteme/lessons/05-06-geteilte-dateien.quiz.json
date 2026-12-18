@@ -1,0 +1,42 @@
+{
+  "lesson": "05-06-geteilte-dateien",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welke bewering over hard links is volgens de les correct?",
+      "options": [
+        "Ze kunnen ook naar mappen verwijzen",
+        "Ze kunnen over bestandssysteemgrenzen heen aangemaakt worden",
+        "Ze zijn zelfstandige bestanden die alleen het pad naar het doelbestand bevatten",
+        "Het oorspronkelijke bestand blijft bestaan zolang minstens één hard link ernaar verwijst"
+      ],
+      "correct": 3,
+      "explanation": "Tot de eigenschappen van hard links behoort dat het oorspronkelijke bestand blijft bestaan zolang minstens één hard link ernaar verwijst."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wat gebeurt er als het doelbestand van een soft link gewist wordt?",
+      "options": [
+        "De soft link wordt een hard link",
+        "De soft link wordt ongeldig (dangling link)",
+        "Het doelbestand wordt automatisch hersteld",
+        "De soft link verwijst naar de rootmap"
+      ],
+      "correct": 1,
+      "explanation": "Als het doelbestand gewist wordt, wordt de soft link ongeldig (zogenoemde dangling link)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Hoe wordt in Unix-systemen een soft link aangemaakt?",
+      "options": [
+        "link datei1 linkdateiname1",
+        "ln datei1 linkdateiname1",
+        "ln -s datei1 linkdateiname1",
+        "mksoft datei1 linkdateiname1"
+      ],
+      "correct": 2,
+      "explanation": "Een soft link wordt met `ln -s datei1 linkdateiname1` gegenereerd, een hard link met `ln datei1 linkdateiname1`."
+    }
+  ]
+}

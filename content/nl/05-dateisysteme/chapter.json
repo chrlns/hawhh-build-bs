@@ -1,0 +1,8 @@
+{
+  "id": "05-dateisysteme",
+  "title": "Bestandssystemen",
+  "number": 5,
+  "description": "Bestanden en mappen, implementatie, ZFS en betrouwbaarheid.",
+  "source": "materials/Skript/Betriebssysteme/05_dateisysteme.tex",
+  "machine_translated": true
+}

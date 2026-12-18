@@ -1,0 +1,66 @@
+{
+  "lesson": "06-09-uebungen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Wat is een wezenlijk kenmerk van Block Devices?",
+      "options": [
+        "Willekeurige toegang, omdat elk blok direct adresseerbaar is",
+        "Tekensgewijze toegang zonder adresseerbaarheid van de gegevens",
+        "Continuïeke stroom van tekens zonder buffering",
+        "Toegang uitsluitend via de poortgebaseerde adresruimte"
+      ],
+      "correct": 0,
+      "explanation": "Bij oefening 2 (verschil blokgeoriënteerde/tekengeoriënteerde apparaten): De les noemt als wezenlijk kenmerk van Block Devices de willekeurige toegang, omdat elk blok direct adresseerbaar is."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wat is de belangrijkste taak van een controller in de I/O-architectuur?",
+      "options": [
+        "Hij vervangt het stuurprogramma in het besturingssysteem",
+        "Hij beheert de partitie-indeling van de harde schijven",
+        "Hij fungeert als tussenpersoon tussen de hoofdprocessor en de in-/uitvoerapparaten",
+        "Hij voert de video-codering voor de grafische uitvoer uit"
+      ],
+      "correct": 2,
+      "explanation": "Bij oefening 3 (wat is een controller): De les beschrijft controllers als tussenpersonen tussen de hoofdprocessor en de in-/uitvoerapparaten, waarvan de hoofdtaken liggen in het sturen en bewaken van de aangesloten apparaten."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welke van de volgende apparaten zijn volgens de les klassieke voorbeelden van Block Devices?",
+      "options": [
+        "Harde schijven",
+        "Solid-state-drives (SSD's)",
+        "Toetsenborden",
+        "Muizen"
+      ],
+      "correct": [0, 1],
+      "explanation": "Bij oefening 4 (voorbeelden van blokgeoriënteerde apparaten): De les noemt harde schijven en SSD's als klassieke voorbeelden van Block Devices, terwijl toetsenborden en muizen tot de Character Devices behoren."
+    },
+    {
+      "type": "single-choice",
+      "question": "Waar onderscheidt Memory-Mapped I/O zich van de poortgebaseerde toegang?",
+      "options": [
+        "Bij Memory-Mapped I/O wordt een afzonderlijke I/O-adresruimte gebruikt",
+        "Bij Memory-Mapped I/O worden dezelfde instructies gebruikt als voor normale geheugentoegangingen",
+        "Bij Memory-Mapped I/O vervalt de noodzaak van een controller",
+        "Bij Memory-Mapped I/O worden gegevens uitsluitend via DMA overgedragen"
+      ],
+      "correct": 1,
+      "explanation": "Bij oefening 5 (poortgebaseerde toegang vs. Memory-Mapped I/O): Bij de poortgebaseerde toegang wordt een afzonderlijke I/O-adresruimte benut, bij Memory-Mapped I/O daarentegen worden de controller-registers in het virtuele geheugen gemapt en met dezelfde instructies als voor normale geheugentoegangingen aangesproken."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wat is een voordeel van Direct Memory Access (DMA)?",
+      "options": [
+        "Grote gegevenshoeveelheden kunnen dan alleen nog zonder buffer worden overgedragen",
+        "Interrupts zijn bij DMA-overdrachten niet meer nodig",
+        "De CPU wordt niet voor elke gegevensoverdracht belast",
+        "Het stuurprogramma is bij DMA niet meer nodig"
+      ],
+      "correct": 2,
+      "explanation": "Bij oefening 6 (wat is DMA): De les legt uit dat DMA grote gegevenshoeveelheden rechtstreeks tussen I/O-apparaten en het hoofdgeheugen overdraagt, zonder de CPU voor elke gegevensoverdracht te belasten."
+    }
+  ]
+}

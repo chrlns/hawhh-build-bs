@@ -1,0 +1,42 @@
+{
+  "lesson": "03-01-grundlagen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Wat is volgens de les een kritieke sectie (critical section)?",
+      "options": [
+        "Een gebied in het bestandssysteem dat uitsluitend aan één proces toebehoort",
+        "Een codegebied waarin een proces of thread toegang heeft tot gedeelde resources",
+        "Een deel van de scheduler waarin processen op prioriteit worden gesorteerd",
+        "Een tijdvenster waarin slechts één proces CPU-tijd mag ontvangen"
+      ],
+      "correct": 1,
+      "explanation": "Een kritieke sectie is een codegebied waarin een proces of thread toegang heeft tot gedeelde resources. Om de gegevensintegriteit te bewaren, mag er op elk moment hoogstens één proces daarin bevinden."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welke van de volgende problemen worden volgens de les aangepakt door synchronisatiemechanismen?",
+      "options": [
+        "Wederzijdse uitsluiting (mutual exclusion)",
+        "Volgordesturing bij afhankelijkheden",
+        "Procescommunicatie",
+        "Verdeling van de CPU-tijd onder processen"
+      ],
+      "correct": [0, 1, 2],
+      "explanation": "De les noemt als hoofdproblemen wederzijdse uitsluiting, volgordesturing bij afhankelijkheden en procescommunicatie."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welke bewering geldt volgens de les voor kritieke secties?",
+      "options": [
+        "Meervoudige toegangen zijn toegestaan zolang de gegevensintegriteit gewaarborgd blijft",
+        "Alleen processen met een hoge prioriteit mogen de kritieke sectie betreden",
+        "Op elk moment bevindt zich hoogstens één proces in een kritieke sectie",
+        "Elk proces moet de kritieke sectie met een barrière verlaten"
+      ],
+      "correct": 2,
+      "explanation": "Om de gegevensintegriteit te bewaren en inconsistenties te vermijden, moet ervoor worden gezorgd dat er op elk moment hoogstens één proces in een kritieke sectie bevindt."
+    }
+  ]
+}

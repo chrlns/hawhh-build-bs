@@ -1,0 +1,42 @@
+{
+  "lesson": "07-04-capabilities",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Waar worden bij capabilities de toegangsrechten opgeslagen?",
+      "options": [
+        "Per object in een centrale lijst van het besturingssysteem",
+        "Niet per object, maar per subject (proces of gebruiker)",
+        "Uitsluitend in de hardware van de processor",
+        "Slechts eenmalig bij het opstarten van het systeem in het geheugen van de kern"
+      ],
+      "correct": 1,
+      "explanation": "Bij capabilities worden de toegangsrechten niet per object, maar per subject (proces of gebruiker) opgeslagen."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wat is een wezenlijk nadeel van de capability-benadering?",
+      "options": [
+        "De noodzaak om voor elk object een eigen ACL te beheren",
+        "Prestatienadelen door het doorzoeken van lange access control lists",
+        "Het verlies van alle toegangsrechten bij elke programmastart",
+        "De moeilijkheid om toegangsrechten op een bepaald object te ontnemen of te wijzigen"
+      ],
+      "correct": 3,
+      "explanation": "Een wezenlijk nadeel is de moeilijkheid om toegangsrechten op een bepaald object te ontnemen of te wijzigen, omdat de rechten gedecentraliseerd bij de processen worden opgeslagen."
+    },
+    {
+      "type": "single-choice",
+      "question": "In welke systeemarchitecturen bieden capabilities volgens de les vooral interessante mogelijkheden voor de implementatie van fijngranulaire toegangscontrole?",
+      "options": [
+        "In een-gebruiker-systemen met vaste partitionering",
+        "In systemen zonder geheugenbeheer",
+        "In verdeelde systemen en mikrokernel-architecturen",
+        "In pure grafische systemen zonder netwerkaansluiting"
+      ],
+      "correct": 2,
+      "explanation": "Capabilities bieden vooral in verdeelde systemen en mikrokernel-architecturen interessante mogelijkheden voor de implementatie van fijngranulaire toegangscontrole."
+    }
+  ]
+}

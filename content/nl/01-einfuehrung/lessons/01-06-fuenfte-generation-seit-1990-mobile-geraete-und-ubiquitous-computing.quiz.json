@@ -1,0 +1,42 @@
+{
+  "lesson": "01-06-fuenfte-generation-seit-1990-mobile-geraete-und-ubiquitous-computing",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welk mobiel besturingssysteem is volgens de les gebaseerd op Linux?",
+      "options": [
+        "iOS",
+        "Windows",
+        "Android",
+        "macOS"
+      ],
+      "correct": 2,
+      "explanation": "De les noemt mobiele besturingssystemen zoals Android (op basis van Linux) en iOS (vermoedelijk op basis van een Unix-variatie)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Het concept van ubiquitous computing betekent ongeveer:",
+      "options": [
+        "Veilige gegevensverwerking in clusters",
+        "Alomtegenwoordige gegevensverwerking",
+        "Gedistribueerde gegevensverwerking in grootcompute",
+        "Realtime gegevensverwerking in voertuigen"
+      ],
+      "correct": 1,
+      "explanation": "De les vertaalt ubiquitous computing ongeveer als «alomtegenwoordige gegevensverwerking» en leidt het af tot ingebedde systemen en IoT-apparaten."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welke eisen moeten ingebedde systemen en IoT-apparaten volgens de les vaak vervullen?",
+      "options": [
+        "Groot werkgeheugen en grafische oppervlakken",
+        "Hoge netwerkbandbreedte en clouddiensten",
+        "Multi-gebruikersbedrijf en gedeelde schijven",
+        "Realtime-mogelijkheden en minimaal bronnenverbruik"
+      ],
+      "correct": 3,
+      "explanation": "Inebedde systemen en IoT-apparaten vereisen volgens de les vaak realtime-mogelijkheden en minimaal bronnenverbruik."
+    }
+  ]
+}

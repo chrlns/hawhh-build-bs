@@ -1,0 +1,42 @@
+{
+  "lesson": "06-07-io-scheduling",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welk I/O-scheduling-algoritme kiest het verzoek met de kortste zoektijd uit en brengt daarbij het gevaar van verhongering van verzoeken voor ver verwijderde sectoren met zich mee?",
+      "options": [
+        "First-Come, First-Served (FCFS)",
+        "Shortest Seek Time First (SSTF)",
+        "SCAN (Elevator Algorithm)",
+        "C-SCAN (Circular SCAN)"
+      ],
+      "correct": 1,
+      "explanation": "De les beschrijft dat SSTF het verzoek met de kortste zoektijd vanaf de huidige positie van de leeskop kiest, maar dat dit het gevaar van verhongering van verzoeken voor ver verwijderde sectoren met zich meebrengt."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welke van de genoemde Linux I/O-schedulers wordt volgens de les voornamelijk voor solid-state-drives gebruikt?",
+      "options": [
+        "CFQ (Completely Fair Queuing)",
+        "Deadline",
+        "NOOP",
+        "SSTF"
+      ],
+      "correct": 2,
+      "explanation": "De les presenteert NOOP als een eenvoudige FIFO-scheduler die voornamelijk voor solid-state-drives (SSD's) wordt gebruikt."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welke beweringen over de optimalisatietechnieken van de les zijn correct?",
+      "options": [
+        "Read-ahead-technieken anticiperen op toekomstige leestoegangen en laden gegevens proactief in de cache",
+        "Write-back vertraagt het schrijven naar de harde schijf om meerdere schrijfacties te bundelen",
+        "I/O-merging scheidt buurzame I/O-verzoeken om het aantal fysieke toegangen te verhogen",
+        "Sorting ordent de verzoeken naar hun fysieke positie op het opslagmedium"
+      ],
+      "correct": [0, 1, 3],
+      "explanation": "Read-ahead laadt gegevens proactief in de cache, write-back bundelt meerdere schrijfacties en sorting ordent verzoeken naar hun fysieke positie. I/O-merging voegt buurzame of overlappende verzoeken samen om het aantal fysieke toegangen te reduceren, niet te verhogen."
+    }
+  ]
+}

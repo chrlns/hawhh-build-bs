@@ -1,0 +1,42 @@
+{
+  "lesson": "07-09-formatstring-angriffe",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welke formatspecificator kan een aanvaller bij een formatstring-aanval gebruiken om willekeurige geheugenlocaties te overschrijven?",
+      "options": [
+        "%d",
+        "%x",
+        "%n",
+        "%s"
+      ],
+      "correct": 2,
+      "explanation": "Een aanvaller kan specifieke formatspecificatoren zoals %n gebruiken om willekeurige geheugenlocaties te overschrijven."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welke functie wordt in de les genoemd als veilige alternatief om zorgvuldiger met formatstrings om te gaan?",
+      "options": [
+        "puts",
+        "snprintf",
+        "scanf",
+        "strcat"
+      ],
+      "correct": 1,
+      "explanation": "Een zorgvuldige omgang met formatstrings en het gebruik van veilige alternatieven zoals snprintf zijn belangrijke tegenmaatregelen."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welke techniek helpt volgens de les om problemen door hangende pointers (Dangling Pointers) te vermijden?",
+      "options": [
+        "Het randomiseren van de geheugenadressen bij elke programmastart",
+        "Het verplaatsen van alle pointers naar het heap-gebied",
+        "Het «nulstellen» van pointers na het vrijgeven",
+        "Het controleren van de buffergrootte voor elke schrijfoperatie"
+      ],
+      "correct": 2,
+      "explanation": "Zorgvuldig geheugenbeheer en technieken zoals het «nulstellen» van pointers na het vrijgeven kunnen helpen om dergelijke problemen te vermijden."
+    }
+  ]
+}

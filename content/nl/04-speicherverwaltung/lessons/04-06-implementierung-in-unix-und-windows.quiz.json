@@ -1,0 +1,42 @@
+{
+  "lesson": "04-06-implementierung-in-unix-und-windows",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welk besturingssysteem gebruikt volgens de les een globale vervangingsstrategie en een «page daemon»?",
+      "options": [
+        "Windows",
+        "Unix",
+        "Zowel Unix als Windows",
+        "Geen van beide, noch Unix noch Windows"
+      ],
+      "correct": 1,
+      "explanation": "In Unix-gebaseerde systemen wordt een globale vervangingsstrategie toegepast en wordt een «page daemon» ingezet, die periodiek de geheugentoestand controleert en indien nodig pagina's uitwisselt."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wat is de taak van een «swapper»-proces in Unix-gebaseerde systemen?",
+      "options": [
+        "Het past de grootte van de working sets van de processen aan",
+        "Het controleert periodiek de systeemtoestand",
+        "Het wisselt hele processen in en uit om de geheugendruk te regelen",
+        "Het simuleert een klokwijzer over de pagina's voor de vervangingsstrategie"
+      ],
+      "correct": 2,
+      "explanation": "Het «swapper»-proces in Unix-gebaseerde systemen wisselt hele processen in en uit om de geheugendruk te regelen."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welke beweringen gelden volgens de les voor Windows?",
+      "options": [
+        "Elk proces heeft een minimale en een maximale working set",
+        "Een «balance set manager» controleert periodiek de systeemtoestand",
+        "Een «page daemon» wisselt indien nodig pagina's uit",
+        "Er wordt een globale vervangingsstrategie gebruikt"
+      ],
+      "correct": [0, 1],
+      "explanation": "In Windows gebruikt men een lokale vervangingsstrategie gebaseerd op het working-set-model; elk proces heeft een minimale en een maximale working set, en een «balance set manager» controleert periodiek de systeemtoestand. Page daemon en globale strategie behoren tot Unix."
+    }
+  ]
+}

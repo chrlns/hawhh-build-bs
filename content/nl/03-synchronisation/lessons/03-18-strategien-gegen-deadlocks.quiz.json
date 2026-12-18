@@ -1,0 +1,42 @@
+{
+  "lesson": "03-18-strategien-gegen-deadlocks",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welk algoritme is volgens de les bekend voor deadlock-vermijding?",
+      "options": [
+        "Het Peterson-algoritme",
+        "Het test-and-set-algoritme",
+        "Het bankiersalgoritme van Dijkstra",
+        "Het FIFO-algoritme"
+      ],
+      "correct": 2,
+      "explanation": "Een bekend algoritme voor deadlock-vermijding is het bankiersalgoritme van Dijkstra."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wat vereist het bankiersalgoritme volgens de les, wat in de praktijk vaak niet beschikbaar is?",
+      "options": [
+        "De blokkerende uitvoering van alle processen",
+        "Een resource-toewijdingsgrafiek zonder cyclen",
+        "Het periodieke analyseren van het volledige systeem",
+        "Voorafgaande kennis van de maximale resource-aanvragen van alle processen"
+      ],
+      "correct": 3,
+      "explanation": "Het bankiersalgoritme vereist voorafgaande kennis van de maximale resource-aanvragen van alle processen, wat in de praktijk vaak niet beschikbaar is."
+    },
+    {
+      "type": "single-choice",
+      "question": "Hoe wordt volgens de les het circulair wachten in het kader van deadlock-preventie voorkomen?",
+      "options": [
+        "Resources worden naar prioriteit aan processen toegekend",
+        "Resources worden aan alle processen tegelijk toegewezen",
+        "Resources worden in een vaste volgorde aangevraagd",
+        "Resources worden na korte tijd gedwongen ontnomen"
+      ],
+      "correct": 2,
+      "explanation": "Ter voorkoming van circulair wachten worden resources in een vaste volgorde aangevraagd."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "lesson": "06-02-block-devices-und-character-devices",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "In welke groottes dragen Block Devices gegevens doorgaans blokgewijs over?",
+      "options": [
+        "Van 64 tot 512 bytes",
+        "Van 512 tot 32768 bytes",
+        "Van 4 KB tot 1 MB",
+        "Van 1 MB tot 16 MB"
+      ],
+      "correct": 1,
+      "explanation": "De les geeft aan dat Block Devices gegevens altijd blokgewijs overdragen, doorgaans in groottes van 512 tot 32768 bytes."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welk van de volgende apparaten wordt in de les als typische vertegenwoordiger van de Character Devices genoemd?",
+      "options": [
+        "Harde schijven",
+        "Solid-state-drives",
+        "Netwerkapparaten",
+        "Dvd-stations"
+      ],
+      "correct": 2,
+      "explanation": "Als typische vertegenwoordigers van de Character Devices worden in de les muizen, toetsenborden en netwerkapparaten genoemd. Harde schijven en SSD's zijn klassieke voorbeelden van Block Devices."
+    },
+    {
+      "type": "single-choice",
+      "question": "Waar kunnen controllers volgens de les geïmplementeerd zijn?",
+      "options": [
+        "Alleen geïntegreerd op het moederbord",
+        "Alleen als aparte uitbreidingskaart",
+        "Alleen direct in het apparaat zelf",
+        "Geïntegreerd op het moederbord, als aparte uitbreidingskaart of direct in het apparaat zelf"
+      ],
+      "correct": 3,
+      "explanation": "De les noemt alle drie de mogelijkheden: controllers kunnen op het moederbord geïntegreerd zijn, als aparte uitbreidingskaart of direct in het apparaat zelf geïmplementeerd zijn."
+    }
+  ]
+}

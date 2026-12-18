@@ -1,0 +1,42 @@
+{
+  "lesson": "06-06-ausgabegeraete",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welke resolutie biedt de VGA Mode 3 die op x86-pc's doorgaans wordt gebruikt?",
+      "options": [
+        "40x25 tekens",
+        "80x25 tekens",
+        "80x50 tekens",
+        "160x50 tekens"
+      ],
+      "correct": 1,
+      "explanation": "De les geeft aan dat op x86-pc's doorgaans de VGA Mode 3 wordt gebruikt, die een resolutie van 80x25 tekens biedt."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welke bewering is volgens de les waar voor de API Vulkan?",
+      "options": [
+        "Vulkan is een zeer dunne abstractielaag en maakt een zeer fijnmazige toegang tot de hardware mogelijk",
+        "Vulkan biedt de hoogste abstractie van alle genoemde API's",
+        "Vulkan wordt uitsluitend gebruikt voor uitvoer in tekstmode",
+        "Vulkan vervangt de framebuffer volledig"
+      ],
+      "correct": 0,
+      "explanation": "De les verduidelijkt dat Vulkan slechts een zeer dunne abstractielaag is en een zeer fijnmazige toegang tot de hardware mogelijk maakt en afdwingt."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Voor welke taken zijn moderne grafische kaarten volgens de les verantwoordelijk?",
+      "options": [
+        "Beheer van het bestandssysteem op de harde schijf",
+        "Rendering van 2D- en 3D-grafieken",
+        "Uitvoering van SIMD-berekeningen",
+        "Hardware-versnelde video-codering en -decodering"
+      ],
+      "correct": [1, 2, 3],
+      "explanation": "De les noemt voor grafische kaarten de rendering van 2D- en 3D-grafieken, de uitvoering van SIMD-berekeningen (zoals voor shaders of KI-modellen) alsook de hardware-versnelde video-codering en -decodering. Het bestandssysteembeheer telt daar niet bij."
+    }
+  ]
+}

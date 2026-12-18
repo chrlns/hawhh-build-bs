@@ -1,0 +1,42 @@
+{
+  "lesson": "05-04-implementierung",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welke informatie bewaart de superblock volgens de les?",
+      "options": [
+        "Kritieke metadata over het bestandssysteem zoals blokgrootte en aantal blokken",
+        "De bootloader-code voor het opstarten van het systeem",
+        "De eigenlijke bestandsinhoud van alle bestanden",
+        "De partitietabel van de volledige gegevensdrager"
+      ],
+      "correct": 0,
+      "explanation": "De superblock bewaart kritieke metadata over het bestandssysteem, zoals blokgrootte, aantal blokken en verwijzingen naar I-Nodes."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wat is een nadeel van de aaneengesloten toewijzing?",
+      "options": [
+        "Ze vereist het doorlopen van de volledige blokketen bij elke access",
+        "Ze maakt bij groeiende bestanden mogelijk geen voldoende groot aaneengesloten gebied beschikbaar",
+        "Ze bewaart de verbindingsinformatie in elk gegevensblok",
+        "Ze verhindert snelle sequentiële accesses op mechanische gegevensdragers"
+      ],
+      "correct": 1,
+      "explanation": "Bij de aaneengesloten toewijzing doen zich problemen voor bij fragmentatie en bij de groei van bestanden, omdat mogelijk geen voldoende groot aaneengesloten gebied beschikbaar is."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wat onderscheidt de File Allocation Table (FAT) van de eenvoudige gekoppelde lijst?",
+      "options": [
+        "De blokken van een bestand moeten bij de FAT fysiek naburig zijn",
+        "Bij de FAT bevat elk gegevensblok de pointer naar het volgende blok",
+        "Bij de FAT vervalt de verbindingsinformatie volledig",
+        "Bij de FAT wordt de verbindingsinformatie in een aparte tabel opgeslagen"
+      ],
+      "correct": 3,
+      "explanation": "De FAT is een verdere ontwikkeling van de gekoppelde lijst, waarbij de verbindingsinformatie in een aparte tabel wordt opgeslagen en in het hoofdgeheugen gehouden kan worden."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "lesson": "03-03-zeitkritische-ablaeufe-race-conditions",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Wanneer treedt volgens de les een race condition op?",
+      "options": [
+        "Wanneer een proces langer CPU-tijd krijgt dan andere processen",
+        "Wanneer het resultaat van een operatie afhangt van de tijdsvolgorde of het timing van andere, niet-controleerbare gebeurtenissen",
+        "Wanneer twee processen gelijktijdig op verschillende resources wachten",
+        "Wanneer de kern van het besturingssysteem meerdere threads op één kern uitvoert"
+      ],
+      "correct": 1,
+      "explanation": "Een race condition treedt op wanneer het resultaat van een operatie afhangt van de tijdsvolgorde of het timing van andere, niet-controleerbare gebeurtenissen."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wat is het resultaat in het voorbeeld met de bankrekening waaruit Alice en Bob elk 50 euro opnemen?",
+      "options": [
+        "Het saldo bedraagt 0 euro, omdat de rekening in het rood komt te staan.",
+        "Het saldo bedraagt 100 euro, omdat beide opnames worden geweigerd.",
+        "Het saldo bedraagt 50 euro, hoewel er in totaal 100 euro is opgenomen.",
+        "Het saldo bedraagt 150 euro, omdat beide updates worden opgeteld."
+      ],
+      "correct": 2,
+      "explanation": "Door de race condition bedraagt het saldo aan het einde 50 euro, hoewel er in totaal 100 euro is opgenomen – de resultaten zijn inconsistent."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welke maatregelen noemt de les om race conditions te vermijden?",
+      "options": [
+        "Synchronisatiemechanismen zoals mutex-locks, semaphores of atomaire operaties",
+        "Het uitschakelen van multithreading tijdens kritieke secties",
+        "Het verdubbelen van de grootte van gedeelde variabelen",
+        "Het periodiek opslaan van alle variabelen op de schijf"
+      ],
+      "correct": 0,
+      "explanation": "Om race conditions te vermijden, moeten synchronisatiemechanismen zoals mutex-locks, semaphores of atomaire operaties worden ingezet, zodat kritieke secties gecontroleerd worden uitgevoerd."
+    }
+  ]
+}

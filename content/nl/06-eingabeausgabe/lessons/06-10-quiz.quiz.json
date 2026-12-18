@@ -1,0 +1,90 @@
+{
+  "lesson": "06-10-quiz",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Waarom is de toegang tot gegevens bij Block Devices willekeurig (random access)?",
+      "options": [
+        "Omdat de datablokken in een wachtrij worden afgehandeld",
+        "Omdat elk blok direct adresseerbaar is",
+        "Omdat de apparaten een continue stroom van tekens verzenden",
+        "Omdat de DMA-controller alle datablokken vooraf buffering"
+      ],
+      "correct": 1,
+      "explanation": "De les over Block Devices noemt als wezenlijk kenmerk de willekeurige toegang tot deze datablokken, omdat elk blok direct adresseerbaar is."
+    },
+    {
+      "type": "single-choice",
+      "question": "Hoe informeert de DMA-controller het besturingssysteem over het einde van een overdracht?",
+      "options": [
+        "Via een interrupt",
+        "Door opvraging van de controller door de CPU (polling)",
+        "Door een timeout van de systeem-timer-interrupt",
+        "Door een poortgebaseerde schrijfinstructie van de CPU"
+      ],
+      "correct": 0,
+      "explanation": "De les over DMA luidt: Na afloop van de operatie informeert de DMA-controller het besturingssysteem via een interrupt over het einde van de transfer."
+    },
+    {
+      "type": "single-choice",
+      "question": "Via welke component signaleert een apparaat volgens de les een interrupt?",
+      "options": [
+        "Via de DMA-controller",
+        "Via het stuurprogramma",
+        "Via de Programmable Interrupt Controller (PIC)",
+        "Via de apparaatonthankelijke I/O-software"
+      ],
+      "correct": 2,
+      "explanation": "De beschreven afloop van de interruptafhandeling begint volgens de les daarmee dat een apparaat een interrupt via de Programmable Interrupt Controller (PIC) signaleert."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welke waarden worden in de les als typisch voor de tick-rate (HZ) in de Linux-kern genoemd?",
+      "options": [
+        "Tussen 10 en 100 Hz",
+        "Tussen 100 en 1000 Hz",
+        "Tussen 1000 en 10000 Hz",
+        "Vast 50 Hz, onafhankelijk van de configuratie"
+      ],
+      "correct": 1,
+      "explanation": "De les over klokken en timers noemt typische waarden voor HZ tussen 100 en 1000 Hz, afhankelijk van systeemarchitectuur en configuratie."
+    },
+    {
+      "type": "single-choice",
+      "question": "Vanaf welk adres begint het tekstmode-schermgeheugen bij x86-systemen doorgaans?",
+      "options": [
+        "0x00000",
+        "0x70000",
+        "0xB8000",
+        "0xC0000"
+      ],
+      "correct": 2,
+      "explanation": "De les over uitvoerapparaten geeft aan dat het tekstmode-schermgeheugen een lineaire buffer is die bij x86-systemen doorgaans vanaf adres 0xB8000 begint."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welke Linux I/O-scheduler garandeert volgens de les een maximale latentie voor lees- en schrijfverzoeken?",
+      "options": [
+        "Deadline",
+        "CFQ (Completely Fair Queuing)",
+        "NOOP",
+        "SSTF"
+      ],
+      "correct": 0,
+      "explanation": "Onder de Linux I/O-schedulers garandeert de Deadline-scheduler een maximale latentie voor lees- en schrijfverzoeken, CFQ verdeelt de I/O-bandbreedte eerlijk en NOOP is een eenvoudige FIFO-scheduler."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welke van de volgende algorithmen worden in de les als I/O-scheduling-algoritmen voor harde-schijftoegangen voorgesteld?",
+      "options": [
+        "SCAN (Elevator Algorithm)",
+        "Round Robin",
+        "C-SCAN (Circular SCAN)",
+        "First-Come, First-Served (FCFS)"
+      ],
+      "correct": [0, 2, 3],
+      "explanation": "De les stelt FCFS, SSTF, SCAN en C-SCAN voor als I/O-scheduling-algoritmen. Round Robin wordt in dit hoofdstuk niet als I/O-scheduling-algoritme behandeld."
+    }
+  ]
+}

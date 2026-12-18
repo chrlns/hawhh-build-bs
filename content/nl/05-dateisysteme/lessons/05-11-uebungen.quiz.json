@@ -1,0 +1,60 @@
+{
+  "lesson": "05-11-uebungen",
+  "generated": true,
+  "items": [
+    {
+      "type": "multiple-choice",
+      "question": "Welke van de volgende vermeldingen behoren tot de typische bestandsattributen (vergelijking met opgave 3)?",
+      "options": [
+        "Grootte",
+        "Toegangsrechten",
+        "Versleutelingssleutels",
+        "Boot-sector"
+      ],
+      "correct": [0, 1],
+      "explanation": "Tot de beheergegevens van een bestand behoren volgens de les onder andere grootte, opslagdatum, status, eventueel bestandstype alsmede eigendoms- en toegangsrechten."
+    },
+    {
+      "type": "single-choice",
+      "question": "Waar staat de afkorting FAT voor (vergelijking met opgave 5)?",
+      "options": [
+        "File Attribute Table",
+        "File Allocation Table",
+        "File Access Table",
+        "Fragment Allocation Table"
+      ],
+      "correct": 1,
+      "explanation": "FAT staat voor File Allocation Table; de verbindingsinformatie wordt daar in een aparte tabel opgeslagen die voor elk blok van de gegevensdrager een entry bevat."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welke bewering over soft links in Unix-systemen is correct (vergelijking met opgave 7)?",
+      "options": [
+        "Ze kunnen alleen binnen hetzelfde bestandssysteem aangemaakt worden",
+        "Ze kunnen niet naar mappen verwijzen",
+        "Ze kunnen over bestandssysteemgrenzen heen aangemaakt worden",
+        "Ze wijzen direct naar dezelfde I-Node als het oorspronkelijke bestand"
+      ],
+      "correct": 2,
+      "explanation": "Soft links kunnen over bestandssysteemgrenzen heen aangemaakt worden en kunnen naar mappen verwijzen; hard links daarentegen alleen binnen hetzelfde bestandssysteem."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wat verstaat men onder een virtueel bestandssysteem (VFS) (vergelijking met opgave 8)?",
+      "options": [
+        "Een abstractielaag die een uniforme interface voor verschillende bestandssystemen beschikbaar stelt",
+        "Een bestandssysteem dat uitsluitend in het hoofdgeheugen draait",
+        "Een partitietabel voor virtuele machines",
+        "Een methode voor het comprimeren van gegevensblokken"
+      ],
+      "correct": 0,
+      "explanation": "VFS staat voor virtuele bestandssystemen: een abstractielaag tussen de applicatiesoftware en de verschillende implementaties van bestandssystemen met een uniforme interface."
+    },
+    {
+      "type": "text-input",
+      "question": "Hoe luidt de naam van het Unix-hulpmiddel voor de consistentiecontrole van een bestandssysteem (vergelijking met opgave 12)?",
+      "answer": "fsck",
+      "explanation": "fsck (File System Consistency Check) is het in de les beschreven Unix-hulpmiddel voor consistentiecontrole en -herstel voor op Unix gebaseerde systemen."
+    }
+  ]
+}

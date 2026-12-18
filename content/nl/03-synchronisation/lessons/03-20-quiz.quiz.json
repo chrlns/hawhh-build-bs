@@ -1,0 +1,84 @@
+{
+  "lesson": "03-20-quiz",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Door wie is het filosofenprobleem voor het eerst geformuleerd?",
+      "options": [
+        "Gary L. Peterson",
+        "Edsger Dijkstra",
+        "C.A.R. Hoare",
+        "Per Brinch Hansen"
+      ],
+      "correct": 1,
+      "explanation": "Het filosofenprobleem is voor het eerst geformuleerd door Edsger Dijkstra; het veranschaulijkt de uitdagingen bij resource-toewijzing en het vermijden van deadlocks."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welke van de volgende behoren tot de eisen aan oplossingen voor wederzijdse uitsluiting?",
+      "options": [
+        "Verdringing van resources (preemption)",
+        "Vordering",
+        "Fairness",
+        "Begrensde wachttijd"
+      ],
+      "correct": [1, 2, 3],
+      "explanation": "De les noemt o.a. wederzijdse uitsluiting, vordering, begrensde wachttijd, prestaties, fairness en schaalbaarheid als eisen; verdringing van resources daarentegen is een deadlockstrategie."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wat verwerft een thread volgens de les wanneer hij een gesynchroniseerde methode of een gesynchroniseerd blok betreedt?",
+      "options": [
+        "Een nieuwe thread-wachtrij",
+        "Een extra semaphore-teller",
+        "De monitor-lock van het bijbehorende object",
+        "Exclusieve toegang tot de volledige adresruimte"
+      ],
+      "correct": 2,
+      "explanation": "Wanneer een thread een gesynchroniseerde methode of een gesynchroniseerd blok betreedt, verwerft hij de monitor-lock van het bijbehorende object; andere threads worden geblokkeerd totdat hij de monitor verlaat."
+    },
+    {
+      "type": "single-choice",
+      "question": "Hoeveel pages gebruikt Linux volgens de les standaard als buffer voor pipes?",
+      "options": [
+        "4 pages",
+        "16 pages",
+        "32 pages",
+        "64 pages"
+      ],
+      "correct": 1,
+      "explanation": "Linux gebruikt standaard 16 pages als buffer voor pipes (zie PIPE_DEF_BUFFERS in include/linux/pipe_fs_i.h)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welke functie geeft in Windows een mutex vrij?",
+      "options": [
+        "SetEvent",
+        "ReleaseSemaphore",
+        "WaitForSingleObject",
+        "ReleaseMutex"
+      ],
+      "correct": 3,
+      "explanation": "De vrijgifte van de mutex gebeurt in Windows via de ReleaseMutex-functie."
+    },
+    {
+      "type": "text-input",
+      "question": "Hoe noem je bij message passing de 1-op-1-relatie waarbij het bericht als bytestroom wordt overgedragen?",
+      "answer": "Pipe",
+      "explanation": "Onder de vormen van indirecte adressering noemt de les de 1-op-1-relatie als pipe (bericht als bytestroom)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welke waarden kan S bij een binaire semaphore (mutex) aannemen?",
+      "options": [
+        "Elke negatieve gehele getal",
+        "Alleen de waarden 0 en 1",
+        "Elke positieve gehele getal",
+        "De waarden -1, 0 en 1"
+      ],
+      "correct": 1,
+      "explanation": "Een binaire semaphore is een speciaal geval van de algemene semaphore, waarbij S alleen de waarden 0 en 1 kan aannemen."
+    }
+  ]
+}

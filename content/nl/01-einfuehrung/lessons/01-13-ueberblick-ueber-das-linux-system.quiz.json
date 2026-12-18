@@ -1,0 +1,42 @@
+{
+  "lesson": "01-13-ueberblick-ueber-das-linux-system",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Wat omvat volgens de les een volledig Linux-systeem (een distributie)?",
+      "options": [
+        "Alleen de Linux-kernel in brontekst",
+        "De Linux-kernel samen met een verscheidenheid van applicaties, dienstprogramma's en bibliotheken",
+        "Alleen de applicaties en bibliotheken zonder kern",
+        "De Linux-kernel samen met de Windows-shell"
+      ],
+      "correct": 1,
+      "explanation": "Een volledig Linux-systeem omvat de Linux-kernel samen met een verscheidenheid van applicaties, dienstprogramma's en bibliotheken."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welke uitspraak over Linux en Unix is volgens de les correct?",
+      "options": [
+        "Linux is een «echt» Unix in juridische zin.",
+        "Linux wijkt volledig af in functionaliteit en gedrag van Unix.",
+        "Linux is een Unix-klonen die de functionaliteit en het gedrag van Unix nabootst.",
+        "Linux is een Unix-variatie die door Prof. Tanenbaum is ontwikkeld."
+      ],
+      "correct": 2,
+      "explanation": "Linux is geen «echt» Unix in juridische zin, maar een Unix-klonen die de functionaliteit en het gedrag van Unix nabootst."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welke van de volgende zijn in de les genoemde Linux-distributies?",
+      "options": [
+        "Debian",
+        "Windows NT",
+        "Red Hat/Fedora",
+        "Arch"
+      ],
+      "correct": [0, 2, 3],
+      "explanation": "Tot de bekendste distributies behoren Debian, Red Hat/Fedora, SuSE en Arch; Windows NT is geen Linux-distributie."
+    }
+  ]
+}

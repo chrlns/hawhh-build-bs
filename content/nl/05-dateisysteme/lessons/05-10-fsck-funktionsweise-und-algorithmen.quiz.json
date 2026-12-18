@@ -1,0 +1,42 @@
+{
+  "lesson": "05-10-fsck-funktionsweise-und-algorithmen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welke controle voert fsck als eerste uit?",
+      "options": [
+        "Controle van de mapstructuur",
+        "Superblock-controle",
+        "Controle van de linktellers",
+        "Opschoning van de vrijelijst"
+      ],
+      "correct": 1,
+      "explanation": "Allereerst wordt de superblock op geldigheid en consistentie gecontroleerd; bij ernstige fouten kan fsck terugvallen op een back-upkopie."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wat doet fsck wanneer een blok noch als bezet noch als vrij gemarkeerd is?",
+      "options": [
+        "Hij wist alle map-entries van het betrokken bestand",
+        "Hij negeert het blok en gaat zonder controle verder",
+        "Hij voegt het aan de vrijelijst toe of maakt een nieuw bestand aan in de «Lost+Found»-map",
+        "Hij schrijft een kopie van de superblock naar het blok"
+      ],
+      "correct": 2,
+      "explanation": "Als een blok noch als bezet noch als vrij gemarkeerd is, voegt fsck het aan de vrijelijst toe of maakt het een nieuw bestand aan in de «Lost+Found»-map."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welke technieken implementeren bestandssystemen zoals ext4 of ZFS volgens de les om de kans op inconsistenties te verminderen?",
+      "options": [
+        "Journaling",
+        "Copy-on-Write",
+        "Fragmentatie",
+        "Verdubbeling van de blokgrootte"
+      ],
+      "correct": [0, 1],
+      "explanation": "Bestandssystemen zoals ext4 of ZFS implementeren additionele technieken zoals journaling of copy-on-write om de kans op inconsistenties te verminderen en het herstel te versnellen."
+    }
+  ]
+}

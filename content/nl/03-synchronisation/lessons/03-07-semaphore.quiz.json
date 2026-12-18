@@ -1,0 +1,42 @@
+{
+  "lesson": "03-07-semaphore",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Wie heeft het concept van semaphores in 1965 geïntroduceerd?",
+      "options": [
+        "Gary L. Peterson",
+        "C.A.R. Hoare",
+        "Edsger W. Dijkstra",
+        "Per Brinch Hansen"
+      ],
+      "correct": 2,
+      "explanation": "Semaphores zijn een concept voor proces-synchronisatie dat in 1965 door Edsger W. Dijkstra werd geïntroduceerd."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wat gebeurt er bij de P-operatie P(S) als S == 0 is?",
+      "options": [
+        "S wordt op 1 gezet en het proces mag toetreden",
+        "Het proces wordt in de wachtrij gerangschikt",
+        "S wordt met 1 verminderd en het proces kan toetreden",
+        "Het proces wordt beëindigd en zijn resources worden vrijgegeven"
+      ],
+      "correct": 1,
+      "explanation": "P(S) («passeren») probeert de toestemming om te passeren te verkrijgen: bij S == 0 wordt het proces in de wachtrij gerangschikt, anders wordt S met 1 verminderd."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wat is volgens de les een beslissend praktisch verschil tussen semaphores en mutexen (bijv. in pthreads)?",
+      "options": [
+        "Semaphores kunnen alleen door de kern van het besturingssysteem worden gebruikt",
+        "Mutexen kunnen alleen door threads, nooit door processen, worden gebruikt",
+        "Semaphores kunnen geen wachtrij beheren",
+        "Een mutex mag gewoonlijk alleen door het proces worden ontgrendeld dat hem ook vergrendeld heeft"
+      ],
+      "correct": 3,
+      "explanation": "Semaphores kunnen gewoonlijk door elk proces zonder beperkingen worden gebruikt, terwijl een mutex gewoonlijk alleen mag worden ontgrendeld door het proces dat hem ook vergrendeld heeft."
+    }
+  ]
+}

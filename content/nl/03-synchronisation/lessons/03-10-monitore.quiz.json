@@ -1,0 +1,42 @@
+{
+  "lesson": "03-10-monitore",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Door wie worden monitoren volgens de les geïntroduceerd?",
+      "options": [
+        "Edsger W. Dijkstra en Gary L. Peterson",
+        "C.A.R. Hoare en Per Brinch Hansen",
+        "Coffman en Shoshani",
+        "Gary L. Peterson en Per Brinch Hansen"
+      ],
+      "correct": 1,
+      "explanation": "Monitoren zijn een synchronisatieconcept dat in 1974 door C.A.R. Hoare en Per Brinch Hansen werd geïntroduceerd."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welke methoden stelt Java volgens de les beschikbaar voor wachten en kennisgeving binnen een monitor?",
+      "options": [
+        "wait()",
+        "notify()",
+        "notifyAll()",
+        "sleep()"
+      ],
+      "correct": [0, 1, 2],
+      "explanation": "Monitoren bieden conditionele variabelen: wait() geeft de monitor vrij en wacht, notify() wekt één afzonderlijke thread en notifyAll() wekt alle wachtende threads op."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welke van de twee variaties van het monitorgebruik in Java wordt volgens de les om prestatiegronden bevoordeeld?",
+      "options": [
+        "Gesynchroniseerde methoden",
+        "Beide variaties zijn gelijkwaardig",
+        "Gesynchroniseerde blokken",
+        "Niet-gesynchroniseerde methoden met handmatige semaphores"
+      ],
+      "correct": 2,
+      "explanation": "In de overgrote meerderheid van de gevallen is om prestatiegronden de tweede variatie met gesynchroniseerde blokken te verkiezen."
+    }
+  ]
+}

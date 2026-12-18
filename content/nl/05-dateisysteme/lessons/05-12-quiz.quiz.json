@@ -1,0 +1,90 @@
+{
+  "lesson": "05-12-quiz",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "In welk jaar is het UNIX-V7-bestandssysteem geïntroduceerd?",
+      "options": [
+        "1969",
+        "1979",
+        "1989",
+        "1991"
+      ],
+      "correct": 1,
+      "explanation": "Het UNIX-V7-bestandssysteem werd in het jaar 1979 geïntroduceerd en definieerde basisprincipes die nog altijd in veel moderne bestandssystemen worden toegepast."
+    },
+    {
+      "type": "single-choice",
+      "question": "Hoe organiseert ext2 de gegevensdrager om het beheer van grote bestandssystemen te vergemakkelijken?",
+      "options": [
+        "In cilinders",
+        "In sectoren",
+        "In segmenten",
+        "In blokgroepen"
+      ],
+      "correct": 3,
+      "explanation": "Ext2 organiseert de gegevensdrager in blokgroepen, wat het beheer van grote bestandssystemen vergemakkelijkt en de prestaties verbetert."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welk hulpmiddel biedt ext2 voor de controle en het herstel van het bestandssysteem na onverwachte systeemstoringen?",
+      "options": [
+        "chkdsk",
+        "scandisk",
+        "e2fsck",
+        "fsck"
+      ],
+      "correct": 2,
+      "explanation": "Ext2 biedt hulpmiddelen zoals `e2fsck` voor de controle en het herstel van het bestandssysteem na onverwachte systeemstoringen."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wat bevat volgens de les elke I-Node van het UNIX-V7-bestandssysteem?",
+      "options": [
+        "De attributen van een bestand alsmede pointers naar de behorende gegevensblokken",
+        "Uitsluitend de naam van het behorende bestand",
+        "Een kopie van de partitietabel van de partitie",
+        "De bootloader-code van de partitie"
+      ],
+      "correct": 0,
+      "explanation": "Elke I-Node bevat de attributen van een bestand alsmede pointers naar de behorende gegevensblokken."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welke toewijzingsmethode gebruikt een aparte tabel die voor elk blok van de gegevensdrager een entry bevat (vergelijking met oefenopgave 5)?",
+      "options": [
+        "Aaneengesloten toewijzing",
+        "File Allocation Table (FAT)",
+        "Toewijzing via een gekoppelde lijst",
+        "I-Node-systeem"
+      ],
+      "correct": 1,
+      "explanation": "De FAT bevat voor elk blok van de gegevensdrager een entry die ofwel naar het volgende blok van een bestand verwijst ofwel het einde van het bestand markeert."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welke blokgrootte wordt in de les als veelgebruikte standaardgrootte genoemd?",
+      "options": [
+        "4 KiB",
+        "1 KiB",
+        "8 KiB",
+        "64 KiB"
+      ],
+      "correct": 0,
+      "explanation": "Typische blokgroottes lopen van 1 KiB (klassiek UNIX) tot 64 KiB (MS-DOS/Windows), waarbij 4 KiB een veelgebruikte standaardgrootte is."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welk probleem doet zich bij de toewijzing via een gekoppelde lijst bij willekeurige accesses voor?",
+      "options": [
+        "Er ontstaat onvermijdelijk ruimteverspilling bij elk bestand",
+        "Het bestand moet volledig in het hoofdgeheugen geladen worden",
+        "De gehele keten moet doorlopen worden, wat tot prestatieverlies leidt",
+        "Er kunnen geen grote bestanden aangemaakt worden"
+      ],
+      "correct": 2,
+      "explanation": "De toewijzing via een gekoppelde lijst kan bij willekeurige accesses leiden tot prestatieverlies, omdat de gehele keten doorlopen moet worden."
+    }
+  ]
+}

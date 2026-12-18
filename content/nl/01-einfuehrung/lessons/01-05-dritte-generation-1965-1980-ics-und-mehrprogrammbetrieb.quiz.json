@@ -1,0 +1,42 @@
+{
+  "lesson": "01-05-dritte-generation-1965-1980-ics-und-mehrprogrammbetrieb",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welke innovatie van de derde generatie maakte de parallelle uitvoering van meerdere jobs op een systeem mogelijk?",
+      "options": [
+        "De batchverwerking (batch processing)",
+        "Het time-sharing",
+        "Het client-server-model",
+        "De multiprogrammering"
+      ],
+      "correct": 3,
+      "explanation": "Een van de belangrijkste innovaties van de derde generatie was de introductie van de multiprogrammering, die de parallelle uitvoering van meerdere jobs op een systeem mogelijk maakte."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welke systemen stonden meerdere gebruikers toe om gelijktijdig interactief op een computer te werken?",
+      "options": [
+        "CP/M en DOS",
+        "CTSS en MULTICS",
+        "OS/360 en Windows",
+        "Android en iOS"
+      ],
+      "correct": 1,
+      "explanation": "Time-sharing-systemen zoals CTSS (Compatible Time-Sharing System) aan het MIT en MULTICS maakten interactief werken mogelijk en stonden meerdere gebruikers toe om gelijktijdig op een computer te werken."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welke alledaagse CPU's vormden vanaf 1978 de basis voor de PC-boost?",
+      "options": [
+        "Intel 80386",
+        "Intel Pentium",
+        "Intel 8086/8088",
+        "ARM-processoren"
+      ],
+      "correct": 2,
+      "explanation": "Alledaagse CPU's, beginnend met de Intel 8086/8088 (16-bit CPU's, vanaf 1978), vormden de basis voor de PC-boost."
+    }
+  ]
+}

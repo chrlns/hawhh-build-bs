@@ -1,0 +1,42 @@
+{
+  "lesson": "06-01-io-hardware",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welke apparaten worden in de les als typische uitvoerapparaten genoemd?",
+      "options": [
+        "Toetsenborden, muizen en sensoren",
+        "Harde schijven en dvd's",
+        "Schermen, printers en robotarmen",
+        "Netwerkapparaten en sockets"
+      ],
+      "correct": 2,
+      "explanation": "De les noemt schermen, printers en robotarmen als typische uitvoerapparaten (met de opmerking dat robotarmen misschien nog niet zo typisch zijn). Toetsenborden, muizen en sensoren daarentegen worden als invoerapparaten opgesomd."
+    },
+    {
+      "type": "single-choice",
+      "question": "Volgens welke grove indeling worden in- en uitvoerapparaten vanuit het programmeringsperspectief onderscheiden?",
+      "options": [
+        "In interne en externe apparaten",
+        "In blokgeoriënteerde apparaten (Block Devices) en tekengeoriënteerde apparaten (Character Devices)",
+        "In analoge en digitale apparaten",
+        "In door de processor gestuurde en zelfstandige apparaten"
+      ],
+      "correct": 1,
+      "explanation": "Volgens de les onderscheidt de grove indeling tussen blokgeoriënteerde apparaten (Block Devices) en tekengeoriënteerde apparaten (Character Devices), waarbij er ook apparaten zijn die niet eenduidig zijn toe te wijden."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welke taken vervult het besturingssysteem volgens de les op het gebied van de in- en uitvoer?",
+      "options": [
+        "Het initialiseert de hardware",
+        "Het stuurt de toegangen tot de apparaten",
+        "Het ontwikkelt de periferieapparaten aan hardwarezijde",
+        "Het zorgt voor een eerlijke verdeling van de bronnen"
+      ],
+      "correct": [0, 1, 3],
+      "explanation": "De les beschrijft het besturingssysteem als beheerder van de hardware, doordat het deze initialiseert, toegangen stuurt en zorgt voor een veilige en eerlijke verdeling van de bronnen. De hardwarematige ontwikkeling van de periferieapparaten is geen van de genoemde taken."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "lesson": "04-04-seitentabellen-und-ihre-implementierung",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welk onderdeel van een entry in de paginatabel geeft aan of de pagina in het hoofdgeheugen is?",
+      "options": [
+        "De referentiebit",
+        "De geldigheidsbit (valid bit)",
+        "De wijzigingsbit (dirty bit)",
+        "De toegangsrechten (read, write, execute)"
+      ],
+      "correct": 1,
+      "explanation": "De geldigheidsbit (valid bit) geeft aan of de pagina in het hoofdgeheugen is. De referentiebit daarentegen wordt gezet wanneer op de pagina wordt toegegaan."
+    },
+    {
+      "type": "single-choice",
+      "question": "Waarvoor bevat een omgekeerde paginatabel (inverted page table) een entry?",
+      "options": [
+        "Voor elke virtuele pagina van de adresruimte",
+        "Voor elk lopend proces in het systeem",
+        "Voor elk virtueel paginanummer met proces-ID",
+        "Voor elk fysisch page frame"
+      ],
+      "correct": 3,
+      "explanation": "Anders dan conventionele paginatakkelen bevat een omgekeerde paginatabel één entry voor elk fysisch page frame, waardoor de grootte van de tabel evenredig is met het fysische geheugen."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welke beweringen over meertraps (tweekaps) paginatakkelen zijn juist?",
+      "options": [
+        "Het virtuele adres wordt verdeeld in externe index, interne index en offset",
+        "Niet alle tabellen van de tweede laag hoeven voortdurend in het geheugen te worden gehouden",
+        "Zij minimaliseren de tijd voor de adresomzetting",
+        "Elke virtuele pagina heeft één entry in één enkele grote tabel"
+      ],
+      "correct": [0, 1],
+      "explanation": "Bij een tweekapsysteem wordt het adres in drie delen verdeeld, en er wordt geheugenruimte bespaard omdat niet alle tabellen van de tweede laag voortdurend in het geheugen hoeven te zijn. De tijd voor de adresomzetting kan door deze aanpak echter potentieel toenemen."
+    }
+  ]
+}

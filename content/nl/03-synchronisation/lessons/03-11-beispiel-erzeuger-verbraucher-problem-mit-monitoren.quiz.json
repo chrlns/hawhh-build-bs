@@ -1,0 +1,30 @@
+{
+  "lesson": "03-11-beispiel-erzeuger-verbraucher-problem-mit-monitoren",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Wanneer blokkeert de methode «put» in de getoonde BoundedBuffer?",
+      "options": [
+        "Wanneer de buffer leeg is (count == 0)",
+        "Wanneer de consument de buffer wist",
+        "Wanneer de buffer vol is (count == buffer.length)",
+        "Wanneer twee threads gelijktijdig put aanroepen"
+      ],
+      "correct": 2,
+      "explanation": "De wait()-aanroepen blokkeren de thread wanneer de buffer vol (voor producenten) of leeg (voor consumenten) is; put wacht dus wanneer geldt dat count == buffer.length."
+    },
+    {
+      "type": "single-choice",
+      "question": "Waarvoor dienen de «notifyAll()»-aanroepen in de implementatie?",
+      "options": [
+        "Zij beëindigen alle wachtende threads na elke operatie",
+        "Zij brengen wachtende threads op de hoogte van wijzigingen in de buffertoestand",
+        "Zij zetten de buffer na elke operatie volledig terug",
+        "Zij maken voor elke thread een kopie van de buffer"
+      ],
+      "correct": 1,
+      "explanation": "De notifyAll()-aanroepen brengen wachtende threads op de hoogte van wijzigingen in de buffertoestand."
+    }
+  ]
+}

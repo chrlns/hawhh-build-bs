@@ -1,0 +1,42 @@
+{
+  "lesson": "01-04-geschichte",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Door welke technologie werd de eerste generatie computersystemen (1945-1955) gekenmerkt?",
+      "options": [
+        "Transistoren en batchverwerking",
+        "Vacuumröhren en relais",
+        "Geïntegreerde schakelingen en multiprogrammering",
+        "Microprocessoren en grafische oppervlakken"
+      ],
+      "correct": 1,
+      "explanation": "De eerste generatie werd volgens de les gekenmerkt door vacuumröhren en relais; besturingssystemen in de huidige zin bestonden nog niet."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welke methode werd in de tweede generatie geïntroduceerd om de efficiency te vergroten?",
+      "options": [
+        "De multiprogrammering",
+        "Het time-sharing",
+        "De virtuele machine",
+        "De batchverwerking (batch processing)"
+      ],
+      "correct": 3,
+      "explanation": "Met de transistoren werd in de tweede generatie de batchverwerking (batch processing) geïntroduceerd om de efficiency te vergroten."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welke computers domineerden volgens de les het tijdperk van de eerste generatie?",
+      "options": [
+        "IBM System/360 en CTSS",
+        "ENIAC en MULTICS",
+        "Zuse Z3 en ENIAC",
+        "Intel 8086 en IBM PC"
+      ],
+      "correct": 2,
+      "explanation": "Computers zoals de Zuse Z3 en ENIAC domineerden het tijdperk van de eerste generatie."
+    }
+  ]
+}

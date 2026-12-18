@@ -1,0 +1,36 @@
+{
+  "lesson": "03-05-softwareloesungen-fuer-aktives-warten",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Door wie en in welk jaar werd het Peterson-algoritme gepresenteerd?",
+      "options": [
+        "1965 door Edsger W. Dijkstra",
+        "1974 door C.A.R. Hoare en Per Brinch Hansen",
+        "1981 door Gary L. Peterson",
+        "1971 door Coffman, Elphick en Shoshani"
+      ],
+      "correct": 2,
+      "explanation": "Het Peterson-algoritme werd in 1981 door Gary L. Peterson gepresenteerd; het garandeert wederzijdse uitsluiting voor twee processen zonder hardware-ondersteuning."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wat geeft de variabele «turn» in het Peterson-algoritme aan?",
+      "options": [
+        "Hoeveel processoren beschikbaar zijn voor de kritieke sectie",
+        "Hoe lang een proces maximaal in de kritieke sectie blijft",
+        "Of een proces geïnteresseerd is in het betreden van de kritieke sectie",
+        "Welk proces als volgende de kritieke sectie mag betreden"
+      ],
+      "correct": 3,
+      "explanation": "De variabele «turn» geeft aan welk proces als volgende de kritieke sectie mag betreden."
+    },
+    {
+      "type": "text-input",
+      "question": "Hoe wordt de variabele «interested» in het Peterson-algoritme volgens de les soms aanvullend aangeduid?",
+      "answer": "flag",
+      "explanation": "De variabele «interested», een array van booleans die aangeeft of een proces geïnteresseerd is in het betreden van de kritieke sectie, wordt soms ook aangeduid als «flag»."
+    }
+  ]
+}

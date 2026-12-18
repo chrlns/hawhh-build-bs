@@ -1,0 +1,42 @@
+{
+  "lesson": "04-01-grundlagen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welke eis aan het hoofdgeheugenbeheer vergt een dynamische adresberekening tijdens runtime?",
+      "options": [
+        "De automatische toewijzing en vrijgave van hoofdgeheugen voor processen",
+        "De insluiting van elk proces door aparte adressruimtes",
+        "De verplaatsbaarheid (relokatie) van programmecode in het hoofdgeheugen",
+        "De automatische uitwisseling van processen"
+      ],
+      "correct": 2,
+      "explanation": "De verplaatsbaarheid (relokatie) van programmecode in het hoofdgeheugen maakt flexibel gebruik van het beschikbare geheugen mogelijk, maar vergt wel een dynamische adresberekening tijdens runtime."
+    },
+    {
+      "type": "single-choice",
+      "question": "Waarvoor leidt de insluiting van elk proces door aparte adressruimtes volgens de les?",
+      "options": [
+        "Zij ontlast de Memory Management Unit (MMU) bij de adresomzetting",
+        "Zij past de paginagrootte dynamisch aan de procesgrootte aan",
+        "Zij verlaagt het percentage paginafouten bij gelijktijdig multitasking",
+        "Zij waarborgt beveiliging en toegangscontrole"
+      ],
+      "correct": 3,
+      "explanation": "De insluiting van elk proces door aparte adressruimtes is essentieel om beveiliging en toegangscontrole te waarborgen; zij voorkomt dat processen onrechtmatig toegang krijgen tot het geheugengebied van andere processen."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welke eisen worden in de les genoemd aan het hoofdgeheugenbeheer?",
+      "options": [
+        "Automatische toewijzing en vrijgave van hoofdgeheugen voor processen",
+        "Handmatig geheugenbeheer door de programmeur",
+        "Automatische uitwisseling van processen",
+        "Een vaste partitieomvang voor alle processen"
+      ],
+      "correct": [0, 2],
+      "explanation": "Genoemd worden onder meer de automatische toewijzing en vrijgave van hoofdgeheugen, relokatie, aparte adressruimtes en de automatische uitwisseling van processen. Het handmatige beheer vervalt juist, zodat de programmeur wordt ontlast."
+    }
+  ]
+}

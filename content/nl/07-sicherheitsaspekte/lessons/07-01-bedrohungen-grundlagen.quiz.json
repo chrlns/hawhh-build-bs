@@ -1,0 +1,42 @@
+{
+  "lesson": "07-01-bedrohungen-grundlagen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Met welke drie beschermingsdoelen van de IT-beveiliging corresponderen de drie hoofdcategorieën van bedreigingen volgens de les?",
+      "options": [
+        "Vertrouwelijkheid, echtheid en niet-afwijzing",
+        "Integriteit, beschikbaarheid en versleuteling",
+        "Vertrouwelijkheid, integriteit en beschikbaarheid",
+        "Beschikbaarheid, anonymiteit en integriteit"
+      ],
+      "correct": 2,
+      "explanation": "De les noemt de fundamentele beschermingsdoelen van de IT-beveiliging: vertrouwelijkheid, integriteit en beschikbaarheid."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wát bedreigt volgens de les de beschikbaarheid van systemen en diensten?",
+      "options": [
+        "Het gevaar van openbaring van vertrouwelijke gegevens",
+        "De mogelijkheid van gegeven-manipulatie",
+        "Het hergebruik van wachtwoorden over meerdere systemen heen",
+        "Aanvallen die op dienstweigering (Denial of Service) gericht zijn"
+      ],
+      "correct": 3,
+      "explanation": "Aanvallen die op dienstweigering (Denial of Service) gericht zijn, bedreigen volgens de les de beschikbaarheid van systemen en diensten."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welke tegenmaatregelen worden in het overzicht genoemd als door moderne besturingssystemen geïmplementeerd om aanvallen te bemoeilijken?",
+      "options": [
+        "Data Execution Prevention",
+        "Address Space Layout Randomization",
+        "Firewall-regelwerken",
+        "Wachtwoordbeleid"
+      ],
+      "correct": [0, 1],
+      "explanation": "In het overzicht worden Data Execution Prevention en Address Space Layout Randomization genoemd als tegenmaatregelen die moderne besturingssystemen implementeren."
+    }
+  ]
+}

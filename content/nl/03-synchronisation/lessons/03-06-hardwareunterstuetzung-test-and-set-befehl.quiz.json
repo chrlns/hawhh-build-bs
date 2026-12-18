@@ -1,0 +1,30 @@
+{
+  "lesson": "03-06-hardwareunterstuetzung-test-and-set-befehl",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Wat stelt de test-and-set-instructie volgens de les in staat?",
+      "options": [
+        "Meerdere variabelen atomair uitlezen",
+        "Een variabele in één enkele, niet-onderbreekbare stap controleren en zetten",
+        "Een variabele beschermen via hardware-interrupts",
+        "Een variabele over alle processorkernen heen delen"
+      ],
+      "correct": 1,
+      "explanation": "De test-and-set-instructie stelt in staat een variabele in één enkele, niet-onderbreekbare stap te controleren en te zetten."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wat geeft de TestAndSet-instructie volgens de pseudocode terug wanneer de overgedragen variabele de waarde 0 heeft?",
+      "options": [
+        "false, de variabele blijft onveranderd",
+        "false, de variabele wordt op 1 gezet",
+        "true, de variabele wordt op 1 gezet",
+        "true, de variabele wordt op 0 gelaten"
+      ],
+      "correct": 2,
+      "explanation": "In de pseudocode geldt: als *i == 0, dan wordt *i op 1 gezet en true teruggegeven; anders wordt false teruggegeven."
+    }
+  ]
+}

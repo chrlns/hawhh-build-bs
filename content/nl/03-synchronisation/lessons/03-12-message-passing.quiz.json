@@ -1,0 +1,42 @@
+{
+  "lesson": "03-12-message-passing",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Wat betekent blokkerend verzenden bij message passing?",
+      "options": [
+        "De zender zet zijn uitvoering voort zodra het bericht is verzonden",
+        "De ontvanger wordt geblokkeerd tot er een bericht binnenkomt",
+        "De zender wordt geblokkeerd tot het bericht door de ontvanger is bevestigd",
+        "De zender controleert op inkomende berichten en zet zijn uitvoering voort"
+      ],
+      "correct": 2,
+      "explanation": "Bij blokkerend verzenden wordt de zender geblokkeerd tot het bericht door de ontvanger is bevestigd."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wat kenmerkt de indirecte adressering bij message passing?",
+      "options": [
+        "De zender specificeert expliciet de ontvanger van het bericht",
+        "Berichten worden naar een tussenstation (bijv. een mailbox of een poort) verzonden, waar zij door de ontvanger opgehaald kunnen worden",
+        "Elk bericht krijgt een nieuw, uniek zendernummer",
+        "De ontvanger moet zijn adres meedelen voor het verzenden"
+      ],
+      "correct": 1,
+      "explanation": "Bij indirecte adressering worden berichten naar een tussenstation (bijv. een mailbox of een poort) verzonden, wat een ontkoppeling van zender en ontvanger mogelijk maakt."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welke relatie beschrijft volgens de les de broadcast-communicatie?",
+      "options": [
+        "n:m-relatie",
+        "n:1-relatie",
+        "1:1-relatie",
+        "1:m-relatie"
+      ],
+      "correct": 3,
+      "explanation": "De 1:m-relatie staat volgens de les voor de broadcast-communicatie; de n:1-relatie komt overeen met een poort, de 1:1-relatie met een pipe."
+    }
+  ]
+}

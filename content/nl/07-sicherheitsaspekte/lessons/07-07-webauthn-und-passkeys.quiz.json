@@ -1,0 +1,42 @@
+{
+  "lesson": "07-07-webauthn-und-passkeys",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Door wie is de standaard WebAuthn ontwikkeld?",
+      "options": [
+        "Door de ISO en de IEEE",
+        "Door Microsoft en Apple",
+        "Door de FIDO Alliance en het World Wide Web Consortium (W3C)",
+        "Door de IETF en de Internet Society"
+      ],
+      "correct": 2,
+      "explanation": "WebAuthn is een moderne standaard voor authenticatie op het web, die door de FIDO Alliance en het World Wide Web Consortium (W3C) is ontwikkeld."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wat gebeurt er bij de registratie van een passkey met de privésleutel?",
+      "options": [
+        "Zij wordt samen met de gebruikersnaam op de server opgeslagen",
+        "Zij wordt openbaar in het gebruikersprofiel gepubliceerd",
+        "Zij wordt na de eerste aanmelding automatisch gewist",
+        "Zij blijft veilig opgeslagen op het apparaat van de gebruiker"
+      ],
+      "correct": 3,
+      "explanation": "Bij de registratie blijft de privésleutel veilig opgeslagen op het apparaat van de gebruiker; alleen de openbare sleutel wordt naar de dienst gestuurd."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welke voordelen van WebAuthn en passkeys worden in de les genoemd?",
+      "options": [
+        "Bescherming tegen phishing",
+        "Bescherming tegen wachtwoorddiefstal",
+        "Minimalisering van het risico op datalekken",
+        "Eliminatie van alle hardware-eisen"
+      ],
+      "correct": [0, 1, 2],
+      "explanation": "Er worden verhoogde veiligheid (bescherming tegen phishing, wachtwoorddiefstal en hergebruik van wachtwoorden), verbeterde gebruiksvriendelijkheid en gegevensbescherming door minimalisering van het risico op datalekken genoemd."
+    }
+  ]
+}

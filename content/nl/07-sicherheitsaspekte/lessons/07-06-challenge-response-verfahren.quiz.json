@@ -1,0 +1,42 @@
+{
+  "lesson": "07-06-challenge-response-verfahren",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Wat gebeurt er bij authenticatie door bezit met de privésleutel van een smartcard?",
+      "options": [
+        "Zij wordt bij elke aanmelding naar de server overgedragen",
+        "Zij wordt door de microchip van de smartcard na elk gebruik gewist",
+        "Zij wordt voor herstel op een back-upserver opgeslagen",
+        "Zij verlaat de smartcard nooit"
+      ],
+      "correct": 3,
+      "explanation": "Het voordeel zit daarin dat de privésleutel de smartcard nooit verlaat, wat de veiligheid verhoogt."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welke van de volgende worden in de les als biometrische kenmerken genoemd?",
+      "options": [
+        "Vingerafdrukken",
+        "Gezichtsherkenning",
+        "Handschrift",
+        "Ganganalyse"
+      ],
+      "correct": [0, 1, 3],
+      "explanation": "Tot de genoemde biometrische kenmerken behoren vingerafdrukken, gezichtsherkenning, irispatronen, stemprofielen, handgeometrie en ganganalyse; handschrift wordt niet genoemd."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welk voordeel biedt de beschreven challenge-response-methode?",
+      "options": [
+        "Inspanningsvolle certificaatcontroles vervallen volledig",
+        "Het eigenlijke geheim (het algoritme) wordt nooit via het netwerk overgedragen",
+        "Het komt zonder enig geheime algoritme uit",
+        "De challenge kan naar willekeur vaak worden hergebruikt"
+      ],
+      "correct": 1,
+      "explanation": "Deze methode biedt het voordeel dat het eigenlijke geheim (het algoritme) nooit via het netwerk wordt overgedragen."
+    }
+  ]
+}

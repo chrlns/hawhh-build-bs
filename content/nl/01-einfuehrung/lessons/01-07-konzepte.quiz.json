@@ -1,0 +1,42 @@
+{
+  "lesson": "01-07-konzepte",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Welke component vormt volgens de les het hart van het besturingssysteem en opereert in de bevoorrechte kernelmodus?",
+      "options": [
+        "De shell",
+        "De kern",
+        "Het stuurprogramma",
+        "De planner"
+      ],
+      "correct": 1,
+      "explanation": "De kern vormt het hart van het besturingssysteem en opereert in de bevoorrechte kernelmodus met directe toegang tot de hardware."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welke beveiligingsniveaus gebruiken moderne besturingssystemen op x86 CPU's in de praktijk?",
+      "options": [
+        "Alle vier ringen van ring 0 tot ring 3",
+        "Alleen ring 0 en ring 1",
+        "Alleen ring 0 (voor de kern) en ring 3 (voor applicatieprogramma's)",
+        "Alleen ring 3 (voor de kern) en ring 0 (voor applicatieprogramma's)"
+      ],
+      "correct": 2,
+      "explanation": "In de praktijk gebruiken alle moderne besturingssystemen alleen ring 0 (voor de kern) en ring 3 (voor applicatieprogramma's)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Wat is volgens de les de taak van de shell?",
+      "options": [
+        "Het directe beheer van het werkgeheugen",
+        "De uitvoering van applicatieprogramma's in de kernelmodus",
+        "De versleuteling van gebruikersgegevens",
+        "Zij ontvangt opdrachten van de gebruiker, interpreteert deze en start of stopt processen"
+      ],
+      "correct": 3,
+      "explanation": "De shell ontvangt opdrachten van de gebruiker, interpreteert deze en start of stopt processen dienovereenkomstig."
+    }
+  ]
+}

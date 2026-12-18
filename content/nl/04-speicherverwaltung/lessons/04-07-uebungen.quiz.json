@@ -1,0 +1,42 @@
+{
+  "lesson": "04-07-uebungen",
+  "generated": true,
+  "items": [
+    {
+      "type": "text-input",
+      "question": "Hoe luidt de afkorting voor Memory Management Unit?",
+      "answer": "MMU",
+      "explanation": "De Memory Management Unit wordt afgekort tot MMU; volgens het hoofdstuk beeldt zij logische adressen af op echte hoofdgeheugenadressen."
+    },
+    {
+      "type": "text-input",
+      "question": "Hoe noem je de hoeveelheid van de momenteel benodigde pagina's van een proces?",
+      "answer": "Working Set",
+      "explanation": "De working set van een proces is volgens de les de hoeveelheid van de momenteel benodigde pagina's; een proces kan efficiënt werken wanneer deze working set in het hoofdgeheugen is."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Welke vervangingsstrategieën worden bij de oefeningen (opdracht 13) genoemd als te vergelijken?",
+      "options": [
+        "FIFO",
+        "LRU",
+        "Clock",
+        "Scan"
+      ],
+      "correct": [0, 1, 2],
+      "explanation": "Opdracht 13 van de oefeningen luidt: «Bespreek de voor- en nadelen van de FIFO-, LRU- en Clock-vervangingsstrategieën.» Scan wordt bij de oefeningen niet genoemd."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welke besturingssystemen worden bij opdracht 16 van de oefeningen tegenover elkaar gesteld bij het vergelijken van de geheugenbeheerstrategieën?",
+      "options": [
+        "Linux en macOS",
+        "Windows en MS-DOS",
+        "UNIX en Windows",
+        "Unix en Linux"
+      ],
+      "correct": 2,
+      "explanation": "Opdracht 16 van de oefeningen luidt: «Vergelijk de geheugenbeheerstrategieën van UNIX en Windows.» Dit komt overeen met de les over de implementatie in Unix en Windows."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "lesson": "01-12-linux-grundlagen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Wie ontwikkelde Linux en in welk jaar begon de ontwikkeling volgens de les?",
+      "options": [
+        "Prof. Tanenbaum, 1987",
+        "Linus Torvalds, 1985",
+        "Linus Torvalds, 1991",
+        "Prof. Tanenbaum, 1991"
+      ],
+      "correct": 2,
+      "explanation": "De geschiedenis van Linux begint volgens de les in het jaar 1991 met een jonge Finse student genaamd Linus Torvalds."
+    },
+    {
+      "type": "single-choice",
+      "question": "Voor welke processor was Linux aanvankelijk speciaal uitgelegd?",
+      "options": [
+        "Intel 8086/8088",
+        "Intel 80386",
+        "Intel Pentium",
+        "ARM"
+      ],
+      "correct": 1,
+      "explanation": "Linux was aanvankelijk speciaal voor de Intel 80386 processor uitgelegd."
+    },
+    {
+      "type": "text-input",
+      "question": "In welke newsgroup vonden volgens de les de aankondiging en vroege discussies over Linux plaats?",
+      "answer": "comp.os.minix",
+      "explanation": "De aankondiging en vroege discussies over Linux vonden in de newsgroup comp.os.minix plaats."
+    }
+  ]
+}

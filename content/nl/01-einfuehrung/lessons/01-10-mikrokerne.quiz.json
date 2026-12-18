@@ -1,0 +1,42 @@
+{
+  "lesson": "01-10-mikrokerne",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Wat bevat de kern bij de microkernel-benadering volgens de les?",
+      "options": [
+        "Alle besturingssysteemdiensten als een groot programma",
+        "Alleen de minimaal noodzakelijke functies",
+        "Alleen de stuurprogramma's en netwerkprotocollen",
+        "Het grafische oppervlak en de shell"
+      ],
+      "correct": 1,
+      "explanation": "Bij de microkernelstructuur bevat de kern alleen de minimaal noodzakelijke functies, terwijl het grootste deel van de besturingssysteemdiensten in de gebruikersmodus wordt uitgelagerd."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welke diensten lopen bij microkernelsystemen als aparte processen in de gebruikersmodus?",
+      "options": [
+        "Procesbeheer en eenvoudige geheugenbeheer",
+        "Planner en kernel-module-beheer",
+        "Bestandssystemen, stuurprogramma's en netwerkprotocollen",
+        "Systeemoproepen en hardware-interrupts"
+      ],
+      "correct": 2,
+      "explanation": "Andere diensten zoals bestandssystemen, stuurprogramma's en netwerkprotocollen lopen als aparte processen in de gebruikersmodus."
+    },
+    {
+      "type": "single-choice",
+      "question": "Welke van de volgende zijn bekende voorbeelden van microkernelsystemen?",
+      "options": [
+        "CTSS en MULTICS",
+        "OS/360 en CP/M",
+        "Windows NT en macOS (Darwin)",
+        "MINIX en GNU Hurd"
+      ],
+      "correct": 3,
+      "explanation": "Bekende voorbeelden van microkernelsystemen zijn MINIX en GNU Hurd."
+    }
+  ]
+}
