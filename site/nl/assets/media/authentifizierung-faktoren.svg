@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" font-family="system-ui, 'Segoe UI', Arial, sans-serif" role="img" aria-label="Drei Kategorien der Authentifizierung">
+<rect x="1" y="1" width="678" height="298" rx="10" fill="#f8fafc" stroke="#d7dbe0"/>
+<text x="340" y="34" text-anchor="middle" font-size="17" font-weight="700" fill="#1a2433">Authentifizierung: drei Kategorien</text>
+
+<rect x="30" y="60" width="190" height="150" rx="10" fill="#e8eef7" stroke="#003ca0" stroke-width="2"/>
+<text x="125" y="90" text-anchor="middle" font-size="14" font-weight="600" fill="#1a2433">Was man weiß</text>
+<text x="125" y="116" text-anchor="middle" font-size="12" fill="#475569">Passwort</text>
+<text x="125" y="136" text-anchor="middle" font-size="12" fill="#475569">PIN</text>
+<text x="125" y="156" text-anchor="middle" font-size="12" fill="#475569">Antwort auf Geheimfrage</text>
+
+<rect x="245" y="60" width="190" height="150" rx="10" fill="#e8eef7" stroke="#003ca0" stroke-width="2"/>
+<text x="340" y="90" text-anchor="middle" font-size="14" font-weight="600" fill="#1a2433">Was man besitzt</text>
+<text x="340" y="116" text-anchor="middle" font-size="12" fill="#475569">Chipkarten</text>
+<text x="340" y="136" text-anchor="middle" font-size="12" fill="#475569">Schlüsselanhänger / Token</text>
+<text x="340" y="156" text-anchor="middle" font-size="12" fill="#475569">Smartphone (OTP, WebAuthn)</text>
+
+<rect x="460" y="60" width="190" height="150" rx="10" fill="#e8eef7" stroke="#003ca0" stroke-width="2"/>
+<text x="555" y="90" text-anchor="middle" font-size="14" font-weight="600" fill="#1a2433">Was man ist</text>
+<text x="555" y="116" text-anchor="middle" font-size="12" fill="#475569">Fingerabdruck</text>
+<text x="555" y="136" text-anchor="middle" font-size="12" fill="#475569">Gesichts-/Stimmscan</text>
+<text x="555" y="156" text-anchor="middle" font-size="12" fill="#475569">(biometrisch)</text>
+
+<text x="340" y="244" text-anchor="middle" font-size="13" fill="#475569">Kombination mehrerer Kategorien = mehrstufige Authentifizierung</text>
+<text x="340" y="270" text-anchor="middle" font-size="12" fill="#64748b">(z. B. Bankkarte + PIN; challenges: Wortschatzangriffe, Diebstahl, Fälschung biometrischer Merkmale)</text>
+</svg>
