@@ -18,7 +18,7 @@ Linux Containers[^fn1] (LXC) sind eine leichtgewichtige Möglichkeit auf einem L
 
 Die Container nutzen zwar den Kernel des Host-Systems, können damit auch auf die Hardware des Hosts zugreifen, müssen aber nicht die gleiche Linux-Distribution verwenden. Es ist denkbar auf einen Debian-Host mehrere RedHat-Linux-LXCs laufen zu lassen, sofern alle mit der Kernel-Version des Hosts zusammenarbeiten.
 
-LXC ist Bestandteil aller gängigen Linux-Distribution und kommt in der Regel mit einer Reihe von Templates, mit dem sich LXC mit unterschiedlichen Linux-Distributionen erzeugen lassen.
+LXC ist Bestandteil aller gängigen Linux-Distributionen und kommt in der Regel mit einer Reihe von Templates, mit denen sich LXC mit unterschiedlichen Linux-Distributionen erzeugen lassen.
 
 :::try{title="LXC erstellen und starten"}
 Sofern die LXC-Tools installiert sind, lassen sich LXC leicht erstellen und verwenden.
