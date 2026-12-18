@@ -170,6 +170,14 @@ Every item must be tagged `added`, `generated`, `changed`, `translated`, `fixed`
 
 Feedback der Dozentin/des Dozenten aus Review-Runden. Diese Punkte sind verbindlich für alle weiteren Läufe und haben Vorrang vor übersehbaren Default-Interpretationen. Neuste Einträge oben.
 
+### 2026-12-18 (Review-Runde 4, i18n-Verbreiterung)
+
+- **Dozenten-Auftrag**: `ar` in `site-config.json` aufnehmen; Übersetzung des gesamten Moduls nach **fr, es, it, pt, nl** — **sequentiell** eine Sprache nach der anderen (keine Parallelverarbeitung über Sprachen), innerhalb einer Sprache parallel pro Kapitel.
+- **Umgesetzt** (Branch `agent/i18n-fr-es-it-pt-nl`): fr, es, it, pt, nl jeweils vollständig (10 Kapitel, 102 Lektionen, 89 Quiz-Dateien, 10 `chapter.json`, Vorwort), alles als `machine_translated: true`; ar nur in Konfiguration/UI (ohne Inhalte). Build liefert 7 Sprachen.
+- **Verifikations-Regeln für künftige Übersetzungsrunden** (bewährt): Quiz-Antwortfelder (`correct`/`answer`/`pattern`), Optionsreihenfolge und `-indizes strikt unverändert; Code/Mathematik/`src`-Attribute byte-identisch; nur eigene Sprachordner bearbeiten; Vorwort-Muster; `python3 -m json.tool`-Validierung; Zähl-Soll pro Kapitel (102 md + 89 quiz + 10 chapter.json + vorwort = 202).
+- **Neue DE-Original-Funde** aus allen fünf Runden: in CHANGELOG (2026-12-18) unter „open questions" gebündelt — u. a. 4 fehlende Bild-Assets (01-04/01-05/01-07/02-02, Entscheidung des Dozenten ausstehend), ~35 sprachliche/sachliche Funde. Gemeldet statt korrigiert (Regel aus Runde 1 bleibt).
+- Merge-Regel bleibt: Merge nur auf explizite Anweisung.
+
 ### 2026-12-17 (Review-Runde 3, nach Merge von PR #4)
 
 - **PR #4 gemergt** auf Anweisung des Dozenten („Bitte merge den PR, sieht erstmal gut aus“).
