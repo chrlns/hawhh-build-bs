@@ -1,0 +1,36 @@
+{
+  "lesson": "03-05-softwareloesungen-fuer-aktives-warten",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "من قدّم خوارزمية Peterson وفي أي عام؟",
+      "options": [
+        "1965 من Edsger W. Dijkstra",
+        "1974 من C.A.R. Hoare وPer Brinch Hansen",
+        "1981 من Gary L. Peterson",
+        "1971 من Coffman وElphick وShoshani"
+      ],
+      "correct": 2,
+      "explanation": "قُدّمت خوارزمية Peterson عام 1981 من Gary L. Peterson؛ وهي تضمن الإقصاء المتبادل لعمليتين دون دعم العتاد."
+    },
+    {
+      "type": "single-choice",
+      "question": "ماذا تحدد المتغير «turn» في خوارزمية Peterson؟",
+      "options": [
+        "عدد المعالجات المتاحة للجزء الحرج",
+        "المدة القصوى التي تبقى فيها عملية في الجزء الحرج",
+        "ما إذا كانت عملية مهتمة بدخول الجزء الحرج",
+        "أي عملية هي التالية المسموح لها بدخول الجزء الحرج"
+      ],
+      "correct": 3,
+      "explanation": "المتغير «turn» يحدد أي عملية هي التالية المسموح لها بدخول الجزء الحرج."
+    },
+    {
+      "type": "text-input",
+      "question": "كيف يُسمى المتغير «interested» في خوارزمية Peterson أحياناً بشكل إضافي حسب الدرس؟",
+      "answer": "flag",
+      "explanation": "المتغير «interested»، وهو مصفوفة من القيم المنطقية (Booleans) تشير إلى ما إذا كانت عملية مهتمة بدخول الجزء الحرج، يُسمى أحياناً أيضاً «flag»."
+    }
+  ]
+}

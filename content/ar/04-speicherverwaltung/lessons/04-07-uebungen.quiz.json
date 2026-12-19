@@ -1,0 +1,42 @@
+{
+  "lesson": "04-07-uebungen",
+  "generated": true,
+  "items": [
+    {
+      "type": "text-input",
+      "question": "ما الشكل المختصر لوحدة إدارة الذاكرة (Memory Management Unit)؟",
+      "answer": "MMU",
+      "explanation": "تُختصر وحدة إدارة الذاكرة (Memory Management Unit) إلى MMU؛ وهي تناظر، بحسب الفصل، العناوين المنطقية على عناوين الذاكرة الرئيسية الفعلية."
+    },
+    {
+      "type": "text-input",
+      "question": "ما اسم مجموعة الصفحات المطلوبة حالياً لعملية ما؟",
+      "answer": "Working Set",
+      "explanation": "مجموعة عمل (Working Set) العملية، بحسب الدرس، هي مجموعة الصفحات المطلوبة حالياً؛ ويمكن للعملية أن تعمل بكفاءة إذا كانت هذه مجموعة العمل في الذاكرة الرئيسية."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "ما استراتيجيات الإحلال المذكورة في التمارين (المهمة 13) للمقارنة؟",
+      "options": [
+        "FIFO",
+        "LRU",
+        "Clock",
+        "Scan"
+      ],
+      "correct": [0, 1, 2],
+      "explanation": "تنص المهمة 13 من التمارين على: «ناقشوا مزايا وعيوب استراتيجيات الإحلال FIFO وLRU وClock». وScan غير مذكور في التمارين."
+    },
+    {
+      "type": "single-choice",
+      "question": "ما نظاما التشغيل اللذان يُقابلان في المهمة 16 من التمارين عند مقارنة استراتيجيات إدارة الذاكرة؟",
+      "options": [
+        "Linux وmacOS",
+        "Windows وMS-DOS",
+        "UNIX وWindows",
+        "Unix وLinux"
+      ],
+      "correct": 2,
+      "explanation": "تنص المهمة 16 من التمارين على: «قارنوا بين استراتيجيات إدارة الذاكرة في UNIX وWindows». وهذا يتوافق مع الدرس حول التنفيذ في Unix وWindows."
+    }
+  ]
+}

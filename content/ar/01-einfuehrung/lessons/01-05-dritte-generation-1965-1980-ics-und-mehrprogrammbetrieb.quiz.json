@@ -1,0 +1,42 @@
+{
+  "lesson": "01-05-dritte-generation-1965-1980-ics-und-mehrprogrammbetrieb",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "أي ابتكار من الجيل الثالث أتاح التنفيذ المتوازي لعدة مهام (Jobs) على نظام واحد؟",
+      "options": [
+        "معالجة الدُفعات (Batch Processing)\",",
+        "تقاسم الوقت (Time-Sharing)\",",
+        "نموذج الخادم-الزبون",
+        "تشغيل تعدد البرامج\""
+      ],
+      "correct": 3,
+      "explanation": "كان أحد أهم ابتكارات الجيل الثالث إدخال تشغيل تعدد البرامج، الذي أتاح التنفيذ المتوازي لعدة مهام (Jobs) على نظام واحد."
+    },
+    {
+      "type": "single-choice",
+      "question": "أي الأنظمة سمحت لعدة مستخدمين بالعمل التفاعلي في الوقت نفسه على حاسوب؟",
+      "options": [
+        "CP/M وDOS",
+        "CTSS وMULTICS",
+        "OS/360 وWindows",
+        "Android وiOS"
+      ],
+      "correct": 1,
+      "explanation": "سمحت أنظمة تقاسم الوقت (Time-Sharing) مثل CTSS (Compatible Time-Sharing System) في معهد MIT وMULTICS بالعمل التفاعلي، وسمحت لعدة مستخدمين بالعمل في الوقت نفسه على حاسوب."
+    },
+    {
+      "type": "single-choice",
+      "question": "أي معالجات عامة الأغراض شكّلت منذ 1978 أساس ازدهار الحواسيب الشخصية (PC-Boom)؟",
+      "options": [
+        "Intel 80386",
+        "Intel Pentium",
+        "Intel 8086/8088",
+        "معالجات ARM\""
+      ],
+      "correct": 2,
+      "explanation": "شكّلت معالجات عامة الأغراض، بدءاً بـ Intel 8086/8088 (معالجات 16 بت، منذ 1978)، الأساس لازدهار الحواسيب الشخصية (PC-Boom)."
+    }
+  ]
+}

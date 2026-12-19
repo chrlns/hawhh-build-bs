@@ -1,0 +1,42 @@
+{
+  "lesson": "01-13-ueberblick-ueber-das-linux-system",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "ماذا يشمل نظام Linux الكامل (توزيعة) وفق الدرس؟",
+      "options": [
+        "نواة Linux في الشيفرة المصدرية فقط\",",
+        "نواة Linux مع مجموعة كبيرة من التطبيقات وبرامج الخدمات والمكتبات\",",
+        "التطبيقات والمكتبات فقط دون نواة\",",
+        "نواة Linux مع صدفة Windows (Shell)\""
+      ],
+      "correct": 1,
+      "explanation": "يشمل نظام Linux الكامل نواة Linux مع مجموعة كبيرة من التطبيقات وبرامج الخدمات والمكتبات."
+    },
+    {
+      "type": "single-choice",
+      "question": "أي عبارة عن Linux وUnix صحيحة وفق الدرس؟",
+      "options": [
+        "Linux هو Unix «حقيقي» بالمعنى القانوني.\",",
+        "يختلف Linux عن Unix اختلافاً تاماً في الوظيفة والسلوك.\",",
+        "Linux هو نظام محاكٍ لـ Unix يقلّد وظيفته وسلوكه.\",",
+        "Linux هو متباينة من Unix طوّرها البروفيسور Tanenbaum.\""
+      ],
+      "correct": 2,
+      "explanation": "Linux ليس Unix «حقيقياً» بالمعنى القانوني، بل هو نظام محاكٍ لـ Unix يقلّد وظيفته وسلوكه."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "أي مما يلي توزيعات Linux المذكورة في الدرس؟",
+      "options": [
+        "Debian",
+        "Windows NT",
+        "Red Hat/Fedora",
+        "Arch"
+      ],
+      "correct": [0, 2, 3],
+      "explanation": "من أشهر التوزيعات Debian وRed Hat/Fedora وSuSE وArch؛ Windows NT ليست توزيعة Linux."
+    }
+  ]
+}

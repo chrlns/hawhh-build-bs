@@ -1,0 +1,42 @@
+{
+  "lesson": "04-06-implementierung-in-unix-und-windows",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "أي نظام تشغيل يستخدم، بحسب الدرس، استراتيجية إحلال عالمية و«Page Daemon»؟",
+      "options": [
+        "Windows",
+        "Unix",
+        "كل من Unix وWindows",
+        "لا Unix ولا Windows"
+      ],
+      "correct": 1,
+      "explanation": "في الأنظمة المستندة إلى Unix، تُستخدم استراتيجية إحلال عالمية و«Page Daemon» الذي يفحص حالة الذاكرة دورياً ويرحّل الصفحات عند الحاجة."
+    },
+    {
+      "type": "single-choice",
+      "question": "ما مهمة عملية «Swapper» في الأنظمة المستندة إلى Unix؟",
+      "options": [
+        "هو يضبط حجم مجاميع العمل (Working Sets) للعمليات",
+        "هو يفحص حالة النظام دورياً",
+        "هو يُدخل العمليات كاملة ويُخرجها لتنظيم ضغط الذاكرة",
+        "هو يحاكي مؤشر ساعة فوق الصفحات لاستراتيجية الإحلال"
+      ],
+      "correct": 2,
+      "explanation": "عملية «Swapper» في الأنظمة المستندة إلى Unix تُدخل العمليات كاملة وتُخرجها لتنظيم ضغط الذاكرة."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "ما العبارات التي تنطبق، بحسب الدرس، على Windows؟",
+      "options": [
+        "تملك كل عملية مجموعة عمل (Working Set) دنيا وعليا",
+        "يفحص «Balance Set Manager» حالة النظام دورياً",
+        "يرحّل «Page Daemon» الصفحات عند الحاجة",
+        "تُستخدم استراتيجية إحلال عالمية"
+      ],
+      "correct": [0, 1],
+      "explanation": "في Windows تُستخدم استراتيجية إحلال محلية تستند إلى نموذج مجموعة العمل (Working Set Modell)؛ وتملك كل عملية مجموعة عمل دنيا وعليا، و«Balance Set Manager» يفحص حالة النظام دورياً. أما Page Daemon والاستراتيجية العالمية فتنتميان إلى Unix."
+    }
+  ]
+}

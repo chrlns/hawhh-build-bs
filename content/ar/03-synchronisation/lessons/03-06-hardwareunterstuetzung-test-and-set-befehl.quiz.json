@@ -1,0 +1,30 @@
+{
+  "lesson": "03-06-hardwareunterstuetzung-test-and-set-befehl",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "ماذا يتيح أمر Test-and-Set حسب الدرس؟",
+      "options": [
+        "قراءة عدة متغيرات بشكل ذري",
+        "التحقق من متغير وضبطه في خطوة واحدة غير قابلة للانقطاع",
+        "حماية متغير عبر مقاطعات العتاد (Hardware-Interrupts)",
+        "مشاركة متغير عبر جميع أنوية المعالج"
+      ],
+      "correct": 1,
+      "explanation": "يتيح أمر Test-and-Set التحقق من متغير وضبطه في خطوة واحدة غير قابلة للانقطاع."
+    },
+    {
+      "type": "single-choice",
+      "question": "ماذا يعيد أمر TestAndSet حسب الشيفرة شبهية عندما تكون المتغير الممرّر ذا قيمة 0؟",
+      "options": [
+        "false، وتبقى المتغير دون تغيير",
+        "false، وتُضبط المتغير على 1",
+        "true، وتُضبط المتغير على 1",
+        "true، وتُترك المتغير عند 0"
+      ],
+      "correct": 2,
+      "explanation": "في الشيفرة شبهية: إذا كان *i == 0 فُتُضبط *i على 1 وتُعاد القيمة true؛ وإلا تُعاد false."
+    }
+  ]
+}
