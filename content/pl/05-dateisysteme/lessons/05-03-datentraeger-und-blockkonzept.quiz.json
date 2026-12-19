@@ -1,0 +1,42 @@
+{
+  "lesson": "05-03-datentraeger-und-blockkonzept",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Jaki jest typowy rozmiar bloku, jak podano w lekcji?",
+      "options": [
+        "32 bajty lub 1 kilobajt",
+        "512 bajtów lub 4 kilobajty",
+        "8 kilobajtów lub 16 kilobajtów",
+        "1 MiB lub 4 MiB"
+      ],
+      "correct": 1,
+      "explanation": "Blok jest najmniejszą adresowalną jednostką i ma typowo rozmiar 512 bajtów lub 4 kilobajty."
+    },
+    {
+      "type": "single-choice",
+      "question": "Jaki skutek ma zbyt duży logiczny rozmiar bloku według lekcji?",
+      "options": [
+        "Prowadzi do marnowania miejsca przy małych plikach",
+        "Uniemożliwia adresowanie poprzez numery bloków",
+        "Zwiększa nakład zarządczy, w szczególności przy dużych plikach",
+        "Czyni kopie superbloku zbędnymi"
+      ],
+      "correct": 0,
+      "explanation": "Zbyt duży rozmiar bloku może prowadzić do marnowania miejsca przy małych plikach, podczas gdy zbyt mały rozmiar bloku powoduje duży nakład zarządczy, w szczególności przy dużych plikach."
+    },
+    {
+      "type": "single-choice",
+      "question": "Dlaczego systemy plików często zapisują kopie superbloku w różnych miejscach?",
+      "options": [
+        "Aby w razie potrzeby móc podwoić rozmiar bloku",
+        "Aby móc szybciej wyszukiwać wpisy katalogów",
+        "Aby chronić wpisy FAT przed manipulacją",
+        "Aby móc odtworzyć system plików w przypadku uszkodzeń sprzętowych, takich jak błędy powierzchni"
+      ],
+      "correct": 3,
+      "explanation": "Systemy plików często zapisują kopie superbloku, aby móc odtworzyć system plików w przypadku uszkodzeń sprzętowych, takich jak błędy powierzchni dysków twardych."
+    }
+  ]
+}

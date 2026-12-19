@@ -1,0 +1,42 @@
+{
+  "lesson": "03-10-monitore",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Przez kogo według lekcji zostaly wprowadzone monitory?",
+      "options": [
+        "Edsgera W. Dijkstrę i Gary'ego L. Petersona",
+        "C.A.R. Hoare'a i Per Brinch Hansena",
+        "Coffmana i Shoshaniego",
+        "Gary'ego L. Petersona i Per Brinch Hansena"
+      ],
+      "correct": 1,
+      "explanation": "Monitory są koncepcją synchronizacji, która została wprowadzona w 1974 roku przez C.A.R. Hoare'a i Per Brinch Hansena."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Jakie metody oferuje Java według lekcji do oczekiwania i powiadamiania wewnątrz monitora?",
+      "options": [
+        "wait()",
+        "notify()",
+        "notifyAll()",
+        "sleep()"
+      ],
+      "correct": [0, 1, 2],
+      "explanation": "Monitory oferują zmienne warunkowe: wait() zwalnia monitor i czeka, notify() budzi pojedynczy wątek, a notifyAll() budzi wszystkie oczekujące wątki."
+    },
+    {
+      "type": "single-choice",
+      "question": "Która z dwóch wersji użycia monitorów w Java jest według lekcji preferowana z powodów wydajnościowych?",
+      "options": [
+        "Zsynchronizowane metody",
+        "Obie wersje są równoważne",
+        "Zsynchronizowane bloki",
+        "Niezsynchronizowane metody z ręcznymi semaforami"
+      ],
+      "correct": 2,
+      "explanation": "W większości przypadków z powodów wydajnościowych należy preferować drugą wersję z zsynchronizowanymi blokami."
+    }
+  ]
+}

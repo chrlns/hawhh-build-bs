@@ -1,0 +1,42 @@
+{
+  "lesson": "03-08-verwaltung-von-pufferspeichern",
+  "generated": true,
+  "items": [
+    {
+      "type": "multiple-choice",
+      "question": "Które semafory są według lekcji typowo używane w problemie producent-konsument z buforami?",
+      "options": [
+        "Mutex do synchronizacji dostępu do bufora",
+        "Semafor ogólny do zliczania zajętych miejsc w buforze",
+        "Semafor ogólny do zliczania wolnych miejsc w buforze",
+        "Semafor binarny do zliczania aktywnych procesów-producentów"
+      ],
+      "correct": [0, 1, 2],
+      "explanation": "Typowo używa się trzech semaforów: mutexa do dostępu do bufora, semafora ogólnego dla zajętych oraz semafora ogólnego dla wolnych miejsc w buforze."
+    },
+    {
+      "type": "single-choice",
+      "question": "Czym jest inicjalizowany licznik wolnych miejsc w rozwiązaniu za pomocą semaforów?",
+      "options": [
+        "Zerem",
+        "Jedynką",
+        "n, rozmiarem bufora",
+        "Liczbą procesów-producentów"
+      ],
+      "correct": 2,
+      "explanation": "W inicjalizacji obowiązuje: »empty = n; // Zähler für freie Plätze, n = Puffergröße«."
+    },
+    {
+      "type": "single-choice",
+      "question": "Co według lekcji należy unikać w problemie producent-konsument?",
+      "options": [
+        "Zarówno przepełnienia (zbyt wiele elementów dla bufora), jak i niedopelnienia",
+        "Zbyt wysokiego priorytetu procesów-konsumentów",
+        "Jednoczesnego zapisu wszystkich producentów do bufora",
+        "Blokującego odczytu z pustego bufora"
+      ],
+      "correct": 0,
+      "explanation": "Wyzwaniem jest synchronizacja dostępu i zapewnienie, że nie wystąpi ani przepełnienie, ani niedopelnienie."
+    }
+  ]
+}

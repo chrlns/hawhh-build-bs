@@ -1,0 +1,42 @@
+{
+  "lesson": "03-18-strategien-gegen-deadlocks",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Który algorytm jest według lekcji znany do unikania zakleszczeń?",
+      "options": [
+        "Algorytm Petersona",
+        "Algorytm test-and-set",
+        "Algorytm bankiera Dijkstry",
+        "Algorytm FIFO"
+      ],
+      "correct": 2,
+      "explanation": "Znanym algorytmem do unikania zakleszczeń jest algorytm bankiera Dijkstry."
+    },
+    {
+      "type": "single-choice",
+      "question": "Czego wymaga algorytm bankiera według lekcji, co w praktyce często nie jest dostępne?",
+      "options": [
+        "Blokującego wykonania wszystkich procesów",
+        "Grafu przydziału zasobów bez cykli",
+        "Okresowej analizy całego systemu",
+        "Wiedzy z wyprzedzeniem o maksymalnych żądaniach zasobów wszystkich procesów"
+      ],
+      "correct": 3,
+      "explanation": "Algorytm bankiera wymaga wiedzy z wyprzedzeniem o maksymalnych żądaniach zasobów wszystkich procesów, co w praktyce często nie jest dostępne."
+    },
+    {
+      "type": "single-choice",
+      "question": "Jak według lekcji jest zapobiegane oczekiwanie cykliczne w ramach zapobiegania zakleszczeniom?",
+      "options": [
+        "Zasoby są przyznawane procesom według priorytetu",
+        "Zasoby są przydzielane wszystkim procesom jednocześnie",
+        "Zasoby są żądane w ustalonej kolejności",
+        "Zasoby są siłą odbierane po krótkim czasie"
+      ],
+      "correct": 2,
+      "explanation": "Aby uniknąć oczekiwania cyklicznego, zasoby są żądane w ustalonej kolejności."
+    }
+  ]
+}

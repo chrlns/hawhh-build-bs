@@ -1,0 +1,42 @@
+{
+  "lesson": "07-09-formatstring-angriffe",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Który specyfikator formatu może wykorzystać napastnik przy ataku na łańcuch formatu, aby nadpisywać dowolne miejsca w pamięci?",
+      "options": [
+        "%d",
+        "%x",
+        "%n",
+        "%s"
+      ],
+      "correct": 2,
+      "explanation": "Napastnik może użyć specjalnych specyfikatorów formatu, takich jak %n, aby nadpisywać dowolne miejsca w pamięci."
+    },
+    {
+      "type": "single-choice",
+      "question": "Która funkcja jest wymieniona w lekcji jako bezpieczna alternatywa do ostrożniejszego obchodzenia się z łańcuchami formatu?",
+      "options": [
+        "puts",
+        "snprintf",
+        "scanf",
+        "strcat"
+      ],
+      "correct": 1,
+      "explanation": "Ostrożne obchodzenie się z łańcuchami formatu i używanie bezpiecznych alternatyw, takich jak snprintf, są ważnymi środkami zaradczymi."
+    },
+    {
+      "type": "single-choice",
+      "question": "Która technika pomaga według lekcji unikać problemów z wiszącymi wskaźnikami (Dangling Pointers)?",
+      "options": [
+        "Losowanie adresów pamięci przy każdym uruchomieniu programu",
+        "Przesunięcie wszystkich wskaźników do obszaru sterty",
+        "»Zerowanie« wskaźników po zwolnieniu",
+        "Sprawdzanie rozmiaru bufora przed każdym zapisem"
+      ],
+      "correct": 2,
+      "explanation": "Staranne zarządzanie pamięcią i techniki takie jak »zerowanie« wskaźników po zwolnieniu mogą pomóc w uniknięciu takich problemów."
+    }
+  ]
+}

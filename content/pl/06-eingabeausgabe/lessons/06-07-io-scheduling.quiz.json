@@ -1,0 +1,42 @@
+{
+  "lesson": "06-07-io-scheduling",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Który algorytm planowania I/O wybiera żądanie z najkrótszym czasem poszukiwania i niesie przy tym ryzyko zagłodzenia żądań dla odległych sektorów?",
+      "options": [
+        "First-Come, First-Served (FCFS)",
+        "Shortest Seek Time First (SSTF)",
+        "SCAN (Elevator Algorithm)",
+        "C-SCAN (Circular SCAN)"
+      ],
+      "correct": 1,
+      "explanation": "Lekcja opisuje, że SSTF wybiera żądanie z najkrótszym czasem poszukiwania od aktualnej pozycji głowicy odczytu, niesie to jednak ryzyko zagłodzenia żądań dla odległych sektorów."
+    },
+    {
+      "type": "single-choice",
+      "question": "Który z wymienionych planistów I/O systemu Linux jest według lekcji używany głównie dla dysków półprzewodnikowych?",
+      "options": [
+        "CFQ (Completely Fair Queuing)",
+        "Deadline",
+        "NOOP",
+        "SSTF"
+      ],
+      "correct": 2,
+      "explanation": "Lekcja przedstawia NOOP jako prosty planista FIFO, który jest używany głównie dla dysków półprzewodnikowych (SSD)."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Które stwierdzenia dotyczące technik optymalizacji lekcji są poprawne?",
+      "options": [
+        "Techniki Read-Ahead przewidują przyszłe operacje odczytu i proaktywnie ładują dane do pamięci podręcznej",
+        "Write-Back opóźnia zapis na dysku twardym, aby połączyć kilka operacji zapisu",
+        "Łączenie I/O (I/O-Merging) rozdziela sąsiednie żądania I/O, aby zwiększyć liczbę fizycznych dostępów",
+        "Sortowanie porządkuje żądania według ich fizycznej pozycji na nośniku pamięci"
+      ],
+      "correct": [0, 1, 3],
+      "explanation": "Read-Ahead proaktywnie ładuje dane do pamięci podręcznej, Write-Back łączy kilka operacji zapisu, a sortowanie porządkuje żądania według ich fizycznej pozycji. Łączenie I/O łączy sąsiednie lub nakładające się żądania, aby zredukować liczbę fizycznych dostępów, a nie zwiększać ją."
+    }
+  ]
+}

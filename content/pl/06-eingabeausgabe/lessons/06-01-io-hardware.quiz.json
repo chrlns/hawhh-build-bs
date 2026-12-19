@@ -1,0 +1,42 @@
+{
+  "lesson": "06-01-io-hardware",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Które urządzenia są w lekcji wymienione jako typowe urządzenia wyjściowe?",
+      "options": [
+        "Klawiatury, myszy i czujniki",
+        "Dyski twarde i płyty DVD",
+        "Monitory, drukarki i ramiona robotów",
+        "Urządzenia sieciowe i gniazda sieciowe"
+      ],
+      "correct": 2,
+      "explanation": "Lekcja wymienia monitory, drukarki i ramiona robotów jako typowe urządzenia wyjściowe (z uwagą, że ramiona robotów mogą jeszcze nie być tak typowe). Klawiatury, myszy i czujniki są natomiast wymienione jako urządzenia wejściowe."
+    },
+    {
+      "type": "single-choice",
+      "question": "Według jakiego ogólnego podziału urządzenia wejścia-wyjścia są rozróżniane z punktu widzenia programowania?",
+      "options": [
+        "Na urządzenia wewnętrzne i zewnętrzne",
+        "Na urządzenia zorientowane na bloki (Block Devices) i urządzenia zorientowane na znaki (Character Devices)",
+        "Na urządzenia analogowe i cyfrowe",
+        "Na urządzenia sterowane przez procesor i samodzielne"
+      ],
+      "correct": 1,
+      "explanation": "Według lekcji ogólny podział rozróżnia między urządzeniami zorientowanymi na bloki (Block Devices) a urządzeniami zorientowanymi na znaki (Character Devices), przy czym istnieją również urządzenia, których nie można jednoznacznie przyporządkować."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Jakie zadania przejmuje system operacyjny według lekcji w obszarze wejścia-wyjścia?",
+      "options": [
+        "Inicjalizuje sprzęt",
+        "Steruje dostępami do urządzeń",
+        "Opracowuje urządzenia peryferyjne od strony sprzętowej",
+        "Dba o sprawiedliwy podział zasobów"
+      ],
+      "correct": [0, 1, 3],
+      "explanation": "Lekcja opisuje system operacyjny jako zarządcę sprzętu, który go inicjalizuje, steruje dostępami i dba o bezpieczny oraz sprawiedliwy podział zasobów. Opracowywanie urządzeń peryferyjnych od strony sprzętowej nie jest jednym z jego wymienionych zadań."
+    }
+  ]
+}

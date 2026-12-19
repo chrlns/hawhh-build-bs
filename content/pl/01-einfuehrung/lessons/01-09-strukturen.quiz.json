@@ -1,0 +1,42 @@
+{
+  "lesson": "01-09-strukturen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Jak według lekcji działa system operacyjny w systemach monolitycznych?",
+      "options": [
+        "Jako osobne procesy w trybie użytkownika",
+        "Jako »jeden program« w trybie jądra, którego wszystkie funkcje współdzielą wspólną przestrzeń adresową",
+        "Jako zbiór usług rozprowadzany przez sieć",
+        "Jako maszyna wirtualna na hiperwizorze"
+      ],
+      "correct": 1,
+      "explanation": "W systemach monolitycznych cały system operacyjny działa jako »jeden program« w trybie jądra; wszystkie funkcje współdzielą wspólną przestrzeń adresową."
+    },
+    {
+      "type": "single-choice",
+      "question": "Które z poniższych są według lekcji przykładami systemów monolitycznych?",
+      "options": [
+        "MINIX i GNU Hurd",
+        "Windows NT i macOS (Darwin)",
+        "Wczesne wersje Uniksa i jądro Linuksa",
+        "CTSS i MULTICS"
+      ],
+      "correct": 2,
+      "explanation": "W lekcji jako przykłady systemów monolitycznych wymienia się wczesne wersje Uniksa i jądro Linuksa."
+    },
+    {
+      "type": "single-choice",
+      "question": "Jaka jest wada systemów monolitycznych według lekcji?",
+      "options": [
+        "Wywołania funkcji mogą odbywać się tylko z dużym narzutem",
+        "Komponenty nie mogą korzystać ze wspólnej przestrzeni adresowej",
+        "Bezpośredni dostęp do zasobów sprzętowych nie jest możliwy",
+        "Błąd w jednej części systemu może potencjalnie spowodować awarię całego systemu"
+      ],
+      "correct": 3,
+      "explanation": "W systemach monolitycznych błąd w jednej części systemu może potencjalnie spowodować awarię całego systemu, co wpływa na stabilność i niezawodność."
+    }
+  ]
+}

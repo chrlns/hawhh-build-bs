@@ -1,0 +1,42 @@
+{
+  "lesson": "04-04-seitentabellen-und-ihre-implementierung",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Który element wpisu w tablicy stron wskazuje, czy strona znajduje się w pamięci głównej?",
+      "options": [
+        "Bit referencji",
+        "Bit ważności (valid bit)",
+        "Bit modyfikacji (dirty bit)",
+        "Prawa dostępu (read, write, execute)"
+      ],
+      "correct": 1,
+      "explanation": "Bit ważności (valid bit) wskazuje, czy strona znajduje się w pamięci głównej. Bit referencji jest natomiast ustawiany, gdy następuje odwołanie do strony."
+    },
+    {
+      "type": "single-choice",
+      "question": "Dla czego odwrócona tablica stron zawiera wpis?",
+      "options": [
+        "Dla każdej strony wirtualnej przestrzeni adresowej",
+        "Dla każdego działającego procesu w systemie",
+        "Dla każdego wirtualnego numeru strony z identyfikatorem procesu",
+        "Dla każdej fizycznej ramki strony"
+      ],
+      "correct": 3,
+      "explanation": "W przeciwieństwie do konwencjonalnych tablic stron, odwrócona tablica stron zawiera wpis dla każdej fizycznej ramki strony, dzięki czemu rozmiar tablicy jest proporcjonalny do pamięci fizycznej."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Które stwierdzenia dotyczące wielopoziomowych (dwupoziomowych) tablic stron są prawdziwe?",
+      "options": [
+        "Adres wirtualny dzielony jest na indeks zewnętrzny, indeks wewnętrzny i offset",
+        "Nie wszystkie tablice drugiego poziomu muszą być stale utrzymywane w pamięci",
+        "Minimalizują czas translacji adresów",
+        "Każda strona wirtualna ma wpis w jednej dużej tablicy"
+      ],
+      "correct": [0, 1],
+      "explanation": "W systemie dwupoziomowym adres dzielony jest na trzy części, a oszczędza się miejsce w pamięci, ponieważ nie wszystkie tablice drugiego poziomu muszą być stale w pamięci. Czas translacji adresów może jednak dzięki temu podejściu potencjalnie wzrosnąć."
+    }
+  ]
+}

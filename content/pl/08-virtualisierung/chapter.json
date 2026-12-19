@@ -1,0 +1,8 @@
+{
+  "id": "08-virtualisierung",
+  "title": "Wirtualizacja",
+  "number": 8,
+  "description": "Hiperwizory, kontenery i techniczne elementy składowe wirtualizacji.",
+  "source": "materials/Skript/Betriebssysteme/08_virtualisierung.tex",
+  "machine_translated": true
+}

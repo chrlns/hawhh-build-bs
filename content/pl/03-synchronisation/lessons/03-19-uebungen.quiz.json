@@ -1,0 +1,66 @@
+{
+  "lesson": "03-19-uebungen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Jaka jest według lekcji decydująca różnica między semaforem a mutexem?",
+      "options": [
+        "Mutex może być tworzony tylko przez jądro systemu operacyjnego",
+        "Mutex można zwykle odblokować tylko tym procesem, który go również zablokował",
+        "Semafor nie może nigdy przyjąć wartości 0",
+        "Mutex nie posiada kolejki dla zablokowanych procesów"
+      ],
+      "correct": 1,
+      "explanation": "Semafory można zwykle używać bez ograniczeń przez każdy proces, mutex można zwykle odblokować tylko tym procesem, który go również zablokował."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Które operacje należą do podstawowych funkcji dostępu semafora?",
+      "options": [
+        "P(S) (»przejście«)",
+        "V(S) (»wyjście«)",
+        "L(S) (»lock«)",
+        "X(S) (»xor«)"
+      ],
+      "correct": [0, 1],
+      "explanation": "Podstawowa struktura semafora składa się obok zmiennej zliczającej i kolejki z dwóch atomowych funkcji dostępu P(S) i V(S)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Co mówi lekcja o rozkazie test-and-set?",
+      "options": [
+        "Ustawia zmienną tylko wtedy, gdy ma ona wartość 1",
+        "Do tego potrzebuje kolejki w jądrze systemu operacyjnego",
+        "Sprawdza i ustawia zmienną w jednym, nieprzerywalnym kroku",
+        "Zapobiega blokującym operacjom przy odczycie i zapisie"
+      ],
+      "correct": 2,
+      "explanation": "Rozkaz test-and-set pozwala na sprawdzenie i ustawienie zmiennej w jednym, nieprzerywalnym kroku, i jest tym samym sprzętową podstawą mechanizmów blokady."
+    },
+    {
+      "type": "single-choice",
+      "question": "Co charakteryzuje adresowanie pośrednie przy przekazywaniu komunikatów?",
+      "options": [
+        "Nadawca explicite określa odbiorcę komunikatu",
+        "Komunikacja odbywa się wyłącznie przez rozgłaszanie (broadcast)",
+        "Nadawca i odbiorca muszą być pokrewnymi procesami",
+        "Komunikaty są wysyłane do stacji pośredniej, takiej jak skrzynka pocztowa lub port"
+      ],
+      "correct": 3,
+      "explanation": "Przy adresowaniu pośrednim komunikaty są wysyłane do stacji pośredniej (np. skrzynki pocztowej lub portu), skąd mogą być odebrane przez odbiorcę; odsprzęga to nadawcę i odbiorcę."
+    },
+    {
+      "type": "single-choice",
+      "question": "Jaka jest różnica między blokującym a nieblokującym wysyłaniem przy przekazywaniu komunikatów?",
+      "options": [
+        "Przy blokującym wysyłaniu nadawca czeka na potwierdzenie odbiorcy, przy nieblokującym wysyłaniu kontynuuje wykonanie, jak tylko komunikat zostanie wysłany",
+        "Przy blokującym wysyłaniu odbiorca nigdy nie odbiera, przy nieblokującym wysyłaniu zawsze",
+        "Przy blokującym wysyłaniu dwa procesy wysyłają jednocześnie, przy nieblokującym kolejno",
+        "Przy blokującym wysyłaniu komunikat jest odrzucany, przy nieblokującym dostarczany"
+      ],
+      "correct": 0,
+      "explanation": "Przy blokującym wysyłaniu nadawca jest blokowany, aż komunikat zostanie potwierdzony przez odbiorcę; przy nieblokującym wysyłaniu nadawca kontynuuje wykonanie, jak tylko komunikat zostanie wysłany."
+    }
+  ]
+}

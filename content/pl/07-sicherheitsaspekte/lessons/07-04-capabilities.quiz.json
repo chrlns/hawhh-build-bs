@@ -1,0 +1,42 @@
+{
+  "lesson": "07-04-capabilities",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Gdzie przy możliwościach (capabilities) zapisywane są prawa dostępu?",
+      "options": [
+        "Dla obiektu w centralnej liście systemu operacyjnego",
+        "Nie dla obiektu, lecz dla podmiotu (procesu lub użytkownika)",
+        "Wyłącznie w sprzęcie procesora",
+        "Jednorazowo przy starcie systemu w pamięci jądra"
+      ],
+      "correct": 1,
+      "explanation": "Przy możliwościach (capabilities) prawa dostępu są zapisywane nie dla obiektu, lecz dla podmiotu (procesu lub użytkownika)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Jaka jest istotna wada podejścia opartego na możliwościach (capabilities)?",
+      "options": [
+        "Konieczność utrzymywania własnej ACL dla każdego obiektu",
+        "Niekorzyści wydajnościowe przez przeszukiwanie długich list kontroli dostępu",
+        "Utrata wszystkich praw dostępu przy każdym uruchomieniu programu",
+        "Trudność cofnięcia lub modyfikacji praw dostępu do określonego obiektu"
+      ],
+      "correct": 3,
+      "explanation": "Istotną wadą jest trudność cofnięcia lub modyfikacji praw dostępu do określonego obiektu, ponieważ uprawnienia są zapisane rozproszenie u procesów."
+    },
+    {
+      "type": "single-choice",
+      "question": "W jakich architekturach systemowych możliwości (capabilities) oferują według lekcji szczególnie interesujące możliwości implementacji granularnej kontroli dostępu?",
+      "options": [
+        "W systemach jednoużytkownikowych ze stałym podziałem",
+        "W systemach bez zarządzania pamięcią",
+        "W systemach rozproszonych i architekturach mikojądrowych",
+        "W czystych systemach graficznych bez podłączenia sieciowego"
+      ],
+      "correct": 2,
+      "explanation": "Możliwości (capabilities) oferują szczególnie w systemach rozproszonych i architekturach mikojądrowych interesujące możliwości implementacji granularnej kontroli dostępu."
+    }
+  ]
+}

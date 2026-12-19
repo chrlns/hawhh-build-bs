@@ -1,0 +1,42 @@
+{
+  "lesson": "05-09-zuverlaessigkeit",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Jakie narzędzie do sprawdzania spójności jest według lekcji stosowane dla systemów plików NTFS?",
+      "options": [
+        "fsck",
+        "scandisk",
+        "chkdsk",
+        "e2fsck"
+      ],
+      "correct": 2,
+      "explanation": "Lekcja wymienia `scandisk` dla systemów plików FAT, `chkdsk` dla NTFS i `fsck` dla systemów opartych na Uniksie."
+    },
+    {
+      "type": "single-choice",
+      "question": "Dlaczego aktualne systemy plików, takie jak ZFS czy btrfs, co do zasady zapisują sumy kontrolne dla wszystkich bloków danych?",
+      "options": [
+        "Aby zwiększyć prędkość odczytu bloków danych",
+        "Aby przynajmniej móc wykrywać błędy odczytu bloków danych",
+        "Aby automatycznie porządkować zduplikowane bloki",
+        "Aby chronić superblok w przypadku awarii systemu"
+      ],
+      "correct": 1,
+      "explanation": "Ponieważ również dyski SSD starzeją się z czasem, a bloki danych stają się coraz trudniejsze do odczytu, takie systemy plików zapisują sumy kontrolne, dzięki czemu błędy są przynajmniej wykrywane (choć jeszcze nie usuwane)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Jaki skutek mają defekty powierzchni na mechanicznym dysku twardym według lekcji?",
+      "options": [
+        "Tablica partycji staje się nieczytelna",
+        "Superblok systemu plików ulega uszkodzeniu",
+        "Poszczególne bloki dysku nie mogą już zostać odczytane",
+        "Wszystkie metadane zostają bezpowrotnie utracone"
+      ],
+      "correct": 2,
+      "explanation": "Powstające z czasem defekty powierzchni powodują, że poszczególne bloki dysku twardego nie mogą już zostać odczytane."
+    }
+  ]
+}

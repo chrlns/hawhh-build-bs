@@ -1,0 +1,42 @@
+{
+  "lesson": "03-14-pipes",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Jaka jest minimalna pojemność (bufor wewnętrzny) potoku według standardu POSIX?",
+      "options": [
+        "Co najmniej 16 bajtów",
+        "Co najmniej 256 bajtów",
+        "Co najmniej 512 bajtów",
+        "Co najmniej 4 KiB"
+      ],
+      "correct": 2,
+      "explanation": "Potoki mają stałą pojemność (bufor wewnętrzny), co najmniej 512 bajtów według standardu POSIX."
+    },
+    {
+      "type": "single-choice",
+      "question": "Co odróżnia potoki nazwane (FIFOs) od potoków nienazwanych?",
+      "options": [
+        "Potoki nazwane są zarządzane wyłącznie przez jądro systemu operacyjnego",
+        "Potoki nazwane działają zgodnie z zasadą LIFO",
+        "Potoki nazwane można używać tylko między pokrewnymi procesami",
+        "Potoki nazwane pozwalają na komunikację między niepokrewnymi procesami i są widoczne w systemie plików"
+      ],
+      "correct": 3,
+      "explanation": "Potoków nienazwanych można używać tylko między pokrewnymi procesami; potoki nazwane (FIFOs) pozwalają na komunikację między niepokrewnymi procesami i są widoczne w systemie plików."
+    },
+    {
+      "type": "single-choice",
+      "question": "Kiedy według lekcji proces odczytujący jest blokowany?",
+      "options": [
+        "Gdy potok zostanie całkowicie opróżniony i zamknięty",
+        "Gdy chce odczytać więcej bajtów, niż aktualnie znajduje się w potoku",
+        "Gdy proces zapisujący otworzył potok",
+        "Gdy potok przekracza rozmiar 16 stron"
+      ],
+      "correct": 1,
+      "explanation": "Proces odczytujący jest blokowany, gdy chce odczytać więcej bajtów, niż aktualnie znajduje się w potoku."
+    }
+  ]
+}

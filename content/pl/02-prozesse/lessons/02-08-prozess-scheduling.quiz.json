@@ -1,0 +1,42 @@
+{
+  "lesson": "02-08-prozess-scheduling",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Który algorytm planowania jako następny wybiera proces o najkrótszym oczekiwanym czasie wykonania?",
+      "options": [
+        "FCFS",
+        "Round-Robin",
+        "SJF",
+        "SRTF"
+      ],
+      "correct": 2,
+      "explanation": "SJF jest nieprzerywanym algorytmem, który jako następny wybiera proces o najkrótszym oczekiwanym czasie wykonania."
+    },
+    {
+      "type": "single-choice",
+      "question": "Jaka jest wadą algorytmu FCFS?",
+      "options": [
+        "Nawet krótko działające procesy mogą musieć długo czekać, jeśli stoją za długim procesem",
+        "Wymaga z góry znanych czasów wykonania wszystkich procesów",
+        "Przerywa działające procesy przy każdym napływającym procesie",
+        "Przydziela każdemu procesowi stały kwant czasu"
+      ],
+      "correct": 0,
+      "explanation": "FCFS ma tę wadę, że nawet krótko działające procesy mogą długo czekać na wykonanie, jeśli stoją w kolejce za długim procesem."
+    },
+    {
+      "type": "single-choice",
+      "question": "Co głosi »No Free Lunch Theorem« (Wolpert/Macready 1997) w kontekście planowania?",
+      "options": [
+        "Dla systemów wsadowych nie istnieje optymalny algorytm",
+        "Systemy interaktywne zawsze potrzebują Round-Robin",
+        "Każdy algorytm planowania nadaje się jednakowo dla wszystkich systemów",
+        "Nie istnieje uniwersalnie optymalny algorytm planowania dla wszystkich przypadków zastosowań"
+      ],
+      "correct": 3,
+      "explanation": "Zgodnie z No Free Lunch Theorem nie istnieje uniwersalnie optymalny algorytm planowania, który nadawałby się jednakowo do wszystkich przypadków zastosowań."
+    }
+  ]
+}

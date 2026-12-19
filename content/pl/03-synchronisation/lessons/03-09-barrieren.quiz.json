@@ -1,0 +1,42 @@
+{
+  "lesson": "03-09-barrieren",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Co opisuje podstawowa koncepcja bariery?",
+      "options": [
+        "Każdy wątek może natychmiast kontynuować, gdy zakończy swoją fazę",
+        "Określona liczba wątków zatrzymuje się, aż wszystkie uczestniczące wątki osiągną ten punkt; dopiero wtedy wszystkie mogą jednocześnie kontynuować",
+        "Tylko jeden wątek może przejść barierę, wszyscy inni czekają pojedynczo",
+        "Wątki są kończone, gdy osiągną barierę"
+      ],
+      "correct": 1,
+      "explanation": "Przy barierze określona liczba wątków zatrzymuje się w punkcie i czeka, aż wszystkie uczestniczące wątki osiągną ten punkt; dopiero wtedy wszystkie mogą jednocześnie kontynuować."
+    },
+    {
+      "type": "single-choice",
+      "question": "Która klasa z biblioteki standardowej Java jest według lekcji w praktyce używana zamiast własnej implementacji bariery?",
+      "options": [
+        "Semaphore",
+        "ReentrantLock",
+        "CyclicBarrier",
+        "Thread"
+      ],
+      "correct": 2,
+      "explanation": "W praktyce nie używałbyś pokazanej implementacji Java, lecz klasy CyclicBarrier z biblioteki standardowej Java."
+    },
+    {
+      "type": "single-choice",
+      "question": "Do czego służy w pokazanej implementacji binarny semafor »mutex«?",
+      "options": [
+        "Do ochrony sekcji krytycznej, w której aktualizowana jest zmienna zliczająca count",
+        "Do powstrzymywania wątków w kolejce gate",
+        "Do podwojenia liczby wątków w barierze",
+        "Do ochrony biblioteki standardowej Java przed dostępami"
+      ],
+      "correct": 0,
+      "explanation": "Używa się binarnego semafora »mutex«, aby chronić sekcję krytyczną, w której aktualizowana jest zmienna zliczająca count."
+    }
+  ]
+}

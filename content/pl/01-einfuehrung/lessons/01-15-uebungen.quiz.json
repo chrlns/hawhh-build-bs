@@ -1,0 +1,57 @@
+{
+  "lesson": "01-15-uebungen",
+  "generated": true,
+  "items": [
+    {
+      "type": "text-input",
+      "question": "Kto opracował Linuksa?",
+      "answer": "Linus Torvalds",
+      "explanation": "Linuks został opracowany przez fińskiego studenta Linusa Torvaldsa (zadanie 3 ze strony z ćwiczeniami, udokumentowane w lekcji »Podstawy Linuksa«)."
+    },
+    {
+      "type": "text-input",
+      "question": "W którym roku powstał Linuks?",
+      "pattern": "^1991$",
+      "explanation": "Historia Linuksa rozpoczyna się w 1991 roku (zadanie 2/3 ze strony z ćwiczeniami, udokumentowane w lekcji »Podstawy Linuksa«)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Czym według lekcji jest proces w istocie?",
+      "options": [
+        "Stałe miejsce przechowywania programów na dysku",
+        "Komponent sprzętowy CPU wykonujący polecenia",
+        "Program wykonywalny wczytany do pamięci",
+        "Połączenie sieciowe między dwiema aplikacjami"
+      ],
+      "correct": 2,
+      "explanation": "Proces jest w istocie programem wykonywalnym wczytanym do pamięci (do zadania 5: różnica program/proces)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Co według lekcji stanowią wywołania systemowe (syscalle)?",
+      "options": [
+        "Znormalizowany system plików dla wszystkich systemów operacyjnych",
+        "Krytyczną granicę bezpieczeństwa między trybem użytkownika a trybem jądra",
+        "Protokół komunikacyjny między różnymi komputerami",
+        "Komponent planera (schedulera) jądra"
+      ],
+      "correct": 1,
+      "explanation": "Wywołania systemowe umożliwiają kontrolowany dostęp do zasobów systemowych i stanowią krytyczną granicę bezpieczeństwa między trybem użytkownika a trybem jądra (do zadania 6)."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Które z poniższych są według lekcji głównymi komponentami nowoczesnego systemu operacyjnego (do zadania 7)?",
+      "options": [
+        "Jądro",
+        "Powłoka",
+        "Hiperwizor",
+        "BIOS"
+      ],
+      "correct": [
+        0,
+        1
+      ],
+      "explanation": "Główne komponenty obejmują jądro, powłokę, sterowniki oraz różne planery i menedżery; hiperwizor i BIOS nie są komponentami systemu operacyjnego."
+    }
+  ]
+}

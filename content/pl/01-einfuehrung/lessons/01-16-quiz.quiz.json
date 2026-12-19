@@ -1,0 +1,87 @@
+{
+  "lesson": "01-16-quiz",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Jak według lekcji wprowadzano programy do komputera Zuse Z3?",
+      "options": [
+        "Przez fizyczne przepinanie kabli i przełączników",
+        "Przez bezpośrednie wpisywanie na konsoli operatorskiej",
+        "Przez wczytywanie taśm dziurkowanych",
+        "Przez wczytywanie z sieci"
+      ],
+      "correct": 2,
+      "explanation": "W Zuse Z3 programy wprowadzano przez wczytywanie taśm dziurkowanych (w ENIAC często przez fizyczne przepinanie kabli i przełączników)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Który język programowania wysokiego poziomu został opracowany w drugiej generacji i uprościł programowanie?",
+      "options": [
+        "Java",
+        "Fortran",
+        "C",
+        "Rust"
+      ],
+      "correct": 1,
+      "explanation": "Opracowano Fortran i inne języki programowania wysokiego poziomu, co uprościło programowanie i otworzyło dostęp do komputerów szerszej grupie użytkowników."
+    },
+    {
+      "type": "text-input",
+      "question": "Jak brzmi nazwa pierwszego kompleksowego systemu operacyjnego opracowanego dla serii IBM System/360?",
+      "answer": "OS/360",
+      "explanation": "Dla serii IBM System/360 opracowano pierwszy kompleksowy system operacyjny OS/360."
+    },
+    {
+      "type": "single-choice",
+      "question": "Który model rozszerza koncepcję mikrojądra i nadaje się szczególnie do systemów rozproszonych i dużych komputerów klastrowych?",
+      "options": [
+        "System monolityczny",
+        "Przetwarzanie wsadowe (batch processing)",
+        "Time-sharing",
+        "Model klient-serwer"
+      ],
+      "correct": 3,
+      "explanation": "Model klient-serwer rozszerza koncepcję mikrojądra i nadaje się szczególnie do systemów rozproszonych i dużych komputerów klastrowych."
+    },
+    {
+      "type": "single-choice",
+      "question": "Do czego służy journalowanie według lekcji?",
+      "options": [
+        "Aby operacje zapisu były zapisywane skompresowane",
+        "Aby w przypadku awarii zasilania integralność systemu plików mogła zostać szybciej przywrócona",
+        "Aby wszyscy użytkownicy byli powiadamiani o zmianach w plikach",
+        "Aby pamięć operacyjna była szybciej opróżniana"
+      ],
+      "correct": 1,
+      "explanation": "Przy journalowaniu operacje zapisu są najpierw zapisywane w rodzaju protokołu, aby w przypadku awarii zasilania integralność systemu plików mogła zostać szybciej przywrócona."
+    },
+    {
+      "type": "single-choice",
+      "question": "Z czego według lekcji sukces Linuksa w porównaniu z MINIX-em wynikał raczej niż z techniki?",
+      "options": [
+        "Z bardziej eleganckiej technicznie architektury mikrojądra Linuksa",
+        "Z większej liczby deweloperów w latach 90.",
+        "Z licencjonowania: Linuks dzięki GPL był wolno dostępny, MINIX w tamtym czasie nie",
+        "Z lepszej przydatności do serwerów Uniwersytetu w Helsinkach"
+      ],
+      "correct": 2,
+      "explanation": "Lekcja podkreśla, że sukces miał raczej przyczyny w licencjonowaniu niż w technice, ponieważ Linuks dzięki GPL był wolno dostępny – w przeciwieństwie do MINIX-a w tamtym czasie."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Na jakich systemach działa Linuks według lekcji (także na dość »egzotycznych« systemach komputerowych)?",
+      "options": [
+        "Na ekspresach do kawy",
+        "Na kartach chipowych",
+        "Na tosterach",
+        "Na faksach z systemem proprietarnym"
+      ],
+      "correct": [
+        0,
+        1
+      ],
+      "explanation": "Linuks działa na prawie każdej platformie komputerowej, »nawet na dość egzotycznych systemach komputerowych, takich jak ekspresy do kawy i karty chipowe«."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "lesson": "07-08-sicherheitsluecken",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Która cecha nowoczesnych procesorów zapobiega wykonywaniu danych w segmentach niebędących kodem?",
+      "options": [
+        "Tryb chroniony (Protected Mode)",
+        "Bit NX (No-eXecute)",
+        "Stack-Protector",
+        "Przełączanie ochrony pamięci (Paging)"
+      ],
+      "correct": 1,
+      "explanation": "Nowoczesne procesory wspierają ochronę wykonania danych przez bit NX (No-eXecute), który zapobiega wykonywaniu danych w segmentach niebędących kodem."
+    },
+    {
+      "type": "single-choice",
+      "question": "Jaki jest cel techniki return-to-libc?",
+      "options": [
+        "Wstrzyknięcie własnego szkodliwego kodu bezpośrednio do obszaru danych",
+        "Usunięcie wszystkich bibliotek systemu operacyjnego",
+        "Manipulacja powrotem tak, że wskazuje on na już obecną w pamięci funkcję biblioteczną",
+        "Losowanie adresów pamięci wszystkich programów"
+      ],
+      "correct": 2,
+      "explanation": "Zamiast wstrzykiwać własny kod, manipuluje się powrotem tak, że wskazuje on na już obecną w pamięci funkcję biblioteczną, często funkcję system()."
+    },
+    {
+      "type": "single-choice",
+      "question": "Jak działa losowanie układu przestrzeni adresowej (ASLR)?",
+      "options": [
+        "Szyfruje kod programu przy każdej kompilacji",
+        "Usuwa po każdym uruchomieniu programu wszystkie segmenty danych",
+        "Sprawdza każdą operację zapisu w pamięci pod kątem przekroczeń",
+        "Losuje adresy pamięci segmentów programu i bibliotek przy każdym uruchomieniu programu"
+      ],
+      "correct": 3,
+      "explanation": "ASLR losuje adresy pamięci segmentów programu i bibliotek przy każdym uruchomieniu programu, co utrudnia napastnikom przewidywanie dokładnych adresów."
+    }
+  ]
+}

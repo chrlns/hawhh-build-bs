@@ -1,0 +1,42 @@
+{
+  "lesson": "06-05-hardware-komponenten",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Który problem dysków SSD musi być adresowany przez wyrównywanie zużycia (Wear-Leveling)?",
+      "options": [
+        "Swobodny dostęp do danych nie jest przy SSD możliwy",
+        "Komórki pamięci mają ograniczoną liczbę cykli zapisu",
+        "SSD potrzebują obracających się talerzy do dostępu do danych",
+        "Kontroler SSD nie może rozłożyć dostępów"
+      ],
+      "correct": 1,
+      "explanation": "Lekcja wyjaśnia, że komórki pamięci w dyskach SSD mają ograniczoną liczbę cykli zapisu, dlatego algorytmy kontrolera w ramach wyrównywania zużycia muszą zapewnić jednolite rozłożenie operacji zapisu."
+    },
+    {
+      "type": "single-choice",
+      "question": "Przez co wewnątrz jądra Linux jest zdefiniowana częstotliwość systemowego przerwania timera?",
+      "options": [
+        "Przez liczbę rdzeni procesora",
+        "Przez rozmiar pamięci głównej",
+        "Przez stałą HZ",
+        "Przez liczbę kolejek wykonania"
+      ],
+      "correct": 2,
+      "explanation": "Według lekcji systemowe przerwanie timera jest wyzwalane z stałą częstotliwością, która jest nazywana częstotliwością tików (Tick-Rate) i jest zdefiniowana przez stałą HZ; typowe wartości mieszczą się w przedziale od 100 do 1000 Hz."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Jakie zadania spełnia przerwanie timera według lekcji?",
+      "options": [
+        "Aktualizacja czasu pracy systemu i zegara systemowego",
+        "Inicjalizacja systemu plików przy starcie systemu",
+        "Sprawdzanie przydziałów czasu procesów i inicjowanie zmiany zadań",
+        "Równoważenie kolejek wykonania w systemach wieloprocesorowych"
+      ],
+      "correct": [0, 2, 3],
+      "explanation": "Lekcja wymienia między innymi aktualizację czasu pracy systemu i zegara systemowego, równoważenie kolejek wykonania w systemach wieloprocesorowych oraz sprawdzanie przydziałów czasu procesów z inicjowaniem zmiany zadań. Inicjalizacja systemu plików nie jest wymieniona jako zadanie przerwania timera."
+    }
+  ]
+}

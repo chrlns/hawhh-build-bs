@@ -1,0 +1,42 @@
+{
+  "lesson": "03-15-shared-memory",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Które wywołanie systemowe tworzy region współdzielonej pamięci lub wyszukuje istniejący?",
+      "options": [
+        "shmat",
+        "msgget",
+        "shmget",
+        "msgsnd"
+      ],
+      "correct": 2,
+      "explanation": "Pierwszym krokiem użycia współdzielonej pamięci jest utworzenie lub wyszukanie regionu współdzielonej pamięci za pomocą shmget(key, size, flag)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Kto według lekcji jest odpowiedzialny za synchronizację dostępu do obszaru współdzielonej pamięci?",
+      "options": [
+        "Jądro systemu operacyjnego automatycznie",
+        "Planista systemu operacyjnego",
+        "Sam region współdzielonej pamięci",
+        "Programista, np. za pomocą semaforów lub mutexów"
+      ],
+      "correct": 3,
+      "explanation": "Synchronizacja dostępu leży w odpowiedzialności programisty; w tym celu trzeba używać dodatkowych mechanizmów, takich jak semafory lub mutexy."
+    },
+    {
+      "type": "single-choice",
+      "question": "Które wywołanie służy do wysłania komunikatu do kolejki komunikatów?",
+      "options": [
+        "msgrcv",
+        "msgctl",
+        "msgsnd",
+        "msgget"
+      ],
+      "correct": 2,
+      "explanation": "Wysyłanie komunikatu odbywa się w UNIX za pomocą msgsnd(msgqid, &msg, length, flag)."
+    }
+  ]
+}

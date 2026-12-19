@@ -1,0 +1,90 @@
+{
+  "lesson": "05-12-quiz",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "W którym roku wprowadzono system plików UNIX-V7?",
+      "options": [
+        "1969",
+        "1979",
+        "1989",
+        "1991"
+      ],
+      "correct": 1,
+      "explanation": "System plików UNIX-V7 został wprowadzony w roku 1979 i zdefiniował podstawowe zasady, które są stosowane do dziś w wielu nowoczesnych systemach plików."
+    },
+    {
+      "type": "single-choice",
+      "question": "Jak ext2 organizuje nośnik danych, aby ułatwić zarządzanie dużymi systemami plików?",
+      "options": [
+        "W cylindrach",
+        "W sektorach",
+        "W segmentach",
+        "W grupach bloków"
+      ],
+      "correct": 3,
+      "explanation": "Ext2 organizuje nośnik danych w grupy bloków, co ułatwia zarządzanie dużymi systemami plików i poprawia wydajność."
+    },
+    {
+      "type": "single-choice",
+      "question": "Jakie narzędzie oferuje ext2 do sprawdzania i naprawy systemu plików po nieoczekiwanych awariach systemu?",
+      "options": [
+        "chkdsk",
+        "scandisk",
+        "e2fsck",
+        "fsck"
+      ],
+      "correct": 2,
+      "explanation": "Ext2 oferuje narzędzia takie jak `e2fsck` do sprawdzania i naprawy systemu plików po nieoczekiwanych awariach systemu."
+    },
+    {
+      "type": "single-choice",
+      "question": "Co, według lekcji, zawiera każdy i-węzeł systemu plików UNIX-V7?",
+      "options": [
+        "Atrybuty pliku oraz wskaźniki na odpowiadające mu bloki danych",
+        "Wyłącznie nazwę odpowiadającego pliku",
+        "Kopię tablicy partycji partycji",
+        "Kod programu ładującego partycji"
+      ],
+      "correct": 0,
+      "explanation": "Każdy i-węzeł zawiera atrybuty pliku oraz wskaźniki na odpowiadające mu bloki danych."
+    },
+    {
+      "type": "single-choice",
+      "question": "Która metoda alokacji wykorzystuje osobną tablicę zawierającą wpis dla każdego bloku nośnika danych (porównaj z zadaniem ćwiczeniowym 5)?",
+      "options": [
+        "Alokacja ciągła",
+        "Tablica alokacji plików (FAT)",
+        "Alokacja za pomocą listy połączonej",
+        "System i-węzłów"
+      ],
+      "correct": 1,
+      "explanation": "FAT zawiera dla każdego bloku nośnika danych wpis, który albo wskazuje na następny blok pliku, albo oznacza koniec pliku."
+    },
+    {
+      "type": "single-choice",
+      "question": "Jaki rozmiar bloku jest w lekcji wymieniany jako często stosowany rozmiar standardowy?",
+      "options": [
+        "4 KiB",
+        "1 KiB",
+        "8 KiB",
+        "64 KiB"
+      ],
+      "correct": 0,
+      "explanation": "Typowe rozmiary bloków wahają się od 1 KiB (klasyczny UNIX) do 64 KiB (MS-DOS/Windows), przy czym 4 KiB stanowi często stosowany rozmiar standardowy."
+    },
+    {
+      "type": "single-choice",
+      "question": "Jaki problem powstaje przy alokacji za pomocą listy połączonej przy dostępie losowym?",
+      "options": [
+        "Niezbędnie powstaje marnowanie miejsca przy każdym pliku",
+        "Plik musi zostać w całości wczytany do pamięci głównej",
+        "Trzeba przejść przez cały łańcuch, co prowadzi do spadku wydajności",
+        "Nie można tworzyć dużych plików"
+      ],
+      "correct": 2,
+      "explanation": "Alokacja za pomocą listy połączonej może przy dostępie losowym prowadzić do spadku wydajności, ponieważ trzeba przejść przez cały łańcuch."
+    }
+  ]
+}

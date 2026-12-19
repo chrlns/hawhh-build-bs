@@ -1,0 +1,49 @@
+{
+  "lesson": "02-15-uebungen",
+  "generated": true,
+  "items": [
+    {
+      "type": "multiple-choice",
+      "question": "Proszę podać trzy główne stany procesu (do zadania 2): które trzy stany do nich należą?",
+      "options": [
+        "Gotowy (Ready)",
+        "Wykonywany (Running)",
+        "Zablokowany (Waiting)",
+        "Zamrożony (Frozen)",
+        "Zarchiwizowany (Archived)"
+      ],
+      "correct": [0, 1, 2],
+      "explanation": "Podstawowe stany procesu to Gotowy (Ready), Wykonywany (Running) i Zablokowany (Waiting)."
+    },
+    {
+      "type": "text-input",
+      "question": "Jak brzmi skrót od blok kontrolny procesu (do zadania 3)?",
+      "answer": "PCB",
+      "explanation": "Blok kontrolny procesu (PCB) jest strukturą danych, która przechowuje wszystkie istotne informacje o procesie."
+    },
+    {
+      "type": "text-input",
+      "question": "Przez które wywołanie systemowe odbywa się tradycyjnie tworzenie procesów w Unix/Linux (do zadania 7)?",
+      "pattern": "^fork(\\(\\))?$",
+      "explanation": "Tworzenie procesów w Unix/Linux odbywa się tradycyjnie przez wywołanie systemowe fork()."
+    },
+    {
+      "type": "single-choice",
+      "question": "W ramach którego pojęcia powiązane wątki są wykonywane jako grupa na różnych CPU jednocześnie (do zadania 15)?",
+      "options": [
+        "Multilevel-Feedback-Queueing",
+        "Gang-Scheduling",
+        "Round-Robin ze stałym kwantem czasu",
+        "First-Come First-Served"
+      ],
+      "correct": 1,
+      "explanation": "Przy gang-schedulingu powiązane wątki są postrzegane jako grupa i wykonywane jednocześnie na różnych CPU."
+    },
+    {
+      "type": "text-input",
+      "question": "Do jakiej liczby sięgają w Windows NT zmienne klasy priorytetów (do zadania 14)?",
+      "pattern": "^15$",
+      "explanation": "Windows NT używa 32 klas priorytetów, podzielonych na »Czas rzeczywisty« (16-31) i »Zmienna« (0-15)."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "lesson": "03-11-beispiel-erzeuger-verbraucher-problem-mit-monitoren",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Kiedy metoda »put« blokuje się w pokazanym BoundedBuffer?",
+      "options": [
+        "Gdy bufor jest pusty (count == 0)",
+        "Gdy konsument usuwa bufor",
+        "Gdy bufor jest pełny (count == buffer.length)",
+        "Gdy dwa wątki jednocześnie wywołują put"
+      ],
+      "correct": 2,
+      "explanation": "Wywołania wait() blokują wątek, gdy bufor jest pełny (dla producentów) lub pusty (dla konsumentów); put czeka więc, gdy obowiązuje count == buffer.length."
+    },
+    {
+      "type": "single-choice",
+      "question": "Do czego służą wywołania »notifyAll()« w implementacji?",
+      "options": [
+        "Kończą wszystkie oczekujące wątki po każdej operacji",
+        "Informują oczekujące wątki o zmianach stanu bufora",
+        "Resetują bufor po każdej operacji całkowicie",
+        "Tworzą kopię bufora dla każdego wątku"
+      ],
+      "correct": 1,
+      "explanation": "Wywołania notifyAll() informują oczekujące wątki o zmianach stanu bufora."
+    }
+  ]
+}

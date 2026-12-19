@@ -1,0 +1,42 @@
+{
+  "lesson": "02-07-implementierung",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Jako wartość zwracaną podaje wywołanie fork() w nowo utworzonym procesie potomnym?",
+      "options": [
+        "0",
+        "-1",
+        "PID procesu nadrzędnego",
+        "PID procesu potomnego"
+      ],
+      "correct": 0,
+      "explanation": "Wywołanie fork() zwraca się dwukrotnie; jeśli wartość zwracana wynosi 0, znajdujemy się w procesie potomnym."
+    },
+    {
+      "type": "single-choice",
+      "question": "Które wywołanie systemowe w Windows łączy funkcjonalność fork() i exec() w jednym wywołaniu?",
+      "options": [
+        "CreateThread()",
+        "CreateProcess()",
+        "CreateJobObject()",
+        "posix_spawn()"
+      ],
+      "correct": 1,
+      "explanation": "CreateProcess() jest obszerniejsze niż unixowe fork() i łączy funkcjonalność fork() i exec() w jednym wywołaniu."
+    },
+    {
+      "type": "single-choice",
+      "question": "Dzięki czemu dziś możliwe jest, aby przy fork() nie kopiować rzeczywiście pamięci procesu nadrzędnego?",
+      "options": [
+        "Przez przerwanie od licznika",
+        "Przez tablicę procesów",
+        "Przez obiekty job",
+        "Przez pamięć wirtualną (copy on write)"
+      ],
+      "correct": 3,
+      "explanation": "Dzięki pamięci wirtualnej możliwe jest współdzielenie pamięci z procesem nadrzędnym tak długo, aż dojdzie do zapisu (copy on write)."
+    }
+  ]
+}

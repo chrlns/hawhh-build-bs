@@ -1,0 +1,42 @@
+{
+  "lesson": "03-01-grundlagen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Czym jest sekcja krytyczna (critical section) według lekcji?",
+      "options": [
+        "Obszar w systemie plików, który należy wyłącznie do jednego procesu",
+        "Fragment kodu, w którym proces lub wątek ma dostęp do współdzielonych zasobów",
+        "Fragment planisty, w którym procesy są sortowane według priorytetu",
+        "Okno czasowe, w którym tylko jeden proces może otrzymać czas procesora"
+      ],
+      "correct": 1,
+      "explanation": "Sekcja krytyczna to fragment kodu, w którym proces lub wątek ma dostęp do współdzielonych zasobów. Aby zachować integralność danych, w każdej chwili może się w niej znajdować najwyżej jeden proces."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Które z następujących problemów są według lekcji adresowane przez mechanizmy synchronizacji?",
+      "options": [
+        "Wzajemne wykluczanie (mutual exclusion)",
+        "Sterowanie kolejnością przy zależnościach",
+        "Komunikacja między procesami",
+        "Przydział czasu procesora między procesami"
+      ],
+      "correct": [0, 1, 2],
+      "explanation": "Lekcja wymienia jako główne problemy wzajemne wykluczanie, sterowanie kolejnością przy zależnościach oraz komunikację między procesami."
+    },
+    {
+      "type": "single-choice",
+      "question": "Które stwierdzenie według lekcji dotyczy sekcji krytycznych?",
+      "options": [
+        "Wielokrotne dostępy są dozwolone, o ile integralność danych jest zachowana",
+        "Tylko procesy o wysokim priorytecie mogą wchodzić do sekcji krytycznej",
+        "W każdej chwili znajduje się w sekcji krytycznej najwyżej jeden proces",
+        "Każdy proces musi opuścić sekcję krytyczną za pomocą bariery"
+      ],
+      "correct": 2,
+      "explanation": "Aby zachować integralność danych i unikać niespójności, trzeba zapewnić, że w każdej chwili w sekcji krytycznej znajduje się najwyżej jeden proces."
+    }
+  ]
+}

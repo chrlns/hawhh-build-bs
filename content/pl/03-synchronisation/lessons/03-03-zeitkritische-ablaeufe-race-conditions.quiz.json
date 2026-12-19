@@ -1,0 +1,42 @@
+{
+  "lesson": "03-03-zeitkritische-ablaeufe-race-conditions",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Kiedy według lekcji występuje race condition?",
+      "options": [
+        "Gdy proces otrzymuje więcej czasu procesora niż inne procesy",
+        "Gdy wynik operacji zależy od kolejności czasowej lub timingu innych, niekontrolowanych zdarzeń",
+        "Gdy dwa procesy jednocześnie czekają na różne zasoby",
+        "Gdy jądro systemu operacyjnego wykonuje kilka wątków na jednym rdzeniu"
+      ],
+      "correct": 1,
+      "explanation": "Stan race condition występuje, gdy wynik operacji zależy od kolejności czasowej lub timingu innych, niekontrolowanych zdarzeń."
+    },
+    {
+      "type": "single-choice",
+      "question": "Jaki jest wynik w przykładzie z kontem bankowym, z którego Alice i Bob wypłacają po 50 euro?",
+      "options": [
+        "Saldo wynosi 0 euro, ponieważ konto zostaje przekroczone.",
+        "Saldo wynosi 100 euro, ponieważ obie wypłaty są odrzucone.",
+        "Saldo wynosi 50 euro, mimo że łącznie wypłacono 100 euro.",
+        "Saldo wynosi 150 euro, ponieważ obie aktualizacje są sumowane."
+      ],
+      "correct": 2,
+      "explanation": "Wskutek race condition saldo na końcu wynosi 50 euro, mimo że łącznie wypłacono 100 euro — wyniki są niespójne."
+    },
+    {
+      "type": "single-choice",
+      "question": "Jakie środki wymienia lekcja, aby unikać race conditions?",
+      "options": [
+        "Mechanizmy synchronizacji, takie jak mutexy, semafory lub operacje atomowe",
+        "Wyłączanie wielowątkowości podczas sekcji krytycznych",
+        "Podwajanie rozmiaru współdzielonych zmiennych",
+        "Okresowe zapisywanie wszystkich zmiennych na dysku twardym"
+      ],
+      "correct": 0,
+      "explanation": "Aby unikać race conditions, trzeba stosować mechanizmy synchronizacji, takie jak mutexy, semafory lub operacje atomowe, aby sekcje krytyczne były wykonywane w sposób kontrolowany."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "lesson": "03-07-semaphore",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Kto wprowadził w 1965 roku koncepcję semaforów?",
+      "options": [
+        "Gary L. Peterson",
+        "C.A.R. Hoare",
+        "Edsger W. Dijkstra",
+        "Per Brinch Hansen"
+      ],
+      "correct": 2,
+      "explanation": "Semafory są pojęciem synchronizacji procesów, które zostało wprowadzone w 1965 roku przez Edsgera W. Dijkstrę."
+    },
+    {
+      "type": "single-choice",
+      "question": "Co dzieje się przy operacji P(S), gdy S == 0?",
+      "options": [
+        "S jest ustawiane na 1 i proces może wejść",
+        "Proces jest wpisywany do kolejki",
+        "S jest dekrementowane i proces może wejść",
+        "Proces jest kończony, a jego zasoby zwalniane"
+      ],
+      "correct": 1,
+      "explanation": "P(S) (»przejście«) próbuje uzyskać zezwolenie na przejście: Przy S == 0 proces jest wpisywany do kolejki, w przeciwnym razie S jest dekrementowane."
+    },
+    {
+      "type": "single-choice",
+      "question": "Jaka jest według lekcji decydująca praktyczna różnica między semaforami a mutexami (np. w pthreads)?",
+      "options": [
+        "Semafory mogą być używane tylko przez jądro systemu operacyjnego",
+        "Mutexy mogą być używane tylko przez wątki, nigdy przez procesy",
+        "Semafory nie mogą zarządzać kolejką",
+        "Mutex można zwykle odblokować tylko tym procesem, który go również zablokował"
+      ],
+      "correct": 3,
+      "explanation": "Semafory można zwykle używać bez ograniczeń przez każdy proces, podczas gdy mutex można zwykle odblokować tylko tym procesem, który go również zablokował."
+    }
+  ]
+}

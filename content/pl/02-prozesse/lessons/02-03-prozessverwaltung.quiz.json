@@ -1,0 +1,42 @@
+{
+  "lesson": "02-03-prozessverwaltung",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "W jakim stanie znajduje się proces, który czeka na zdarzenie, takie jak zakończenie operacji we/wy?",
+      "options": [
+        "Gotowy (Ready)",
+        "Wykonywany (Running)",
+        "Utworzony",
+        "Zablokowany (Waiting)"
+      ],
+      "correct": 3,
+      "explanation": "Zablokowany proces (Waiting) czeka na zdarzenie, np. zakończenie operacji we/wy."
+    },
+    {
+      "type": "single-choice",
+      "question": "Co się dzieje, gdy dla zablokowanego procesu nastąpi oczekiwane zdarzenie?",
+      "options": [
+        "Wraca do stanu »Gotowy«",
+        "Przechodzi bezpośrednio w stan »Wykonywany«",
+        "Zostaje zakończony, a jego zasoby zwolnione",
+        "Jest ustawiany na końcu kolejki gotowych"
+      ],
+      "correct": 0,
+      "explanation": "Gdy tylko nastąpi oczekiwane zdarzenie, zablokowany proces wraca do stanu »Gotowy«."
+    },
+    {
+      "type": "single-choice",
+      "question": "Jak nazywa się regularna zmiana aktywnego procesu, przy której zapisywana jest zawartość rejestrów?",
+      "options": [
+        "Izolacja pamięci",
+        "Zmiana kontekstu",
+        "Stronicowanie",
+        "Preemption"
+      ],
+      "correct": 1,
+      "explanation": "System operacyjny przeprowadza regularną zmianę aktywnego procesu, przy której zapisywana jest zawartość rejestrów (kontekst procesu); ten proces nazywa się zmianą kontekstu."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "lesson": "02-05-threads",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Co dzielą wszystkie wątki procesu?",
+      "options": [
+        "Tę samą przestrzeń adresową",
+        "To samo ID procesu",
+        "Tę samą kolejkę gotowych",
+        "Ten sam licznik programu"
+      ],
+      "correct": 0,
+      "explanation": "W przeciwieństwie do kompletnych procesów, wszystkie wątki procesu dzielą tę samą przestrzeń adresową."
+    },
+    {
+      "type": "single-choice",
+      "question": "Dlaczego tworzenie wątków jest często szybsze niż tworzenie procesów?",
+      "options": [
+        "Ponieważ wątki nie potrzebują zasobów systemu operacyjnego",
+        "Ponieważ przy tworzeniu wątków trzeba rezerwować mniej obszarów pamięci (tylko stos)",
+        "Ponieważ wątki są tworzone bez licznika programu",
+        "Ponieważ wątki są rzeczywiście tworzone dopiero przy pierwszej zmianie kontekstu"
+      ],
+      "correct": 1,
+      "explanation": "Ponieważ przy tworzeniu wątków trzeba rezerwować mniej obszarów pamięci (tylko stos), tworzenie wątków jest często szybsze niż tworzenie nowych procesów."
+    },
+    {
+      "type": "single-choice",
+      "question": "Jaki może być skutek błędu w wątku?",
+      "options": [
+        "Zwyklie wpływa tylko na licznik rozkazów wątku",
+        "Nie ma żadnego wpływu na proces nadrzędny",
+        "Może wpłynąć na cały proces",
+        "Prowadzi automatycznie do przypisania do procesu init"
+      ],
+      "correct": 2,
+      "explanation": "Procesy oferują silniejszą izolację; w przypadku wątków błąd w wątku może wpłynąć na cały proces."
+    }
+  ]
+}

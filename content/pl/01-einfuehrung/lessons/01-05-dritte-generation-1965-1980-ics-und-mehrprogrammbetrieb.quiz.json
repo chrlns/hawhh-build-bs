@@ -1,0 +1,42 @@
+{
+  "lesson": "01-05-dritte-generation-1965-1980-ics-und-mehrprogrammbetrieb",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Która innowacja trzeciej generacji umożliwiła równoległe wykonywanie wielu zadań na jednym systemie?",
+      "options": [
+        "Przetwarzanie wsadowe (batch processing)",
+        "Time-sharing",
+        "Model klient-serwer",
+        "Wieloprogramowość"
+      ],
+      "correct": 3,
+      "explanation": "Jedną z najważniejszych innowacji trzeciej generacji było wprowadzenie wieloprogramowości, która umożliwiła równoległe wykonywanie wielu zadań na jednym systemie."
+    },
+    {
+      "type": "single-choice",
+      "question": "Które systemy pozwalały wielu użytkownikom jednocześnie interaktywnie pracować z komputerem?",
+      "options": [
+        "CP/M i DOS",
+        "CTSS i MULTICS",
+        "OS/360 i Windows",
+        "Android i iOS"
+      ],
+      "correct": 1,
+      "explanation": "Systemy time-sharing, takie jak CTSS (Compatible Time-Sharing System) na MIT i MULTICS, umożliwiały interaktywną pracę i pozwalały wielu użytkownikom jednocześnie pracować z komputerem."
+    },
+    {
+      "type": "single-choice",
+      "question": "Które procesory ogólnego przeznaczenia stanowiły od 1978 podstawę boomu PC?",
+      "options": [
+        "Intel 80386",
+        "Intel Pentium",
+        "Intel 8086/8088",
+        "Procesory ARM"
+      ],
+      "correct": 2,
+      "explanation": "Procesory ogólnego przeznaczenia, począwszy od Intel 8086/8088 (16-bitowe CPU, od 1978), stanowiły podstawę boomu PC."
+    }
+  ]
+}

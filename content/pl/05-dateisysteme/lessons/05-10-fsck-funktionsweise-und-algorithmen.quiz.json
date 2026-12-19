@@ -1,0 +1,42 @@
+{
+  "lesson": "05-10-fsck-funktionsweise-und-algorithmen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Jakie sprawdzanie fsck wykonuje w pierwszej kolejności?",
+      "options": [
+        "Sprawdzanie struktury katalogów",
+        "Sprawdzanie superbloku",
+        "Sprawdzanie liczników linków",
+        "Porządkowanie listy wolnych bloków"
+      ],
+      "correct": 1,
+      "explanation": "Najpierw superblok jest sprawdzany pod kątem poprawności i spójności; w przypadku poważnych błędów fsck może sięgnąć po kopię zapasową."
+    },
+    {
+      "type": "single-choice",
+      "question": "Co robi fsck, gdy blok nie jest oznaczony ani jako zajęty, ani jako wolny?",
+      "options": [
+        "Usuwa wszystkie wpisy katalogu dotyczące pliku",
+        "Ignoruje blok i kontynuuje bez sprawdzania",
+        "Dodaje go do listy wolnych bloków lub tworzy nowy plik w katalogu »lost+found«",
+        "Zapisuje kopię superbloku na bloku"
+      ],
+      "correct": 2,
+      "explanation": "Jeśli blok nie jest oznaczony ani jako zajęty, ani jako wolny, fsck dodaje go do listy wolnych bloków lub tworzy nowy plik w katalogu »lost+found«."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Jakie techniki implementują systemy plików, takie jak ext4 czy ZFS, według lekcji, aby zmniejszyć prawdopodobieństwo niespójności?",
+      "options": [
+        "Dziennikowanie (journaling)",
+        "Copy-on-Write",
+        "Fragmentacja",
+        "Podwojenie rozmiaru bloku"
+      ],
+      "correct": [0, 1],
+      "explanation": "Systemy plików, takie jak ext4 czy ZFS, implementują dodatkowe techniki, takie jak dziennikowanie (journaling) lub Copy-on-Write, aby zmniejszyć prawdopodobieństwo niespójności i przyspieszyć odzyskiwanie."
+    }
+  ]
+}

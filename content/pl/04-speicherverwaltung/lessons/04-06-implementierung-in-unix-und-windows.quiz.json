@@ -1,0 +1,42 @@
+{
+  "lesson": "04-06-implementierung-in-unix-und-windows",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Który system operacyjny według lekcji wykorzystuje globalną strategię wymiany i »demona stron«?",
+      "options": [
+        "Windows",
+        "Unix",
+        "Zarówno Unix, jak i Windows",
+        "Ani Unix, ani Windows"
+      ],
+      "correct": 1,
+      "explanation": "W systemach opartych na Unix wykorzystuje się globalną strategię wymiany oraz »demona stron« (page daemon), który okresowo sprawdza stan pamięci i w razie potrzeby wyłącza strony."
+    },
+    {
+      "type": "single-choice",
+      "question": "Jakie jest zadanie procesu »wymieniacza« (swapper) w systemach opartych na Unix?",
+      "options": [
+        "Dostosowuje rozmiar zestawów roboczych procesów",
+        "Okresowo sprawdza stan systemu",
+        "Wczytuje i wyłącza całe procesy, aby regulować nacisk na pamięć",
+        "Symuluje wskaźnik zegara po stronach dla strategii wymiany"
+      ],
+      "correct": 2,
+      "explanation": "Proces »wymieniacza« (swapper) w systemach opartych na Unix wczytuje i wyłącza całe procesy, aby regulować nacisk na pamięć."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Które stwierdzenia według lekcji dotyczą Windows?",
+      "options": [
+        "Każdy proces ma minimalny i maksymalny zestaw roboczy",
+        "»Menedżer zestawu równoważącego« (Balance Set Manager) okresowo sprawdza stan systemu",
+        "»Demon stron« (page daemon) w razie potrzeby wyłącza strony",
+        "Wykorzystywana jest globalna strategia wymiany"
+      ],
+      "correct": [0, 1],
+      "explanation": "W Windows stosuje się lokalną strategię wymiany opartą na modelu zestawu roboczego; każdy proces ma minimalny i maksymalny zestaw roboczy, a »menedżer zestawu równoważącego« okresowo sprawdza stan systemu. Demon stron i globalna strategia należą do Uniksa."
+    }
+  ]
+}

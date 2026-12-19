@@ -1,0 +1,46 @@
+{
+  "lesson": "01-13-ueberblick-ueber-das-linux-system",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Co według lekcji obejmuje pełny system Linuksa (dystrybucja)?",
+      "options": [
+        "Tylko jądro Linuksa w postaci kodu źródłowego",
+        "Jądro Linuksa wraz z wieloma aplikacjami, programami użytkowymi i bibliotekami",
+        "Tylko aplikacje i biblioteki bez jądra",
+        "Jądro Linuksa wraz z powłoką Windows"
+      ],
+      "correct": 1,
+      "explanation": "Pełny system Linuksa obejmuje jądro Linuksa wraz z wieloma aplikacjami, programami użytkowymi i bibliotekami."
+    },
+    {
+      "type": "single-choice",
+      "question": "Które twierdzenie o Linuksie i Uniksie jest według lekcji poprawne?",
+      "options": [
+        "Linuks jest »prawdziwym« Uniksem w sensie prawnym.",
+        "Linuks całkowicie odbiega od Uniksa pod względem funkcjonalności i zachowania.",
+        "Linuks jest klonem Uniksa, który naśladuje funkcjonalność i zachowanie Uniksa.",
+        "Linuks jest wariantem Uniksa opracowanym przez prof. Tanenbauma."
+      ],
+      "correct": 2,
+      "explanation": "Linuks nie jest »prawdziwym« Uniksem w sensie prawnym, lecz klonem Uniksa, który naśladuje funkcjonalność i zachowanie Uniksa."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Które z poniższych są wymienionymi w lekcji dystrybucjami Linuksa?",
+      "options": [
+        "Debian",
+        "Windows NT",
+        "Red Hat/Fedora",
+        "Arch"
+      ],
+      "correct": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "Do najbardziej znanych dystrybucji należą Debian, Red Hat/Fedora, SuSE i Arch; Windows NT nie jest dystrybucją Linuksa."
+    }
+  ]
+}

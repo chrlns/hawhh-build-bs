@@ -1,0 +1,42 @@
+{
+  "lesson": "02-09-shortest-remaining-time-next",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Jak nazywa się stały kwant czasu przy planowaniu Round-Robin?",
+      "options": [
+        "Termin (deadline)",
+        "Kwant czasu (Quantum)",
+        "Czas realizacji (turnaround)",
+        "Wartość nice"
+      ],
+      "correct": 1,
+      "explanation": "Każdemu procesowi przy Round-Robin przydziela się stały kwant czasu (Quantum)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Jak podzielone są klasy priorytetów w Windows NT?",
+      "options": [
+        "32 klasy, »Czas rzeczywisty« 0–15 i »Zmienna« 16–31",
+        "16 klas, »Czas rzeczywisty« 0–15 i »Zmienna« 16–31",
+        "32 klasy, »Czas rzeczywisty« 16–31 i »Zmienna« 0–15",
+        "64 klasy, »Czas rzeczywisty« 32–63 i »Zmienna« 0–31"
+      ],
+      "correct": 2,
+      "explanation": "Windows NT używa systemu wielopoziomowego sprzężenia zwrotnego z 32 klasami priorytetów: »Czas rzeczywisty« (16-31) i »Zmienna« (0-15)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Co się dzieje, gdy kwanty czasu przy Round-Robin zostaną dobrane zbyt krótko?",
+      "options": [
+        "Pogarsza się czas odpowiedzi dla krótkich procesów",
+        "Planer nie może już przeliczać priorytetów",
+        "Występuje nadmierny narzut przez częste zmiany kontekstu",
+        "Działające procesy nie mogą już być przerywane"
+      ],
+      "correct": 2,
+      "explanation": "Zbyt krótkie kwanty czasu prowadzą do nadmiernego narzutu przez częste zmiany kontekstu."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "lesson": "01-10-mikrokerne",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Co zawiera jądro w podejściu mikrojądra według lekcji?",
+      "options": [
+        "Wszystkie usługi systemu operacyjnego jako jeden duży program",
+        "Tylko minimalnie niezbędne funkcje",
+        "Tylko sterowniki urządzeń i protokoły sieciowe",
+        "Interfejs graficzny i powłokę"
+      ],
+      "correct": 1,
+      "explanation": "W strukturze mikrojądra jądro zawiera tylko minimalnie niezbędne funkcje, podczas gdy większość usług systemu operacyjnego jest przenoszona do trybu użytkownika."
+    },
+    {
+      "type": "single-choice",
+      "question": "Które usługi w systemach mikrojądrowych działają jako osobne procesy w trybie użytkownika?",
+      "options": [
+        "Zarządzanie procesami i podstawowe zarządzanie pamięcią",
+        "Planer i zarządzanie modułami jądra",
+        "Systemy plików, sterowniki urządzeń i protokoły sieciowe",
+        "Wywołania systemowe i przerwania sprzętowe"
+      ],
+      "correct": 2,
+      "explanation": "Inne usługi, takie jak systemy plików, sterowniki urządzeń i protokoły sieciowe, działają jako osobne procesy w trybie użytkownika."
+    },
+    {
+      "type": "single-choice",
+      "question": "Które z poniższych są znanymi przykładami systemów mikrojądrowych?",
+      "options": [
+        "CTSS i MULTICS",
+        "OS/360 i CP/M",
+        "Windows NT i macOS (Darwin)",
+        "MINIX i GNU Hurd"
+      ],
+      "correct": 3,
+      "explanation": "Znanymi przykładami systemów mikrojądrowych są MINIX i GNU Hurd."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "lesson": "01-14-linux-kernel-development-community",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Który system kontroli wersji powstał początkowo do rozwoju jądra Linuksa?",
+      "options": [
+        "Subversion",
+        "Git",
+        "Mercurial",
+        "CVS"
+      ],
+      "correct": 1,
+      "explanation": "Również system kontroli wersji Git powstał początkowo do rozwoju jądra Linuksa."
+    },
+    {
+      "type": "single-choice",
+      "question": "Przez jakie medium komunikacja społeczności Linuksa odbywa się według lekcji głównie?",
+      "options": [
+        "Przez system komentarzy na kernel.org",
+        "Przez kanał czatu #linux-kernel",
+        "Przez system śledzenia problemów na GitHubie",
+        "Przez listę mailingową Linux Kernel Mailing List (lkml)"
+      ],
+      "correct": 3,
+      "explanation": "Komunikacja społeczności odbywa się głównie przez listę mailingową Linux Kernel Mailing List (lkml)."
+    },
+    {
+      "type": "single-choice",
+      "question": "W jakim języku programowania jądra systemowe są według lekcji prawie zawsze tworzone, z odrobiną assemblera?",
+      "options": [
+        "Rust",
+        "Java",
+        "C",
+        "Python"
+      ],
+      "correct": 2,
+      "explanation": "Lekcja odpowiada na pytanie: prawie zawsze C, z odrobiną assemblera."
+    }
+  ]
+}

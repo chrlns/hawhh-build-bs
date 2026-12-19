@@ -1,0 +1,42 @@
+{
+  "lesson": "02-01-prozessmodell",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Czym jest proces według modelu procesu?",
+      "options": [
+        "Program w trakcie wykonywania, czyli aktywna instancja programu",
+        "Z góry przydzielona ilość pamięci głównej",
+        "Wpis w tablicy procesów bez związku z wykonaniem",
+        "Program obiektowy wygenerowany przez kompilator"
+      ],
+      "correct": 0,
+      "explanation": "Proces można zdefiniować jako program w trakcie wykonywania, czyli aktywną instancję programu działającego na komputerze."
+    },
+    {
+      "type": "single-choice",
+      "question": "Przez co jest reprezentowany wątek wykonania procesu?",
+      "options": [
+        "Przez ID procesu (PID)",
+        "Przez licznik rozkazów (Program Counter)",
+        "Przez tablicę deskryptorów plików",
+        "Przez wskaźniki na tablice stron"
+      ],
+      "correct": 1,
+      "explanation": "Wątek wykonania jest reprezentowany przez licznik rozkazów (Program Counter), który wskazuje na obecnie (lub następnie) wykonywany rozkaz."
+    },
+    {
+      "type": "single-choice",
+      "question": "Co dotyczy relacji między programem a procesem?",
+      "options": [
+        "Program może być aktywny tylko w dokładnie jednym procesie",
+        "Każdy proces zawiera co najmniej dwa programy",
+        "Program może być aktywny w wielu procesach",
+        "Proces może istnieć tylko tak długo, jak długo program jest wczytany"
+      ],
+      "correct": 2,
+      "explanation": "Proces jest aktywną instancją programu; ten sam program może zatem być aktywny w wielu procesach."
+    }
+  ]
+}

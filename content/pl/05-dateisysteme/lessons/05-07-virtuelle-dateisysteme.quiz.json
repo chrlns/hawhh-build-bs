@@ -1,0 +1,42 @@
+{
+  "lesson": "05-07-virtuelle-dateisysteme",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Jakie zadanie spełnia wirtualny system plików (VFS) według lekcji?",
+      "options": [
+        "Podwaja rozmiar bloku w celu zwiększenia wydajności",
+        "Zapewnia warstwę abstrakcji z jednolitym interfejsem dla różnych systemów plików",
+        "Rejestruje wszystkie zmiany, zanim zostaną zapisane na nośniku danych",
+        "Automatycznie kompresuje bloki danych systemu plików"
+      ],
+      "correct": 1,
+      "explanation": "Wirtualne systemy plików stanowią warstwę abstrakcji między oprogramowaniem aplikacyjnym a różnymi implementacjami systemów plików i oferują jednolity interfejs dostępu."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Które z poniższych grup operacji, według lekcji, są częścią struktur danych i funkcji zdefiniowanych przez VFS w Linuksie?",
+      "options": [
+        "Operacje na superbloku",
+        "Operacje na dentry",
+        "Operacje wymiany (swap)",
+        "Operacje fragmentacji"
+      ],
+      "correct": [0, 1],
+      "explanation": "VFS w Linuksie definiuje m.in. operacje na superbloku, operacje na i-węzłach, operacje na plikach i operacje na dentry."
+    },
+    {
+      "type": "single-choice",
+      "question": "Do jakiego celu służy wymieniony w lekcji system plików procfs?",
+      "options": [
+        "Do zarządzania tablicami partycji",
+        "Do dziennikowania zmian",
+        "Do informacji o procesach",
+        "Do sprawdzania sum kontrolnych bloków danych"
+      ],
+      "correct": 2,
+      "explanation": "VFS umożliwia implementację specjalnych systemów plików do określonych celów, na przykład procfs dla informacji o procesach."
+    }
+  ]
+}

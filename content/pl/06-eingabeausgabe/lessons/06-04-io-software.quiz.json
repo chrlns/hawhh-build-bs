@@ -1,0 +1,42 @@
+{
+  "lesson": "06-04-io-software",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Która warstwa następuje w opisanym modelu warstwowym oprogramowania wejścia-wyjścia bezpośrednio po sterowniku urządzenia?",
+      "options": [
+        "Warstwa sprzętowa (urządzenia fizyczne i kontrolery)",
+        "Obsługa przerwań (Interrupt-Handler)",
+        "Urządzenie-niezależne oprogramowanie I/O",
+        "Procesy użytkownika i aplikacje"
+      ],
+      "correct": 2,
+      "explanation": "Lekcja wymienia warstwy od dołu do góry: warstwa sprzętowa, obsługa przerwań, sterowniki urządzeń, urządzenie-niezależne oprogramowanie I/O, procesy użytkownika i aplikacje. Bezpośrednio po sterowniku urządzenia następuje zatem urządzenie-niezależne oprogramowanie I/O."
+    },
+    {
+      "type": "single-choice",
+      "question": "Za pomocą których poleceń można w systemie Linux załadować moduł sterownika urządzenia do działającego jądra?",
+      "options": [
+        "loadmod lub kerneladd",
+        "insmod lub modprobe",
+        "mkmod lub devload",
+        "drvinit lub sysmod"
+      ],
+      "correct": 1,
+      "explanation": "Lekcja podaje dla systemu Linux, że sterowniki urządzeń są często implementowane jako moduły jądra, które mogą być ładowane do działającego jądra za pomocą poleceń `insmod` lub `modprobe`."
+    },
+    {
+      "type": "single-choice",
+      "question": "Jaką dodatkową funkcję oferuje koncepcja E/A systemu UNIX do operacji specyficznych dla urządzenia?",
+      "options": [
+        "mmap()",
+        "fstat()",
+        "select()",
+        "ioctl()"
+      ],
+      "correct": 3,
+      "explanation": "Oprócz standardowych funkcji `open()`, `close()`, `read()` i `write()` lekcja wymienia dodatkową funkcję `ioctl()` do operacji specyficznych dla urządzenia."
+    }
+  ]
+}

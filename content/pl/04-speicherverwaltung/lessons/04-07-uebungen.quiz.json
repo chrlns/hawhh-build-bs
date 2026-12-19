@@ -1,0 +1,42 @@
+{
+  "lesson": "04-07-uebungen",
+  "generated": true,
+  "items": [
+    {
+      "type": "text-input",
+      "question": "Jaki jest skrót od Memory Management Unit?",
+      "answer": "MMU",
+      "explanation": "Jednostka zarządzania pamięcią jest skracana jako MMU; według rozdziału odwzorowuje ona adresy logiczne na rzeczywiste adresy w pamięci głównej."
+    },
+    {
+      "type": "text-input",
+      "question": "Jak nazywa się zbiór aktualnie potrzebnych stron procesu?",
+      "answer": "Working Set",
+      "explanation": "Zestaw roboczy (working set) procesu to według lekcji zbiór aktualnie potrzebnych stron; proces może pracować efektywnie, gdy ten zestaw roboczy znajduje się w pamięci głównej."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Jakie strategie wymiany są wymienione w ćwiczeniach (zadanie 13) do porównania?",
+      "options": [
+        "FIFO",
+        "LRU",
+        "Clock",
+        "Scan"
+      ],
+      "correct": [0, 1, 2],
+      "explanation": "Zadanie 13 ćwiczeń brzmi: »Omów zalety i wady strategii wymiany FIFO, LRU i Clock.« Scan nie jest wymienione w ćwiczeniach."
+    },
+    {
+      "type": "single-choice",
+      "question": "Które systemy operacyjne są przeciwstawiane w zadaniu 16 ćwiczeń przy porównaniu strategii zarządzania pamięcią?",
+      "options": [
+        "Linux i macOS",
+        "Windows i MS-DOS",
+        "UNIX i Windows",
+        "Unix i Linux"
+      ],
+      "correct": 2,
+      "explanation": "Zadanie 16 ćwiczeń brzmi: »Porównaj strategie zarządzania pamięcią UNIKSA i Windows.« Odpowiada to lekcji o implementacji w Unixie i Windows."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "lesson": "03-12-message-passing",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Co oznacza blokujące wysyłanie przy przekazywaniu komunikatów?",
+      "options": [
+        "Nadawca kontynuuje swoje wykonanie, jak tylko komunikat zostanie wysłany",
+        "Odbiorca jest blokowany, aż komunikat przybędzie",
+        "Nadawca jest blokowany, aż komunikat zostanie potwierdzony przez odbiorcę",
+        "Nadawca sprawdza przychodzące komunikaty i kontynuuje swoje wykonanie"
+      ],
+      "correct": 2,
+      "explanation": "Przy blokującym wysyłaniu nadawca jest blokowany, aż komunikat zostanie potwierdzony przez odbiorcę."
+    },
+    {
+      "type": "single-choice",
+      "question": "Co charakteryzuje adresowanie pośrednie przy przekazywaniu komunikatów?",
+      "options": [
+        "Nadawca explicite określa odbiorcę komunikatu",
+        "Komunikaty są wysyłane do stacji pośredniej (np. skrzynki pocztowej lub portu), skąd mogą być odebrane przez odbiorcę",
+        "Każdy komunikat otrzymuje nowy, jednoznaczny numer nadawcy",
+        "Odbiorca musi podać swój adres przed wysłaniem"
+      ],
+      "correct": 1,
+      "explanation": "Przy adresowaniu pośrednim komunikaty są wysyłane do stacji pośredniej (np. skrzynki pocztowej lub portu), co umożliwia odsprzężenie nadawcy i odbiorcy."
+    },
+    {
+      "type": "single-choice",
+      "question": "Która relacja według lekcji opisuje komunikację rozgłoszeniową (broadcast)?",
+      "options": [
+        "Relacja n:m",
+        "Relacja n:1",
+        "Relacja 1:1",
+        "Relacja 1:m"
+      ],
+      "correct": 3,
+      "explanation": "Relacja 1:m stoi według lekcji za komunikacją rozgłoszeniową; relacja n:1 odpowiada portowi, a relacja 1:1 potokowi."
+    }
+  ]
+}
