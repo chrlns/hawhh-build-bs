@@ -170,6 +170,14 @@ Every item must be tagged `added`, `generated`, `changed`, `translated`, `fixed`
 
 Feedback der Dozentin/des Dozenten aus Review-Runden. Diese Punkte sind verbindlich für alle weiteren Läufe und haben Vorrang vor übersehbaren Default-Interpretationen. Neuste Einträge oben.
 
+### 2026-12-19 (Review-Runde 5, i18n ar + pl)
+
+- **PR #6 gemergt** auf explizite Anweisung des Dozenten („Du kannst den aktuellen PR mergen").
+- **Dozenten-Auftrag**: vollständige Übersetzungen nach **Arabisch** und **Polnisch**. Wegen überlastetem Modellserver ausdrücklich **sequentiell** verarbeiten (ein Kapitel-Agent nach dem anderen, keine Parallelspawns) — so für künftige Runden beibehalten, solange der Server überlastet ist.
+- **Umgesetzt** (Branch `agent/i18n-ar-pl`): ar und pl jeweils vollständig (10 Kapitel, 102 Lektionen, 89 Quiz-Dateien, 10 `chapter.json`, Vorwort), alles `machine_translated: true`; UI-Strings + Modultitel für beide Sprachen ergänzt; Build liefert 9 Sprachen; ar mit `dir="rtl"` verifiziert.
+- **Neue DE-Original-Funde** aus den ar/pl-Runden: in CHANGELOG (2026-12-19) unter „open questions" gebündelt — u. a. 06-03 „12 Bytes (4 x 32 Bit)" rechnerisch falsch, 04-02 „Computersystem"-Plural, 08-04 „wissen möchte". Gemeldet statt korrigiert.
+- Merge-Regel bleibt: Merge nur auf explizite Anweisung.
+
 ### 2026-12-18 (Review-Runde 4, i18n-Verbreiterung)
 
 - **Dozenten-Auftrag**: `ar` in `site-config.json` aufnehmen; Übersetzung des gesamten Moduls nach **fr, es, it, pt, nl** — **sequentiell** eine Sprache nach der anderen (keine Parallelverarbeitung über Sprachen), innerhalb einer Sprache parallel pro Kapitel.

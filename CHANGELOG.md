@@ -4,6 +4,32 @@ Agent-geführtes Änderungsprotokoll (AGENTS.md §10). Neuste Einträge oben.
 Alle Einträge sind getaggt mit `added`, `generated`, `changed`, `translated`,
 `fixed` oder `orphaned-source`.
 
+## 2026-12-19 — i18n-Runde 5: Komplettübersetzungen Arabisch + Polnisch (sequentiell)
+
+Umsetzung des Dozenten-Auftrags vom 2026-12-18: PR #6 (fr/es/it/pt/nl) auf
+Anweisung gemergt; danach vollständige Übersetzungen nach **Arabisch** und
+**Polnisch**. Auf ausdrückliche Anweisung des Dozenten wegen überlastetem
+Modellservers **sequentiell** verarbeitet (ein Kapitel-Agent nach dem anderen,
+kein paralleles Spawnen). Ein Agent (ar03) erlitt zwei Server-Timeouts/Stream-
+Abbrüche; der Dateistand war vollständig und wurde durch unabhängige
+Verifizierung bestätigt.
+
+- **translated**: **Arabisch (ar)** — vollständig: 10 Kapitel, 102 Lektionen, 89 Quiz-Dateien, 10 `chapter.json`, Vorwort. Modern Standard Arabic (Fusha), alles mit `machine_translated: true`, **Review durch arabischsprachige Person dringend empfohlen**. Verifiziert: Dateizahlen, Baum-Identität zu de, JSON-Validität, Quiz-Parität, Frontmatter, src-Attribute — 0 Fehler.
+- **translated**: **Polnisch (pl)** — vollständig, wie oben (polnische Anführungszeichen »…«). Ebenfalls 0 Verifizierungsfehler.
+- **added**: **UI-Strings (37 Keys) und Modultitel für ar + pl** in `tools/build.py`/`site-config.json`; `pl` stand bereits in der Sprachenliste. Build liefert jetzt **9 Sprachen** (de, en, ar, fr, es, it, pt, nl, pl); arabische Seiten mit `dir="rtl"` verifiziert, Landing-Karten und Sprachumschalter für beide Sprachen.
+- **changed**: Verarbeitungsmodus für künftige Übersetzungsrunden auf Anweisung: **sequentielle Kapitel-Agenten** statt Parallelspawning, solange der Modellserver überlastet ist (Timeout-Vermeidung).
+- **fixed**: keine DE-Korrekturen in dieser Runde — alle Funde wurden nur gemeldet (Regel aus Runde 1).
+- **orphaned-source**: keine
+- **open questions — neue Funde aus den ar/pl-Runden** (ergänzen die Liste vom 2026-12-18; mehrfache Bestätigungen nicht wiederholt):
+  - **Kapitel 1**: 01-02 fehlendes Komma („in der Lage sein, die Hardware … zu verwenden"); 01-02 stilistische Inkonsistenz Sie/man; 01-03 Quiz-Tippfehler „Netzwerk Paketen"; 01-06 Quiz „Freigabelaufwerke" (vermutlich „Netzlaufwerke" gemeint); 01-09 Quiz Item 1 Option 2 grammatikalisch defekt (von zwei Agenten unabhängig bestätigt); 01-15 Quiz-Verweis auf Übungsaufgaben ungenau; 01-16 Quiz „Auf Toaster" (statt „Auf Toastern").
+  - **Kapitel 2**: 02-08 „der I/O-intensive Prozesse" — Grammatikfehler; 02-13 Quiz „Wie behandeln I/O-lastige Prozesse **der** CFS?" (von zwei Agenten bestätigt); 02-09 Quiz: uneinheitliche Bindestrich-/Gedankenstrich-Schreibweise in Options vs. Explanation.
+  - **Kapitel 4**: 04-02 „bei den meisten **Computersystem**" — Plural fehlt (von zwei Agenten bestätigt); 04-02 „Es existieren verschiedene (…) Verfahren" — grammatisch inkonsistent; 04-07 vs. 04-08 inkonsistente Anrede (Sie vs. du); 04-02/04-03 enthalten *[in Arbeit]*-Platzhalter.
+  - **Kapitel 5**: 05-06 „Soft Links (auch als symbolische Links bekannt)" — redundant; 05-08 „gefolgt von **dem** Block-Bitmap …" — Grammatikfehler, außerdem „Ext2" vs. „ext2" inkonsistent; 05-09 „die **Scheiben** in mechanischen Festplatten" — vermutlich „Platten/Teller" gemeint; 05-09 „Solid State **Disks** (SSDs)" — üblich „Solid-State-**Drives**".
+  - **Kapitel 6**: **06-03 sachlich/rechnerisch falsch: „12 Bytes (4 x 32 Bit)"** — 4 × 32 Bit = 16 Bytes, nicht 12 Bytes (entweder Faktor oder Bytezahl falsch).
+  - **Kapitel 8**: 08-04 „Wenn wir **wissen möchte**, welche LXC …" — Grammatikfehler (von zwei Agenten unabhängig bestätigt); 08-03 VCPU-Formulierung redundant/schwer verständlich.
+  - **Kosmetisch (zur Info)**: 99-01 C-Code-Block mit inkonsistenter Einrückung/trailing whitespace; 07-11 Quiz ohne abschließenden Newline im Original.
+  - **Hinweis zu ar03**: Der Abschlussbericht des Chapter-03-Agenten fehlte nach den Server-Abbrüchen; die Verifizierung durch den Hauptagenten ergab jedoch vollständige, fehlerfreie Dateien. Neue DE-Funde aus Kapitel 3 der ar-Runde gehen daher nicht aus Agent-Berichten hervor (bekannte Funde aus früheren Runden bleiben bestehen).
+
 ## 2026-12-18 — i18n-Runde 4: Arabisch (Konfiguration), Komplettübersetzungen fr, es, it, pt, nl
 
 Umsetzung des Dozenten-Auftrags vom 2026-12-17/18: `ar` in die Sprachkonfiguration
