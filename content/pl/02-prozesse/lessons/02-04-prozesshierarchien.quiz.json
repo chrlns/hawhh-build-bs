@@ -1,0 +1,42 @@
+{
+  "lesson": "02-04-prozesshierarchien",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Komu są zwykle przypisywane procesy potomne zakończonego procesu nadrzędnego?",
+      "options": [
+        "Planerowi",
+        "Zadaniu wsadowemu",
+        "Procesowi init",
+        "Najmłodszemu procesowi potomnemu"
+      ],
+      "correct": 2,
+      "explanation": "Gdy kończy się proces nadrzędny, jego procesy potomne są zwykle przypisywane do procesu init."
+    },
+    {
+      "type": "single-choice",
+      "question": "Którym wywołaniem systemowym proces w UNIX może zakończyć inne procesy?",
+      "options": [
+        "fork",
+        "kill",
+        "init",
+        "clone"
+      ],
+      "correct": 1,
+      "explanation": "Niedobrowolna terminacja może być wywołana przez inne procesy za pomocą specjalnych wywołań systemowych, takich jak kill w UNIX."
+    },
+    {
+      "type": "single-choice",
+      "question": "Kiedy następuje dobrowolna terminacja procesu?",
+      "options": [
+        "Gdy system operacyjny ingeruje z powodu naruszenia ochrony pamięci",
+        "Gdy inny proces wywołuje TerminateProcess",
+        "Gdy przerwanie od licznika przerywa proces",
+        "Gdy proces pomyślnie ukończył swoje zadanie"
+      ],
+      "correct": 3,
+      "explanation": "Dobrowolna terminacja następuje, gdy proces pomyślnie ukończył swoje zadanie lub gdy sam wykrył błąd."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "lesson": "03-16-windows-synchronisation",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Która funkcja Windows umożliwia oczekiwanie na kilka obiektów synchronizacji jednocześnie?",
+      "options": [
+        "WaitForSingleObject",
+        "SignalObjectAndWait",
+        "SetEvent",
+        "WaitForMultipleObjects"
+      ],
+      "correct": 3,
+      "explanation": "WaitForMultipleObjects umożliwia oczekiwanie na kilka obiektów synchronizacji jednocześnie; WaitForSingleObject czeka tylko na jeden pojedynczy obiekt."
+    },
+    {
+      "type": "single-choice",
+      "question": "Która funkcja implementuje przy semaforze operację V (signal)?",
+      "options": [
+        "WaitForSingleObject",
+        "ReleaseMutex",
+        "ReleaseSemaphore",
+        "SetEvent"
+      ],
+      "correct": 2,
+      "explanation": "Odpowiednia operacja V jest implementowana przez funkcję ReleaseSemaphore; inkrementuje ona licznik semafora i sygnalizuje oczekujące wątki."
+    },
+    {
+      "type": "single-choice",
+      "question": "Co łączy funkcja »SignalObjectAndWait« według lekcji?",
+      "options": [
+        "Tworzenie i przypisywanie obiektu synchronizacji",
+        "Oczekiwanie na obiekt z dodatkowym limitem czasu",
+        "Resetowanie kilku zdarzeń w pętli",
+        "Sygnalizowanie obiektu z oczekiwaniem na inny w jednej operacji atomowej"
+      ],
+      "correct": 3,
+      "explanation": "SignalObjectAndWait łączy sygnalizowanie obiektu z oczekiwaniem na inny w jednej operacji atomowej."
+    }
+  ]
+}

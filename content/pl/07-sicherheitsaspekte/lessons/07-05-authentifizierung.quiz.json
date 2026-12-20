@@ -1,0 +1,36 @@
+{
+  "lesson": "07-05-authentifizierung",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Na jakiej podstawie opiera się metoda Lamport do generowania haseł jednorazowych?",
+      "options": [
+        "Na jednokierunkowym łańcuchu funkcji skrótu",
+        "Na szyfrowaniu symetrycznym z kluczem współdzielonym",
+        "Na kombinacji nazwy użytkownika i znacznika czasu",
+        "Na dwukolumnowej tabeli dostępu w jądrze"
+      ],
+      "correct": 0,
+      "explanation": "Metoda Lamport opiera się na jednokierunkowym łańcuchu funkcji skrótu; hasła jednorazowe są generowane przez wielokrotne stosowanie kryptograficznej funkcji skrótu."
+    },
+    {
+      "type": "text-input",
+      "question": "W przykładzie lekcji funkcja f(x) = (3x² + 5) mod 11 jest używana z hasłem wyjściowym 13. Jaki wynik daje pierwsze hasło jednorazowe P1 = f(13)?",
+      "answer": "6",
+      "explanation": "W przykładzie lekcji obowiązuje: P1 = f(13) = (3·13² + 5) mod 11 = 6."
+    },
+    {
+      "type": "single-choice",
+      "question": "Dlaczego metoda Lamport oferuje wyższe bezpieczeństwo niż statyczne hasła?",
+      "options": [
+        "Ponieważ hasła są dłuższe niż klasyczne hasła",
+        "Ponieważ tajne hasło nigdy nie jest przesyłane przez sieć",
+        "Ponieważ nawet w przypadku przechwycenia hasła nie jest możliwe wyciągnięcie wniosków na temat przyszłych haseł",
+        "Ponieważ do każdego uwierzytelniania wymagane jest nowe sprzęt"
+      ],
+      "correct": 2,
+      "explanation": "Ta metoda oferuje wyższe bezpieczeństwo, ponieważ nawet w przypadku przechwycenia hasła nie jest możliwe wyciągnięcie wniosków na temat przyszłych haseł."
+    }
+  ]
+}

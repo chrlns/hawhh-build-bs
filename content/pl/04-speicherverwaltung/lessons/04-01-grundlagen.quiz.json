@@ -1,0 +1,42 @@
+{
+  "lesson": "04-01-grundlagen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Które wymaganie stawiane zarządzaniu pamięcią główną wymaga dynamicznego obliczania adresów w czasie wykonania?",
+      "options": [
+        "Automatyczny przydział i zwalnianie pamięci głównej dla procesów",
+        "Hermetyzowanie każdego procesu poprzez rozdzielne przestrzenie adresowe",
+        "Przemieszczalność (relokacja) kodu programu w pamięci głównej",
+        "Automatyczne przenoszenie procesów do pamięci wtórnej"
+      ],
+      "correct": 2,
+      "explanation": "Przemieszczalność (relokacja) kodu programu w pamięci głównej umożliwia elastyczne wykorzystanie dostępnej pamięci, wymaga jednak dynamicznego obliczania adresów w czasie wykonania."
+    },
+    {
+      "type": "single-choice",
+      "question": "Do czego prowadzi hermetyzowanie każdego procesu poprzez rozdzielne przestrzenie adresowe według lekcji?",
+      "options": [
+        "Odciąża jednostkę zarządzania pamięcią (MMU) przy translacji adresów",
+        "Dynamicznie dostosowuje rozmiar strony do rozmiaru procesu",
+        "Obniża wskaźnik błędów stron przy jednoczesnym multitaskingu",
+        "Zapewnia ochronę i kontrolę dostępu"
+      ],
+      "correct": 3,
+      "explanation": "Hermetyzowanie każdego procesu poprzez rozdzielne przestrzenie adresowe jest istotne dla zapewnienia ochrony i kontroli dostępu; zapobiega nieuprawnionemu dostępowi procesów do obszarów pamięci innych procesów."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Jakie wymagania stawiane zarządzaniu pamięcią główną wymienia lekcja?",
+      "options": [
+        "Automatyczny przydział i zwalnianie pamięci głównej dla procesów",
+        "Ręczne zarządzanie pamięcią przez programistę",
+        "Automatyczne przenoszenie procesów do pamięci wtórnej",
+        "Stały rozmiar partycji dla wszystkich procesów"
+      ],
+      "correct": [0, 2],
+      "explanation": "Wymienia się m.in. automatyczny przydział i zwalnianie pamięci głównej, relokację, rozdzielne przestrzenie adresowe oraz automatyczne przenoszenie procesów do pamięci wtórnej. Ręczne zarządzanie jest właśnie eliminowane, aby odciążyć programistę."
+    }
+  ]
+}

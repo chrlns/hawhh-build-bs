@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(function(){var d=document.documentElement;d.className+=" js";try{var t=localStorage.getItem("betriebssysteme.theme.v1");if(t==="light"||t==="dark")d.setAttribute("data-theme",t);}catch(e){}})();</script>
+<title>Typy napastników i ich motywy – Systemy operacyjne</title>
+<link rel="stylesheet" href="../../assets/css/site.css">
+</head>
+<body data-module="betriebssysteme" data-lesson="07-02-angreifertypen-und-ihre-motive">
+<header class="site-header">
+<p class="module-line"><a href="../../index.html" class="module-title">Systemy operacyjne</a>
+<span class="semester">WiSe 2026/27</span>
+<span class="progress-label" data-progress hidden></span>
+<span class="theme-switch" data-theme-switch role="group" aria-label="Wygląd"><button type="button" data-theme-set="auto" aria-pressed="true">Auto</button><button type="button" data-theme-set="dark" aria-pressed="false">Ciemny</button><button type="button" data-theme-set="light" aria-pressed="false">Jasny</button></span></p>
+<nav class="lang-switch" aria-label="Język"><span class="lang-switch-label">Język</span> <a href="../../../de/pages/07-sicherheitsaspekte/07-02-angreifertypen-und-ihre-motive.html" hreflang="de" title="Deutsch">DE</a> <a href="../../../en/pages/07-sicherheitsaspekte/07-02-angreifertypen-und-ihre-motive.html" hreflang="en" title="English">EN</a> <a href="../../../ar/pages/07-sicherheitsaspekte/07-02-angreifertypen-und-ihre-motive.html" hreflang="ar" title="العربية">AR</a> <a href="../../../fr/pages/07-sicherheitsaspekte/07-02-angreifertypen-und-ihre-motive.html" hreflang="fr" title="Français">FR</a> <a href="../../../es/pages/07-sicherheitsaspekte/07-02-angreifertypen-und-ihre-motive.html" hreflang="es" title="Español">ES</a> <a href="../../../it/pages/07-sicherheitsaspekte/07-02-angreifertypen-und-ihre-motive.html" hreflang="it" title="Italiano">IT</a> <a href="../../../pt/pages/07-sicherheitsaspekte/07-02-angreifertypen-und-ihre-motive.html" hreflang="pt" title="Português">PT</a> <a href="../../../nl/pages/07-sicherheitsaspekte/07-02-angreifertypen-und-ihre-motive.html" hreflang="nl" title="Nederlands">NL</a> <span class="lang-current" aria-current="page" title="Polski">PL</span> <a class="lang-all" href="../../../index.html">Wszystkie języki</a></nav>
+<nav class="breadcrumb" aria-label="Ścieżka nawigacji"><a href="../../index.html">Systemy operacyjne</a> / <a href="../../index.html#07-sicherheitsaspekte">Aspekty bezpieczeństwa</a> / <span aria-current="page">7.2 Typy napastników i ich motywy</span></nav>
+</header>
+<div class="layout">
+<nav class="sidebar-nav" aria-label="Nawigacja modułu">
+<p class="sidebar-home"><a href="../../index.html">Strona główna</a></p>
+<details class="nav-chapter">
+<summary>1. Wprowadzenie</summary><ul>
+<li data-lesson="01-01-was-ist-ein-betriebssystem"><a href="../../pages/01-einfuehrung/01-01-was-ist-ein-betriebssystem.html"><span class="lesson-num">1.1</span> Czym jest system operacyjny?</a></li>
+<li data-lesson="01-02-betriebssystem-als-schnittstelle-zur-hardware"><a href="../../pages/01-einfuehrung/01-02-betriebssystem-als-schnittstelle-zur-hardware.html"><span class="lesson-num">1.2</span> System operacyjny jako interfejs do sprzętu</a></li>
+<li data-lesson="01-03-ressourcenverwaltung"><a href="../../pages/01-einfuehrung/01-03-ressourcenverwaltung.html"><span class="lesson-num">1.3</span> Zarządzanie zasobami</a></li>
+<li data-lesson="01-04-geschichte"><a href="../../pages/01-einfuehrung/01-04-geschichte.html"><span class="lesson-num">1.4</span> Historia systemów operacyjnych</a></li>
+<li data-lesson="01-05-dritte-generation-1965-1980-ics-und-mehrprogrammbetrieb"><a href="../../pages/01-einfuehrung/01-05-dritte-generation-1965-1980-ics-und-mehrprogrammbetrieb.html"><span class="lesson-num">1.5</span> Trzecia generacja (1965-1980): układy scalone (IC) i wieloprogramowość</a></li>
+<li data-lesson="01-06-fuenfte-generation-seit-1990-mobile-geraete-und-ubiquitous-computing"><a href="../../pages/01-einfuehrung/01-06-fuenfte-generation-seit-1990-mobile-geraete-und-ubiquitous-computing.html"><span class="lesson-num">1.6</span> Piąta generacja (od 1990): urządzenia mobilne i wszechobecne przetwarzanie (Ubiquitous Computing)</a></li>
+<li data-lesson="01-07-konzepte"><a href="../../pages/01-einfuehrung/01-07-konzepte.html"><span class="lesson-num">1.7</span> Koncepcje systemów operacyjnych</a></li>
+<li data-lesson="01-08-prozesse-und-prozessmanagement"><a href="../../pages/01-einfuehrung/01-08-prozesse-und-prozessmanagement.html"><span class="lesson-num">1.8</span> Procesy i zarządzanie procesami</a></li>
+<li data-lesson="01-09-strukturen"><a href="../../pages/01-einfuehrung/01-09-strukturen.html"><span class="lesson-num">1.9</span> Struktury systemów operacyjnych</a></li>
+<li data-lesson="01-10-mikrokerne"><a href="../../pages/01-einfuehrung/01-10-mikrokerne.html"><span class="lesson-num">1.10</span> Mikrojądra</a></li>
+<li data-lesson="01-11-virtuelle-maschinen"><a href="../../pages/01-einfuehrung/01-11-virtuelle-maschinen.html"><span class="lesson-num">1.11</span> Maszyny wirtualne</a></li>
+<li data-lesson="01-12-linux-grundlagen"><a href="../../pages/01-einfuehrung/01-12-linux-grundlagen.html"><span class="lesson-num">1.12</span> Podstawy Linuksa</a></li>
+<li data-lesson="01-13-ueberblick-ueber-das-linux-system"><a href="../../pages/01-einfuehrung/01-13-ueberblick-ueber-das-linux-system.html"><span class="lesson-num">1.13</span> Przegląd systemu Linuksa</a></li>
+<li data-lesson="01-14-linux-kernel-development-community"><a href="../../pages/01-einfuehrung/01-14-linux-kernel-development-community.html"><span class="lesson-num">1.14</span> Społeczność deweloperów jądra Linuksa</a></li>
+<li data-lesson="01-15-uebungen"><a href="../../pages/01-einfuehrung/01-15-uebungen.html"><span class="lesson-num">1.15</span> Ćwiczenia i zadania</a></li>
+<li data-lesson="01-16-quiz"><a href="../../pages/01-einfuehrung/01-16-quiz.html"><span class="lesson-num">1.16</span> Quiz wiedzy</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>2. Procesy</summary><ul>
+<li data-lesson="02-01-prozessmodell"><a href="../../pages/02-prozesse/02-01-prozessmodell.html"><span class="lesson-num">2.1</span> Model procesu</a></li>
+<li data-lesson="02-02-typisches-prozesslayout-im-hauptspeicher"><a href="../../pages/02-prozesse/02-02-typisches-prozesslayout-im-hauptspeicher.html"><span class="lesson-num">2.2</span> Typowy układ procesu w pamięci głównej</a></li>
+<li data-lesson="02-03-prozessverwaltung"><a href="../../pages/02-prozesse/02-03-prozessverwaltung.html"><span class="lesson-num">2.3</span> Stany i zarządzanie procesami</a></li>
+<li data-lesson="02-04-prozesshierarchien"><a href="../../pages/02-prozesse/02-04-prozesshierarchien.html"><span class="lesson-num">2.4</span> Hierarchie procesów</a></li>
+<li data-lesson="02-05-threads"><a href="../../pages/02-prozesse/02-05-threads.html"><span class="lesson-num">2.5</span> Wątki</a></li>
+<li data-lesson="02-06-threadverwaltung-und-scheduling"><a href="../../pages/02-prozesse/02-06-threadverwaltung-und-scheduling.html"><span class="lesson-num">2.6</span> Zarządzanie wątkami i planowanie</a></li>
+<li data-lesson="02-07-implementierung"><a href="../../pages/02-prozesse/02-07-implementierung.html"><span class="lesson-num">2.7</span> Implementacja procesów i wątków</a></li>
+<li data-lesson="02-08-prozess-scheduling"><a href="../../pages/02-prozesse/02-08-prozess-scheduling.html"><span class="lesson-num">2.8</span> Planowanie procesów</a></li>
+<li data-lesson="02-09-shortest-remaining-time-next"><a href="../../pages/02-prozesse/02-09-shortest-remaining-time-next.html"><span class="lesson-num">2.9</span> Shortest Remaining Time Next</a></li>
+<li data-lesson="02-10-multiprozessor-scheduling"><a href="../../pages/02-prozesse/02-10-multiprozessor-scheduling.html"><span class="lesson-num">2.10</span> Planowanie wieloprocesorowe</a></li>
+<li data-lesson="02-11-gang-scheduling"><a href="../../pages/02-prozesse/02-11-gang-scheduling.html"><span class="lesson-num">2.11</span> Gang-Scheduling</a></li>
+<li data-lesson="02-12-cfs"><a href="../../pages/02-prozesse/02-12-cfs.html"><span class="lesson-num">2.12</span> Completely Fair Scheduler (CFS)</a></li>
+<li data-lesson="02-13-prioritaeten-und-gruppen-im-cfs"><a href="../../pages/02-prozesse/02-13-prioritaeten-und-gruppen-im-cfs.html"><span class="lesson-num">2.13</span> Priorytety i grupy w CFS</a></li>
+<li data-lesson="02-14-echtzeit-scheduling"><a href="../../pages/02-prozesse/02-14-echtzeit-scheduling.html"><span class="lesson-num">2.14</span> Planowanie czasu rzeczywistego</a></li>
+<li data-lesson="02-15-uebungen"><a href="../../pages/02-prozesse/02-15-uebungen.html"><span class="lesson-num">2.15</span> Ćwiczenia i zadania</a></li>
+<li data-lesson="02-16-quiz"><a href="../../pages/02-prozesse/02-16-quiz.html"><span class="lesson-num">2.16</span> Quiz wiedzy</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>3. Synchronizacja i zakleszczenia</summary><ul>
+<li data-lesson="03-01-grundlagen"><a href="../../pages/03-synchronisation/03-01-grundlagen.html"><span class="lesson-num">3.1</span> Wprowadzenie i podstawy</a></li>
+<li data-lesson="03-02-das-philosophenproblem"><a href="../../pages/03-synchronisation/03-02-das-philosophenproblem.html"><span class="lesson-num">3.2</span> Problem filozofów</a></li>
+<li data-lesson="03-03-zeitkritische-ablaeufe-race-conditions"><a href="../../pages/03-synchronisation/03-03-zeitkritische-ablaeufe-race-conditions.html"><span class="lesson-num">3.3</span> Krytyczne przebiegi czasowe (race conditions)</a></li>
+<li data-lesson="03-04-aktives-warten"><a href="../../pages/03-synchronisation/03-04-aktives-warten.html"><span class="lesson-num">3.4</span> Oczekiwanie aktywne</a></li>
+<li data-lesson="03-05-softwareloesungen-fuer-aktives-warten"><a href="../../pages/03-synchronisation/03-05-softwareloesungen-fuer-aktives-warten.html"><span class="lesson-num">3.5</span> Rozwiązania programowe dla oczekiwania aktywnego</a></li>
+<li data-lesson="03-06-hardwareunterstuetzung-test-and-set-befehl"><a href="../../pages/03-synchronisation/03-06-hardwareunterstuetzung-test-and-set-befehl.html"><span class="lesson-num">3.6</span> Wsparcie sprzętowe: rozkaz test-and-set</a></li>
+<li data-lesson="03-07-semaphore"><a href="../../pages/03-synchronisation/03-07-semaphore.html"><span class="lesson-num">3.7</span> Semafor</a></li>
+<li data-lesson="03-08-verwaltung-von-pufferspeichern"><a href="../../pages/03-synchronisation/03-08-verwaltung-von-pufferspeichern.html"><span class="lesson-num">3.8</span> Zarządzanie buforami</a></li>
+<li data-lesson="03-09-barrieren"><a href="../../pages/03-synchronisation/03-09-barrieren.html"><span class="lesson-num">3.9</span> Bariery</a></li>
+<li data-lesson="03-10-monitore"><a href="../../pages/03-synchronisation/03-10-monitore.html"><span class="lesson-num">3.10</span> Monitory</a></li>
+<li data-lesson="03-11-beispiel-erzeuger-verbraucher-problem-mit-monitoren"><a href="../../pages/03-synchronisation/03-11-beispiel-erzeuger-verbraucher-problem-mit-monitoren.html"><span class="lesson-num">3.11</span> Przykład: problem producent-konsument z monitorami</a></li>
+<li data-lesson="03-12-message-passing"><a href="../../pages/03-synchronisation/03-12-message-passing.html"><span class="lesson-num">3.12</span> Przekazywanie komunikatów (Message Passing)</a></li>
+<li data-lesson="03-13-posix-synchronisation"><a href="../../pages/03-synchronisation/03-13-posix-synchronisation.html"><span class="lesson-num">3.13</span> Mechanizmy synchronizacji POSIX</a></li>
+<li data-lesson="03-14-pipes"><a href="../../pages/03-synchronisation/03-14-pipes.html"><span class="lesson-num">3.14</span> Potoki (Pipes)</a></li>
+<li data-lesson="03-15-shared-memory"><a href="../../pages/03-synchronisation/03-15-shared-memory.html"><span class="lesson-num">3.15</span> Współdzielona pamięć (Shared Memory)</a></li>
+<li data-lesson="03-16-windows-synchronisation"><a href="../../pages/03-synchronisation/03-16-windows-synchronisation.html"><span class="lesson-num">3.16</span> Mechanizmy synchronizacji Windows</a></li>
+<li data-lesson="03-17-deadlocks"><a href="../../pages/03-synchronisation/03-17-deadlocks.html"><span class="lesson-num">3.17</span> Zakleszczenia (Deadlocks)</a></li>
+<li data-lesson="03-18-strategien-gegen-deadlocks"><a href="../../pages/03-synchronisation/03-18-strategien-gegen-deadlocks.html"><span class="lesson-num">3.18</span> Strategie przeciwko zakleszczeniom</a></li>
+<li data-lesson="03-19-uebungen"><a href="../../pages/03-synchronisation/03-19-uebungen.html"><span class="lesson-num">3.19</span> Ćwiczenia i zadania</a></li>
+<li data-lesson="03-20-quiz"><a href="../../pages/03-synchronisation/03-20-quiz.html"><span class="lesson-num">3.20</span> Quiz wiedzy</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>4. Zarządzanie pamięcią</summary><ul>
+<li data-lesson="04-01-grundlagen"><a href="../../pages/04-speicherverwaltung/04-01-grundlagen.html"><span class="lesson-num">4.1</span> Podstawy</a></li>
+<li data-lesson="04-02-adressberechnung"><a href="../../pages/04-speicherverwaltung/04-02-adressberechnung.html"><span class="lesson-num">4.2</span> Obliczanie adresów</a></li>
+<li data-lesson="04-03-virtueller-speicher"><a href="../../pages/04-speicherverwaltung/04-03-virtueller-speicher.html"><span class="lesson-num">4.3</span> Pamięć wirtualna</a></li>
+<li data-lesson="04-04-seitentabellen-und-ihre-implementierung"><a href="../../pages/04-speicherverwaltung/04-04-seitentabellen-und-ihre-implementierung.html"><span class="lesson-num">4.4</span> Tablice stron i ich implementacja</a></li>
+<li data-lesson="04-05-translation-lookaside-buffer-tlb"><a href="../../pages/04-speicherverwaltung/04-05-translation-lookaside-buffer-tlb.html"><span class="lesson-num">4.5</span> Bufor TLB (Translation Lookaside Buffer)</a></li>
+<li data-lesson="04-06-implementierung-in-unix-und-windows"><a href="../../pages/04-speicherverwaltung/04-06-implementierung-in-unix-und-windows.html"><span class="lesson-num">4.6</span> Implementacja w Unixie i Windows</a></li>
+<li data-lesson="04-07-uebungen"><a href="../../pages/04-speicherverwaltung/04-07-uebungen.html"><span class="lesson-num">4.7</span> Ćwiczenia i zadania</a></li>
+<li data-lesson="04-08-quiz"><a href="../../pages/04-speicherverwaltung/04-08-quiz.html"><span class="lesson-num">4.8</span> Quiz wiedzy</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>5. Systemy plików</summary><ul>
+<li data-lesson="05-01-grundlagen"><a href="../../pages/05-dateisysteme/05-01-grundlagen.html"><span class="lesson-num">5.1</span> Podstawy</a></li>
+<li data-lesson="05-02-dateioperationen-und-verzeichnisoperationen"><a href="../../pages/05-dateisysteme/05-02-dateioperationen-und-verzeichnisoperationen.html"><span class="lesson-num">5.2</span> Operacje na plikach i katalogach</a></li>
+<li data-lesson="05-03-datentraeger-und-blockkonzept"><a href="../../pages/05-dateisysteme/05-03-datentraeger-und-blockkonzept.html"><span class="lesson-num">5.3</span> Nośniki danych i koncepcja bloków</a></li>
+<li data-lesson="05-04-implementierung"><a href="../../pages/05-dateisysteme/05-04-implementierung.html"><span class="lesson-num">5.4</span> Implementacja systemów plików</a></li>
+<li data-lesson="05-05-master-boot-record-und-partitionen"><a href="../../pages/05-dateisysteme/05-05-master-boot-record-und-partitionen.html"><span class="lesson-num">5.5</span> Główny rekord startowy (MBR) i partycje</a></li>
+<li data-lesson="05-06-geteilte-dateien"><a href="../../pages/05-dateisysteme/05-06-geteilte-dateien.html"><span class="lesson-num">5.6</span> Współdzielone pliki</a></li>
+<li data-lesson="05-07-virtuelle-dateisysteme"><a href="../../pages/05-dateisysteme/05-07-virtuelle-dateisysteme.html"><span class="lesson-num">5.7</span> Wirtualne systemy plików</a></li>
+<li data-lesson="05-08-dateisystem-beispiele"><a href="../../pages/05-dateisysteme/05-08-dateisystem-beispiele.html"><span class="lesson-num">5.8</span> Przykłady systemów plików</a></li>
+<li data-lesson="05-09-zuverlaessigkeit"><a href="../../pages/05-dateisysteme/05-09-zuverlaessigkeit.html"><span class="lesson-num">5.9</span> Niezawodność systemów plików</a></li>
+<li data-lesson="05-10-fsck-funktionsweise-und-algorithmen"><a href="../../pages/05-dateisysteme/05-10-fsck-funktionsweise-und-algorithmen.html"><span class="lesson-num">5.10</span> fsck – zasada działania i algorytmy</a></li>
+<li data-lesson="05-11-uebungen"><a href="../../pages/05-dateisysteme/05-11-uebungen.html"><span class="lesson-num">5.11</span> Ćwiczenia i zadania</a></li>
+<li data-lesson="05-12-quiz"><a href="../../pages/05-dateisysteme/05-12-quiz.html"><span class="lesson-num">5.12</span> Quiz wiedzy</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>6. Wejście/Wyjście</summary><ul>
+<li data-lesson="06-01-io-hardware"><a href="../../pages/06-eingabeausgabe/06-01-io-hardware.html"><span class="lesson-num">6.1</span> Podstawy sprzętu wejścia-wyjścia</a></li>
+<li data-lesson="06-02-block-devices-und-character-devices"><a href="../../pages/06-eingabeausgabe/06-02-block-devices-und-character-devices.html"><span class="lesson-num">6.2</span> Urządzenia blokowe i znakowe</a></li>
+<li data-lesson="06-03-zugriffstechniken"><a href="../../pages/06-eingabeausgabe/06-03-zugriffstechniken.html"><span class="lesson-num">6.3</span> Techniki dostępu</a></li>
+<li data-lesson="06-04-io-software"><a href="../../pages/06-eingabeausgabe/06-04-io-software.html"><span class="lesson-num">6.4</span> Podstawy oprogramowania I/O</a></li>
+<li data-lesson="06-05-hardware-komponenten"><a href="../../pages/06-eingabeausgabe/06-05-hardware-komponenten.html"><span class="lesson-num">6.5</span> Uwagi do poszczególnych komponentów sprzętowych</a></li>
+<li data-lesson="06-06-ausgabegeraete"><a href="../../pages/06-eingabeausgabe/06-06-ausgabegeraete.html"><span class="lesson-num">6.6</span> Urządzenia wyjściowe</a></li>
+<li data-lesson="06-07-io-scheduling"><a href="../../pages/06-eingabeausgabe/06-07-io-scheduling.html"><span class="lesson-num">6.7</span> Planowanie i optymalizacja I/O</a></li>
+<li data-lesson="06-08-weitere-herausforderungen"><a href="../../pages/06-eingabeausgabe/06-08-weitere-herausforderungen.html"><span class="lesson-num">6.8</span> Dalsze wyzwania</a></li>
+<li data-lesson="06-09-uebungen"><a href="../../pages/06-eingabeausgabe/06-09-uebungen.html"><span class="lesson-num">6.9</span> Ćwiczenia i zadania</a></li>
+<li data-lesson="06-10-quiz"><a href="../../pages/06-eingabeausgabe/06-10-quiz.html"><span class="lesson-num">6.10</span> Quiz wiedzy</a></li>
+</ul></details>
+<details class="nav-chapter" open>
+<summary>7. Aspekty bezpieczeństwa</summary><ul>
+<li data-lesson="07-01-bedrohungen-grundlagen"><a href="../../pages/07-sicherheitsaspekte/07-01-bedrohungen-grundlagen.html"><span class="lesson-num">7.1</span> Zagrożenia i podstawy bezpieczeństwa systemów operacyjnych</a></li>
+<li data-lesson="07-02-angreifertypen-und-ihre-motive"><a href="../../pages/07-sicherheitsaspekte/07-02-angreifertypen-und-ihre-motive.html" class="current" aria-current="page"><span class="lesson-num">7.2</span> Typy napastników i ich motywy</a></li>
+<li data-lesson="07-03-zugriffskontrolle"><a href="../../pages/07-sicherheitsaspekte/07-03-zugriffskontrolle.html"><span class="lesson-num">7.3</span> Kontrola dostępu i zarządzanie zasobami</a></li>
+<li data-lesson="07-04-capabilities"><a href="../../pages/07-sicherheitsaspekte/07-04-capabilities.html"><span class="lesson-num">7.4</span> Możliwości (Capabilities)</a></li>
+<li data-lesson="07-05-authentifizierung"><a href="../../pages/07-sicherheitsaspekte/07-05-authentifizierung.html"><span class="lesson-num">7.5</span> Mechanizmy uwierzytelniania</a></li>
+<li data-lesson="07-06-challenge-response-verfahren"><a href="../../pages/07-sicherheitsaspekte/07-06-challenge-response-verfahren.html"><span class="lesson-num">7.6</span> Protokoły wyzwanie-odpowiedź</a></li>
+<li data-lesson="07-07-webauthn-und-passkeys"><a href="../../pages/07-sicherheitsaspekte/07-07-webauthn-und-passkeys.html"><span class="lesson-num">7.7</span> WebAuthn i klucze dostępu (Passkeys)</a></li>
+<li data-lesson="07-08-sicherheitsluecken"><a href="../../pages/07-sicherheitsaspekte/07-08-sicherheitsluecken.html"><span class="lesson-num">7.8</span> Wykorzystywanie luk bezpieczeństwa</a></li>
+<li data-lesson="07-09-formatstring-angriffe"><a href="../../pages/07-sicherheitsaspekte/07-09-formatstring-angriffe.html"><span class="lesson-num">7.9</span> Ataki na łańcuch formatu</a></li>
+<li data-lesson="07-10-uebungen"><a href="../../pages/07-sicherheitsaspekte/07-10-uebungen.html"><span class="lesson-num">7.10</span> Ćwiczenia i zadania</a></li>
+<li data-lesson="07-11-quiz"><a href="../../pages/07-sicherheitsaspekte/07-11-quiz.html"><span class="lesson-num">7.11</span> Quiz wiedzy</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>8. Wirtualizacja</summary><ul>
+<li data-lesson="08-01-vorteile"><a href="../../pages/08-virtualisierung/08-01-vorteile.html"><span class="lesson-num">8.1</span> Zalety wirtualizacji</a></li>
+<li data-lesson="08-02-typen"><a href="../../pages/08-virtualisierung/08-02-typen.html"><span class="lesson-num">8.2</span> Typy wirtualizacji</a></li>
+<li data-lesson="08-03-bausteine"><a href="../../pages/08-virtualisierung/08-03-bausteine.html"><span class="lesson-num">8.3</span> Techniczne elementy składowe wirtualizacji</a></li>
+<li data-lesson="08-04-beispiele"><a href="../../pages/08-virtualisierung/08-04-beispiele.html"><span class="lesson-num">8.4</span> Przykłady rozwiązań wirtualizacji</a></li>
+<li data-lesson="08-05-zusammenfassung"><a href="../../pages/08-virtualisierung/08-05-zusammenfassung.html"><span class="lesson-num">8.5</span> Podsumowanie</a></li>
+<li data-lesson="08-06-uebungen"><a href="../../pages/08-virtualisierung/08-06-uebungen.html"><span class="lesson-num">8.6</span> Ćwiczenia i zadania</a></li>
+<li data-lesson="08-07-quiz"><a href="../../pages/08-virtualisierung/08-07-quiz.html"><span class="lesson-num">8.7</span> Quiz wiedzy</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>9. Uwagi końcowe</summary><ul>
+<li data-lesson="09-01-schlussbemerkungen"><a href="../../pages/09-schluss/09-01-schlussbemerkungen.html"><span class="lesson-num">9.1</span> Uwagi końcowe</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>Dodatek</summary><ul>
+<li data-lesson="99-01-kurseinfuehrung-c"><a href="../../pages/99-anhang/99-01-kurseinfuehrung-c.html"><span class="lesson-num">1</span> Krótki wstęp do języka C</a></li>
+</ul></details>
+</nav>
+<main class="content">
+<article>
+<h1>Typy napastników i ich motywy</h1>
+<h3 id="typy-napastnik-w-i-ich-motywy">Typy napastników i ich motywy</h3>
+<p>Różnorodność potencjalnych napastników i ich motywacji stanowi szczególne wyzwanie dla bezpieczeństwa systemów operacyjnych. Do możliwych napastników należą:</p>
+<ul><li>osoby działające w celach przestępczych</li><li>organizacje rządowe (np. wojsko lub służby specjalne)</li><li>przedsiębiorstwa</li><li>hakerzy (w rozumieniu etyki hackerskiej)</li></ul>
+<p>Interesy finansowe często napędzają osoby działające w celach przestępczych, a w niektórych przypadkach również przedsiębiorstwa. Interesy strategiczne często znajdują się na pierwszym planie w działalności organizacji rządowych i konkurencyjnych przedsiębiorstw. Hakerzy w tradycyjnym rozumieniu etyki hackerskiej mogą być motywowani intelektualnymi wyzwaniami lub chęcią ujawnienia podatności.</p>
+<h3 id="wyzwania-przy-budowie-bezpiecznych-system-w">Wyzwania przy budowie bezpiecznych systemów</h3>
+<p>Opracowanie naprawdę bezpiecznych systemów komputerowych stanowi ogromne wyzwanie. Teoretycznie możliwa jest wprawdzie weryfikacja systemów programowych pod kątem poprawności, jednak w praktyce okazuje się to niezwykle pracochłonne i często niewykonalne.</p>
+<p>Złożoność nowoczesnych systemów komputerowych prowadzi do niedeterministycznego zachowania, co utrudnia przewidywanie i kontrolowanie wszystkich możliwych stanów systemu. Ponadto zgodność wsteczna często wymaga zachowania starszych, potencjalnie mniej bezpiecznych komponentów. Ogromny wysiłek potrzebny do pełnej weryfikacji w większości przypadków przekracza dostępne zasoby.</p>
+<p>Jako podejście rozwiązujące te wyzwania ugruntowało się pojęcie Trusted Computing Base (TCB). Koncepcja ta ma na celu zminimalizowanie części systemu krytycznej dla bezpieczeństwa i zaimplementowanie oraz sprawdzenie jej ze szczególną starannością.</p>
+<h3 id="koncepcja-trusted-computing-base">Koncepcja Trusted Computing Base</h3>
+<p>Trusted Computing Base obejmuje wszystkie komponenty systemu komputerowego, które są niezbędne dla jego bezpieczeństwa. Zawiera zarówno elementy sprzętowe, jak i programowe, które razem tworzą podstawę egzekwowania polityki bezpieczeństwa systemu.</p>
+<p>Celem przy implementacji TCB jest utrzymanie zakresu komponentów krytycznych dla bezpieczeństwa tak małym, jak to tylko możliwe. Ułatwia to dokładne sprawdzenie i zabezpieczenie tych komponentów. TCB obejmuje typowo jądro systemu operacyjnego, istotne dla bezpieczeństwa części sprzętu (jak na przykład mechanizmy zarządzania pamięcią) oraz podstawowe usługi bezpieczeństwa.</p>
+<p>Istotnym aspektem TCB jest to, że wszystkie decyzje dotyczące bezpieczeństwa muszą być podejmowane lub egzekwowane przez jej komponenty. Każda część systemu znajdująca się poza TCB jest uważana za potencjalnie niebezpieczną i nie może mieć wpływu na decyzje krytyczne dla bezpieczeństwa.</p>
+<p>Implementacja skutecznej TCB wymaga starannego planowania i projektu. Muszą zostać zdefiniowane jasne interfejsy między TCB a resztą systemu, a integralność TCB musi być zapewniona w każdej chwili. W nowoczesnych systemach często stosuje się sprzętowe mechanizmy bezpieczeństwa, takie jak Trusted Platform Modules (TPM), aby chronić i weryfikować integralność TCB.</p>
+<section class="quiz" data-quiz="07-02-angreifertypen-und-ihre-motive.quiz.json">
+<script type="application/json">{"lesson": "07-02-angreifertypen-und-ihre-motive", "generated": true, "items": [{"type": "single-choice", "question": "Jaka motywacja jest przypisywana hakerom w tradycyjnym rozumieniu etyki hackerskiej?", "options": ["Interesy strategiczne organizacji rządowych", "Intelektualne wyzwania lub chęć ujawnienia podatności", "Interesy finansowe konkurencyjnych przedsiębiorstw", "Szantaż przez kradzież poufnych danych"], "correct": 1, "explanation": "Hakerzy w tradycyjnym rozumieniu etyki hackerskiej mogą być według lekcji motywowani intelektualnymi wyzwaniami lub chęcią ujawnienia podatności."}, {"type": "single-choice", "question": "Jaki jest cel przy implementacji Trusted Computing Base (TCB)?", "options": ["Utrzymanie zakresu całego oprogramowania tak dużym, jak to możliwe", "Zastąpienie wszystkich komponentów sprzętowych przez wirtualizację", "Utrzymanie zakresu komponentów krytycznych dla bezpieczeństwa tak małym, jak to możliwe", "Egzekwowanie decyzji bezpieczeństwa wyłącznie w przeglądarce"], "correct": 2, "explanation": "Celem jest utrzymanie zakresu komponentów krytycznych dla bezpieczeństwa tak małym, jak to możliwe, aby ułatwić ich dokładne sprawdzenie i zabezpieczenie."}, {"type": "multiple-choice", "question": "Które komponenty obejmuje Trusted Computing Base (TCB) typowo według lekcji?", "options": ["Jądro systemu operacyjnego", "Istotne dla bezpieczeństwa części sprzętu, jak na przykład mechanizmy zarządzania pamięcią", "Interfejsy graficzne wszystkich zainstalowanych aplikacji", "Podstawowe usługi bezpieczeństwa"], "correct": [0, 1, 3], "explanation": "TCB obejmuje typowo jądro systemu operacyjnego, istotne dla bezpieczeństwa części sprzętu i podstawowe usługi bezpieczeństwa."}]}</script>
+<h2>Quiz</h2>
+<fieldset class="quiz-item" data-item="0" data-type="single-choice">
+<legend>Pytanie 1: Jaka motywacja jest przypisywana hakerom w tradycyjnym rozumieniu etyki hackerskiej?</legend>
+<label class="quiz-option"><input type="radio" name="q0" value="0"> <span>Interesy strategiczne organizacji rządowych</span></label>
+<label class="quiz-option"><input type="radio" name="q0" value="1"> <span>Intelektualne wyzwania lub chęć ujawnienia podatności</span></label>
+<label class="quiz-option"><input type="radio" name="q0" value="2"> <span>Interesy finansowe konkurencyjnych przedsiębiorstw</span></label>
+<label class="quiz-option"><input type="radio" name="q0" value="3"> <span>Szantaż przez kradzież poufnych danych</span></label>
+<button type="button" class="quiz-check" disabled>Sprawdź</button>
+<p class="quiz-feedback" role="status"></p>
+<div class="quiz-explanation" hidden>Hakerzy w tradycyjnym rozumieniu etyki hackerskiej mogą być według lekcji motywowani intelektualnymi wyzwaniami lub chęcią ujawnienia podatności.</div>
+</fieldset>
+<fieldset class="quiz-item" data-item="1" data-type="single-choice">
+<legend>Pytanie 2: Jaki jest cel przy implementacji Trusted Computing Base (TCB)?</legend>
+<label class="quiz-option"><input type="radio" name="q1" value="0"> <span>Utrzymanie zakresu całego oprogramowania tak dużym, jak to możliwe</span></label>
+<label class="quiz-option"><input type="radio" name="q1" value="1"> <span>Zastąpienie wszystkich komponentów sprzętowych przez wirtualizację</span></label>
+<label class="quiz-option"><input type="radio" name="q1" value="2"> <span>Utrzymanie zakresu komponentów krytycznych dla bezpieczeństwa tak małym, jak to możliwe</span></label>
+<label class="quiz-option"><input type="radio" name="q1" value="3"> <span>Egzekwowanie decyzji bezpieczeństwa wyłącznie w przeglądarce</span></label>
+<button type="button" class="quiz-check" disabled>Sprawdź</button>
+<p class="quiz-feedback" role="status"></p>
+<div class="quiz-explanation" hidden>Celem jest utrzymanie zakresu komponentów krytycznych dla bezpieczeństwa tak małym, jak to możliwe, aby ułatwić ich dokładne sprawdzenie i zabezpieczenie.</div>
+</fieldset>
+<fieldset class="quiz-item" data-item="2" data-type="multiple-choice">
+<legend>Pytanie 3: Które komponenty obejmuje Trusted Computing Base (TCB) typowo według lekcji?</legend>
+<label class="quiz-option"><input type="checkbox" name="q2" value="0"> <span>Jądro systemu operacyjnego</span></label>
+<label class="quiz-option"><input type="checkbox" name="q2" value="1"> <span>Istotne dla bezpieczeństwa części sprzętu, jak na przykład mechanizmy zarządzania pamięcią</span></label>
+<label class="quiz-option"><input type="checkbox" name="q2" value="2"> <span>Interfejsy graficzne wszystkich zainstalowanych aplikacji</span></label>
+<label class="quiz-option"><input type="checkbox" name="q2" value="3"> <span>Podstawowe usługi bezpieczeństwa</span></label>
+<button type="button" class="quiz-check" disabled>Sprawdź</button>
+<p class="quiz-feedback" role="status"></p>
+<div class="quiz-explanation" hidden>TCB obejmuje typowo jądro systemu operacyjnego, istotne dla bezpieczeństwa części sprzętu i podstawowe usługi bezpieczeństwa.</div>
+</fieldset>
+</section>
+</article>
+<div class="done-box" data-done-toggle hidden><button type="button" class="done-toggle" data-done aria-pressed="false"><span class="done-check" aria-hidden="true">✓</span><span data-done-label>Oznacz jako ukończone</span></button></div>
+<nav class="prev-next" aria-label="Dalej i wstecz">
+<a class="prev" rel="prev" href="../../pages/07-sicherheitsaspekte/07-01-bedrohungen-grundlagen.html">&larr; Zagrożenia i podstawy bezpieczeństwa systemów operacyjnych</a>
+<a class="next" rel="next" href="../../pages/07-sicherheitsaspekte/07-03-zugriffskontrolle.html">Kontrola dostępu i zarządzanie zasobami &rarr;</a>
+</nav>
+<p class="source-note">Źródło: materials/Skript/Betriebssysteme/07_sicherheitsaspekte.tex</p>
+</main>
+</div>
+<footer class="site-footer">
+<p>Systemy operacyjne · WiSe 2026/27 · Prof. Dr.-Ing. Christian Lins</p>
+</footer>
+<script id="ui-strings" type="application/json">{"progress_done": "Ukończono {done} z {total} lekcji", "done_mark": "Oznacz jako ukończone", "done_unmark": "Ukończone — kliknij, aby cofnąć", "quiz_solved": "Już rozwiązane.", "quiz_noanswer": "Proszę wybrać odpowiedź.", "quiz_correct": "Poprawnie!", "quiz_wrong1": "Niestety błędnie. Spróbuj ponownie.", "quiz_wrong2": "Niestety błędnie — wyjaśnienie jest poniżej."}</script>
+<script src="../../assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+{
+  "lesson": "07-11-quiz",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Jak jest definiowana domena ochrony w systemach opartych na UNIX (w tym Linux)?",
+      "options": [
+        "Przez kombinację nazwy hosta i numeru procesu",
+        "Przez kombinację identyfikatora użytkownika (UID) i identyfikatora grupy (GID)",
+        "Przez kombinację numeru portu i adresu IP",
+        "Przez kombinację tokena sesji i znacznika czasu"
+      ],
+      "correct": 1,
+      "explanation": "W systemach opartych na UNIX domena jest definiowana przez kombinację identyfikatora użytkownika (UID) i identyfikatora grupy (GID)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Która zasada mówi, że każdy proces powinien być wyposażony tylko w minimalnie niezbędne uprawnienia, aby wykonać swoje zadania?",
+      "options": [
+        "Zasada maksymalnej przejrzystości",
+        "Zasada minimalnej złożoności",
+        "Zasada najmniejszych uprawnień (Principle of Least Privilege)",
+        "Zasada czterech oczu"
+      ],
+      "correct": 2,
+      "explanation": "Zasada najmniejszych uprawnień (Principle of Least Privilege) mówi, że każdy proces powinien być wyposażony tylko w minimalnie niezbędne uprawnienia."
+    },
+    {
+      "type": "single-choice",
+      "question": "Która niebezpieczna funkcja w C jest wymieniona w lekcji jako typowy powód przepełnienia bufora?",
+      "options": [
+        "sprintf",
+        "strlen",
+        "malloc",
+        "strcpy"
+      ],
+      "correct": 3,
+      "explanation": "Lekcja wymienia niebezpieczne funkcje, takie jak strcpy w C, które nie sprawdzają rozmiaru bufora."
+    },
+    {
+      "type": "single-choice",
+      "question": "Dlaczego »Data-Only Attacks« są szczególnie trudne do wykrycia i zapobiegnięcia?",
+      "options": [
+        "Ponieważ są wymierzone wyłącznie w biblioteki sprzętowe",
+        "Ponieważ można je wykonywać tylko w nocy",
+        "Ponieważ nie powodują oczywistych anomalii w przebiegu programu",
+        "Ponieważ zawsze wiążą się z szyfrowaniem"
+      ],
+      "correct": 2,
+      "explanation": "Tego rodzaju ataki manipulują wartościami danych zamiast przepływem sterowania i nie powodują oczywistych anomalii w przebiegu programu."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Które z następujących technik ataków są opisane w rozdziale jako techniki wykorzystywania luk bezpieczeństwa?",
+      "options": [
+        "Ataki przez przepełnienie bufora",
+        "Ataki na łańcuch formatu",
+        "Wstrzykiwanie poleceń",
+        "Analiza kształtu ruchu (Traffic-Shaping)"
+      ],
+      "correct": [0, 1, 2],
+      "explanation": "Rozdział omawia ataki przez przepełnienie bufora, ataki na łańcuch formatu i ataki typu wstrzykiwanie poleceń jako techniki wykorzystywania luk bezpieczeństwa."
+    },
+    {
+      "type": "text-input",
+      "question": "W przykładzie Lamporta z lekcji uwierzytelniania obliczana jest funkcja f(x) = (3x² + 5) mod 11 z wartościami P1 = 6 i P2 = 3. Jaki wynik daje P3 = f(P2)? (Wprowadź tylko liczbę.)",
+      "answer": "10",
+      "explanation": "W przykładzie lekcji obowiązuje P3 = f(P2) = f(3) = 10."
+    }
+  ]
+}

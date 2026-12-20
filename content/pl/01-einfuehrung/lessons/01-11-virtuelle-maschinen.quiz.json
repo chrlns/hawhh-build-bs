@@ -1,0 +1,42 @@
+{
+  "lesson": "01-11-virtuelle-maschinen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Kto według lekcji zarządza przydziałem zasobów między różnymi maszynami wirtualnymi?",
+      "options": [
+        "Powłoka",
+        "Jądro",
+        "Hiperwizor (monitor maszyny wirtualnej)",
+        "BIOS/firmware"
+      ],
+      "correct": 2,
+      "explanation": "Hiperwizor (lub monitor maszyny wirtualnej) zarządza przydziałem zasobów między różnymi maszynami wirtualnymi."
+    },
+    {
+      "type": "single-choice",
+      "question": "Które z poniższych są w lekcji wymienione jako przykłady jąder hybrydowych?",
+      "options": [
+        "MINIX i GNU Hurd",
+        "Windows NT i macOS (Darwin)",
+        "Wczesne wersje Uniksa i OS/360",
+        "CTSS i MULTICS"
+      ],
+      "correct": 1,
+      "explanation": "Według lekcji Windows NT i macOS (Darwin) są kolejnymi przykładami jąder hybrydowych."
+    },
+    {
+      "type": "single-choice",
+      "question": "Które jądro dzięki wprowadzeniu ładowalnych modułów jądra, pomimo pierwotnie monolitycznej koncepcji, przejęło właściwości systemu modularnego?",
+      "options": [
+        "Jądro Windows NT",
+        "Jądro MINIX",
+        "OS/360",
+        "Jądro Linuksa"
+      ],
+      "correct": 3,
+      "explanation": "Jądro Linuksa pierwotnie było zaprojektowane jako monolityczne, ale dzięki ładowalnym modułom jądra przejęło pewne właściwości systemu modularnego."
+    }
+  ]
+}

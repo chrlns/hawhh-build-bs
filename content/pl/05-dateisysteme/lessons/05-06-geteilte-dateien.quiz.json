@@ -1,0 +1,42 @@
+{
+  "lesson": "05-06-geteilte-dateien",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Które stwierdzenie o twardych linkach jest według lekcji prawidłowe?",
+      "options": [
+        "Mogą wskazywać również na katalogi",
+        "Mogą być tworzone ponad granicami systemów plików",
+        "Są samodzielnymi plikami zawierającymi tylko ścieżkę do pliku docelowego",
+        "Plik oryginalny pozostaje, dopóki co najmniej jeden twardy link do niego się odwołuje"
+      ],
+      "correct": 3,
+      "explanation": "Do właściwości twardych linków należy to, że plik oryginalny pozostaje, dopóki co najmniej jeden twardy link do niego się odwołuje."
+    },
+    {
+      "type": "single-choice",
+      "question": "Co się dzieje, gdy plik docelowy miękkiego linku zostanie usunięty?",
+      "options": [
+        "Miękki link staje się twardym linkiem",
+        "Miękki link staje się nieprawidłowy (dangling link)",
+        "Plik docelowy jest automatycznie odzyskiwany",
+        "Miękki link wskazuje na katalog główny"
+      ],
+      "correct": 1,
+      "explanation": "Jeśli plik docelowy zostanie usunięty, miękki link staje się nieprawidłowy (tzw. dangling link)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Jak w systemach Uniks tworzy się miękki link?",
+      "options": [
+        "link datei1 linkdateiname1",
+        "ln datei1 linkdateiname1",
+        "ln -s datei1 linkdateiname1",
+        "mksoft datei1 linkdateiname1"
+      ],
+      "correct": 2,
+      "explanation": "Miękki link tworzy się za pomocą `ln -s datei1 linkdateiname1`, a twardy link za pomocą `ln datei1 linkdateiname1`."
+    }
+  ]
+}

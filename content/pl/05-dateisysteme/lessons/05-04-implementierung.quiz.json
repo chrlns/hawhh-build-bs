@@ -1,0 +1,42 @@
+{
+  "lesson": "05-04-implementierung",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Jakie informacje zapisuje superblok według lekcji?",
+      "options": [
+        "Krytyczne metadane systemu plików, takie jak rozmiar bloku i liczba bloków",
+        "Kod programu ładującego do uruchamiania systemu",
+        "Właściwe treści wszystkich plików",
+        "Tablicę partycji całego nośnika danych"
+      ],
+      "correct": 0,
+      "explanation": "Superblok zapisuje krytyczne metadane systemu plików, takie jak rozmiar bloku, liczba bloków i odwołania do i-węzłów."
+    },
+    {
+      "type": "single-choice",
+      "question": "Jaka jest wada alokacji ciągłej?",
+      "options": [
+        "Wymaga przejścia przez cały łańcuch bloków przy każdym dostępie",
+        "Przy rosnących plikach może nie zapewniać wystarczająco dużego ciągłego obszaru",
+        "Zapisuje informacje o połączeniach w każdym bloku danych",
+        "Uniemożliwia szybki dostęp sekwencyjny na nośnikach mechanicznych"
+      ],
+      "correct": 1,
+      "explanation": "Przy alokacji ciągłej pojawiają się problemy z fragmentacją i wzrostem plików, ponieważ może nie być dostępny wystarczająco duży ciągły obszar."
+    },
+    {
+      "type": "single-choice",
+      "question": "Co odróżnia tablicę alokacji plików (FAT) od prostej listy połączonej?",
+      "options": [
+        "Bloki pliku muszą przy FAT być fizycznie sąsiadujące",
+        "Przy FAT każdy blok danych zawiera wskaźnik na następny blok",
+        "Przy FAT informacje o połączeniach całkowicie odpadają",
+        "Przy FAT informacje o połączeniach są zapisywane w osobnej tablicy"
+      ],
+      "correct": 3,
+      "explanation": "FAT jest rozwinięciem listy połączonej, w którym informacje o połączeniach są zapisywane w osobnej tablicy i mogą być przechowywane w pamięci głównej."
+    }
+  ]
+}

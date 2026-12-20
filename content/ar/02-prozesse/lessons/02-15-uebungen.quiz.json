@@ -1,0 +1,49 @@
+{
+  "lesson": "02-15-uebungen",
+  "generated": true,
+  "items": [
+    {
+      "type": "multiple-choice",
+      "question": "سمِّ الحالات الرئيسية الثلاث لعملية (إلى المهمة 2): أي ثلاثة حالات تنتمي إليها؟",
+      "options": [
+        "جاهزة (Ready)",
+        "قيد التنفيذ (Running)",
+        "محجوبة (Waiting)",
+        "مجمدة (Frozen)",
+        "مؤرشفة (Archived)"
+      ],
+      "correct": [0, 1, 2],
+      "explanation": "الحالات الأساسية لعملية هي جاهزة (Ready) وقيد التنفيذ (Running) ومحجوبة (Waiting)."
+    },
+    {
+      "type": "text-input",
+      "question": "ما الاختصار لكتلة التحكم في العملية (إلى المهمة 3)؟",
+      "answer": "PCB",
+      "explanation": "كتلة التحكم في العملية (PCB) بنية بيانات تخزّن كل المعلومات ذات الصلة عن عملية."
+    },
+    {
+      "type": "text-input",
+      "question": "عبر أي استدعاء نظامي يحدث إنشاء العمليات في Unix/Linux تقليدياً (إلى المهمة 7)؟",
+      "pattern": "^fork(\\(\\))?$",
+      "explanation": "يحدث إنشاء العمليات في Unix/Linux تقليدياً عبر الاستدعاء النظامي fork()."
+    },
+    {
+      "type": "single-choice",
+      "question": "في أي مفهوم تُنفَّذ الخيوط المنتمية معاً كمجموعة على CPUs مختلفة في آن واحد (إلى المهمة 15)؟",
+      "options": [
+        "Multilevel-Feedback-Queueing",
+        "Gang-Scheduling",
+        "Round-Robin بشريحة زمنية ثابتة",
+        "First-Come First-Served"
+      ],
+      "correct": 1,
+      "explanation": "في Gang-Scheduling تُعتبر الخيوط المنتمية معاً كمجموعة وتُنفَّذ على CPUs مختلفة في آن واحد."
+    },
+    {
+      "type": "text-input",
+      "question": "إلى أي رقم تصل فئات الأولوية المتغيرة في Windows NT (إلى المهمة 14)؟",
+      "pattern": "^15$",
+      "explanation": "يستخدم Windows NT 32 فئة أولوية، مقسمة إلى «زمن حقيقي» (16-31) و«متغيرة» (0-15)."
+    }
+  ]
+}

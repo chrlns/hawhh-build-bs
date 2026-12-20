@@ -1,0 +1,42 @@
+{
+  "lesson": "02-12-cfs",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Która struktura danych stanowi podstawowy komponent Completely Fair Scheduler (CFS)?",
+      "options": [
+        "Kolejka gotowych z klasami priorytetów",
+        "Drzewo czerwono-czarne",
+        "Sterta z znacznikami czasu",
+        "Prosta kolejka FIFO"
+      ],
+      "correct": 1,
+      "explanation": "Podstawowym komponentem CFS jest drzewo czerwono-czarne, w którym przechowywane są wszystkie taski gotowe do wykonania."
+    },
+    {
+      "type": "single-choice",
+      "question": "Co przedstawia klucz węzła w drzewie czerwono-czarnym CFS?",
+      "options": [
+        "Klasę priorytetu taska",
+        "PID taska",
+        "Dotychczas wykorzystany czas CPU taska w nanosekundach",
+        "Pozostały kwant czasu taska"
+      ],
+      "correct": 2,
+      "explanation": "Klucz każdego węzła przedstawia dotychczas wykorzystany czas CPU odpowiedniego taska w nanosekundach."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Które stwierdzenia o Completely Fair Scheduler (CFS) są zgodne z lekcją?",
+      "options": [
+        "Jest zaimplementowany w systemach Linux od wersji jądra 2.6.23.",
+        "Zawsze wybiera task o największym dotychczasowym vruntime.",
+        "Próbuje utrzymać »wirtualny czas wykonania« wszystkich procesów na możliwie równym poziomie.",
+        "Jest stosowany wyłącznie w systemach czasu rzeczywistego."
+      ],
+      "correct": [0, 2],
+      "explanation": "CFS jest zaimplementowany w Linux od wersji jądra 2.6.23 i dąży do utrzymania »wirtualnego czasu wykonania« wszystkich procesów na możliwie równym poziomie; wybiera się węzeł skrajny po lewej (najniższe vruntime)."
+    }
+  ]
+}

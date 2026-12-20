@@ -1,0 +1,46 @@
+{
+  "lesson": "01-08-prozesse-und-prozessmanagement",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Co według lekcji oznacza w systemach podobnych do Uniksa koncepcja »wszystko jest plikiem«?",
+      "options": [
+        "Każdy program jest zapisywany jako plik w pamięci operacyjnej",
+        "Każdy proces działa z prawami pliku",
+        "Również komponenty sprzętowe są przedstawiane jako plik (plik urządzenia)",
+        "Każde wywołanie systemowe jest zapisywane w pliku protokołu"
+      ],
+      "correct": 2,
+      "explanation": "W systemach podobnych do Uniksa stosuje się koncepcję »wszystko jest plikiem«, tzn. również komponenty sprzętowe są przedstawiane jako plik (plik urządzenia)."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Które z poniższych twierdzeń o systemach plików są według lekcji poprawne?",
+      "options": [
+        "Windows wykorzystuje na przykład NTFS.",
+        "Linux często wykorzystuje ext4.",
+        "FreeBSD stawia na nowoczesny system plików ZFS.",
+        "Przy journalowaniu unika się operacji zapisu."
+      ],
+      "correct": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Lekcja wymienia NTFS dla Windowsa, często ext4 dla Linuksa i ZFS dla FreeBSD. Przy journalowaniu operacje zapisu nie są unikane, lecz najpierw zapisywane w rodzaju protokołu."
+    },
+    {
+      "type": "single-choice",
+      "question": "Co według lekcji często inicjuje wywołania systemowe na procesorach x86/amd64?",
+      "options": [
+        "Przez instrukcje mov lub push",
+        "Przez instrukcje int 0x80 lub syscall",
+        "Przez instrukcje jmp lub call",
+        "Przez instrukcje in lub out"
+      ],
+      "correct": 1,
+      "explanation": "Na procesorach x86/amd64 wywołania systemowe są często inicjowane przez specjalne instrukcje, takie jak int 0x80 lub syscall."
+    }
+  ]
+}

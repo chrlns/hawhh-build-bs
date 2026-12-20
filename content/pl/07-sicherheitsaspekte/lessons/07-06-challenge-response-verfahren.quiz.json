@@ -1,0 +1,42 @@
+{
+  "lesson": "07-06-challenge-response-verfahren",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Co dzieje się z kluczem prywatnym karty chipowej przy uwierzytelnianiu przez posiadanie?",
+      "options": [
+        "Jest on przy każdym logowaniu przesyłany do serwera",
+        "Jest on usuwany przez mikroprocesor karty chipowej po każdym użyciu",
+        "Jest on zapisywany na serwerze kopii zapasowej do odzyskiwania",
+        "Nigdy nie opuszcza karty chipowej"
+      ],
+      "correct": 3,
+      "explanation": "Zaleta polega na tym, że klucz prywatny nigdy nie opuszcza karty chipowej, co zwiększa bezpieczeństwo."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Które z następujących są wymienione w lekcji jako cechy biometryczne?",
+      "options": [
+        "Odciski palców",
+        "Rozpoznawanie twarzy",
+        "Pismo ręczne",
+        "Analiza chodu"
+      ],
+      "correct": [0, 1, 3],
+      "explanation": "Do wymienionych cech biometrycznych należą odciski palców, rozpoznawanie twarzy, wzór tęczówki, profile głosu, geometria dłoni i analiza chodu; pismo ręczne nie jest wymienione."
+    },
+    {
+      "type": "single-choice",
+      "question": "Jaką zaletę oferuje opisany protokół wyzwanie-odpowiedź?",
+      "options": [
+        "Prace związane ze sprawdzaniem certyfikatów całkowicie odpadają",
+        "Właściwa tajemnica (algorytm) nigdy nie jest przesyłana przez sieć",
+        "Obywa się bez jakiegokolwiek tajnego algorytmu",
+        "Wyzwanie może być wielokrotnie wykorzystywane"
+      ],
+      "correct": 1,
+      "explanation": "Ten protokół oferuje tę zaletę, że właściwa tajemnica (algorytm) nigdy nie jest przesyłana przez sieć."
+    }
+  ]
+}

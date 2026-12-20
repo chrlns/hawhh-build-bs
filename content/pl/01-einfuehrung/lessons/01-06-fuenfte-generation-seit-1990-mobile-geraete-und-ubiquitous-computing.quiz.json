@@ -1,0 +1,42 @@
+{
+  "lesson": "01-06-fuenfte-generation-seit-1990-mobile-geraete-und-ubiquitous-computing",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Który mobilny system operacyjny według lekcji bazuje na Linuksie?",
+      "options": [
+        "iOS",
+        "Windows",
+        "Android",
+        "macOS"
+      ],
+      "correct": 2,
+      "explanation": "Lekcja wymienia mobilne systemy operacyjne, takie jak Android (na bazie Linuksa) i iOS (prawdopodobnie na bazie wariantu Uniksa)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Koncepcja Ubiquitous Computing oznacza mniej więcej:",
+      "options": [
+        "Bezpieczne przetwarzanie danych w klastrach",
+        "Wszechobecne przetwarzanie danych",
+        "Rozproszone przetwarzanie danych na komputerach mainframe",
+        "Przetwarzanie danych w czasie rzeczywistym w pojazdach"
+      ],
+      "correct": 1,
+      "explanation": "Lekcja tłumaczy Ubiquitous Computing mniej więcej jako »wszechobecne przetwarzanie danych« i wiąże je z systemami wbudowanymi i urządzeniami IoT."
+    },
+    {
+      "type": "single-choice",
+      "question": "Jakie wymagania muszą często spełniać systemy wbudowane i urządzenia IoT według lekcji?",
+      "options": [
+        "Dużą pamięć operacyjną i interfejsy graficzne",
+        "Wysoką przepustowość sieci i usługi chmurowe",
+        "Pracę z wieloma użytkownikami i dostęp do udziałów sieciowych",
+        "Możliwości czasu rzeczywistego i minimalne zużycie zasobów"
+      ],
+      "correct": 3,
+      "explanation": "Według lekcji systemy wbudowane i urządzenia IoT często wymagają możliwości czasu rzeczywistego i minimalnego zużycia zasobów."
+    }
+  ]
+}

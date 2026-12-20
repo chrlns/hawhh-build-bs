@@ -1,0 +1,42 @@
+{
+  "lesson": "01-01-was-ist-ein-betriebssystem",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Czym jest system operacyjny według definicji w lekcji?",
+      "options": [
+        "Moduł sprzętowy, który bezpośrednio steruje procesorem CPU",
+        "Złożone oprogramowanie pełniące rolę interfejsu między sprzętem komputera a programami aplikacyjnymi",
+        "Język programowania do tworzenia sterowników urządzeń",
+        "Protokół sieciowy do łączenia programów aplikacyjnych"
+      ],
+      "correct": 1,
+      "explanation": "Lekcja definiuje: System operacyjny to złożone oprogramowanie pełniące rolę interfejsu między sprzętem komputera a programami aplikacyjnymi."
+    },
+    {
+      "type": "single-choice",
+      "question": "Które z poniższych zadań wymieniono w lekcji jako główne zadanie systemu operacyjnego?",
+      "options": [
+        "Projektowanie graficznego interfejsu użytkownika",
+        "Wymiana uszkodzonych komponentów sprzętowych",
+        "Koordynacja jednocześnie działających procesów (aplikacji)",
+        "Tworzenie dokumentów tekstowych dla użytkownika"
+      ],
+      "correct": 2,
+      "explanation": "Do centralnych zadań należy m.in. koordynacja jednocześnie działających procesów (aplikacji)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Co oznacza zgodnie z wskazówkami dotyczącymi stosowania znak »#« przed poleceniem powłoki?",
+      "options": [
+        "Polecenie wymaga jedynie zwykłych uprawnień użytkownika",
+        "Polecenie jest komentarzem i jest ignorowane",
+        "Polecenie uruchamia interfejs graficzny",
+        "Polecenie wymaga uprawnień roota"
+      ],
+      "correct": 3,
+      "explanation": "Lekcja wskazuje: »# Dies ist ein Befehl, der root-Rechte erfordert«, podczas gdy »$: wymaga zwykłych uprawnień użytkownika»."
+    }
+  ]
+}

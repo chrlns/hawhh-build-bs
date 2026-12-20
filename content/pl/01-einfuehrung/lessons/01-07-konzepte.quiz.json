@@ -1,0 +1,42 @@
+{
+  "lesson": "01-07-konzepte",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Który komponent stanowi według lekcji serce systemu operacyjnego i działa w uprzywilejowanym trybie jądra?",
+      "options": [
+        "Powłoka",
+        "Jądro",
+        "Sterownik",
+        "Planer (scheduler)"
+      ],
+      "correct": 1,
+      "explanation": "Jądro stanowi serce systemu operacyjnego i działa w uprzywilejowanym trybie jądra z bezpośrednim dostępem do sprzętu."
+    },
+    {
+      "type": "single-choice",
+      "question": "Jakie poziomy ochrony nowoczesne systemy operacyjne wykorzystują w praktyce na procesorach x86?",
+      "options": [
+        "Wszystkie cztery pierścienie od Ring 0 do Ring 3",
+        "Tylko Ring 0 i Ring 1",
+        "Tylko Ring 0 (dla jądra) i Ring 3 (dla programów aplikacyjnych)",
+        "Tylko Ring 3 (dla jądra) i Ring 0 (dla programów aplikacyjnych)"
+      ],
+      "correct": 2,
+      "explanation": "W praktyce wszystkie nowoczesne systemy operacyjne wykorzystują tylko Ring 0 (dla jądra) i Ring 3 (dla programów aplikacyjnych)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Jakim zadaniem jest powłoka według lekcji?",
+      "options": [
+        "Bezpośrednie zarządzanie pamięcią operacyjną",
+        "Wykonywanie programów aplikacyjnych w trybie jądra",
+        "Szyfrowanie danych użytkownika",
+        "Przyjmuje polecenia użytkownika, interpretuje je i uruchamia lub zatrzymuje procesy"
+      ],
+      "correct": 3,
+      "explanation": "Powłoka przyjmuje polecenia użytkownika, interpretuje je i odpowiednio uruchamia lub zatrzymuje procesy."
+    }
+  ]
+}

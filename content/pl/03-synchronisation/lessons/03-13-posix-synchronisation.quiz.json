@@ -1,0 +1,42 @@
+{
+  "lesson": "03-13-posix-synchronisation",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Czym są sygnały w systemach UNIX według lekcji?",
+      "options": [
+        "Sprzętowe timery do planowania procesów",
+        "Współdzielone obszary pamięci między procesami",
+        "Przerwania programowe, które mogą być wysyłane asynchronicznie do procesów",
+        "Kolejki zablokowanych procesów w jądrze"
+      ],
+      "correct": 2,
+      "explanation": "Sygnały są przerwaniami programowymi, które mogą być wysyłane asynchronicznie do procesów i służą komunikacji między procesami oraz sterowaniu procesami."
+    },
+    {
+      "type": "single-choice",
+      "question": "Który sygnał jest według lekcji używany do zakończenia procesu?",
+      "options": [
+        "SIGSEGV",
+        "SIGKILL",
+        "SIGALRM",
+        "SIGSTOP"
+      ],
+      "correct": 1,
+      "explanation": "SIGKILL służy według lekcji sterowaniu procesami, np. do zakończenia procesu."
+    },
+    {
+      "type": "single-choice",
+      "question": "Do czego według lekcji używa się sygnału SIGSEGV?",
+      "options": [
+        "Do zdarzeń sterowanych czasowo, takich jak timery",
+        "Do zakończenia procesu",
+        "Do obsługi błędów przy błędach dostępu do pamięci",
+        "Do komunikacji między procesami"
+      ],
+      "correct": 2,
+      "explanation": "SIGSEGV jest według lekcji używany do obsługi błędów przy błędach dostępu do pamięci."
+    }
+  ]
+}

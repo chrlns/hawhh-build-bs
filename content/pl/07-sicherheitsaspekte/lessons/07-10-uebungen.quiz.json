@@ -1,0 +1,60 @@
+{
+  "lesson": "07-10-uebungen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Ćwiczenie 1: Podaj trzy główne cele ochrony bezpieczeństwa IT. Która opcja wymienia je poprawnie?",
+      "options": [
+        "Poufność, integralność, dostępność",
+        "Zaciemnianie, szyfrowanie, autentyczność",
+        "Integralność, rozliczalność, anonimowość",
+        "Dostępność, poufność, rozliczalność"
+      ],
+      "correct": 0,
+      "explanation": "Lekcja 07-01 wymienia jako cele ochrony bezpieczeństwa IT poufność, integralność i dostępność."
+    },
+    {
+      "type": "single-choice",
+      "question": "Ćwiczenie 2: Co rozumie się przez domenę ochrony w systemie operacyjnym?",
+      "options": [
+        "Zbiór par (obiekt, uprawnienie)",
+        "Listę wszystkich użytkowników sieci",
+        "Fizycznie wydzielony obszar pamięci",
+        "Protokół do szyfrowanej transmisji"
+      ],
+      "correct": 0,
+      "explanation": "Lekcja 07-03 definiuje domenę ochrony jako zbiór par (obiekt, uprawnienie)."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Ćwiczenie 5: Podaj trzy możliwości uwierzytelniania użytkowników. Które z następujących opcji są wymienione w lekcjach jako metody uwierzytelniania?",
+      "options": [
+        "Ochrona hasłem",
+        "Hasła jednorazowe",
+        "Uwierzytelnianie biometryczne",
+        "Konfiguracja firewalla"
+      ],
+      "correct": [0, 1, 2],
+      "explanation": "Lekcje opisują metody haseł, hasła jednorazowe (metoda Lamport) i podejścia biometryczne jako metody uwierzytelniania."
+    },
+    {
+      "type": "text-input",
+      "question": "Ćwiczenie 8: Co to jest ASLR? Podaj pełną nazwę skrótu.",
+      "answer": "Address Space Layout Randomization",
+      "explanation": "ASLR oznacza Address Space Layout Randomization, jak opisano w lekcji 07-08."
+    },
+    {
+      "type": "single-choice",
+      "question": "Ćwiczenie 9: Wyjaśnij sposób działania metody haseł jednorazowych Lamporta. Na jakiej zasadzie się ona opiera?",
+      "options": [
+        "Na losowo generowanych ciągach liczb",
+        "Na wielokrotnym stosowaniu kryptograficznej funkcji skrótu (jednokierunkowy łańcuch funkcji skrótu)",
+        "Na szyfrowaniu symetrycznym z dzielonym kluczem",
+        "Na czasowej synchronizacji z serwerem"
+      ],
+      "correct": 1,
+      "explanation": "Hasła jednorazowe są w metodzie Lamport generowane przez wielokrotne stosowanie kryptograficznej funkcji skrótu (jednokierunkowy łańcuch funkcji skrótu)."
+    }
+  ]
+}

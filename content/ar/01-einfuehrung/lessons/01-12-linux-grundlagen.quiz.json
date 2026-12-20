@@ -1,0 +1,36 @@
+{
+  "lesson": "01-12-linux-grundlagen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "من طوّر Linux وفي أي عام بدأت عملية التطوير وفق الدرس؟",
+      "options": [
+        "Prof. Tanenbaum, 1987",
+        "Linus Torvalds, 1985",
+        "Linus Torvalds, 1991",
+        "Prof. Tanenbaum, 1991"
+      ],
+      "correct": 2,
+      "explanation": "تبدأ قصة Linux بحسب الدرس في عام 1991 مع طالب فنلندي شاب يدعى Linus Torvalds."
+    },
+    {
+      "type": "single-choice",
+      "question": "لمعالج من صُمّم Linux في البداية خصيصاً؟",
+      "options": [
+        "Intel 8086/8088",
+        "Intel 80386",
+        "Intel Pentium",
+        "ARM"
+      ],
+      "correct": 1,
+      "explanation": "صُمّم Linux في البداية خصيصاً لمعالج Intel 80386."
+    },
+    {
+      "type": "text-input",
+      "question": "في أي مجموعة أخبار جرت إعلان ومناقشات Linux المبكرة وفق الدرس؟",
+      "answer": "comp.os.minix",
+      "explanation": "جرت الإعلان ومناقشات Linux المبكرة في مجموعة الأخبار comp.os.minix."
+    }
+  ]
+}

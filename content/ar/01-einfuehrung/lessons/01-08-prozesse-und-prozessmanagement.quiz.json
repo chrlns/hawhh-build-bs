@@ -1,0 +1,46 @@
+{
+  "lesson": "01-08-prozesse-und-prozessmanagement",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "ماذا يعني مفهوم «الكل ملف (Alles ist eine Datei)» في الأنظمة الشبيهة بـ Unix وفق الدرس؟",
+      "options": [
+        "يُخزَّن كل برنامج كملف في الذاكرة الرئيسية\",",
+        "تعمل كل عملية بصلاحيات ملف\",",
+        "حتى مكوّنات العتاد تُقدَّم كملف (ملف جهاز)\",",
+        "يُكتب كل استدعاء نظامي في ملف سجل\""
+      ],
+      "correct": 2,
+      "explanation": "في الأنظمة الشبيهة بـ Unix يُستخدم مفهوم «الكل ملف (Alles ist eine Datei)»، أي أن حتى مكوّنات العتاد تُقدَّم كملف (ملف جهاز)."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "أي العبارات التالية عن أنظمة الملفات صحيحة وفق الدرس؟",
+      "options": [
+        "تستخدم Windows مثلاً NTFS.",
+        "يستخدم Linux غالباً ext4.",
+        "يعتمد FreeBSD على نظام ملفات ZFS الحديث.",
+        "تُتجنّب عمليات الكتابة عند Journaling.\""
+      ],
+      "correct": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "يذكر الدرس NTFS لـ Windows وغالباً ext4 لـ Linux وZFS لـ FreeBSD. عند Journaling لا تُتجنّب عمليات الكتابة، بل تُكتب أولاً في نوع من السجل."
+    },
+    {
+      "type": "single-choice",
+      "question": "بماذا تُطلق غالباً الاستدعاءات النظامية على معالجات x86-/amd64 وفق الدرس؟",
+      "options": [
+        "بتعليمات mov أو push\",",
+        "بتعليمات int 0x80 أو syscall\",",
+        "بتعليمات jmp أو call\",",
+        "بتعليمات in أو out\""
+      ],
+      "correct": 1,
+      "explanation": "على معالجات x86-/amd64 تُطلق الاستدعاءات النظامية غالباً بتعليمات خاصة مثل int 0x80 أو syscall."
+    }
+  ]
+}

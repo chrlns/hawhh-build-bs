@@ -1,0 +1,46 @@
+{
+  "lesson": "01-03-ressourcenverwaltung",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Które z poniższych zadań należy według lekcji do zarządzania zasobami systemu operacyjnego?",
+      "options": [
+        "Projektowanie obudowy komputera",
+        "Planowanie czasu CPU (scheduling)",
+        "Automatyczne tworzenie kopii zapasowych dokumentów użytkownika",
+        "Kompresja pakietów sieciowych"
+      ],
+      "correct": 1,
+      "explanation": "Według lekcji do zarządzania zasobami należą m.in. planowanie czasu CPU (scheduling), zarządzanie pamięcią i zarządzanie urządzeniami wejścia-wyjścia."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Które z poniższych aspektów lekcja wymienia jako część zarządzania zasobami?",
+      "options": [
+        "Zarządzanie pamięcią (pamięć operacyjna i pamięć masowa)",
+        "Zarządzanie urządzeniami wejścia-wyjścia",
+        "Koordynacja konkurencyjnych procesów i wątków",
+        "Projekt graficznego interfejsu użytkownika"
+      ],
+      "correct": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Lekcja wymienia planowanie czasu CPU, zarządzanie pamięcią, zarządzanie urządzeniami wejścia-wyjścia oraz koordynację konkurencyjnych procesów i wątków."
+    },
+    {
+      "type": "single-choice",
+      "question": "Co zapewnia system operacyjny według lekcji przy wykorzystywaniu zasobów sprzętowych?",
+      "options": [
+        "Wyłączny przydział CPU pierwszemu programowi",
+        "Nieograniczone wykorzystywanie pamięci operacyjnej przez wszystkie programy",
+        "Sprawiedliwy podział zasobów między działającymi programami",
+        "Automatyczne kończenie konkurencyjnych programów"
+      ],
+      "correct": 2,
+      "explanation": "System operacyjny decyduje, który program kiedy może uzyskać dostęp do których zasobów, i dba o sprawiedliwy podział zasobów między działającymi programami."
+    }
+  ]
+}

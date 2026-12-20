@@ -1,0 +1,42 @@
+{
+  "lesson": "05-02-dateioperationen-und-verzeichnisoperationen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Jaka jest funkcja operacji na plikach `seek`?",
+      "options": [
+        "Usuwa istniejący plik z nośnika danych",
+        "Ustawia pozycję odczytu/zapisu",
+        "Zmienia uprawnienia dostępu do pliku",
+        "Zmienia nazwę pliku"
+      ],
+      "correct": 1,
+      "explanation": "Do podstawowych operacji na plikach należy m.in. ustawianie pozycji odczytu/zapisu (`seek`)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Jaka jest właściwość plików mapowanych w pamięci (Memory Mapped Files)?",
+      "options": [
+        "Można je otwierać tylko do zapisu",
+        "Działają tylko z jednym procesem",
+        "Wymagają, aby cały plik już znajdował się w pamięci operacyjnej",
+        "Umożliwiają otwieranie bardzo dużych plików, które w przeciwnym razie nie zmieściłyby się w pamięci operacyjnej"
+      ],
+      "correct": 3,
+      "explanation": "W przypadku plików mapowanych w pamięci pliki są bezpośrednio odwzorowywane w pamięć wirtualną; w ten sposób można również otwierać i przetwarzać bardzo duże pliki, które w przeciwnym razie nie zmieściłyby się w pamięci operacyjnej."
+    },
+    {
+      "type": "single-choice",
+      "question": "Za pomocą której operacji, według lekcji, otwiera się katalog?",
+      "options": [
+        "readdir",
+        "mkdir",
+        "opendir",
+        "closedir"
+      ],
+      "correct": 2,
+      "explanation": "Do operacji na katalogach należą tworzenie (`mkdir`), usuwanie (`rmdir`), otwieranie (`opendir`), zamykanie (`closedir`) i odczyt (`readdir`) katalogów."
+    }
+  ]
+}

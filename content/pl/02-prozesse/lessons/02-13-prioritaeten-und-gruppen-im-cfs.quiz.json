@@ -1,0 +1,42 @@
+{
+  "lesson": "02-13-prioritaeten-und-gruppen-im-cfs",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Jaki jest skutek niskiej wartości nice w CFS?",
+      "options": [
+        "Task jest zawsze natychmiast wybierany",
+        "vruntime taska rośnie szybciej",
+        "Task szybciej wędruje w prawo w drzewie czerwono-czarnym",
+        "vruntime taska rośnie wolniej"
+      ],
+      "correct": 3,
+      "explanation": "Niska wartość nice (wyższy priorytet) prowadzi do wolniejszego wzrostu vruntime."
+    },
+    {
+      "type": "single-choice",
+      "question": "Jak CFS traktuje procesy obciążone we/wy?",
+      "options": [
+        "Są wsortowywane na końcu drzewa czerwono-czarnego",
+        "Tendencjonalnie pozostają po lewej stronie drzewa i są faworyzowane przy wyborze",
+        "Otrzymują niższy priorytet bazowy",
+        "Są planowane tylko na jednym rdzeniu"
+      ],
+      "correct": 1,
+      "explanation": "Procesy obciążone we/wy tendencjonalnie pozostają po lewej stronie drzewa czerwono-czarnego i są faworyzowane przy wyborze, gdy są gotowe do obliczeń."
+    },
+    {
+      "type": "single-choice",
+      "question": "W jaki sposób CFS zapewnia sprawiedliwość między grupami tasków?",
+      "options": [
+        "Każda grupa jest ograniczona do własnego CPU",
+        "Grupy są porządkowane wyłącznie według ID procesu",
+        "Każda grupa otrzymuje wspólną wartość vruntime",
+        "Każda grupa otrzymuje stałą liczbę kwantów czasu"
+      ],
+      "correct": 2,
+      "explanation": "Każda grupa otrzymuje wspólną wartość vruntime, która jest używana do decyzji planowania między grupami."
+    }
+  ]
+}

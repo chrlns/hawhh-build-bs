@@ -1,0 +1,42 @@
+{
+  "lesson": "03-16-windows-synchronisation",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "أي دالة في Windows تتيح الانتظار على عدة كائنات مزامنة في الوقت نفسه؟",
+      "options": [
+        "WaitForSingleObject",
+        "SignalObjectAndWait",
+        "SetEvent",
+        "WaitForMultipleObjects"
+      ],
+      "correct": 3,
+      "explanation": "تتيح WaitForMultipleObjects الانتظار على عدة كائنات مزامنة في الوقت نفسه؛ تنتظر WaitForSingleObject على كائن واحد فقط."
+    },
+    {
+      "type": "single-choice",
+      "question": "أي دالة تنفّذ العملية V (signal) في السامافور؟",
+      "options": [
+        "WaitForSingleObject",
+        "ReleaseMutex",
+        "ReleaseSemaphore",
+        "SetEvent"
+      ],
+      "correct": 2,
+      "explanation": "تنفَّذ العملية V المقابلة عبر الدالة ReleaseSemaphore؛ وهي تزيد عدّاد السامافور وتُشير إلى الخيوط المنتظرة."
+    },
+    {
+      "type": "single-choice",
+      "question": "ماذا تجمع الدالة «SignalObjectAndWait» حسب الدرس؟",
+      "options": [
+        "إنشاء كائن مزامنة وربطه",
+        "الانتظار على كائن مع مهلة زمنية إضافية",
+        "إعادة ضبط عدة Events في حلقة",
+        "الإشارة إلى كائن مع الانتظار على كائن آخر في عملية ذرية"
+      ],
+      "correct": 3,
+      "explanation": "تجمع SignalObjectAndWait بين الإشارة إلى كائن والانتظار على كائن آخر في عملية ذرية."
+    }
+  ]
+}

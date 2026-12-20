@@ -1,0 +1,90 @@
+{
+  "lesson": "02-16-quiz",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Szybka zmiana między procesami jest zwykle niepostrzegalna dla użytkownika. Jaki jest maksymalny czas, w którym ma to miejsce?",
+      "options": [
+        "poniżej 5 ms",
+        "poniżej 50 ms",
+        "poniżej 500 ms",
+        "poniżej 5 s"
+      ],
+      "correct": 1,
+      "explanation": "Pseudo-równoległość osiąga się dzięki szybkiej zmianie między procesami, która zwykle nie jest postrzegalna dla użytkownika (< 50 ms)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Jakie ID procesu ma proces init w systemach Unix według lekcji?",
+      "options": [
+        "Tylko ID 0",
+        "Tylko ID 1",
+        "ID 1 lub 0",
+        "Najwyższe wolne ID procesu"
+      ],
+      "correct": 2,
+      "explanation": "Każdy proces jest, z wyjątkiem procesu init (PID 1 lub 0), potomkiem innego procesu."
+    },
+    {
+      "type": "single-choice",
+      "question": "Dlaczego zmiana kontekstu między wątkami procesu udaje się szybciej niż między różnymi procesami?",
+      "options": [
+        "Ponieważ wątki nie potrzebują własnych stosów",
+        "Ponieważ w procesorze trzeba zasadniczo zmienić tylko licznik programu, wskaźnik stosu i pozostałe rejestry",
+        "Ponieważ wszystkie wątki używają tego samego licznika programu",
+        "Ponieważ jądro przy wątkach rezygnuje z każdego wywołania systemowego"
+      ],
+      "correct": 1,
+      "explanation": "Zmiana kontekstu między wątkami procesu udaje się szybciej, ponieważ w procesorze trzeba zasadniczo zmienić tylko licznik programu, wskaźnik stosu i pozostałe rejestry."
+    },
+    {
+      "type": "single-choice",
+      "question": "Jaka jest wadą wątków użytkownika (User-Level)?",
+      "options": [
+        "System operacyjny nie może ich planować",
+        "Wymagają obowiązkowo kilku rdzeni CPU",
+        "Zablokowany wątek może zablokować cały proces",
+        "Nie można ich synchronizować"
+      ],
+      "correct": 2,
+      "explanation": "Wątki użytkownika są zarządzane samodzielnie przez proces aplikacji; zablokowany wątek może w ten sposób zablokować cały proces."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Jakie czynniki musi uwzględniać planer przy rozdzielaniu procesów gotowych do obliczeń na kilka rdzeni CPU?",
+      "options": [
+        "Liczba otwartych plików",
+        "Efektywność pamięci podręcznych procesora",
+        "Zużycie energii i ciepło odpadowe",
+        "Kolejność wierszy programu"
+      ],
+      "correct": [1, 2],
+      "explanation": "Planer musi uwzględniać efektywność pamięci podręcznych procesora, które przy przesunięciu na inny rdzeń mogą stać się nieprawidłowe, a także zużycie energii i ciepło odpadowe."
+    },
+    {
+      "type": "single-choice",
+      "question": "Od jakiej wersji jądra Completely Fair Scheduler (CFS) jest zaimplementowany w systemach Linux?",
+      "options": [
+        "Od wersji 2.4.0",
+        "Od wersji 2.6.0",
+        "Od wersji 2.6.23",
+        "Od wersji 3.10"
+      ],
+      "correct": 2,
+      "explanation": "CFS jest algorytmem planowania, który został zaimplementowany w systemach Linux od wersji jądra 2.6.23."
+    },
+    {
+      "type": "single-choice",
+      "question": "Co planuje Windows NT według lekcji zamiast procesów?",
+      "options": [
+        "Procesy",
+        "Wątki",
+        "Grupy procesów",
+        "Obiekty job"
+      ],
+      "correct": 1,
+      "explanation": "Windows NT używa systemu wielopoziomowego sprzężenia zwrotnego i planuje wątki zamiast procesów."
+    }
+  ]
+}

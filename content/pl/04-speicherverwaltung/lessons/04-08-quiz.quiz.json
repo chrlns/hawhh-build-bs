@@ -1,0 +1,90 @@
+{
+  "lesson": "04-08-quiz",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Jakie zjawisko według przeglądu rozdziału ma być unikane dzięki odpowiednim strategiom zarządzania pamięcią?",
+      "options": [
+        "Stronicowanie (paging)",
+        "Przeładowanie (thrashing)",
+        "Swapping",
+        "Relokacja"
+      ],
+      "correct": 1,
+      "explanation": "W przeglądzie rozdziału omawia się, jak strategie wymiany i przydziału wpływają na wydajność systemu oraz jak można unikać zjawisk takich jak przeładowanie (thrashing)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Jak w historycznej metodzie z rejestrem bazowym i limitu obliczany jest rzeczywisty adres?",
+      "options": [
+        "Przez odjęcie rejestru limitu od adresu logicznego",
+        "Przez bezpośrednie przejęcie adresu logicznego jako adresu rzeczywistego",
+        "Przez dodanie adresu logicznego do wartości rejestru bazowego",
+        "Przez pomnożenie adresu logicznego przez adres początkowy obszaru"
+      ],
+      "correct": 2,
+      "explanation": "Rejestr bazowy zawiera adres początkowy obszaru pamięci procesu; rzeczywisty adres oblicza się przez dodanie adresu logicznego do wartości rejestru bazowego."
+    },
+    {
+      "type": "single-choice",
+      "question": "Która strategia umieszczania przy partycjonowaniu dynamicznym wyszukuje partycję o najmniejszej fragmentacji wewnętrznej?",
+      "options": [
+        "First-Fit (pierwsza pasująca partycja)",
+        "Best-Fit (partycja o najmniejszej fragmentacji wewnętrznej)",
+        "Next-Fit (kolejna pasująca partycja od ostatniego przydziału)",
+        "Worst-Fit (partycja o największej fragmentacji wewnętrznej)"
+      ],
+      "correct": 1,
+      "explanation": "Do strategii umieszczania przy partycjonowaniu dynamicznym należą First-Fit, Next-Fit i Best-Fit, przy czym Best-Fit wybiera partycję o najmniejszej fragmentacji wewnętrznej."
+    },
+    {
+      "type": "single-choice",
+      "question": "Jakie rozmiary stron są wymienione w lekcji o pamięci wirtualnej jako typowe?",
+      "options": [
+        "4 KiB, 8 KiB lub 16 KiB",
+        "1 KiB, 2 KiB lub 4 KiB",
+        "64 KiB, 128 KiB lub 256 KiB",
+        "1 MiB, 4 MiB lub 16 MiB"
+      ],
+      "correct": 0,
+      "explanation": "Przy stronicowaniu pamięć dzielona jest na bloki jednakowej wielkości; typowe rozmiary stron to według lekcji 4 KiB, 8 KiB lub 16 KiB."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Jakie zalety pamięci wirtualnej są wymienione w lekcji?",
+      "options": [
+        "Większe przestrzenie adresowe, niż fizycznie istnieje",
+        "Programy nie potrzebują już pamięci wtórnej",
+        "Lepszy multitasking, ponieważ więcej procesów może być jednocześnie utrzymywanych w pamięci",
+        "Procesy uzyskują bez izolacji bezpośredni dostęp do pamięci innych procesów"
+      ],
+      "correct": [0, 2],
+      "explanation": "Jako główne zalety wymienia się m.in. większe przestrzenie adresowe i lepszy multitasking. Pamięć wtórna jest nadal potrzebna do przechowywania niepotrzebnych części programu, a każdy proces otrzymuje własną wirtualną przestrzeń adresową w celu ochrony."
+    },
+    {
+      "type": "single-choice",
+      "question": "Na jakiej zasadzie według lekcji opiera się efektywność bufora TLB (Translation Lookaside Buffer)?",
+      "options": [
+        "Na fragmentacji pamięci fizycznej",
+        "Na wieloprogramowości",
+        "Na relokacji kodu programu",
+        "Na zasadzie lokalności"
+      ],
+      "correct": 3,
+      "explanation": "Efektywność bufora TLB opiera się na zasadzie lokalności, ponieważ programy mają tendencję do odwoływania się w krótkich odstępach czasu do stosunkowo małej liczby stron."
+    },
+    {
+      "type": "single-choice",
+      "question": "Jakie jest według lekcji częste następstwo stałego partycjonowania pamięci głównej?",
+      "options": [
+        "Kompaktowa reprezentacja dzięki mapom bitowym",
+        "Bardziej złożone algorytmy zarządzania",
+        "Nieefektywne wykorzystanie pamięci przez wewnętrzną fragmentację",
+        "Automatyczne przenoszenie do pamięci wtórnej"
+      ],
+      "correct": 2,
+      "explanation": "Przy partycjonowaniu stałym wprawdzie umożliwia się prosty zarząd, ale często dochodzi do nieefektywnego wykorzystania pamięci przez wewnętrzną fragmentację."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" font-family="system-ui, 'Segoe UI', Arial, sans-serif" role="img" aria-label="Zustandsdiagramm eines Prozesses">
+<defs>
+<marker id="pfeil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+</marker>
+</defs>
+<rect x="1" y="1" width="718" height="358" rx="10" fill="#f8fafc" stroke="#d7dbe0"/>
+<text x="360" y="34" text-anchor="middle" font-size="18" font-weight="700" fill="#1a2433">Zustandsdiagramm eines Prozesses</text>
+
+<!-- Zustände -->
+<rect x="40" y="150" width="120" height="52" rx="26" fill="#e8eef7" stroke="#003ca0" stroke-width="2"/>
+<text x="100" y="181" text-anchor="middle" font-size="16" fill="#1a2433">Neu</text>
+
+<rect x="290" y="150" width="140" height="52" rx="26" fill="#003ca0" stroke="#003ca0" stroke-width="2"/>
+<text x="360" y="181" text-anchor="middle" font-size="16" font-weight="600" fill="#ffffff">Rechnend</text>
+
+<rect x="290" y="280" width="140" height="52" rx="26" fill="#e8eef7" stroke="#003ca0" stroke-width="2"/>
+<text x="360" y="311" text-anchor="middle" font-size="16" fill="#1a2433">Bereit</text>
+
+<rect x="540" y="280" width="140" height="52" rx="26" fill="#e8eef7" stroke="#990000" stroke-width="2"/>
+<text x="610" y="311" text-anchor="middle" font-size="16" fill="#1a2433">Blockiert</text>
+
+<rect x="540" y="60" width="130" height="52" rx="26" fill="#eef7ee" stroke="#1a7f37" stroke-width="2"/>
+<text x="605" y="91" text-anchor="middle" font-size="16" fill="#1a2433">Beendet</text>
+
+<!-- Transitionen -->
+<line x1="160" y1="176" x2="286" y2="176" stroke="#334155" stroke-width="2" marker-end="url(#pfeil)"/>
+<text x="223" y="166" text-anchor="middle" font-size="13" fill="#475569">admittiert</text>
+
+<line x1="330" y1="204" x2="330" y2="276" stroke="#334155" stroke-width="2" marker-end="url(#pfeil)"/>
+<line x1="392" y1="276" x2="392" y2="204" stroke="#334155" stroke-width="2" marker-end="url(#pfeil)"/>
+<text x="286" y="244" text-anchor="end" font-size="13" fill="#475569">Preemption</text>
+<text x="398" y="244" font-size="13" fill="#475569">Dispatch</text>
+
+<line x1="432" y1="188" x2="560" y2="300" stroke="#334155" stroke-width="2" marker-end="url(#pfeil)"/>
+<text x="512" y="234" text-anchor="middle" font-size="13" fill="#475569">blockierende Operation</text>
+
+<line x1="575" y1="278" x2="420" y2="196" stroke="#334155" stroke-width="2" marker-end="url(#pfeil)"/>
+<text x="512" y="270" text-anchor="middle" font-size="13" fill="#475569">Ereignis eintritt</text>
+
+<path d="M 430 160 C 500 120, 540 110, 566 100" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#pfeil)"/>
+<text x="512" y="126" text-anchor="middle" font-size="13" fill="#475569">Prozessende</text>
+
+<text x="360" y="348" text-anchor="middle" font-size="12" fill="#64748b">Vereinfachtes Zustandsmodell (Erzeugt/Terminiert siehe Text)</text>
+</svg>

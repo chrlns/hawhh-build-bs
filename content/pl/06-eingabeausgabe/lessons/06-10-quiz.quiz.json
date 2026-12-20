@@ -1,0 +1,90 @@
+{
+  "lesson": "06-10-quiz",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Dlaczego dostęp do danych przy urządzeniach blokowych jest swobodny?",
+      "options": [
+        "Ponieważ bloki danych są przetwarzane w kolejce",
+        "Ponieważ każdy blok jest bezpośrednio adresowalny",
+        "Ponieważ urządzenia wysyłają ciągły strumień znaków",
+        "Ponieważ kontroler DMA wcześniej buforuje wszystkie bloki danych"
+      ],
+      "correct": 1,
+      "explanation": "Lekcja o urządzeniach blokowych wymienia jako istotną cechę swobodny dostęp do tych bloków danych, ponieważ każdy blok jest bezpośrednio adresowalny."
+    },
+    {
+      "type": "single-choice",
+      "question": "W jaki sposób kontroler DMA informuje system operacyjny o końcu transmisji?",
+      "options": [
+        "Za pomocą przerwania",
+        "Przez zapytanie kontrolera przez CPU (polling)",
+        "Przez timeout systemowego przerwania timera",
+        "Przez portowe polecenie zapisu CPU"
+      ],
+      "correct": 0,
+      "explanation": "Lekcja o DMA mówi: Po zakończeniu operacji kontroler DMA informuje system operacyjny za pomocą przerwania o końcu transferu."
+    },
+    {
+      "type": "single-choice",
+      "question": "Za pośrednictwem którego komponentu urządzenie sygnalizuje przerwanie według lekcji?",
+      "options": [
+        "Za pośrednictwem kontrolera DMA",
+        "Za pośrednictwem sterownika urządzenia",
+        "Za pośrednictwem programowalnego kontrolera przerwań (PIC)",
+        "Za pośrednictwem urządzenie-niezależnego oprogramowania I/O"
+      ],
+      "correct": 2,
+      "explanation": "Opisany przebieg obsługi przerwania zaczyna się według lekcji tym, że urządzenie sygnalizuje przerwanie za pośrednictwem programowalnego kontrolera przerwań (PIC)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Jakie wartości są w lekcji podane jako typowe dla częstotliwości tików (HZ) wewnątrz jądra Linux?",
+      "options": [
+        "Między 10 a 100 Hz",
+        "Między 100 a 1000 Hz",
+        "Między 1000 a 10000 Hz",
+        "Stałe 50 Hz, niezależnie od konfiguracji"
+      ],
+      "correct": 1,
+      "explanation": "Lekcja o zegarach i timerach podaje typowe wartości HZ w przedziale od 100 do 1000 Hz, w zależności od architektury i konfiguracji systemu."
+    },
+    {
+      "type": "single-choice",
+      "question": "Od jakiego adresu pamięć ekranu w trybie tekstowym zaczyna się w systemach x86 zazwyczaj?",
+      "options": [
+        "0x00000",
+        "0x70000",
+        "0xB8000",
+        "0xC0000"
+      ],
+      "correct": 2,
+      "explanation": "Lekcja o urządzeniach wyjściowych podaje, że pamięć ekranu w trybie tekstowym jest liniowym buforem, który w systemach x86 zaczyna się zazwyczaj od adresu 0xB8000."
+    },
+    {
+      "type": "single-choice",
+      "question": "Który planista I/O systemu Linux gwarantuje według lekcji maksymalną latencję dla żądań odczytu i zapisu?",
+      "options": [
+        "Deadline",
+        "CFQ (Completely Fair Queuing)",
+        "NOOP",
+        "SSTF"
+      ],
+      "correct": 0,
+      "explanation": "Spośród planistów I/O systemu Linux planista Deadline gwarantuje maksymalną latencję dla żądań odczytu i zapisu, CFQ dzieli przepustowość I/O sprawiedliwie, a NOOP jest prostym planistą FIFO."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Które z poniższych algorytmów są w lekcji przedstawione jako algorytmy planowania I/O dla dostępów do dysków twardych?",
+      "options": [
+        "SCAN (Elevator Algorithm)",
+        "Round Robin",
+        "C-SCAN (Circular SCAN)",
+        "First-Come, First-Served (FCFS)"
+      ],
+      "correct": [0, 2, 3],
+      "explanation": "Lekcja przedstawia FCFS, SSTF, SCAN i C-SCAN jako algorytmy planowania I/O. Round Robin nie jest w tym rozdziale omawiany jako algorytm planowania I/O."
+    }
+  ]
+}

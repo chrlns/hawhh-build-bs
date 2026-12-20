@@ -1,0 +1,42 @@
+{
+  "lesson": "01-04-geschichte",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Jaką technologią charakteryzowała się pierwsza generacja systemów komputerowych (1945-1955)?",
+      "options": [
+        "Tranzystory i przetwarzanie wsadowe",
+        "Lampy próżniowe i przekaźniki",
+        "Układy scalone i wieloprogramowość",
+        "Mikroprocesory i interfejsy graficzne"
+      ],
+      "correct": 1,
+      "explanation": "Według lekcji pierwsza generacja była zdominowana przez lampy próżniowe i przekaźniki; systemów operacyjnych w dzisiejszym znaczeniu jeszcze nie było."
+    },
+    {
+      "type": "single-choice",
+      "question": "Którą metodę wprowadzono w drugiej generacji, aby zwiększyć efektywność?",
+      "options": [
+        "Wieloprogramowość",
+        "Time-sharing (dzielenie czasu)",
+        "Maszyna wirtualna",
+        "Przetwarzanie wsadowe (batch processing)"
+      ],
+      "correct": 3,
+      "explanation": "Wraz z tranzystorami w drugiej generacji wprowadzono przetwarzanie wsadowe (batch processing), aby zwiększyć efektywność."
+    },
+    {
+      "type": "single-choice",
+      "question": "Które komputery dominowały według lekcji w epoce pierwszej generacji?",
+      "options": [
+        "IBM System/360 i CTSS",
+        "ENIAC i MULTICS",
+        "Zuse Z3 i ENIAC",
+        "Intel 8086 i IBM PC"
+      ],
+      "correct": 2,
+      "explanation": "Komputery takie jak Zuse Z3 i ENIAC dominowały w epoce pierwszej generacji."
+    }
+  ]
+}

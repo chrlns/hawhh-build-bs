@@ -1,0 +1,42 @@
+{
+  "lesson": "06-03-zugriffstechniken",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Które polecenia CPU są przy dostępie portowym według lekcji używane do odczytu i zapisu danych?",
+      "options": [
+        "load i store",
+        "in i out",
+        "read i write",
+        "mov i jmp"
+      ],
+      "correct": 1,
+      "explanation": "Lekcja wymienia jako typowe polecenia dostępu portowego `in` do odczytu i `out` do zapisu danych."
+    },
+    {
+      "type": "single-choice",
+      "question": "Co system operacyjny przekazuje kontrolerowi DMA przy transmisji DMA?",
+      "options": [
+        "Port i takt urządzenia",
+        "Listę wszystkich otwartych plików procesu",
+        "Początkowy adres i rozmiar odpowiedniego obszaru pamięci głównej",
+        "Pełny wektor przerwań kontrolera urządzenia"
+      ],
+      "correct": 2,
+      "explanation": "Według lekcji system operacyjny przekazuje kontrolerowi DMA początkowy adres i rozmiar odpowiedniego obszaru pamięci głównej, po czym kontroler DMA samodzielnie steruje transferem."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Które stwierdzenia dotyczące Memory-Mapped I/O są według lekcji prawdziwe?",
+      "options": [
+        "Dostęp wykorzystuje osobną przestrzeń adresową I/O, jak przy dostępie portowym",
+        "Rejestry kontrolera są odwzorowywane w przestrzeń adresową pamięci wirtualnej",
+        "Do dostępu są używane te same polecenia co do normalnych dostępu do pamięci",
+        "Urządzenia z własnymi obszarami pamięci, np. karty graficzne, są w ten sposób sterowane"
+      ],
+      "correct": [1, 2, 3],
+      "explanation": "Przy Memory-Mapped I/O rejestry i pamięć kontrolera są odwzorowywane w przestrzeń adresową pamięci wirtualnej, tak że można używać tych samych poleceń co do normalnych dostępu do pamięci; również karty graficzne ze swoją pamięcią wideo są w ten sposób sterowane. Osobna przestrzeń adresowa I/O należy natomiast do dostępu portowego."
+    }
+  ]
+}

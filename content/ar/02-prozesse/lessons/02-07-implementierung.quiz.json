@@ -1,0 +1,42 @@
+{
+  "lesson": "02-07-implementierung",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "ماذا يعيد استدعاء fork() كقيمة مرجعة في عملية الابن المنشأة حديثاً؟",
+      "options": [
+        "0",
+        "-1",
+        "معرّف عملية الأب (PID)",
+        "معرّف عملية الابن (PID)"
+      ],
+      "correct": 0,
+      "explanation": "يعود استدعاء fork() مرتين؛ إذا كانت القيمة المرجعة 0 فنحن في عملية الابن."
+    },
+    {
+      "type": "single-choice",
+      "question": "أي استدعاء نظامي في Windows يجمع وظائف fork() وexec() في استدعاء واحد؟",
+      "options": [
+        "CreateThread()",
+        "CreateProcess()",
+        "CreateJobObject()",
+        "posix_spawn()"
+      ],
+      "correct": 1,
+      "explanation": "CreateProcess() أوسع من Unix-fork() ويجمع وظائف fork() وexec() في استدعاء واحد."
+    },
+    {
+      "type": "single-choice",
+      "question": "بماذا أصبح ممكناً اليوم عدم نسخ ذاكرة عملية الأب فعلياً عند fork()؟",
+      "options": [
+        "عبر مقاطعة المؤقت",
+        "عبر جدول العمليات",
+        "عبر كائنات Job",
+        "عبر الذاكرة الافتراضية (copy on write)"
+      ],
+      "correct": 3,
+      "explanation": "بفضل الذاكرة الافتراضية من الممكن مشاركة الذاكرة مع عملية الأب طالما لم يحدث وصول للكتابة (copy on write)."
+    }
+  ]
+}

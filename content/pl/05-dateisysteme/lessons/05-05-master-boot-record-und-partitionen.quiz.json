@@ -1,0 +1,42 @@
+{
+  "lesson": "05-05-master-boot-record-und-partitionen",
+  "generated": true,
+  "items": [
+    {
+      "type": "multiple-choice",
+      "question": "Z jakich elementów składa się główny rekord startowy (MBR) według lekcji typowo?",
+      "options": [
+        "Kod programu ładującego",
+        "Tablica partycji",
+        "Kopia superbloku",
+        "Sygnatura identyfikująca MBR"
+      ],
+      "correct": [0, 1, 3],
+      "explanation": "MBR składa się typowo z kodu programu ładującego, tablicy partycji i sygnatury identyfikującej MBR."
+    },
+    {
+      "type": "single-choice",
+      "question": "Co dzieje się według lekcji po tym, jak kod MBR zidentyfikuje aktywną partycję?",
+      "options": [
+        "Tworzy nową tablicę partycji",
+        "Kopie superblok do pamięci operacyjnej",
+        "Wczytuje jej blok startowy i przekazuje kontrolę systemowi operacyjnemu zapisanemu na niej",
+        "Sprawdza zajętość wszystkich bloków danych"
+      ],
+      "correct": 2,
+      "explanation": "Kod MBR identyfikuje aktywną partycję, wczytuje jej blok startowy i przekazuje kontrolę systemowi operacyjnemu zapisanemu na niej."
+    },
+    {
+      "type": "single-choice",
+      "question": "Co, według lekcji, jest uruchamiane za pomocą kodu programu ładującego MBR?",
+      "options": [
+        "Bezpośrednio tylko jądro",
+        "Albo jądro, albo program ładujący system, taki jak GRUB",
+        "Lista wolnych bloków systemu plików",
+        "Tablica partycji nośnika danych"
+      ],
+      "correct": 1,
+      "explanation": "Kod programu ładującego jest wykonywalnym kodem, za pomocą którego uruchamiane jest albo jądro, albo (częściej) wydajniejsze programy ładujące system, takie jak GRUB."
+    }
+  ]
+}

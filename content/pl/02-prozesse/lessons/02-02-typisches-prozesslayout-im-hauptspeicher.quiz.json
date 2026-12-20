@@ -1,0 +1,42 @@
+{
+  "lesson": "02-02-typisches-prozesslayout-im-hauptspeicher",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Który segment procesu jest przeznaczony dla dynamicznie alokowanej w trakcie działania pamięci?",
+      "options": [
+        "Segment tekstowy/kodowy (Text/Code)",
+        "Segment danych (Data)",
+        "Segment sterty (Heap)",
+        "Stos"
+      ],
+      "correct": 2,
+      "explanation": "Sterta jest obszarem dla dynamicznie alokowanej w trakcie działania pamięci (malloc() i free())."
+    },
+    {
+      "type": "single-choice",
+      "question": "Co przechowuje segment stosu procesu?",
+      "options": [
+        "Zmienne globalne i dane statyczne",
+        "Wykonywalne rozkazy programu",
+        "Duże pliki i funkcje biblioteczne",
+        "Zmienne lokalne, parametry wywołań i funkcji oraz adresy powrotu"
+      ],
+      "correct": 3,
+      "explanation": "Stos przechowuje zmienne lokalne, parametry wywołań i funkcji oraz adresy powrotu, a także argumenty programu i zmienne środowiskowe."
+    },
+    {
+      "type": "single-choice",
+      "question": "Jak rośnie stos w porównaniu ze stertą w niektórych architekturach?",
+      "options": [
+        "Stos rośnie w tym samym kierunku co sterta",
+        "Stos rośnie w kierunku przeciwnym do sterty",
+        "Stos jest na nowo alokowany w trakcie działania i nie rośnie",
+        "Stos zawsze pozostaje pod tym samym adresem pamięci"
+      ],
+      "correct": 1,
+      "explanation": "Sterta rośnie w niektórych architekturach od niskich do wysokich adresów, podczas gdy stos rośnie w przeciwnym kierunku."
+    }
+  ]
+}

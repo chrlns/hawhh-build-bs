@@ -1,0 +1,42 @@
+{
+  "lesson": "07-01-bedrohungen-grundlagen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Z którymi trzema celami ochrony bezpieczeństwa IT korespondują trzy główne kategorie zagrożeń według lekcji?",
+      "options": [
+        "Poufność, autentyczność i niezaprzeczalność",
+        "Integralność, dostępność i szyfrowanie",
+        "Poufność, integralność i dostępność",
+        "Dostępność, anonimowość i integralność"
+      ],
+      "correct": 2,
+      "explanation": "Lekcja wymienia podstawowe cele ochrony bezpieczeństwa IT: poufność, integralność i dostępność."
+    },
+    {
+      "type": "single-choice",
+      "question": "Co według lekcji zagraża dostępności systemów i usług?",
+      "options": [
+        "Niebezpieczeństwo ujawnienia poufnych danych",
+        "Możliwość manipulacji danymi",
+        "Wielokrotne wykorzystywanie haseł w różnych systemach",
+        "Ataki wymierzone w odmowę usługi (Denial of Service)"
+      ],
+      "correct": 3,
+      "explanation": "Ataki wymierzone w odmowę usługi (Denial of Service) zagrażają według lekcji dostępności systemów i usług."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Które środki zaradcze są we wprowadzeniu wymienione jako implementowane w nowoczesnych systemach operacyjnych, aby utrudnić ataki?",
+      "options": [
+        "Ochrona wykonania danych",
+        "Address Space Layout Randomization",
+        "Reguły firewalla",
+        "Polityki haseł"
+      ],
+      "correct": [0, 1],
+      "explanation": "We wprowadzeniu wymieniane są ochrona wykonania danych i Address Space Layout Randomization jako środki zaradcze, które implementują nowoczesne systemy operacyjne."
+    }
+  ]
+}

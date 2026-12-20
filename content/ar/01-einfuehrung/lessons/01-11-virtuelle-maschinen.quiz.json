@@ -1,0 +1,42 @@
+{
+  "lesson": "01-11-virtuelle-maschinen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "من يدير تخصيص الموارد بين الآلات الافتراضية المختلفة وفق الدرس؟",
+      "options": [
+        "الصدفة (Shell)\",",
+        "النواة (Kernel)\",",
+        "مشرف افتراضي (Hypervisor، مراقب الآلة الافتراضية)\",",
+        "BIOS/Firmware\""
+      ],
+      "correct": 2,
+      "explanation": "يدير مشرف افتراضي (Hypervisor، أو مراقب الآلة الافتراضية) تخصيص الموارد بين الآلات الافتراضية المختلفة."
+    },
+    {
+      "type": "single-choice",
+      "question": "أي مما يلي ذُكر في الدرس كأمثلة لنوى هجينة؟",
+      "options": [
+        "MINIX وGNU Hurd",
+        "Windows NT وmacOS (Darwin)",
+        "الإصدارات المبكرة من Unix وOS/360\",",
+        "CTSS وMULTICS"
+      ],
+      "correct": 1,
+      "explanation": "Windows NT وmacOS (Darwin) هما بحسب الدرس مثالان آخران لنوى هجينة."
+    },
+    {
+      "type": "single-choice",
+      "question": "أي نواة تبنّت، عبر إدخال وحدات نواة قابلة للتحميل ورغم تصميمها الأحادي الأصلي، خصائص النظام المعياري؟",
+      "options": [
+        "نواة Windows NT\",",
+        "نواة MINIX\",",
+        "OS/360",
+        "نواة Linux\""
+      ],
+      "correct": 3,
+      "explanation": "صُمّمت نواة Linux في الأصل على نحو أحادي، لكنها تبنّت عبر وحدات نواة قابلة للتحميل بعض خصائص النظام المعياري."
+    }
+  ]
+}

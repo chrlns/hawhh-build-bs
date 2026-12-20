@@ -1,0 +1,42 @@
+{
+  "lesson": "03-17-deadlocks",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Czym jest zakleszczenie (deadlock) według lekcji?",
+      "options": [
+        "Stan, w którym wszystkie procesy działają szybciej, niż planista jest w stanie nimi zarządzać",
+        "Stan, w którym zbiór procesów (co najmniej dwa) jest zablokowany, a każdy czeka na zdarzenie, które może wywołać tylko inny proces z tego zbioru",
+        "Stan, w którym proces nieskończenie wiele razy żąda zasobów",
+        "Stan, w którym proces czeka na koniec wszystkich procesów potomnych"
+      ],
+      "correct": 1,
+      "explanation": "Zakleszczenie to stan, w którym zbiór procesów (co najmniej dwa) jest zablokowany, a każdy proces czeka na zdarzenie, które może wywołać tylko inny proces z tego zbioru."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Które z następujących należą do czterech niezbędnych warunków (warunków Coffmana) zakleszczeń?",
+      "options": [
+        "Posiadanie i oczekiwanie (hold and wait)",
+        "Wiedza z wyprzedzeniem o maksymalnych żądaniach zasobów",
+        "Brak wywłaszczenia (no preemption)",
+        "Oczekiwanie cykliczne (circular wait)"
+      ],
+      "correct": [0, 2, 3],
+      "explanation": "Cztery warunki Coffmana to wzajemne wykluczanie, posiadanie i oczekiwanie, brak wywłaszczenia oraz oczekiwanie cykliczne; wiedza z wyprzedzeniem o żądaniach należy do algorytmu bankiera."
+    },
+    {
+      "type": "single-choice",
+      "question": "Co według lekcji oznacza, że warunki Coffmana są konieczne, ale niewystarczające?",
+      "options": [
+        "Zakleszczenie występuje już, gdy spełniony jest tylko jeden z warunków",
+        "Zakleszczenie może wystąpić tylko wtedy, gdy spełnione są wszystkie cztery warunki, ale nawet wtedy nie musi wystąpić koniecznie",
+        "Warunki obowiązują tylko w systemach Unix",
+        "Warunki mogą być przez programistę w każdej chwili zniesione"
+      ],
+      "correct": 1,
+      "explanation": "Zakleszczenie może wystąpić tylko wtedy, gdy spełnione są wszystkie cztery warunki, ale nie musi wystąpić koniecznie, nawet jeśli wszystkie warunki są spełnione."
+    }
+  ]
+}

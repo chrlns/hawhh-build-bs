@@ -1,0 +1,84 @@
+{
+  "lesson": "03-20-quiz",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Przez kogo został po raz pierwszy sformułowany problem filozofów?",
+      "options": [
+        "Gary L. Peterson",
+        "Edsger Dijkstra",
+        "C.A.R. Hoare",
+        "Per Brinch Hansen"
+      ],
+      "correct": 1,
+      "explanation": "Problem filozofów został po raz pierwszy sformułowany przez Edsgera Dijkstrę; ilustruje wyzwania związane z przydziałem zasobów i unikaniem zakleszczeń."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Które z następujących należą do wymagań wobec rozwiązań wzajemnego wykluczania?",
+      "options": [
+        "Wywłaszczanie zasobów (preemption)",
+        "Postęp",
+        "Sprawiedliwość",
+        "Ograniczony czas oczekiwania"
+      ],
+      "correct": [1, 2, 3],
+      "explanation": "Lekcja wymienia m.in. wzajemne wykluczanie, postęp, ograniczony czas oczekiwania, wydajność, sprawiedliwość i skalowalność jako wymagania; wywłaszczanie zasobów jest natomiast strategią zakleszczeń."
+    },
+    {
+      "type": "single-choice",
+      "question": "Co przejmuje wątek według lekcji, gdy wchodzi do zsynchronizowanej metody lub zsynchronizowanego bloku?",
+      "options": [
+        "Nową kolejkę wątków",
+        "Dodatkowy licznik semafora",
+        "Blokadę monitora (monitor lock) odpowiedniego obiektu",
+        "Wyłączny dostęp do całej przestrzeni adresowej"
+      ],
+      "correct": 2,
+      "explanation": "Gdy wątek wchodzi do zsynchronizowanej metody lub zsynchronizowanego bloku, przejmuje blokadę monitora odpowiedniego obiektu; inne wątki są blokowane, aż opuści monitor."
+    },
+    {
+      "type": "single-choice",
+      "question": "Ile stron używa Linux według lekcji domyślnie jako bufora dla potoków?",
+      "options": [
+        "4 strony",
+        "16 stron",
+        "32 strony",
+        "64 strony"
+      ],
+      "correct": 1,
+      "explanation": "Linux używa domyślnie 16 stron jako bufora dla potoków (patrz PIPE_DEF_BUFFERS w include/linux/pipe_fs_i.h)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Która funkcja zwalnia mutex w Windows?",
+      "options": [
+        "SetEvent",
+        "ReleaseSemaphore",
+        "WaitForSingleObject",
+        "ReleaseMutex"
+      ],
+      "correct": 3,
+      "explanation": "Zwolnienie mutexa odbywa się w Windows przez funkcję ReleaseMutex."
+    },
+    {
+      "type": "text-input",
+      "question": "Jak nazywa się przy przekazywaniu komunikatów relacja 1:1, w której komunikat jest przesyłany jako strumień bajtów?",
+      "answer": "Pipe",
+      "explanation": "Wśród form adresowania pośredniego lekcja wymienia relację 1:1 jako potok (Pipe) — komunikat jako strumień bajtów."
+    },
+    {
+      "type": "single-choice",
+      "question": "Jakie wartości może przyjmować S przy semaforze binarnym (mutex)?",
+      "options": [
+        "Każdą liczbę ujemną całkowitą",
+        "Tylko wartości 0 i 1",
+        "Każdą liczbę dodatnią całkowitą",
+        "Wartości -1, 0 i 1"
+      ],
+      "correct": 1,
+      "explanation": "Semafor binarny jest specjalnym przypadkiem semafora ogólnego, w którym S może przyjmować tylko wartości 0 i 1."
+    }
+  ]
+}

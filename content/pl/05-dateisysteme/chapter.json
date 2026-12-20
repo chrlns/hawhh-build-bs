@@ -1,0 +1,8 @@
+{
+  "id": "05-dateisysteme",
+  "title": "Systemy plików",
+  "number": 5,
+  "description": "Pliki i katalogi, implementacja, ZFS i niezawodność.",
+  "source": "materials/Skript/Betriebssysteme/05_dateisysteme.tex",
+  "machine_translated": true
+}

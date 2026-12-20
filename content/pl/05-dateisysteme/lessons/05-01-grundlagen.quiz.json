@@ -1,0 +1,42 @@
+{
+  "lesson": "05-01-grundlagen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Jakie zadanie spełnia katalog według lekcji?",
+      "options": [
+        "Zapisuje treści plików w następujących po sobie blokach danych",
+        "Zawiera kod programu ładującego do uruchamiania systemu",
+        "Stanowi odwzorowanie między nazwami plików a odpowiadającymi im plikami",
+        "Zarządza sumami kontrolnymi wszystkich bloków zapisanych na nośniku danych"
+      ],
+      "correct": 2,
+      "explanation": "Katalog stanowi odwzorowanie między nazwami plików a odpowiadającymi im plikami i zawiera listę wszystkich nazw plików oraz powiązane informacje zarządcze."
+    },
+    {
+      "type": "single-choice",
+      "question": "Jak według lekcji opisana jest najbardziej podstawowa forma pliku?",
+      "options": [
+        "Tabela numerów bloków",
+        "Wskaźnik na tablicę partycji",
+        "Lista wszystkich wpisów katalogów",
+        "Strumień bajtów"
+      ],
+      "correct": 3,
+      "explanation": "Pliki mogą mieć różne typy, przy czym najbardziej podstawową formą jest strumień bajtów."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Które z poniższych informacji należą do typowych informacji zarządczych, które katalog przechowuje dla plików?",
+      "options": [
+        "Rozmiar",
+        "Klucz szyfrowania",
+        "Uprawnienia właściciela i dostępu",
+        "Kod programu ładującego"
+      ],
+      "correct": [0, 2],
+      "explanation": "Do informacji zarządczych należą typowo atrybuty: rozmiar, data zapisu, status, ewentualnie typ pliku, a także uprawnienia właściciela i dostępu."
+    }
+  ]
+}

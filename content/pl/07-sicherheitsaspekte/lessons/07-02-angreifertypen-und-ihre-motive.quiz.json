@@ -1,0 +1,42 @@
+{
+  "lesson": "07-02-angreifertypen-und-ihre-motive",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Jaka motywacja jest przypisywana hakerom w tradycyjnym rozumieniu etyki hackerskiej?",
+      "options": [
+        "Interesy strategiczne organizacji rządowych",
+        "Intelektualne wyzwania lub chęć ujawnienia podatności",
+        "Interesy finansowe konkurencyjnych przedsiębiorstw",
+        "Szantaż przez kradzież poufnych danych"
+      ],
+      "correct": 1,
+      "explanation": "Hakerzy w tradycyjnym rozumieniu etyki hackerskiej mogą być według lekcji motywowani intelektualnymi wyzwaniami lub chęcią ujawnienia podatności."
+    },
+    {
+      "type": "single-choice",
+      "question": "Jaki jest cel przy implementacji Trusted Computing Base (TCB)?",
+      "options": [
+        "Utrzymanie zakresu całego oprogramowania tak dużym, jak to możliwe",
+        "Zastąpienie wszystkich komponentów sprzętowych przez wirtualizację",
+        "Utrzymanie zakresu komponentów krytycznych dla bezpieczeństwa tak małym, jak to możliwe",
+        "Egzekwowanie decyzji bezpieczeństwa wyłącznie w przeglądarce"
+      ],
+      "correct": 2,
+      "explanation": "Celem jest utrzymanie zakresu komponentów krytycznych dla bezpieczeństwa tak małym, jak to możliwe, aby ułatwić ich dokładne sprawdzenie i zabezpieczenie."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Które komponenty obejmuje Trusted Computing Base (TCB) typowo według lekcji?",
+      "options": [
+        "Jądro systemu operacyjnego",
+        "Istotne dla bezpieczeństwa części sprzętu, jak na przykład mechanizmy zarządzania pamięcią",
+        "Interfejsy graficzne wszystkich zainstalowanych aplikacji",
+        "Podstawowe usługi bezpieczeństwa"
+      ],
+      "correct": [0, 1, 3],
+      "explanation": "TCB obejmuje typowo jądro systemu operacyjnego, istotne dla bezpieczeństwa części sprzętu i podstawowe usługi bezpieczeństwa."
+    }
+  ]
+}

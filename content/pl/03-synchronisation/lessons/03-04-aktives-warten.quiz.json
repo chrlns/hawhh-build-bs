@@ -1,0 +1,42 @@
+{
+  "lesson": "03-04-aktives-warten",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Co oznacza oczekiwanie aktywne (busy waiting) według lekcji?",
+      "options": [
+        "Proces jest przez jądro systemu operacyjnego wprowadzany w stan spoczynku",
+        "Proces zwalnia swoje zasoby na rzecz innego procesu",
+        "Proces nieustannie sprawdza stan warunku, aż zostanie on spełniony",
+        "Proces czeka na powiadomienie za pomocą sygnału"
+      ],
+      "correct": 2,
+      "explanation": "Oczekiwanie aktywne, nazywane również »busy waiting«, oznacza, że proces nieustannie sprawdza stan warunku, aż zostanie on spełniony."
+    },
+    {
+      "type": "single-choice",
+      "question": "Co obowiązuje podczas oczekiwania aktywnego dla oczekującego procesu?",
+      "options": [
+        "Całkowicie zwraca swoje zasoby do jądra.",
+        "Zużywa czas procesora, nie wykonując produktywnej pracy.",
+        "Jest wpisywany do kolejki semafora.",
+        "Otrzymuje wyższy priorytet w planiście."
+      ],
+      "correct": 1,
+      "explanation": "Podczas oczekiwania aktywnego proces zużywa czas procesora, nie wykonując produktywnej pracy; dlatego metoda jest często nieefektywna."
+    },
+    {
+      "type": "single-choice",
+      "question": "Kiedy według lekcji oczekiwanie aktywne jest w jądrze Linux stosowane?",
+      "options": [
+        "Gdy bardziej zaawansowana technika synchronizacji generowałaby zbyt duży narzut",
+        "Gdy wielu wątków jednocześnie chce mieć dostęp do tego samego zasobu",
+        "Gdy jądro odbiera sygnał od procesu użytkownika",
+        "Gdy proces czeka na warunek dłużej niż jedną sekundę"
+      ],
+      "correct": 0,
+      "explanation": "W Linux oczekiwanie aktywne jest w jądrze stosowane w nielicznych miejscach, gdy bardziej zaawansowana technika synchronizacji generowałaby zbyt duży narzut, np. gdy jądro musi poczekać tylko kilka taktów procesora."
+    }
+  ]
+}

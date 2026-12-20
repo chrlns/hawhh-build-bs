@@ -1,0 +1,42 @@
+{
+  "lesson": "03-15-shared-memory",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "أي استدعاء نظامي ينشئ منطقة ذاكرة مشتركة أو يبحث عن منطقة موجودة؟",
+      "options": [
+        "shmat",
+        "msgget",
+        "shmget",
+        "msgsnd"
+      ],
+      "correct": 2,
+      "explanation": "الخطوة الأولى في استخدام الذاكرة المشتركة هي إنشاء أو البحث عن منطقة ذاكرة مشتركة عبر shmget(key, size, flag)."
+    },
+    {
+      "type": "single-choice",
+      "question": "من المسؤول حسب الدرس عن مزامنة الوصول إلى منطقة ذاكرة مشتركة؟",
+      "options": [
+        "نواة نظام التشغيل تلقائياً",
+        "جدولة (Scheduler) نظام التشغيل",
+        "منطقة الذاكرة المشتركة نفسها",
+        "المبرمج، مثلاً عبر السامافور أو Mutexe"
+      ],
+      "correct": 3,
+      "explanation": "مزامنة الوصول تقع على عاتق المبرمج؛ ولذا يجب استخدام آليات إضافية مثل السامافور أو Mutexe."
+    },
+    {
+      "type": "single-choice",
+      "question": "أي استدعاء يُستخدم لإرسال رسالة إلى طابور رسائل؟",
+      "options": [
+        "msgrcv",
+        "msgctl",
+        "msgsnd",
+        "msgget"
+      ],
+      "correct": 2,
+      "explanation": "يتم إرسال رسالة في UNIX عبر msgsnd(msgqid, &msg, length, flag)."
+    }
+  ]
+}

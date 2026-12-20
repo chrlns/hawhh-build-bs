@@ -1,0 +1,42 @@
+{
+  "lesson": "01-02-betriebssystem-als-schnittstelle-zur-hardware",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Jaką rolę pełni system operacyjny według Tanenbauma, zgodnie z lekcją?",
+      "options": [
+        "Dla czystej abstrakcji sprzętowej bez własnych komponentów programowych",
+        "Dla kompilatora tłumaczącego programy aplikacyjne",
+        "Dla rodzaju »rozszerzonej maszyny«",
+        "Dla protokołu sieciowego systemów rozproszonych"
+      ],
+      "correct": 2,
+      "explanation": "Lekcja określa system operacyjny jako rodzaj »rozszerzonej maszyny«, która sprawia, że komputer dla aplikacji i użytkowników jawi się jako jednostka abstrakcyjna, łatwiejsza w obsłudze."
+    },
+    {
+      "type": "single-choice",
+      "question": "Które funkcje systemowe wywołuje edytor tekstu w przykładzie z lekcji, aby wczytać plik?",
+      "options": [
+        "Funkcje systemowe create i write",
+        "Funkcje systemowe open i read",
+        "Funkcje systemowe load i run",
+        "Funkcje systemowe start i stop"
+      ],
+      "correct": 1,
+      "explanation": "W przykładzie edytor tekstu wywołuje w celu wczytania pliku funkcję systemową open, a następnie read."
+    },
+    {
+      "type": "single-choice",
+      "question": "Co definiuje API POSIX zgodnie z lekcją?",
+      "options": [
+        "Graficzny design interfejsu Uniksa",
+        "Układ systemu plików Intel 80386",
+        "Protokoły sieciowe Internetu",
+        "W szczególności wywołania systemowe i funkcje powłoki"
+      ],
+      "correct": 3,
+      "explanation": "API POSIX jest znormalizowanym interfejsem systemu operacyjnego, stosowanym przede wszystkim w systemach podobnych do Uniksa, który definiuje w szczególności wywołania systemowe i funkcje powłoki."
+    }
+  ]
+}

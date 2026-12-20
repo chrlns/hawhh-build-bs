@@ -1,0 +1,36 @@
+{
+  "lesson": "03-05-softwareloesungen-fuer-aktives-warten",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Przez kogo i w którym roku został przedstawiony algorytm Petersona?",
+      "options": [
+        "1965 przez Edsgera W. Dijkstrę",
+        "1974 przez C.A.R. Hoare'a i Per Brinch Hansena",
+        "1981 przez Gary'ego L. Petersona",
+        "1971 przez Coffmana, Elphicka i Shoshaniego"
+      ],
+      "correct": 2,
+      "explanation": "Algorytm Petersona został przedstawiony w 1981 roku przez Gary'ego L. Petersona; zapewnia wzajemne wykluczanie dla dwóch procesów bez wsparcia sprzętowego."
+    },
+    {
+      "type": "single-choice",
+      "question": "Co określa zmienna »turn« w algorytmie Petersona?",
+      "options": [
+        "Ile procesorów jest dostępnych dla sekcji krytycznej",
+        "Jak długo proces maksymalnie pozostaje w sekcji krytycznej",
+        "Czy proces jest zainteresowany wejściem do sekcji krytycznej",
+        "Który proces jako następny może wejść do sekcji krytycznej"
+      ],
+      "correct": 3,
+      "explanation": "Zmienna »turn« określa, który proces jako następny może wejść do sekcji krytycznej."
+    },
+    {
+      "type": "text-input",
+      "question": "Jak według lekcji zmienna »interested« w algorytmie Petersona jest czasem dodatkowo nazywana?",
+      "answer": "flag",
+      "explanation": "Zmienna »interested«, tablica wartości logicznych, która wskazuje, czy proces jest zainteresowany wejściem do sekcji krytycznej, jest czasem nazywana również »flag«."
+    }
+  ]
+}

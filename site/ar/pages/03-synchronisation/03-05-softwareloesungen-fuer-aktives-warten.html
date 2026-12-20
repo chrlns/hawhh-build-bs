@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(function(){var d=document.documentElement;d.className+=" js";try{var t=localStorage.getItem("betriebssysteme.theme.v1");if(t==="light"||t==="dark")d.setAttribute("data-theme",t);}catch(e){}})();</script>
+<title>حلول برمجية للانتظار النشط – أنظمة التشغيل</title>
+<link rel="stylesheet" href="../../assets/css/site.css">
+</head>
+<body data-module="betriebssysteme" data-lesson="03-05-softwareloesungen-fuer-aktives-warten">
+<header class="site-header">
+<p class="module-line"><a href="../../index.html" class="module-title">أنظمة التشغيل</a>
+<span class="semester">WiSe 2026/27</span>
+<span class="progress-label" data-progress hidden></span>
+<span class="theme-switch" data-theme-switch role="group" aria-label="المظهر"><button type="button" data-theme-set="auto" aria-pressed="true">تلقائي</button><button type="button" data-theme-set="dark" aria-pressed="false">داكن</button><button type="button" data-theme-set="light" aria-pressed="false">فاتح</button></span></p>
+<nav class="lang-switch" aria-label="اللغة"><span class="lang-switch-label">اللغة</span> <a href="../../../de/pages/03-synchronisation/03-05-softwareloesungen-fuer-aktives-warten.html" hreflang="de" title="Deutsch">DE</a> <a href="../../../en/pages/03-synchronisation/03-05-softwareloesungen-fuer-aktives-warten.html" hreflang="en" title="English">EN</a> <span class="lang-current" aria-current="page" title="العربية">AR</span> <a href="../../../fr/pages/03-synchronisation/03-05-softwareloesungen-fuer-aktives-warten.html" hreflang="fr" title="Français">FR</a> <a href="../../../es/pages/03-synchronisation/03-05-softwareloesungen-fuer-aktives-warten.html" hreflang="es" title="Español">ES</a> <a href="../../../it/pages/03-synchronisation/03-05-softwareloesungen-fuer-aktives-warten.html" hreflang="it" title="Italiano">IT</a> <a href="../../../pt/pages/03-synchronisation/03-05-softwareloesungen-fuer-aktives-warten.html" hreflang="pt" title="Português">PT</a> <a href="../../../nl/pages/03-synchronisation/03-05-softwareloesungen-fuer-aktives-warten.html" hreflang="nl" title="Nederlands">NL</a> <a href="../../../pl/pages/03-synchronisation/03-05-softwareloesungen-fuer-aktives-warten.html" hreflang="pl" title="Polski">PL</a> <a class="lang-all" href="../../../index.html">جميع اللغات</a></nav>
+<nav class="breadcrumb" aria-label="مسار التنقل"><a href="../../index.html">أنظمة التشغيل</a> / <a href="../../index.html#03-synchronisation">المزامنة والاختناقات (Deadlocks)</a> / <span aria-current="page">3.5 حلول برمجية للانتظار النشط</span></nav>
+</header>
+<div class="layout">
+<nav class="sidebar-nav" aria-label="التنقل في الوحدة">
+<p class="sidebar-home"><a href="../../index.html">الصفحة الرئيسية</a></p>
+<details class="nav-chapter">
+<summary>1. المقدمة</summary><ul>
+<li data-lesson="01-01-was-ist-ein-betriebssystem"><a href="../../pages/01-einfuehrung/01-01-was-ist-ein-betriebssystem.html"><span class="lesson-num">1.1</span> ما هو نظام التشغيل؟</a></li>
+<li data-lesson="01-02-betriebssystem-als-schnittstelle-zur-hardware"><a href="../../pages/01-einfuehrung/01-02-betriebssystem-als-schnittstelle-zur-hardware.html"><span class="lesson-num">1.2</span> نظام التشغيل كواجهة للعتاد</a></li>
+<li data-lesson="01-03-ressourcenverwaltung"><a href="../../pages/01-einfuehrung/01-03-ressourcenverwaltung.html"><span class="lesson-num">1.3</span> إدارة الموارد</a></li>
+<li data-lesson="01-04-geschichte"><a href="../../pages/01-einfuehrung/01-04-geschichte.html"><span class="lesson-num">1.4</span> تاريخ أنظمة التشغيل</a></li>
+<li data-lesson="01-05-dritte-generation-1965-1980-ics-und-mehrprogrammbetrieb"><a href="../../pages/01-einfuehrung/01-05-dritte-generation-1965-1980-ics-und-mehrprogrammbetrieb.html"><span class="lesson-num">1.5</span> الجيل الثالث (1965-1980): الدوائر المتكاملة وتشغيل تعدد البرامج</a></li>
+<li data-lesson="01-06-fuenfte-generation-seit-1990-mobile-geraete-und-ubiquitous-computing"><a href="../../pages/01-einfuehrung/01-06-fuenfte-generation-seit-1990-mobile-geraete-und-ubiquitous-computing.html"><span class="lesson-num">1.6</span> الجيل الخامس (منذ 1990): الأجهزة المحمولة والحوسبة المنتشرة في كل مكان</a></li>
+<li data-lesson="01-07-konzepte"><a href="../../pages/01-einfuehrung/01-07-konzepte.html"><span class="lesson-num">1.7</span> مفاهيم أنظمة التشغيل</a></li>
+<li data-lesson="01-08-prozesse-und-prozessmanagement"><a href="../../pages/01-einfuehrung/01-08-prozesse-und-prozessmanagement.html"><span class="lesson-num">1.8</span> العمليات وإدارة العمليات</a></li>
+<li data-lesson="01-09-strukturen"><a href="../../pages/01-einfuehrung/01-09-strukturen.html"><span class="lesson-num">1.9</span> بنيات أنظمة التشغيل</a></li>
+<li data-lesson="01-10-mikrokerne"><a href="../../pages/01-einfuehrung/01-10-mikrokerne.html"><span class="lesson-num">1.10</span> النوى المصغّرة</a></li>
+<li data-lesson="01-11-virtuelle-maschinen"><a href="../../pages/01-einfuehrung/01-11-virtuelle-maschinen.html"><span class="lesson-num">1.11</span> الآلات الافتراضية</a></li>
+<li data-lesson="01-12-linux-grundlagen"><a href="../../pages/01-einfuehrung/01-12-linux-grundlagen.html"><span class="lesson-num">1.12</span> أسس Linux</a></li>
+<li data-lesson="01-13-ueberblick-ueber-das-linux-system"><a href="../../pages/01-einfuehrung/01-13-ueberblick-ueber-das-linux-system.html"><span class="lesson-num">1.13</span> نظرة عامة على نظام Linux</a></li>
+<li data-lesson="01-14-linux-kernel-development-community"><a href="../../pages/01-einfuehrung/01-14-linux-kernel-development-community.html"><span class="lesson-num">1.14</span> مجتمع تطوير نواة Linux</a></li>
+<li data-lesson="01-15-uebungen"><a href="../../pages/01-einfuehrung/01-15-uebungen.html"><span class="lesson-num">1.15</span> التمارين والواجبات</a></li>
+<li data-lesson="01-16-quiz"><a href="../../pages/01-einfuehrung/01-16-quiz.html"><span class="lesson-num">1.16</span> اختبار المعرفة</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>2. العمليات</summary><ul>
+<li data-lesson="02-01-prozessmodell"><a href="../../pages/02-prozesse/02-01-prozessmodell.html"><span class="lesson-num">2.1</span> نموذج العملية</a></li>
+<li data-lesson="02-02-typisches-prozesslayout-im-hauptspeicher"><a href="../../pages/02-prozesse/02-02-typisches-prozesslayout-im-hauptspeicher.html"><span class="lesson-num">2.2</span> البنية النموذجية لعملية في الذاكرة الرئيسية</a></li>
+<li data-lesson="02-03-prozessverwaltung"><a href="../../pages/02-prozesse/02-03-prozessverwaltung.html"><span class="lesson-num">2.3</span> حالات العملية وإدارتها</a></li>
+<li data-lesson="02-04-prozesshierarchien"><a href="../../pages/02-prozesse/02-04-prozesshierarchien.html"><span class="lesson-num">2.4</span> هرميات العمليات</a></li>
+<li data-lesson="02-05-threads"><a href="../../pages/02-prozesse/02-05-threads.html"><span class="lesson-num">2.5</span> الخيوط</a></li>
+<li data-lesson="02-06-threadverwaltung-und-scheduling"><a href="../../pages/02-prozesse/02-06-threadverwaltung-und-scheduling.html"><span class="lesson-num">2.6</span> إدارة الخيوط وجدولتها</a></li>
+<li data-lesson="02-07-implementierung"><a href="../../pages/02-prozesse/02-07-implementierung.html"><span class="lesson-num">2.7</span> تنفيذ العمليات والخيوط</a></li>
+<li data-lesson="02-08-prozess-scheduling"><a href="../../pages/02-prozesse/02-08-prozess-scheduling.html"><span class="lesson-num">2.8</span> جدولة العمليات</a></li>
+<li data-lesson="02-09-shortest-remaining-time-next"><a href="../../pages/02-prozesse/02-09-shortest-remaining-time-next.html"><span class="lesson-num">2.9</span> Shortest Remaining Time Next</a></li>
+<li data-lesson="02-10-multiprozessor-scheduling"><a href="../../pages/02-prozesse/02-10-multiprozessor-scheduling.html"><span class="lesson-num">2.10</span> جدولة متعدد المعالجات</a></li>
+<li data-lesson="02-11-gang-scheduling"><a href="../../pages/02-prozesse/02-11-gang-scheduling.html"><span class="lesson-num">2.11</span> Gang-Scheduling</a></li>
+<li data-lesson="02-12-cfs"><a href="../../pages/02-prozesse/02-12-cfs.html"><span class="lesson-num">2.12</span> Completely Fair Scheduler (CFS)</a></li>
+<li data-lesson="02-13-prioritaeten-und-gruppen-im-cfs"><a href="../../pages/02-prozesse/02-13-prioritaeten-und-gruppen-im-cfs.html"><span class="lesson-num">2.13</span> الأولويات والمجموعات في CFS</a></li>
+<li data-lesson="02-14-echtzeit-scheduling"><a href="../../pages/02-prozesse/02-14-echtzeit-scheduling.html"><span class="lesson-num">2.14</span> جدولة الزمن الحقيقي</a></li>
+<li data-lesson="02-15-uebungen"><a href="../../pages/02-prozesse/02-15-uebungen.html"><span class="lesson-num">2.15</span> تمارين ومهام</a></li>
+<li data-lesson="02-16-quiz"><a href="../../pages/02-prozesse/02-16-quiz.html"><span class="lesson-num">2.16</span> اختبار المعلومات</a></li>
+</ul></details>
+<details class="nav-chapter" open>
+<summary>3. المزامنة والاختناقات (Deadlocks)</summary><ul>
+<li data-lesson="03-01-grundlagen"><a href="../../pages/03-synchronisation/03-01-grundlagen.html"><span class="lesson-num">3.1</span> مقدمة وأساسيات</a></li>
+<li data-lesson="03-02-das-philosophenproblem"><a href="../../pages/03-synchronisation/03-02-das-philosophenproblem.html"><span class="lesson-num">3.2</span> مشكلة الفلاسفة</a></li>
+<li data-lesson="03-03-zeitkritische-ablaeufe-race-conditions"><a href="../../pages/03-synchronisation/03-03-zeitkritische-ablaeufe-race-conditions.html"><span class="lesson-num">3.3</span> عمليات حساسة للزمن (Race Conditions)</a></li>
+<li data-lesson="03-04-aktives-warten"><a href="../../pages/03-synchronisation/03-04-aktives-warten.html"><span class="lesson-num">3.4</span> الانتظار النشط</a></li>
+<li data-lesson="03-05-softwareloesungen-fuer-aktives-warten"><a href="../../pages/03-synchronisation/03-05-softwareloesungen-fuer-aktives-warten.html" class="current" aria-current="page"><span class="lesson-num">3.5</span> حلول برمجية للانتظار النشط</a></li>
+<li data-lesson="03-06-hardwareunterstuetzung-test-and-set-befehl"><a href="../../pages/03-synchronisation/03-06-hardwareunterstuetzung-test-and-set-befehl.html"><span class="lesson-num">3.6</span> دعم العتاد: أمر Test-and-Set</a></li>
+<li data-lesson="03-07-semaphore"><a href="../../pages/03-synchronisation/03-07-semaphore.html"><span class="lesson-num">3.7</span> السامافور</a></li>
+<li data-lesson="03-08-verwaltung-von-pufferspeichern"><a href="../../pages/03-synchronisation/03-08-verwaltung-von-pufferspeichern.html"><span class="lesson-num">3.8</span> إدارة المخازن المؤقتة</a></li>
+<li data-lesson="03-09-barrieren"><a href="../../pages/03-synchronisation/03-09-barrieren.html"><span class="lesson-num">3.9</span> الحواجز</a></li>
+<li data-lesson="03-10-monitore"><a href="../../pages/03-synchronisation/03-10-monitore.html"><span class="lesson-num">3.10</span> المراقبون</a></li>
+<li data-lesson="03-11-beispiel-erzeuger-verbraucher-problem-mit-monitoren"><a href="../../pages/03-synchronisation/03-11-beispiel-erzeuger-verbraucher-problem-mit-monitoren.html"><span class="lesson-num">3.11</span> مثال: مشكلة المنتج المستهلك مع المراقبين</a></li>
+<li data-lesson="03-12-message-passing"><a href="../../pages/03-synchronisation/03-12-message-passing.html"><span class="lesson-num">3.12</span> تمرير الرسائل</a></li>
+<li data-lesson="03-13-posix-synchronisation"><a href="../../pages/03-synchronisation/03-13-posix-synchronisation.html"><span class="lesson-num">3.13</span> آليات المزامنة في POSIX</a></li>
+<li data-lesson="03-14-pipes"><a href="../../pages/03-synchronisation/03-14-pipes.html"><span class="lesson-num">3.14</span> الأنابيب</a></li>
+<li data-lesson="03-15-shared-memory"><a href="../../pages/03-synchronisation/03-15-shared-memory.html"><span class="lesson-num">3.15</span> الذاكرة المشتركة</a></li>
+<li data-lesson="03-16-windows-synchronisation"><a href="../../pages/03-synchronisation/03-16-windows-synchronisation.html"><span class="lesson-num">3.16</span> آليات المزامنة في Windows</a></li>
+<li data-lesson="03-17-deadlocks"><a href="../../pages/03-synchronisation/03-17-deadlocks.html"><span class="lesson-num">3.17</span> الاختناقات</a></li>
+<li data-lesson="03-18-strategien-gegen-deadlocks"><a href="../../pages/03-synchronisation/03-18-strategien-gegen-deadlocks.html"><span class="lesson-num">3.18</span> استراتيجيات مكافحة الاختناقات</a></li>
+<li data-lesson="03-19-uebungen"><a href="../../pages/03-synchronisation/03-19-uebungen.html"><span class="lesson-num">3.19</span> تمارين وواجبات</a></li>
+<li data-lesson="03-20-quiz"><a href="../../pages/03-synchronisation/03-20-quiz.html"><span class="lesson-num">3.20</span> اختبار المعرفة</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>4. إدارة الذاكرة</summary><ul>
+<li data-lesson="04-01-grundlagen"><a href="../../pages/04-speicherverwaltung/04-01-grundlagen.html"><span class="lesson-num">4.1</span> الأساسيات</a></li>
+<li data-lesson="04-02-adressberechnung"><a href="../../pages/04-speicherverwaltung/04-02-adressberechnung.html"><span class="lesson-num">4.2</span> حساب العناوين</a></li>
+<li data-lesson="04-03-virtueller-speicher"><a href="../../pages/04-speicherverwaltung/04-03-virtueller-speicher.html"><span class="lesson-num">4.3</span> الذاكرة الافتراضية</a></li>
+<li data-lesson="04-04-seitentabellen-und-ihre-implementierung"><a href="../../pages/04-speicherverwaltung/04-04-seitentabellen-und-ihre-implementierung.html"><span class="lesson-num">4.4</span> جداول الصفحات وتنفيذها</a></li>
+<li data-lesson="04-05-translation-lookaside-buffer-tlb"><a href="../../pages/04-speicherverwaltung/04-05-translation-lookaside-buffer-tlb.html"><span class="lesson-num">4.5</span> Translation Lookaside Buffer (TLB)</a></li>
+<li data-lesson="04-06-implementierung-in-unix-und-windows"><a href="../../pages/04-speicherverwaltung/04-06-implementierung-in-unix-und-windows.html"><span class="lesson-num">4.6</span> التنفيذ في Unix وWindows</a></li>
+<li data-lesson="04-07-uebungen"><a href="../../pages/04-speicherverwaltung/04-07-uebungen.html"><span class="lesson-num">4.7</span> التمارين والمهام</a></li>
+<li data-lesson="04-08-quiz"><a href="../../pages/04-speicherverwaltung/04-08-quiz.html"><span class="lesson-num">4.8</span> اختبار المعلومات</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>5. أنظمة الملفات</summary><ul>
+<li data-lesson="05-01-grundlagen"><a href="../../pages/05-dateisysteme/05-01-grundlagen.html"><span class="lesson-num">5.1</span> الأساسيات</a></li>
+<li data-lesson="05-02-dateioperationen-und-verzeichnisoperationen"><a href="../../pages/05-dateisysteme/05-02-dateioperationen-und-verzeichnisoperationen.html"><span class="lesson-num">5.2</span> عمليات الملفات وعمليات الأدلة</a></li>
+<li data-lesson="05-03-datentraeger-und-blockkonzept"><a href="../../pages/05-dateisysteme/05-03-datentraeger-und-blockkonzept.html"><span class="lesson-num">5.3</span> أجهزة التخزين ومفهوم الكتل</a></li>
+<li data-lesson="05-04-implementierung"><a href="../../pages/05-dateisysteme/05-04-implementierung.html"><span class="lesson-num">5.4</span> تنفيذ أنظمة الملفات</a></li>
+<li data-lesson="05-05-master-boot-record-und-partitionen"><a href="../../pages/05-dateisysteme/05-05-master-boot-record-und-partitionen.html"><span class="lesson-num">5.5</span> سجل الإقلاع الرئيسي والأقسام</a></li>
+<li data-lesson="05-06-geteilte-dateien"><a href="../../pages/05-dateisysteme/05-06-geteilte-dateien.html"><span class="lesson-num">5.6</span> الملفات المشتركة</a></li>
+<li data-lesson="05-07-virtuelle-dateisysteme"><a href="../../pages/05-dateisysteme/05-07-virtuelle-dateisysteme.html"><span class="lesson-num">5.7</span> نظم الملفات الافتراضية</a></li>
+<li data-lesson="05-08-dateisystem-beispiele"><a href="../../pages/05-dateisysteme/05-08-dateisystem-beispiele.html"><span class="lesson-num">5.8</span> أمثلة على نظم الملفات</a></li>
+<li data-lesson="05-09-zuverlaessigkeit"><a href="../../pages/05-dateisysteme/05-09-zuverlaessigkeit.html"><span class="lesson-num">5.9</span> موثوقية نظم الملفات</a></li>
+<li data-lesson="05-10-fsck-funktionsweise-und-algorithmen"><a href="../../pages/05-dateisysteme/05-10-fsck-funktionsweise-und-algorithmen.html"><span class="lesson-num">5.10</span> fsck — آلية العمل والخوارزميات</a></li>
+<li data-lesson="05-11-uebungen"><a href="../../pages/05-dateisysteme/05-11-uebungen.html"><span class="lesson-num">5.11</span> تمارين وواجبات</a></li>
+<li data-lesson="05-12-quiz"><a href="../../pages/05-dateisysteme/05-12-quiz.html"><span class="lesson-num">5.12</span> اختبار المعرفة</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>6. الإدخال/الإخراج</summary><ul>
+<li data-lesson="06-01-io-hardware"><a href="../../pages/06-eingabeausgabe/06-01-io-hardware.html"><span class="lesson-num">6.1</span> أساسيات عتاد الإدخال/الإخراج</a></li>
+<li data-lesson="06-02-block-devices-und-character-devices"><a href="../../pages/06-eingabeausgabe/06-02-block-devices-und-character-devices.html"><span class="lesson-num">6.2</span> أجهزة الكتل (Block Devices) وأجهزة الأحرف (Character Devices)</a></li>
+<li data-lesson="06-03-zugriffstechniken"><a href="../../pages/06-eingabeausgabe/06-03-zugriffstechniken.html"><span class="lesson-num">6.3</span> تقنيات الوصول</a></li>
+<li data-lesson="06-04-io-software"><a href="../../pages/06-eingabeausgabe/06-04-io-software.html"><span class="lesson-num">6.4</span> أساسيات برمجيات الإدخال/الإخراج</a></li>
+<li data-lesson="06-05-hardware-komponenten"><a href="../../pages/06-eingabeausgabe/06-05-hardware-komponenten.html"><span class="lesson-num">6.5</span> ملاحظات حول مكوّنات عتاد منفردة</a></li>
+<li data-lesson="06-06-ausgabegeraete"><a href="../../pages/06-eingabeausgabe/06-06-ausgabegeraete.html"><span class="lesson-num">6.6</span> أجهزة الإخراج</a></li>
+<li data-lesson="06-07-io-scheduling"><a href="../../pages/06-eingabeausgabe/06-07-io-scheduling.html"><span class="lesson-num">6.7</span> جدولة الإدخال/الإخراج والتحسين</a></li>
+<li data-lesson="06-08-weitere-herausforderungen"><a href="../../pages/06-eingabeausgabe/06-08-weitere-herausforderungen.html"><span class="lesson-num">6.8</span> تحديات أخرى</a></li>
+<li data-lesson="06-09-uebungen"><a href="../../pages/06-eingabeausgabe/06-09-uebungen.html"><span class="lesson-num">6.9</span> تمارين وواجبات</a></li>
+<li data-lesson="06-10-quiz"><a href="../../pages/06-eingabeausgabe/06-10-quiz.html"><span class="lesson-num">6.10</span> اختبار المعرفة</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>7. جوانب الأمان</summary><ul>
+<li data-lesson="07-01-bedrohungen-grundlagen"><a href="../../pages/07-sicherheitsaspekte/07-01-bedrohungen-grundlagen.html"><span class="lesson-num">7.1</span> التهديدات وأساسيات أمان أنظمة التشغيل</a></li>
+<li data-lesson="07-02-angreifertypen-und-ihre-motive"><a href="../../pages/07-sicherheitsaspekte/07-02-angreifertypen-und-ihre-motive.html"><span class="lesson-num">7.2</span> أنواع المهاجمين ودوافعهم</a></li>
+<li data-lesson="07-03-zugriffskontrolle"><a href="../../pages/07-sicherheitsaspekte/07-03-zugriffskontrolle.html"><span class="lesson-num">7.3</span> التحكم في الوصول وإدارة الموارد</a></li>
+<li data-lesson="07-04-capabilities"><a href="../../pages/07-sicherheitsaspekte/07-04-capabilities.html"><span class="lesson-num">7.4</span> Capabilities</a></li>
+<li data-lesson="07-05-authentifizierung"><a href="../../pages/07-sicherheitsaspekte/07-05-authentifizierung.html"><span class="lesson-num">7.5</span> آليات المصادقة</a></li>
+<li data-lesson="07-06-challenge-response-verfahren"><a href="../../pages/07-sicherheitsaspekte/07-06-challenge-response-verfahren.html"><span class="lesson-num">7.6</span> أساليب تحدي-استجابة</a></li>
+<li data-lesson="07-07-webauthn-und-passkeys"><a href="../../pages/07-sicherheitsaspekte/07-07-webauthn-und-passkeys.html"><span class="lesson-num">7.7</span> WebAuthn (ويبناوث) ومفاتيح المرور</a></li>
+<li data-lesson="07-08-sicherheitsluecken"><a href="../../pages/07-sicherheitsaspekte/07-08-sicherheitsluecken.html"><span class="lesson-num">7.8</span> استغلال ثغرات الأمان</a></li>
+<li data-lesson="07-09-formatstring-angriffe"><a href="../../pages/07-sicherheitsaspekte/07-09-formatstring-angriffe.html"><span class="lesson-num">7.9</span> هجمات سلسلة التنسيق</a></li>
+<li data-lesson="07-10-uebungen"><a href="../../pages/07-sicherheitsaspekte/07-10-uebungen.html"><span class="lesson-num">7.10</span> التمارين والمهام</a></li>
+<li data-lesson="07-11-quiz"><a href="../../pages/07-sicherheitsaspekte/07-11-quiz.html"><span class="lesson-num">7.11</span> اختبار المعرفة</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>8. الافتراضية</summary><ul>
+<li data-lesson="08-01-vorteile"><a href="../../pages/08-virtualisierung/08-01-vorteile.html"><span class="lesson-num">8.1</span> فوائد الافتراضية</a></li>
+<li data-lesson="08-02-typen"><a href="../../pages/08-virtualisierung/08-02-typen.html"><span class="lesson-num">8.2</span> أنواع الافتراضية</a></li>
+<li data-lesson="08-03-bausteine"><a href="../../pages/08-virtualisierung/08-03-bausteine.html"><span class="lesson-num">8.3</span> المكونات التقنية للافتراضية</a></li>
+<li data-lesson="08-04-beispiele"><a href="../../pages/08-virtualisierung/08-04-beispiele.html"><span class="lesson-num">8.4</span> أمثلة على حلول الافتراضية</a></li>
+<li data-lesson="08-05-zusammenfassung"><a href="../../pages/08-virtualisierung/08-05-zusammenfassung.html"><span class="lesson-num">8.5</span> الملخص</a></li>
+<li data-lesson="08-06-uebungen"><a href="../../pages/08-virtualisierung/08-06-uebungen.html"><span class="lesson-num">8.6</span> تمارين وواجبات</a></li>
+<li data-lesson="08-07-quiz"><a href="../../pages/08-virtualisierung/08-07-quiz.html"><span class="lesson-num">8.7</span> اختبار المعرفة</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>9. ملاحظات ختامية</summary><ul>
+<li data-lesson="09-01-schlussbemerkungen"><a href="../../pages/09-schluss/09-01-schlussbemerkungen.html"><span class="lesson-num">9.1</span> ملاحظات ختامية</a></li>
+</ul></details>
+<details class="nav-chapter">
+<summary>الملحق</summary><ul>
+<li data-lesson="99-01-kurseinfuehrung-c"><a href="../../pages/99-anhang/99-01-kurseinfuehrung-c.html"><span class="lesson-num">1</span> مقدمة موجزة في لغة C</a></li>
+</ul></details>
+</nav>
+<main class="content">
+<article>
+<h1>حلول برمجية للانتظار النشط</h1>
+<h3 id="">حلول برمجية للانتظار النشط</h3>
+<p>توجد حلول برمجية مختلفة لتنفيذ الانتظار النشط، تحاول استيفاء المتطلبات الأساسية للإقصاء المتبادل. ومن الحلول المعروفة خوارزمية Peterson، التي قدّمها Gary L. Peterson عام 1981. ويضمن هذا الخوارزم الإقصاء المتبادل لعمليتين دون الحاجة إلى دعم العتاد.</p>
+<p>يستخدم خوارزمية Peterson متغيرين مشتركين:</p>
+<ul><li><code>turn</code>: متغير يحدد أي عملية هي التالية المسموح لها بدخول الجزء الحرج.</li><li><code>interested</code>: مصفوفة من القيم المنطقية (Booleans) تشير إلى ما إذا كانت عملية مهتمة بدخول الجزء الحرج. لعمليتين P0 وP1 يمثّل <code>interested[0]</code> العملية P0 و<code>interested[1]</code> العملية P1. ويُسمى المتغير أحياناً أيضاً <code>flag</code>.</li></ul>
+<p>إليك الشيفرة شبهية (Pseudocode) لخوارزمية Peterson لعمليتين:</p>
+<pre><code>// Variablen für einen kritischen Abschnitt
+int turn;  // Initialisiert mit 0 oder 1
+boolean interested[2];  // Beide auf false initialisiert
+
+// Prozedur für Prozess Pi (i = 0 oder 1)
+void enter_critical_section(int i) {
+	int other = 1 - i;     // Index des anderen Prozesses
+	interested[i] = true;  // Zeige Interesse am Betreten des kritischen Abschnitts
+	turn = other;  // Setze turn auf den anderen Prozess
+	while (turn != i &amp;&amp; interested[other]) {  // Aktives Warten
+		// Warte, bis entweder turn auf i gesetzt wird oder 
+		// der andere Prozess nicht mehr interessiert ist
+	}
+}
+
+void leave_critical_section(int i) {
+	interested[i] = false;  // Zeige kein Interesse mehr
+}</code></pre>
+<p>للتوضيح باختصار (<code>interested</code> يُسمى أحياناً أيضاً <code>flag</code>): تعلن العملية Pi أولاً عن اهتمامها (<code>interested[i] = true</code>)، ثم تمنح الأسبقية للعملية الأخرى (<code>turn = 1 - i</code>). ما دام <code>turn != i</code> <strong>و</strong> العملية الأخرى مهتمة، تظل Pi في الحلقة (انتظار نشط). بمجرد زوال أحد الشرطين، تدخل Pi الجزء الحرج؛ وعند المغادرة تعيد ضبط <code>interested[i]</code> إلى <code>false</code>.</p>
+<p>مثال مع P0 وP1:</p>
+<ol><li>تستدعي P0 الدالة <code>enter_critical_section(0)</code>: فيكون <code>interested[0] = true</code> و<code>turn = 1</code>.</li><li>تستدعي P1 الدالة <code>enter_critical_section(1)</code>: فيكون <code>interested[1] = true</code> و<code>turn = 0</code>.</li><li>تتحقق P0: يصبح <code>turn</code> الآن 0 (وقد ضغطت P1 قيمة turn على P0)، إذن شرط الحلقة <code>turn != 0</code> غير محقق — فتغادر P0 الحلقة وتدخل الجزء الحرج. وتتحقق P1: كل من <code>turn != 1</code> و<code>interested[0]</code> صحيحان، فتنتظر P1 انتظاراً نشطاً.</li><li>تغادر P0 القسم: <code>interested[0] = false</code>. وبهذا يكون شرط انتظار P1 قد تحقق أيضاً — فتدخل P1 الجزء الحرج.</li></ol>
+<p>وبسبب الفحص النشط المتكرر للشروط، فإن الخوارزمية غير كفوءة في استهلاك الموارد؛ إلا أنها قد تكون مفيدة على الأنظمة التي تفتقر إلى دعم العتاد للمزامنة.</p>
+<section class="quiz" data-quiz="03-05-softwareloesungen-fuer-aktives-warten.quiz.json">
+<script type="application/json">{"lesson": "03-05-softwareloesungen-fuer-aktives-warten", "generated": true, "items": [{"type": "single-choice", "question": "من قدّم خوارزمية Peterson وفي أي عام؟", "options": ["1965 من Edsger W. Dijkstra", "1974 من C.A.R. Hoare وPer Brinch Hansen", "1981 من Gary L. Peterson", "1971 من Coffman وElphick وShoshani"], "correct": 2, "explanation": "قُدّمت خوارزمية Peterson عام 1981 من Gary L. Peterson؛ وهي تضمن الإقصاء المتبادل لعمليتين دون دعم العتاد."}, {"type": "single-choice", "question": "ماذا تحدد المتغير «turn» في خوارزمية Peterson؟", "options": ["عدد المعالجات المتاحة للجزء الحرج", "المدة القصوى التي تبقى فيها عملية في الجزء الحرج", "ما إذا كانت عملية مهتمة بدخول الجزء الحرج", "أي عملية هي التالية المسموح لها بدخول الجزء الحرج"], "correct": 3, "explanation": "المتغير «turn» يحدد أي عملية هي التالية المسموح لها بدخول الجزء الحرج."}, {"type": "text-input", "question": "كيف يُسمى المتغير «interested» في خوارزمية Peterson أحياناً بشكل إضافي حسب الدرس؟", "answer": "flag", "explanation": "المتغير «interested»، وهو مصفوفة من القيم المنطقية (Booleans) تشير إلى ما إذا كانت عملية مهتمة بدخول الجزء الحرج، يُسمى أحياناً أيضاً «flag»."}]}</script>
+<h2>اختبار</h2>
+<fieldset class="quiz-item" data-item="0" data-type="single-choice">
+<legend>السؤال 1: من قدّم خوارزمية Peterson وفي أي عام؟</legend>
+<label class="quiz-option"><input type="radio" name="q0" value="0"> <span>1965 من Edsger W. Dijkstra</span></label>
+<label class="quiz-option"><input type="radio" name="q0" value="1"> <span>1974 من C.A.R. Hoare وPer Brinch Hansen</span></label>
+<label class="quiz-option"><input type="radio" name="q0" value="2"> <span>1981 من Gary L. Peterson</span></label>
+<label class="quiz-option"><input type="radio" name="q0" value="3"> <span>1971 من Coffman وElphick وShoshani</span></label>
+<button type="button" class="quiz-check" disabled>تحقّق</button>
+<p class="quiz-feedback" role="status"></p>
+<div class="quiz-explanation" hidden>قُدّمت خوارزمية Peterson عام 1981 من Gary L. Peterson؛ وهي تضمن الإقصاء المتبادل لعمليتين دون دعم العتاد.</div>
+</fieldset>
+<fieldset class="quiz-item" data-item="1" data-type="single-choice">
+<legend>السؤال 2: ماذا تحدد المتغير «turn» في خوارزمية Peterson؟</legend>
+<label class="quiz-option"><input type="radio" name="q1" value="0"> <span>عدد المعالجات المتاحة للجزء الحرج</span></label>
+<label class="quiz-option"><input type="radio" name="q1" value="1"> <span>المدة القصوى التي تبقى فيها عملية في الجزء الحرج</span></label>
+<label class="quiz-option"><input type="radio" name="q1" value="2"> <span>ما إذا كانت عملية مهتمة بدخول الجزء الحرج</span></label>
+<label class="quiz-option"><input type="radio" name="q1" value="3"> <span>أي عملية هي التالية المسموح لها بدخول الجزء الحرج</span></label>
+<button type="button" class="quiz-check" disabled>تحقّق</button>
+<p class="quiz-feedback" role="status"></p>
+<div class="quiz-explanation" hidden>المتغير «turn» يحدد أي عملية هي التالية المسموح لها بدخول الجزء الحرج.</div>
+</fieldset>
+<fieldset class="quiz-item" data-item="2" data-type="text-input">
+<legend>السؤال 3: كيف يُسمى المتغير «interested» في خوارزمية Peterson أحياناً بشكل إضافي حسب الدرس؟</legend>
+<input type="text" class="quiz-text" name="q2" autocomplete="off">
+<button type="button" class="quiz-check" disabled>تحقّق</button>
+<p class="quiz-feedback" role="status"></p>
+<div class="quiz-explanation" hidden>المتغير «interested»، وهو مصفوفة من القيم المنطقية (Booleans) تشير إلى ما إذا كانت عملية مهتمة بدخول الجزء الحرج، يُسمى أحياناً أيضاً «flag».</div>
+</fieldset>
+</section>
+</article>
+<div class="done-box" data-done-toggle hidden><button type="button" class="done-toggle" data-done aria-pressed="false"><span class="done-check" aria-hidden="true">✓</span><span data-done-label>تعليم كمنجز</span></button></div>
+<nav class="prev-next" aria-label="التقدّم والرجوع">
+<a class="prev" rel="prev" href="../../pages/03-synchronisation/03-04-aktives-warten.html">&larr; الانتظار النشط</a>
+<a class="next" rel="next" href="../../pages/03-synchronisation/03-06-hardwareunterstuetzung-test-and-set-befehl.html">دعم العتاد: أمر Test-and-Set &rarr;</a>
+</nav>
+<p class="source-note">المصدر: materials/Skript/Betriebssysteme/03_synchronisation.tex</p>
+</main>
+</div>
+<footer class="site-footer">
+<p>أنظمة التشغيل · WiSe 2026/27 · Prof. Dr.-Ing. Christian Lins</p>
+</footer>
+<script id="ui-strings" type="application/json">{"progress_done": "تم إنجاز {done} من {total} الدروس", "done_mark": "تعليم كمنجز", "done_unmark": "منجز — انقر لإلغاء التعليم", "quiz_solved": "تم حله مسبقًا.", "quiz_noanswer": "يرجى اختيار إجابة.", "quiz_correct": "صحيح!", "quiz_wrong1": "للأسف خطأ. حاول مرة أخرى.", "quiz_wrong2": "للأسف خطأ — الشرح موجود أدناه."}</script>
+<script src="../../assets/js/app.js"></script>
+</body>
+</html>

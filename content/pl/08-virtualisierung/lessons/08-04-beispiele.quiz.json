@@ -1,0 +1,5 @@
+{"lesson":"08-04-beispiele","generated":true,"items":[
+  {"type":"single-choice","question":"Od jakiej wersji Oracle VirtualBox jest również dostępny dla gospodarzy MacOS/ARM?","options":["Wersja 6.0","Wersja 6.1","Wersja 7.0","Wersja 7.1"],"correct":3,"explanation":"VirtualBox pierwotnie oferował tylko wirtualizację x86 z obsługą gospodarza, od wersji 7.1 jest jednak również dostępny dla gospodarzy MacOS/ARM."},
+  {"type":"single-choice","question":"FreeBSD Jails to rozszerzenie którego wywołania systemowego?","options":["chroot","cgroups","Namespaces","AppArmor"],"correct":0,"explanation":"FreeBSD Jails to rozszerzenie chroot, wywołania systemowego służącego do zmiany katalogu root procesu i wszystkich procesów potomnych."},
+  {"type":"single-choice","question":"Z czego QEMU wspomaga debugowanie trybu jądra, zgodnie z lekcją?","options":["Z Guest Additions","Z EXDI","Z cgroups","Z AppArmor"],"correct":1,"explanation":"QEMU obsługuje debugowanie trybu jądra z EXDI."}
+]}

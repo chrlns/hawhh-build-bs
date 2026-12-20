@@ -1,0 +1,42 @@
+{
+  "lesson": "02-11-gang-scheduling",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Co oznacza Gang-Scheduling?",
+      "options": [
+        "Każdy wątek otrzymuje własne, stałe przydzielenie CPU",
+        "Wątki są planowane wyłącznie według priorytetu",
+        "Powiązane wątki są postrzegane jako grupa (»Gang«) i planowane wspólnie",
+        "Powiązane procesy są wykonywane po kolei na wszystkich CPU"
+      ],
+      "correct": 2,
+      "explanation": "Przy gang-schedulingu powiązane wątki są postrzegane jako grupa (»Gang«) i planowane wspólnie."
+    },
+    {
+      "type": "single-choice",
+      "question": "Gdzie Gang-Scheduling jest szczególnie przydatne?",
+      "options": [
+        "Przy pojedynczych procesorach bez wsparcia dla wątków",
+        "W środowiskach intensywnego przetwarzania równoległego, takich jak obliczenia naukowe lub operacje bazodanowe",
+        "Przy zadaniach wsadowych z bardzo długimi czasami pojedynczego wykonania",
+        "Przy procesach, które wyłącznie odczytują i zapisują pliki"
+      ],
+      "correct": 1,
+      "explanation": "Gang-Scheduling może być szczególnie przydatne w środowiskach intensywnego przetwarzania równoległego, takich jak obliczenia naukowe lub niektóre operacje bazodanowe."
+    },
+    {
+      "type": "single-choice",
+      "question": "Kiedy gang-scheduling może być suboptymalne z punktu widzenia efektywności pamięci podręcznej?",
+      "options": [
+        "Gdy wszystkie wątki grupy używają tego samego stosu",
+        "Gdy grupa składa się tylko z jednego wątku",
+        "Gdy uczestniczące CPU mają różne częstotliwości taktowania",
+        "Gdy procesy nie posiadają dużej wspólnej pamięci podręcznej i wspólne dane muszą być utrzymywane w synchronizacji w różnych pamięciach podręcznych procesora"
+      ],
+      "correct": 3,
+      "explanation": "Ta metoda może być suboptymalna, gdy procesy nie posiadają (dużej) wspólnej pamięci podręcznej i współdzielone dane muszą być utrzymywane w synchronizacji w różnych pamięciach podręcznych procesora."
+    }
+  ]
+}

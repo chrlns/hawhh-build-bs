@@ -1,0 +1,66 @@
+{
+  "lesson": "06-09-uebungen",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Co jest istotną cechą urządzeń blokowych?",
+      "options": [
+        "Swobodny dostęp, ponieważ każdy blok jest bezpośrednio adresowalny",
+        "Dostęp znak po znaku bez adresowalności danych",
+        "Ciągły strumień znaków bez buforowania",
+        "Dostęp wyłącznie przez przestrzeń adresową portową"
+      ],
+      "correct": 0,
+      "explanation": "Do ćwiczenia 2 (różnica urządzenia zorientowane na bloki/znaki): Lekcja wymienia jako istotną cechę urządzeń blokowych swobodny dostęp, ponieważ każdy blok jest bezpośrednio adresowalny."
+    },
+    {
+      "type": "single-choice",
+      "question": "Co jest głównym zadaniem kontrolera w architekturze I/O?",
+      "options": [
+        "Zastępuje sterownik urządzenia w systemie operacyjnym",
+        "Zarządza podziałem partycji dysków twardych",
+        "Pełni rolę pośrednika między głównym procesorem a urządzeniami wejścia-wyjścia",
+        "Przejmuje kodowanie wideo dla wyjścia graficznego"
+      ],
+      "correct": 2,
+      "explanation": "Do ćwiczenia 3 (Co to jest kontroler): Lekcja opisuje kontrolery jako pośredników między głównym procesorem a urządzeniami wejścia-wyjścia, których główne zadania polegają na sterowaniu i nadzorowaniu podłączonych urządzeń."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Które z poniższych urządzeń są według lekcji klasycznymi przykładami urządzeń blokowych?",
+      "options": [
+        "Dyski twarde",
+        "Dyski półprzewodnikowe (SSD)",
+        "Klawiatury",
+        "Myszy"
+      ],
+      "correct": [0, 1],
+      "explanation": "Do ćwiczenia 4 (przykłady urządzeń zorientowanych na bloki): Lekcja wymienia dyski twarde i SSD jako klasyczne przykłady urządzeń blokowych, podczas gdy klawiatury i myszy należą do urządzeń znakowych."
+    },
+    {
+      "type": "single-choice",
+      "question": "Co odróżnia Memory-Mapped I/O od dostępu portowego?",
+      "options": [
+        "Przy Memory-Mapped I/O jest używana osobna przestrzeń adresowa I/O",
+        "Przy Memory-Mapped I/O są używane te same polecenia co do normalnych dostępu do pamięci",
+        "Przy Memory-Mapped I/O nie jest potrzebny kontroler",
+        "Przy Memory-Mapped I/O dane są przesyłane wyłącznie przez DMA"
+      ],
+      "correct": 1,
+      "explanation": "Do ćwiczenia 5 (dostęp portowy vs. Memory-Mapped I/O): Przy dostępie portowym jest używana osobna przestrzeń adresowa I/O, przy Memory-Mapped I/O natomiast rejestry kontrolera są odwzorowywane w pamięć wirtualną i sterowane tymi samymi poleceniami co normalne dostępy do pamięci."
+    },
+    {
+      "type": "single-choice",
+      "question": "Co jest zaletą bezpośredniego dostępu do pamięci (DMA)?",
+      "options": [
+        "Duże ilości danych mogą być przesyłane tylko bez bufora",
+        "Przerwania nie są już potrzebne przy transmisjach DMA",
+        "CPU nie jest obciążane przy każdym transferze danych",
+        "Sterownik urządzenia nie jest już potrzebny przy DMA"
+      ],
+      "correct": 2,
+      "explanation": "Do ćwiczenia 6 (Co to jest DMA): Lekcja wyjaśnia, że DMA przesyła duże ilości danych bezpośrednio między urządzeniami I/O a pamięcią główną, bez obciążania CPU przy każdym transferze danych."
+    }
+  ]
+}

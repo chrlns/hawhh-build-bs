@@ -1,0 +1,8 @@
+{
+  "id": "01-einfuehrung",
+  "title": "Wprowadzenie",
+  "number": 1,
+  "description": "Podstawy, historia, koncepcje, struktury i podstawy Linuksa.",
+  "source": "materials/Skript/Betriebssysteme/01_einfuehrung.tex",
+  "machine_translated": true
+}

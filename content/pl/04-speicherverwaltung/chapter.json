@@ -1,0 +1,8 @@
+{
+  "id": "04-speicherverwaltung",
+  "title": "Zarządzanie pamięcią",
+  "number": 4,
+  "description": "Obliczanie adresów, stronicowanie (paging) i pamięć wirtualna.",
+  "source": "materials/Skript/Betriebssysteme/04_speicherverwaltung.tex",
+  "machine_translated": true
+}

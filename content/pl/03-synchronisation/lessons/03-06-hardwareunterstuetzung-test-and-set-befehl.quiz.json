@@ -1,0 +1,30 @@
+{
+  "lesson": "03-06-hardwareunterstuetzung-test-and-set-befehl",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Co umożliwia rozkaz test-and-set według lekcji?",
+      "options": [
+        "Atomowe odczytanie kilku zmiennych",
+        "Sprawdzenie i ustawienie zmiennej w jednym, nieprzerywalnym kroku",
+        "Ochronę zmiennej za pomocą przerwań sprzętowych",
+        "Współdzielenie zmiennej między wszystkimi rdzeniami procesora"
+      ],
+      "correct": 1,
+      "explanation": "Rozkaz test-and-set pozwala na sprawdzenie i ustawienie zmiennej w jednym, nieprzerywalnym kroku."
+    },
+    {
+      "type": "single-choice",
+      "question": "Co zwraca rozkaz TestAndSet zgodnie z pseudokodem, gdy przekazana zmienna ma wartość 0?",
+      "options": [
+        "false, zmienna pozostaje niezmieniona",
+        "false, zmienna jest ustawiana na 1",
+        "true, zmienna jest ustawiana na 1",
+        "true, zmienna pozostaje na 0"
+      ],
+      "correct": 2,
+      "explanation": "W pseudokodzie obowiązuje: Jeśli *i == 0, to *i jest ustawiane na 1 i zwracane jest true; w przeciwnym razie zwracane jest false."
+    }
+  ]
+}

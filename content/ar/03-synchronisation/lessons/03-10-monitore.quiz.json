@@ -1,0 +1,42 @@
+{
+  "lesson": "03-10-monitore",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "من قدّم المراقبين (Monitore) حسب الدرس؟",
+      "options": [
+        "Edsger W. Dijkstra وGary L. Peterson",
+        "C.A.R. Hoare وPer Brinch Hansen",
+        "Coffman وShoshani",
+        "Gary L. Peterson وPer Brinch Hansen"
+      ],
+      "correct": 1,
+      "explanation": "المراقبون (Monitore) هو مفهوم مزامنة قدّمه كل من C.A.R. Hoare وPer Brinch Hansen."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "أي الطرق يوفرها Java حسب الدرس للانتظار والإبلاغ داخل مراقب؟",
+      "options": [
+        "wait()",
+        "notify()",
+        "notifyAll()",
+        "sleep()"
+      ],
+      "correct": [0, 1, 2],
+      "explanation": "يوفر المراقبون متغيرات الشرط: wait() تُحرّر المراقب وتنتظر، وnotify() توقظ خيطاً واحداً، وnotifyAll() توقظ جميع الخيوط المنتظرة."
+    },
+    {
+      "type": "single-choice",
+      "question": "أي النمطين لاستخدام المراقبين في Java يُفضَّل حسب الدرس لأسباب الأداء؟",
+      "options": [
+        "الطرق المزمنة",
+        "النمطان متكافئان",
+        "الكتل المزمنة",
+        "الطرق غير المزمنة مع سامافور يدوي"
+      ],
+      "correct": 2,
+      "explanation": "في أغلب الحالات يُفضَّل النمط الثاني مع الكتل المزمنة لأسباب تتعلق بالأداء."
+    }
+  ]
+}

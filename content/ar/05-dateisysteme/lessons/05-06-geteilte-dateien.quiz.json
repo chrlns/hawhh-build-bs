@@ -1,0 +1,42 @@
+{
+  "lesson": "05-06-geteilte-dateien",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "أي بيان عن الروابط الصلبة صحيح بحسب الدرس؟",
+      "options": [
+        "يمكن أن تشير إلى أدلة",
+        "يمكن إنشاؤها عبر حدود نظم الملفات",
+        "هي ملفات مستقلة تحتوي مجردًا على المسار إلى الملف المستهدف",
+        "يبقى الملف الأصلي قائمًا ما دام رابط صلب واحد على الأقل يشير إليه"
+      ],
+      "correct": 3,
+      "explanation": "من خصائص الروابط الصلبة أن الملف الأصلي يبقى قائمًا ما دام رابط صلب واحد على الأقل يشير إليه."
+    },
+    {
+      "type": "single-choice",
+      "question": "ماذا يحدث عندما يُحذف الملف المستهدف من رابط رمزي؟",
+      "options": [
+        "يتحول الرابط الرمزي إلى رابط صلب",
+        "يصبح الرابط الرمزي غير صالح (dangling link)",
+        "يُستعاد الملف المستهدف تلقائيًا",
+        "يشير الرابط الرمزي إلى دليل الجذر"
+      ],
+      "correct": 1,
+      "explanation": "إذا حُذف الملف المستهدف، يصبح الرابط الرمزي غير صالح (المسمّى dangling link)."
+    },
+    {
+      "type": "single-choice",
+      "question": "كيف ينشأ رابط رمزي في نظم Unix؟",
+      "options": [
+        "link datei1 linkdateiname1",
+        "ln datei1 linkdateiname1",
+        "ln -s datei1 linkdateiname1",
+        "mksoft datei1 linkdateiname1"
+      ],
+      "correct": 2,
+      "explanation": "ينشأ الرابط الرمزي بـ `ln -s datei1 linkdateiname1`، والرابط الصلب بـ `ln datei1 linkdateiname1`."
+    }
+  ]
+}

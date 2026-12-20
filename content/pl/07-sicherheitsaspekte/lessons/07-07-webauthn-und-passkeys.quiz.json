@@ -1,0 +1,42 @@
+{
+  "lesson": "07-07-webauthn-und-passkeys",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Przez kogo został opracowany standard WebAuthn?",
+      "options": [
+        "Przez ISO i IEEE",
+        "Przez Microsoft i Apple",
+        "Przez sojusz FIDO Alliance i World Wide Web Consortium (W3C)",
+        "Przez IETF i Internet Society"
+      ],
+      "correct": 2,
+      "explanation": "WebAuthn jest nowoczesnym standardem uwierzytelniania w sieci Web, opracowanym przez sojusz FIDO Alliance i World Wide Web Consortium (W3C)."
+    },
+    {
+      "type": "single-choice",
+      "question": "Co dzieje się z kluczem prywatnym przy rejestracji klucza dostępu (passkey)?",
+      "options": [
+        "Jest on zapisywany razem z nazwą użytkownika na serwerze",
+        "Jest on publicznie publikowany w profilu użytkownika",
+        "Jest on automatycznie usuwany po pierwszym logowaniu",
+        "Pozostaje bezpiecznie zapisany na urządzeniu użytkownika"
+      ],
+      "correct": 3,
+      "explanation": "Przy rejestracji klucz prywatny pozostaje bezpiecznie zapisany na urządzeniu użytkownika; tylko klucz publiczny jest wysyłany do usługi."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Które zalety WebAuthn i kluczy dostępu (passkeys) są wymienione w lekcji?",
+      "options": [
+        "Ochrona przed phishingiem",
+        "Ochrona przed kradzieżą haseł",
+        "Minimalizacja ryzyka wycieków danych",
+        "Eliminacja wszystkich wymagań sprzętowych"
+      ],
+      "correct": [0, 1, 2],
+      "explanation": "Wymieniane są: zwiększone bezpieczeństwo (ochrona przed phishingiem, kradzieżą haseł i wielokrotnym wykorzystywaniem haseł), poprawiona przyjazność dla użytkownika oraz ochrona danych przez minimalizację ryzyka wycieków danych."
+    }
+  ]
+}

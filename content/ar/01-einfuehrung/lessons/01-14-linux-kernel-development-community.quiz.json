@@ -1,0 +1,42 @@
+{
+  "lesson": "01-14-linux-kernel-development-community",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "أي نظام إدارة إصدارات نشأ في الأصل لتطوير نواة Linux؟",
+      "options": [
+        "Subversion",
+        "Git",
+        "Mercurial",
+        "CVS"
+      ],
+      "correct": 1,
+      "explanation": "حتى نظام إدارة الإصدارات Git نشأ في الأصل لتطوير نواة Linux."
+    },
+    {
+      "type": "single-choice",
+      "question": "عبر أي وسيط تجري مراسلات مجتمع Linux أساساً وفق الدرس؟",
+      "options": [
+        "عبر نظام التعليقات على kernel.org\",",
+        "عبر قناة الدردشة #linux-kernel\",",
+        "عبر نظام تتبّع المشكلات على GitHub\",",
+        "عبر قائمة بريد نواة Linux (lkml)\""
+      ],
+      "correct": 3,
+      "explanation": "تجري مراسلات المجتمع أساساً عبر قائمة بريد نواة Linux (lkml)."
+    },
+    {
+      "type": "single-choice",
+      "question": "بأي لغة برمجة تُنشأ أنوية أنظمة التشغيل تقريباً دائماً وفق الدرس، مع شيء من Assembler؟",
+      "options": [
+        "Rust",
+        "Java",
+        "C",
+        "Python"
+      ],
+      "correct": 2,
+      "explanation": "يجيب الدرس عن السؤال: تقريباً دائماً بلغة C، مع شيء من Assembler."
+    }
+  ]
+}

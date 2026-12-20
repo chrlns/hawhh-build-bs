@@ -1,0 +1,42 @@
+{
+  "lesson": "06-06-ausgabegeraete",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Jaką rozdzielczość oferuje typowo używany na komputerach PC x86 tryb VGA 3?",
+      "options": [
+        "40x25 znaków",
+        "80x25 znaków",
+        "80x50 znaków",
+        "160x50 znaków"
+      ],
+      "correct": 1,
+      "explanation": "Lekcja podaje, że na komputerach PC x86 typowo używa się trybu VGA 3, który oferuje rozdzielczość 80x25 znaków."
+    },
+    {
+      "type": "single-choice",
+      "question": "Które stwierdzenie dotyczy API Vulkan według lekcji?",
+      "options": [
+        "Vulkan jest bardzo cienką warstwą abstrakcji i umożliwia bardzo ziarnisty dostęp do sprzętu",
+        "Vulkan oferuje najwyższą abstrakcję ze wszystkich wymienionych API",
+        "Vulkan jest używany wyłącznie do wyjścia w trybie tekstowym",
+        "Vulkan całkowicie zastępuje bufor ramki"
+      ],
+      "correct": 0,
+      "explanation": "Lekcja wyraźnie stwierdza, że Vulkan jest tylko bardzo cienką warstwą abstrakcji i umożliwia oraz wymusza bardzo ziarnisty dostęp do sprzętu."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Za jakie zadania są odpowiedzialne nowoczesne karty graficzne według lekcji?",
+      "options": [
+        "Zarządzanie systemem plików na dysku twardym",
+        "Renderowanie grafiki 2D i 3D",
+        "Wykonywanie obliczeń SIMD",
+        "Sprzętowo przyspieszone kodowanie i dekodowanie wideo"
+      ],
+      "correct": [1, 2, 3],
+      "explanation": "Lekcja wymienia dla kart graficznych renderowanie grafiki 2D i 3D, wykonywanie obliczeń SIMD (np. dla shaderów lub modeli AI) oraz sprzętowo przyspieszone kodowanie i dekodowanie wideo. Zarządzanie systemem plików nie należy do tych zadań."
+    }
+  ]
+}

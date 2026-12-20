@@ -1,0 +1,42 @@
+{
+  "lesson": "06-02-block-devices-und-character-devices",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "W jakich rozmiarach urządzenia blokowe typowo przesyłają dane blokami?",
+      "options": [
+        "Od 64 do 512 bajtów",
+        "Od 512 do 32768 bajtów",
+        "Od 4 KB do 1 MB",
+        "Od 1 MB do 16 MB"
+      ],
+      "correct": 1,
+      "explanation": "Lekcja podaje, że urządzenia blokowe zawsze przesyłają dane blokami, typowo o rozmiarach od 512 do 32768 bajtów."
+    },
+    {
+      "type": "single-choice",
+      "question": "Które z poniższych urządzeń jest w lekcji wymienione jako typowy przedstawiciel urządzeń znakowych?",
+      "options": [
+        "Dyski twarde",
+        "Dyski półprzewodnikowe",
+        "Urządzenia sieciowe",
+        "Napędy DVD"
+      ],
+      "correct": 2,
+      "explanation": "Jako typowych przedstawicieli urządzeń znakowych lekcja wymienia myszy, klawiatury i urządzenia sieciowe. Dyski twarde i SSD są klasycznymi przykładami urządzeń blokowych."
+    },
+    {
+      "type": "single-choice",
+      "question": "Gdzie kontrolery mogą być zaimplementowane według lekcji?",
+      "options": [
+        "Tylko zintegrowane na płycie głównej",
+        "Tylko jako osobna karta rozszerzeń",
+        "Tylko bezpośrednio w samym urządzeniu",
+        "Zintegrowane na płycie głównej, jako osobna karta rozszerzeń lub bezpośrednio w samym urządzeniu"
+      ],
+      "correct": 3,
+      "explanation": "Lekcja wymienia wszystkie trzy możliwości: kontrolery mogą być zintegrowane na płycie głównej, jako osobna karta rozszerzeń lub bezpośrednio w samym urządzeniu."
+    }
+  ]
+}

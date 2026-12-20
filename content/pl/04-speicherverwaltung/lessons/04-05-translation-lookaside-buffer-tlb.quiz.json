@@ -1,0 +1,42 @@
+{
+  "lesson": "04-05-translation-lookaside-buffer-tlb",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "Co się dzieje przy nietrafieniu w buforze TLB (miss)?",
+      "options": [
+        "Adres fizyczny jest zwracany bezpośrednio",
+        "Nowa strona jest wczytywana z dysku do pamięci głównej",
+        "Konsultowana jest tablica stron i bufor TLB jest aktualizowany",
+        "Algorytm zegara zastępuje stronę w pamięci głównej"
+      ],
+      "correct": 2,
+      "explanation": "Według lekcji przy nietrafieniu w buforze TLB (miss) konsultowana jest tablica stron i bufor TLB jest aktualizowany. Tylko przy trafieniu (hit) adres fizyczny jest zwracany bezpośrednio."
+    },
+    {
+      "type": "single-choice",
+      "question": "Która strategia wymiany wykorzystuje »bit referencji« dla każdej strony i symuluje wskaźnik zegara przesuwający się po stronach?",
+      "options": [
+        "LRU (Least Recently Used)",
+        "Random",
+        "FIFO (First-In-First-Out)",
+        "Algorytm zegara (Clock-Algorithmus)"
+      ],
+      "correct": 3,
+      "explanation": "Algorytm zegara jest przybliżeniem LRU, wykorzystuje »bit referencji« dla każdej strony i symuluje wskaźnik zegara przesuwający się po stronach."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Które stwierdzenia dotyczące strategii przydziału pamięci są poprawne?",
+      "options": [
+        "Przy przydziale proporcjonalnym przydział opiera się na rozmiarze procesu",
+        "Przydział stały dynamicznie dostosowuje się do potrzeb procesu",
+        "Page Fault Frequency (PFF) przydziela więcej ramek stron, gdy wskaźnik błędów stron jest zbyt wysoki",
+        "Model zestawu roboczego odbiera procesowi wszystkie strony oprócz największej"
+      ],
+      "correct": [0, 2],
+      "explanation": "Przydział proporcjonalny opiera się na rozmiarze procesu, a PFF dostosowuje przydział na podstawie wskaźnika błędów stron: przy zbyt wysokim wskaźniku przydzielanych jest więcej ramek stron. Przydział stały jest natomiast prosty, ale nieelastyczny."
+    }
+  ]
+}

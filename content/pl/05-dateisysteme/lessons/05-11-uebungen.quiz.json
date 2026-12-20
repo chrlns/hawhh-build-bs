@@ -1,0 +1,60 @@
+{
+  "lesson": "05-11-uebungen",
+  "generated": true,
+  "items": [
+    {
+      "type": "multiple-choice",
+      "question": "Które z poniższych informacji należą do typowych atrybutów plików (porównaj z zadaniem 3)?",
+      "options": [
+        "Rozmiar",
+        "Uprawnienia dostępu",
+        "Klucz szyfrowania",
+        "Sektor startowy"
+      ],
+      "correct": [0, 1],
+      "explanation": "Do informacji zarządczych pliku, według lekcji, należą m.in. rozmiar, data zapisu, status, ewentualnie typ pliku, a także uprawnienia właściciela i dostępu."
+    },
+    {
+      "type": "single-choice",
+      "question": "Co oznacza skrót FAT (porównaj z zadaniem 5)?",
+      "options": [
+        "Tablica atrybutów plików",
+        "Tablica alokacji plików",
+        "Tablica dostępu do plików",
+        "Tablica alokacji fragmentów"
+      ],
+      "correct": 1,
+      "explanation": "FAT oznacza »File Allocation Table« (tablicę alokacji plików); informacje o połączeniach są zapisywane w osobnej tablicy zawierającej wpis dla każdego bloku nośnika danych."
+    },
+    {
+      "type": "single-choice",
+      "question": "Które stwierdzenie o miękkich linkach (symbolicznych) w systemach Uniks jest prawidłowe (porównaj z zadaniem 7)?",
+      "options": [
+        "Mogą być tworzone tylko w obrębie tego samego systemu plików",
+        "Nie mogą wskazywać na katalogi",
+        "Mogą być tworzone ponad granicami systemów plików",
+        "Wskazują bezpośrednio na ten sam i-węzeł co plik oryginalny"
+      ],
+      "correct": 2,
+      "explanation": "Miękkie linki mogą być tworzone ponad granicami systemów plików i wskazywać na katalogi; twarde linki natomiast tylko w obrębie tego samego systemu plików."
+    },
+    {
+      "type": "single-choice",
+      "question": "Co rozumie się pod pojęciem wirtualnego systemu plików (VFS) (porównaj z zadaniem 8)?",
+      "options": [
+        "Warstwa abstrakcji zapewniająca jednolity interfejs dla różnych systemów plików",
+        "System plików działający wyłącznie w pamięci operacyjnej",
+        "Tablica partycji dla maszyn wirtualnych",
+        "Metoda kompresji bloków danych"
+      ],
+      "correct": 0,
+      "explanation": "VFS oznacza wirtualne systemy plików: warstwę abstrakcji między oprogramowaniem aplikacyjnym a różnymi implementacjami systemów plików, z jednolitym interfejsem."
+    },
+    {
+      "type": "text-input",
+      "question": "Jaka jest nazwa narzędzia Uniks do sprawdzania spójności systemu plików (porównaj z zadaniem 12)?",
+      "answer": "fsck",
+      "explanation": "fsck (File System Consistency Check) jest narzędziem Uniks opisanym w lekcji do sprawdzania spójności i odzyskiwania dla systemów opartych na Uniksie."
+    }
+  ]
+}

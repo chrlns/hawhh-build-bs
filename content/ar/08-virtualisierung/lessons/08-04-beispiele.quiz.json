@@ -1,0 +1,42 @@
+{
+  "lesson": "08-04-beispiele",
+  "generated": true,
+  "items": [
+    {
+      "type": "single-choice",
+      "question": "منذ أي إصدار أصبح Oracle VirtualBox متوفرًا أيضًا للمضيفات MacOS/ARM؟",
+      "options": [
+        "الإصدار 6.0",
+        "الإصدار 6.1",
+        "الإصدار 7.0",
+        "الإصدار 7.1"
+      ],
+      "correct": 3,
+      "explanation": "وفر VirtualBox في الأصل الافتراضية لـ x86 مع دعم المضيف، ومنذ الإصدار 7.1 أصبح متوفرًا أيضًا للمضيفات MacOS/ARM."
+    },
+    {
+      "type": "single-choice",
+      "question": "سجون FreeBSD هي امتداد لأي استدعاء نظامي؟",
+      "options": [
+        "chroot",
+        "cgroups",
+        "Namespaces",
+        "AppArmor"
+      ],
+      "correct": 0,
+      "explanation": "سجون FreeBSD هي امتداد لـ chroot، وهو استدعاء نظامي لتغيير الدليل الجذري لعملية وكل العمليات الفرعية لها."
+    },
+    {
+      "type": "single-choice",
+      "question": "بماذا يدعم QEMU تصحيح الأخطاء في وضع النواة حسب الدرس؟",
+      "options": [
+        "بـ Guest Additions",
+        "بـ EXDI",
+        "بـ cgroups",
+        "بـ AppArmor"
+      ],
+      "correct": 1,
+      "explanation": "يدعم QEMU تصحيح الأخطاء في وضع النواة (Kernel-Mode Debugging) عبر EXDI."
+    }
+  ]
+}
